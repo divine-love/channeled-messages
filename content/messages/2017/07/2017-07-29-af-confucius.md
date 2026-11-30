@@ -41,6 +41,7 @@ questions:
 related_messages:
   - 2016-02-15-af-augustine
   - 2016-11-21-af-confucius
+  - 2017-08-09-af-confucius
 audio_url: ""
 canonical_url: ""
 notes: ""
@@ -53,7 +54,7 @@ door: >
   The mind can only guess at why you are here. The soul knows, and its knowing
   is as solid as the ground beneath your feet.
 collections: ["Mind & Soul"]
-last_edited: 2026-11-22
+last_edited: 2026-11-29
 ---
 God bless you, beloved souls. I am Confucius. I hope that you can hear me.
 

@@ -84,7 +84,8 @@
   a part in a shared work, which belongs to `vanguards-of-change`;
   2017-08-06-af-jesus-2, the purpose understood as God's Will carries the soul
   "to many places within your own self so that you will be able to understand
-  your true purpose";
+  your true purpose"; 2017-08-09-af-confucius, the soul given the Love "so
+  that your soul may be awakened and understand its true purpose";
   2019-04-07-af-augustine has the gifts hidden within
   and blocked from awareness by the mind, which "will become self-evident and
   will grow and grow" as the soul awakens, the registry's own word for the

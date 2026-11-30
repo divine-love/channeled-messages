@@ -379,7 +379,8 @@ only stating it.
   angels will surround you"; 2017-08-02-hm-augustine, "You are never alone. We
   walk with you."; 2017-08-06-af-jesus-2, "We accompany you with every moment";
   2017-08-07-af-augustine, "to protect and guide you as you continue to find
-  your way";
+  your way"; 2017-08-09-af-confucius, danger turned aside unseen, "the angels
+  help you to circumvent these conditions and you are not aware";
   2017-12-14-af-jesus, "you shall be accompanied by the angels with every
   step"; 2017-12-18-af-martin-luther, "We will be with you, beloved souls, in
   all your efforts";
@@ -523,7 +524,10 @@ only stating it.
   perspective of the soul and understand the true purpose of your life."
   2017-07-29-af-confucius names the purpose, "that great purpose of each soul
   which is to find its at-onement with God," and puts the knowing of it in the
-  soul rather than the mind. Mint
+  soul rather than the mind. 2017-08-09-af-confucius puts the questions of
+  "why they are here living in this world, where they are going" in the soul
+  as well, "answered deep within your souls as God brings truth and wisdom
+  with His Love." Mint
   when a message develops the argument rather than asserting it. Its
   search-level home meanwhile is the subject "Divine Purpose" ("Purpose &
   Meaning of Life" is not a subject in subjects.yml).
