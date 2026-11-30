@@ -60,7 +60,9 @@
   seeker responsible for his own thoughts rather than a victim of them;
   2017-08-06-af-seretta-kem, a person's own "judgments, some preferences and
   biases" that "open the door for negative forces to work through you and
-  cause disharmony".
+  cause disharmony"; 2017-08-13-af-augustine, "each of you have doors open
+  within you that allow these conditions that are not altogether in harmony
+  to affect you".
   Witnesses, human hostility not taken in. 2017-07-12-af-seretta-kem,
   derision "reflecting their own state of being," met with patience, "be
   patient with those who are impatient with you"; 2017-07-16-af-seretta-kem,

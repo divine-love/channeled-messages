@@ -43,6 +43,7 @@ related_messages:
   - 2017-06-06-af-seretta-kem
   - 2017-08-06-af-jesus-2
   - 2017-08-12-hm-confucius
+  - 2017-08-13-af-augustine
 audio_url: ""
 canonical_url: ""
 notes: >

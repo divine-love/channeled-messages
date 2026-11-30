@@ -254,7 +254,7 @@ only stating it.
   holiness of the everyday task its own argument, apart from provision.
 - `comfort-dulls-longing`, a life whose needs are met produces too little
   longing to receive Divine Love; contentment, not sin, is what most often
-  refuses the gift. Seen in three registers: 2016-03-31-af-judas (cosmology,
+  refuses the gift. Seen in different registers: 2016-03-31-af-judas (cosmology,
   the refusal from outside, "the happiness of those original beings was great
   and full in their existence as it was. And so they decided that they were
   indeed fulfilled in their lives as they were"); 2016-05-29-af-aman (first
@@ -264,7 +264,9 @@ only stating it.
   "As you come together in this place of luxury, of abundance, of joyful
   interaction and Love together, in many ways your needs are met. You do not
   feel in crisis", against disciples who received the Pentecost out of trauma
-  and confusion). Fenced from `challenges-as-blessings`, which argues that
+  and confusion); 2017-08-13-af-augustine (humanity at large, the pull of the
+  familiar, "not necessarily into darkness, but into that grayness, that place
+  of mediocrity," with the soul in it "not inspired"). Fenced from `challenges-as-blessings`, which argues that
   hardship produces growth; the claim here is the converse and does not follow
   from it, that ease produces shallowness. Fenced from
   `fear-of-full-immersion`, where the obstacle is what the seeker fears to
@@ -382,6 +384,7 @@ only stating it.
   2017-08-07-af-augustine, "to protect and guide you as you continue to find
   your way"; 2017-08-09-af-confucius, danger turned aside unseen, "the angels
   help you to circumvent these conditions and you are not aware";
+  2017-08-13-af-augustine, "we will be accompanying you upon your travels";
   2017-12-14-af-jesus, "you shall be accompanied by the angels with every
   step"; 2017-12-18-af-martin-luther, "We will be with you, beloved souls, in
   all your efforts";

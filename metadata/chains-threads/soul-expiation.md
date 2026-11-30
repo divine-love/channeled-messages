@@ -73,7 +73,12 @@
   come clear to another."
   Objections removed. 2016-09-12-af-jerome clears the externalizing account
   of one's own negative states, "those negative reactions belong to you...
-  they come from you." 2017-12-12-af-seretta-kem clears the purify-first
+  they come from you." 2017-08-13-af-augustine clears the belief that one can
+  stop looking within and still go on, the seeker who says "I have had enough
+  of looking within myself. I do not wish to change any further," and so
+  creates "a schism, continuing to pray for the Love but not being willing to
+  look at that which holds them back from being love," answered with "do not
+  close your eyes but open wide." 2017-12-12-af-seretta-kem clears the purify-first
   barrier and gives the route the Love takes in, "The error which teaches that
   every encrustation must be released in order to receive this gift, is not
   true," with seeing one's own patterns helpful but "not mandatory, for these

@@ -65,9 +65,8 @@
   thirst will never be quenched but with each sip of this Love you will be
   stronger and more fulfilled," which offers endless longing as the reward
   rather than the lack, a claim about what the transformed state is like
-  permanently. The same clause is a fifth instance for the
-  `unlimited-reception` pen candidate, which asked to be told when a fifth
-  appeared.
+  permanently. The same clause is also a sighting for the
+  `unlimited-reception` pen candidate.
   Fences. Against `armour-of-the-world`: that thread argues what the clothing
   is, why it is worn, and that it is exchanged rather than simply removed;
   this one argues why a soul will not go all the way into the Love, and what
