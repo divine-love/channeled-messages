@@ -25,6 +25,12 @@
   gives them the impression that they are safe," and the seekers must "pull
   back the illusions, that curtain," while those willing to live the new way
   "will find this transition much less dramatic";
+  2017-09-10-af-paul-of-tarsus puts a lack of love under the harm, since love
+  gives the soul its feeling for creation, "with love comes a sensitivity and
+  a sensibility that allows the soul to respond in love, to respond in harmony
+  with creation," and fear and greed take it away, so the harmony comes back
+  only "when mankind desires to love themselves, to love their brothers and
+  sisters, to love all in this world";
   2017-09-13-af-keea-atta-kem gives the manifestation material, magnetic
   shifts, animal disruption, and the closed-system consequences of ignoring
   the Laws of Creation, and sends those carrying Divine Love to scientists,

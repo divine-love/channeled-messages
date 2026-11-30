@@ -134,7 +134,10 @@
   soul"; 2017-08-01-af-augustine, the strength for the work drawn from the soul
   each day rather than willed from the mind; 2017-08-06-af-jesus-2, the
   world's problems taken up by the mind without the soul's love, "your
-  problems will multiply"; and 2019-01-21-af-augustine, the
+  problems will multiply"; 2017-09-10-af-paul-of-tarsus, answers from the mind
+  alone having failed for want of the connection with God, "those things that
+  come solely from the mind have been tried over and over again in this world
+  without much success"; and 2019-01-21-af-augustine, the
   succession stated
   as humanity's next step, the same claim as 2016-08-31-af-martin-luther. How
   the soul knows: 2016-09-02-af-augustine, the ineffability claim;

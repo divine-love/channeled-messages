@@ -80,6 +80,9 @@
   where you are needed"; 2017-07-30-af-seretta-kem, the circle sent "into the
   parched lands of this world"; 2017-08-01-af-augustine, the calling put as a
   question, "Will you accept God's calling?";
+  2017-09-10-af-paul-of-tarsus, every willing soul called out into the world,
+  "God is recruiting each and every soul who is willing to step forward in
+  this way," with "This is not a time to hide away from humanity";
   2018-06-18-af-matthew carries the vanguard title as its door, "You are the
   vanguards seeking to move forward... into a new dawn of Love and Truth that
   God intends for this world," with the circle cast as explorers rather than

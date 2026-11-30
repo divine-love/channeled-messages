@@ -41,7 +41,9 @@
   2017-08-06-af-seretta-kem, the dark conditions of the world carried in each
   person too, "you do harbour some of those conditions that are dark, that
   are inherent within this plane," so that "you fight against a head wind";
-  2018-06-18-af-matthew.
+  2017-09-10-af-paul-of-tarsus, people numbed and fearful not by choice but by
+  the darkness built up in the world, "It is a result of the conditions in
+  this world that have been built up"; 2018-06-18-af-matthew.
   Structural note: the remedy wording is under pressure from three
   directions, none of them a prayer practice. The registry line says daily
   prayer neutralizes the conditions, but 2016-08-27-af-brother-mandus widens

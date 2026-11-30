@@ -121,6 +121,9 @@
   2017-07-09-af-matthew, the choice made before birth and the gifts given for
   it, "You chose this before you were even incarnated. God has given you a
   purpose, a plan, the gifts and abilities to bring this forth in the world."
+  2017-09-10-af-paul-of-tarsus, the purpose God put within coming forth once
+  the soul is strong, "That innate purpose that God has put within you will
+  explode forth in all its beauty and perfection."
   2019-01-30-af-seretta-kem, the
   purpose as a commitment made before birth that the soul still knows, "your
   commitment in this regard was made before you came to Earth... and that your

@@ -676,7 +676,10 @@ only stating it.
   version of the same ordering inside one person, "in time your lives are
   governed by your soul and your soul is governed by God", which belongs to
   its `mind-vs-soul` Elaboration and is noted here because a message joining
-  the two scales would make this a thread. Distinct from
+  the two scales would make this a thread. 2017-09-10-af-paul-of-tarsus sets
+  the order God made, which must be restored, against "an order within this
+  world that is of man's making and not God's," but as what must happen, not
+  as a claim about how the world will be governed. Distinct from
   `two-currents-cosmology` (the contest between the currents), `earth-changes`
   (the planet) and `redemption-universal` (the individual soul); the
   governance claim is this candidate's own. Alternative slug:
