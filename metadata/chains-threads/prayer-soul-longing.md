@@ -86,7 +86,8 @@
   longing for more, "It ignites a thirst of longing and desire for more";
   2017-07-24-af-andrew, the longing felt as what joins the seeker to God,
   "feel that yearning from within you that brings you a connection with your
-  Heavenly Father".
+  Heavenly Father"; 2017-08-16-af-confucius, the longing as the one thing
+  needed, "There is only a need of prayer and longing of the soul".
   Witnesses, the floor corroborated. 2016-09-10-af-andrew states the
   minimum-requirement claim of 2016-09-04-af-john-the-beloved through a
   different spirit, "All it requires is some time, some focus, to come to know

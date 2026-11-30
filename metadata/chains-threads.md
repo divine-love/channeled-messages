@@ -385,6 +385,8 @@ only stating it.
   your way"; 2017-08-09-af-confucius, danger turned aside unseen, "the angels
   help you to circumvent these conditions and you are not aware";
   2017-08-13-af-augustine, "we will be accompanying you upon your travels";
+  2017-08-16-af-confucius, to those gathered in a church, "I shall always be
+  with you";
   2017-12-14-af-jesus, "you shall be accompanied by the angels with every
   step"; 2017-12-18-af-martin-luther, "We will be with you, beloved souls, in
   all your efforts";
@@ -612,7 +614,9 @@ only stating it.
   fuller rather than divide it, so every seeker is to be accepted. Seen:
   2017-05-13-af-yogananda, the differences as God's design, "This is how God
   created us all, is it not, with these differences? When we bring them
-  together, we create Truth, beautiful Truth." 2018-08-01-af-andrew develops
+  together, we create Truth, beautiful Truth." 2017-08-16-af-confucius calls
+  the differences "superficial" and still asks that they be loved,
+  "appreciate the differences, appreciate the variety of life." 2018-08-01-af-andrew develops
   it from the Celestial Heavens, where those who led "various religions in the
   world have come to the highest Truth of God's Love" and their trappings are
   "both inconsequential as well as beautiful adornments of the spirit," each
@@ -655,7 +659,8 @@ only stating it.
   2017-07-29-af-confucius, "so immense His Love for each one of you, that you
   can never receive all of it." 2017-08-01-af-augustine, the soul's capacity
   "of knowing God is infinite given an adequate amount of the blessing of
-  Divine Love."
+  Divine Love." 2017-08-16-af-confucius, "you will never quench this thirst,
+  my beloveds."
 - `world-governed-by-god`, the end state of the Plan stated as a change of
   governance rather than as an awakening: the world passes from being governed
   by man to being governed by God. Seen: 2016-09-05-af-andrew, "the
