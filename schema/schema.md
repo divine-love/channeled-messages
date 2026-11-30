@@ -5,7 +5,7 @@ All contributors should follow these conventions to ensure consistency, searchab
 
 This document complements the machine-readable file [`message.schema.yml`](./message.schema.yml), which enforces structure through automated validation.
 
-Last updated: 2026-11-23
+Last updated: 2026-11-29
 
 ---
 
@@ -216,7 +216,8 @@ related_messages: ["2015-11-28-af-mary"]
 audio_url: https://example.org/audio/2015-11-30-jesus.mp3
 canonical_url: https://divinelovesanctuary.com/messages/2015-11-30-jesus
 notes: >
-  Message received during evening circle in Gibsons, BC.
+  Two spirits spoke in sequence: Jesus delivered the message, and Andrew
+  added a short blessing at its close.
 essential_teachings: ["Core Teaching"]
 language: en
 excerpt: >
@@ -243,7 +244,7 @@ All messages have been read and approved by the medium prior to posting. Please 
 | Field | Type | Description | Example |
 |-------|------|------------|----------|
 | **message_id** | string | Unique identifier formatted `YYYY-MM-DD-{medium_initials}-{spirit_id}{-2\|-3...}`. Braces show the pattern only, do **not** include them in real IDs. `{medium_initials}` are the first and last initials of the medium, always lowercase (e.g., Al Fike → `af`). `{spirit_id}` matches spirit file name (e.g., `john-the-beloved`). If multiple messages share the same date/medium/spirit, append `-2`, `-3`, etc. **IDs are always fully lowercase.** | `2015-11-30-af-jesus-2` |
-| **title** | string | The given title of the message. Always wrap in double quotes. If none exists, create one (concise and meaningful). A created title carries no mark. Use title case and Canadian English spelling. Correct clear typos in titles silently; note grammatical corrections in the `notes` field. | `"You Are My Disciples"` |
+| **title** | string | The given title of the message. Always wrap in double quotes. If none exists, create one (concise and meaningful). A created title carries no mark. Use title case and Canadian English spelling. Correct clear typos in titles silently; make a grammatical correction only with the curator's approval, and do not note it (see Notes Field in Section 6). | `"You Are My Disciples"` |
 | **date** | string (YYYY-MM-DD) | The date the message was received, always using ISO format. | `2015-11-30` |
 | **spirit_id** | string | The name of the spirit author chosen from the spirits list (e.g., `john-the-beloved`). Always lowercase; must match the spirit's filename exactly. | `john-the-beloved` |
 | **spirit_name** | string | The full name of the spirit author, written in normal capitalization (e.g., "John the Beloved"). | `John the Beloved` |
@@ -251,7 +252,7 @@ All messages have been read and approved by the medium prior to posting. Please 
 | **location.city** | string | The city or locality where the message was received. | `Gibsons` |
 | **location.region** | string | The state, province, or region. Optional; leave blank if not applicable. | `BC` |
 | **location.country** | string | The country where the message was received. Optional. | `Canada` |
-| **gathering** | string | The name of the retreat, gathering, or event at which the message was received. Leave blank for an unnamed home circle. A named prayer circle that meets regularly, such as an online Circle of Light, uses its own name. Use the name exactly as it is given, without adding words such as "Retreat". Use a consistent name for all messages from the same event. DLSF Board Meetings use the consistent name `"DLSF Board Meeting"`, and messages received while the Direct Voice circle sits, praying for the physical manifestation of celestial spirits, use `"Direct Voice"`. A Direct Voice sitting held during a retreat takes the retreat name here and records the Direct Voice setting in `notes`. | `"August 2015 Gibsons Retreat"` |
+| **gathering** | string | The name of the retreat, gathering, or event at which the message was received. Leave blank for an unnamed home circle. A named prayer circle that meets regularly, such as an online Circle of Light, uses its own name. Use the name exactly as it is given, without adding words such as "Retreat". Use a consistent name for all messages from the same event. DLSF Board Meetings use the consistent name `"DLSF Board Meeting"`, and messages received while the Direct Voice circle sits, praying for the physical manifestation of celestial spirits, use `"Direct Voice"`. A Direct Voice sitting held during a retreat takes the retreat name here and records the Direct Voice setting in `notes`. A venue, such as a church where a message was received, is not a gathering: leave `gathering` blank and name the venue in `notes`. | `"August 2015 Gibsons Retreat"` |
 | **message_type** | array of strings | Exactly one of: **Blessing, Guidance, Teaching**. Choose the single label that best describes the message. `Teaching` is reserved for structured doctrinal lessons; `Blessing` is purely affirming and prayerful with no instructional content; any directive content makes it `Guidance`. When in doubt between Blessing and Guidance, choose Guidance. | `["Teaching"]` |
 | **description** | string (block scalar) | A short (1-2 sentence) summary describing the purpose or insight of the message. Maximum 600 characters (enforced by the schema). Use YAML block scalar format (`>`) to prevent long lines. | `description: >`<br>`  Encouragement to release fear and trust God's protection.` |
 | **primary_subjects** | string | The single most relevant subject. Represents the central theme of the message. Must be a subcategory name defined in `metadata/subjects.yml`, never a main category name (see Subjects in Section 6). | `"Free Will & Human Error"` |
@@ -263,7 +264,7 @@ All messages have been read and approved by the medium prior to posting. Please 
 | **related_messages** | array of strings | Message IDs of other texts connected by subject only, never by date proximity, same retreat, or same location. Listed chronologically by message date, earliest first. Use full ID format, **always lowercase**, matching the same convention as `message_id`. | `["2015-11-28-af-mary", "2015-11-30-af-augustine"]` |
 | **audio_url** | string (URL) | A direct link to an audio recording of the message (MP3 or stream). Leave blank (`""`) if none. | `https://example.org/audio/2015-11-30-jesus.mp3` |
 | **canonical_url** | string (URL) | The permanent public URL where the message is officially published. Used for citation and linking. Leave blank (`""`) if none. | `https://divinelovesanctuary.com/messages/2015-11-30-jesus` |
-| **notes** | string | Optional free-text field for contextual notes. Leave blank (`notes: ""`) if none. Use YAML block scalar format (`>`) when content is present. | `notes: ""` or `notes: >`<br>`  Message received during evening circle.` |
+| **notes** | string | Optional. Only what brings a reader deeper understanding of the message; see Notes Field in Section 6 for what belongs here and where everything else goes. Leave blank (`notes: ""`) if none. Use YAML block scalar format (`>`) when content is present. | `notes: ""` or `notes: >`<br>`  Received at the First United Spiritualist Church, Burnaby, BC.` |
 | **essential_teachings** | array of strings | Optional flags marking a message as particularly important. Values: `Core Teaching`, `Prophecy`, `Historical`, `Divine Healing`, `Spirit Biography`, `Milestone`. Use sparingly. See Section 4a for definitions. | `["Core Teaching"]` |
 | **language** | string | Language code (ISO 639-1). Always include. Defaults to `en` for English. Required for multilingual site rendering. | `en` |
 | **excerpt** | string (block scalar) | A short, punchy pull quote or highlight for social sharing, homepage teasers, and search snippets. May be a direct quote from the message or curator-written. More evocative than `description`. Aim for under 200 characters; 300 maximum (enforced by the schema). Use YAML block scalar format (`>`) for longer excerpts. | `excerpt: >`<br>`  Drink deep these Living waters and open yourselves wide.` |
@@ -341,7 +342,8 @@ related_messages: ["2015-11-28-af-mary"]
 audio_url: https://example.org/audio/2015-11-30-jesus.mp3
 canonical_url: https://divinelovesanctuary.com/messages/2015-11-30-jesus
 notes: >
-  Message received during evening circle in Gibsons, BC.
+  Two spirits spoke in sequence: Jesus delivered the message, and Andrew
+  added a short blessing at its close.
 essential_teachings: ["Core Teaching"]
 language: en
 excerpt: >
@@ -412,14 +414,24 @@ The following conventions have been established through the curation process and
 
 ### Notes Field
 
-The `notes` field should only record curatorially significant information such as:
-- Context about where or how the message was received
-- Biographical details revealed in the message
-- Connections to other messages or events
-- Incomplete transcriptions or missing portions
+A message's `notes` hold only what brings a reader deeper understanding of the message. Leave the field blank (`notes: ""`) when nothing meets that test.
+
+What notes may hold, when it helps the reader understand the message:
+- The setting, where the fields cannot carry it: a church or other venue where the message was received (with `gathering: ""`), or the Direct Voice setting of a sitting held during a retreat.
+- The occasion the message speaks to, when the message does not make it plain, such as a coming retreat it was given to prepare for.
+- The order of the speakers, when more than one spirit delivers the message (see Multiple Delivering Spirits).
+- The medium's own framing of a published message, verbatim and in quotes (see below).
+- A gap in the recording or transcript, and what is missing (see Truncated recordings, under Text Handling).
+
+Everything else about a message is recorded in another place, or it is not recorded at all:
+- Where it was received, the gathering, the spirits and the people: their own fields.
+- A fact about a spirit's or a medium's life, including what the message reveals of it: the spirit or medium file, citing the message_id (see Spirit File Biography Updates).
+- Corrections to the message text or the title: GitHub's history, which records every change. Corrections are reported to the curator when they are made and are never noted.
+- Whether a public copy is known: `canonical_url` alone.
+- How the archive works: this document.
+- A spirit-given prayer: its practice file, which already names the message.
 
 Additional rules:
-- Routine typo corrections do not need to be noted.
 - Never restate the description. The notes field is for reference items only; if it repeats what the description already says, remove it.
 - Never record cataloguing rationale or spirit-attribution reasoning (for example, why a figure is or is not in `spirits[]`). That discussion belongs in the cataloguing session, not the archive.
 - Never reference message order ("first message", "second message"), messages are not catalogued in chronological order.

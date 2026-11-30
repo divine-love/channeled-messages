@@ -8,7 +8,7 @@ description: >
   file per thread. Companion to chains-log.md, which holds the rules for the
   chronological per-message evidence. This layer is NOT generated and NOT a
   schema. Nothing here is final.
-last_updated: 2026-11-23
+last_updated: 2026-11-29
 status: working notes only, do not generate from this file
 companion: chains-log.md
 ---

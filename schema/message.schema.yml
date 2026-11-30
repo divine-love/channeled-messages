@@ -90,7 +90,8 @@ properties:
       regularly, such as an online Circle of Light, uses its own name. Use the
       name exactly as it is given. Standing settings keep one name:
       "DLSF Board Meeting", and "Direct Voice" for messages received while the
-      Direct Voice circle sits. Examples: "August 2015 Gibsons Retreat",
+      Direct Voice circle sits. A venue, such as a church, is not a gathering:
+      leave this blank and name the venue in notes. Examples: "August 2015 Gibsons Retreat",
       "2019 Harrow Retreat", "Happy Days Farm Retreat November 2025".
 
   message_type:
@@ -200,7 +201,12 @@ properties:
 
   notes:
     type: [string, "null"]
-    description: Optional curator notes or historical context.
+    description: >
+      Optional. Only what brings a reader deeper understanding of the message:
+      a venue such as a church, the occasion the message speaks to, the order
+      of the speakers, the medium's own framing, or a gap in the transcript.
+      Facts about spirits and mediums go in their files, and text corrections
+      are recorded by GitHub's history. See schema.md, Notes Field.
 
   essential_teachings:
     type: array

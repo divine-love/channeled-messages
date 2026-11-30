@@ -26,7 +26,7 @@ location:                              # REQUIRED object; city is required, regi
   region:                              # OPTIONAL. e.g., "BC" (leave blank if none)
   country:                             # OPTIONAL. e.g., "Canada" (leave blank if none)
 
-gathering:                             # OPTIONAL. Name of retreat, event or named prayer circle, exactly as given. Leave blank for an unnamed home circle. e.g., "August 2015 Gibsons Retreat"
+gathering:                             # OPTIONAL. Name of retreat, event or named prayer circle, exactly as given. Leave blank for an unnamed home circle, or for a venue such as a church (name the venue in notes). e.g., "August 2015 Gibsons Retreat"
 
 message_type: ["Guidance"]             # REQUIRED. Exactly one of: Blessing, Guidance, Teaching.
 
@@ -53,7 +53,7 @@ related_messages: []                   # OPTIONAL. Subject connections only, nev
 audio_url: ""                          # OPTIONAL. Link to audio recording (MP3/stream).
 canonical_url: ""                      # OPTIONAL. Permanent external URL where message is published. Leave blank if not publicly posted online.
 
-notes: ""                              # OPTIONAL. Curator notes, context, or provenance.
+notes: ""                              # OPTIONAL. Only what deepens a reader's understanding of the message (a venue, the occasion, the order of speakers, a gap in the transcript). See schema.md, Notes Field.
 
 essential_teachings: []               # OPTIONAL. Use sparingly. Values: "Core Teaching", "Prophecy", "Historical", "Divine Healing", "Spirit Biography", "Milestone"
 
