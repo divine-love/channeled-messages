@@ -748,6 +748,16 @@ Recurring observations recorded but not penned as candidate threads.
   `divine-love-mediumship`, which locates verification in the soul, and the
   cost side of `spiritual-fellowship`, without belonging to either.
 
+- **God using a person in ways they cannot see.** 2017-08-10-af-lotus-blossom
+  tells one member who fears she has no calling that "you are working on many
+  different levels in this world," and 2017-08-20-af-augustine tells another
+  who wants a sign that she is gifted that "more often you move through your
+  life unaware". In both, God is using the person as an instrument where she
+  cannot see it. It touches `soul-purpose-emergence`, where the Lotus Blossom
+  message is an Objection removed, and `bell-toll-instrumentality`, where the
+  Augustine message is a Reframe, without belonging to either. If more
+  messages say it, the two threads will need a fence between them.
+
 ---
 
 # Open questions
