@@ -405,7 +405,10 @@ only stating it.
   who give it, in one circle: the guides were chosen for each person, gave up
   other work to come, and draw closer as the members get ready. Matthew tells
   it as one of the spirits who give the accompaniment, so it is a Testimony,
-  a first-hand account rather than a teaching.
+  a first-hand account rather than a teaching. 2017-08-10-af-lotus-blossom
+  is another, from a guide to the one she guides, "I've been with you often,
+  my daughter; I've heard your queries and your questions," with their talks
+  carried on "while you are in your sleep state."
   Fence: `free-will-and-self-responsibility` carries help waiting on the
   asking as part of a law about the seeker's own will; this candidate is about
   who accompanies the seeker and when. Mint when a message develops the

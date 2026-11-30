@@ -43,6 +43,15 @@
   receives the Love, "it is opening up many possibilities and faculties of
   your souls," and fulfilled by daily listening and acting on guidance rather
   than by grasping it whole.
+  Objection removed. 2017-08-10-af-lotus-blossom answers the fear of having
+  no calling, "when you feel you lack a vocation, please remember that you
+  are working on many different levels in this world," and the worry of not
+  doing what others expect, "This is a fallacy and is untrue for the
+  expectations are merely your own projections upon others," so that the
+  seeker finds she is already on her way, "you are indeed upon the path that
+  you are meant to walk," with the purpose still to come into view, "Pieces
+  of the puzzle will begin to come together so that you will see this bigger
+  picture and you will see your purpose."
   Witnesses, knowing arriving through growth. 2015-09-21-af-mary has each soul
   carry a unique purpose and Light, the gifts awaiting the transformation of
   consciousness into soul awareness, with God's Love flushing away whatever
