@@ -54,6 +54,7 @@ related_messages:
   - 2017-01-23-af-alec-gaunt
   - 2017-03-27-af-james
   - 2017-04-10-af-james
+  - 2017-08-21-af-matthew
 audio_url: ""
 canonical_url: "https://divinelovesanctuary.com/nurturing-the-mind-or-the-soul-its-a-choice/"
 notes: >
@@ -67,7 +68,7 @@ excerpt: >
 collections: ["Mind & Soul", "The Saints & Apostles Speak"]
 door: >
   The yearning itself is the prayer, and the crack in the armor of the mind is where God enters
-last_edited: 2026-11-02
+last_edited: 2026-11-29
 ---
 
 Your teacher Augustine is with you.

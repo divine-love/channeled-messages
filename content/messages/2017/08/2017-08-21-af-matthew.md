@@ -9,19 +9,24 @@ location:
   city: West Vancouver
   region: BC
   country: Canada
-gathering:
+gathering: ""
 message_type: ["Teaching"]
 description: >
- Matthew teaches that the soul's experience of God's Love cannot be described intellectually, only felt - and that each soul's experience of this Touch is unique. He warns against turning personal spiritual experience into a dogmatic formula, urging all to validate and accept the wide range of ways that God's Love manifests within different souls.
+  Matthew teaches that the soul understands a truth by feeling it, with all of
+  itself engaged, so Love cannot be described by the intellect, only felt. Each
+  soul's experience of God's Touch is its own. He warns the circle not to make
+  a dogma of what one person felt, and asks them to share their experiences in
+  prayer and accept one another's, even when the words do not match their own.
 primary_subjects: "Receiving the Divine Love through Prayer"
 secondary_subjects:
   - "Mind vs Soul Conflict"
   - "Soul Awakening"
   - "Knowing God"
-  - "Spiritual Community & Fellowship"
+  - "Supporting One Another"
+  - "Faculties of the Soul"
 people: []
 spirits: []
-keywords: ["feelings of the soul", "intellectual", "unique experience", "dogma", "formula", "testimony", "Touch from God", "openness", "joy", "expansion", "prayer", "communion", "soul perception", "wonderment"]
+keywords: ["feelings of the soul", "intellectual", "unique experience", "dogma", "testimony", "Touch from God", "openness", "joy", "expansion", "no formula", "no standard", "sharing in prayer", "communion", "soul perception", "wonderment"]
 questions:
   - "How do I know if I have received God's Love?"
   - "Why can't I put my spiritual experiences into words?"
@@ -35,22 +40,21 @@ questions:
   - "What does it feel like when God touches your soul?"
   - "Is my quiet, undramatic experience of prayer really God's Love or am I missing something?"
 related_messages:
-  - 2016-12-29-af-matthew
   - 2016-07-10-af-augustine
   - 2017-04-10-af-james
   - 2019-02-15-af-matthew
 audio_url: ""
 canonical_url: "https://divinelovesanctuary.com/soul-can-know-gods-love/"
-notes: >
- Matthew opens by referencing a reading the group had been discussing.
+notes: ""
 essential_teachings: ["Core Teaching"]
 language: en
 excerpt: >
- A thousand words, a million books will never truly bring this Truth as it is experienced by that deep Touch from God. One must feel Love to understand it.
-collections: ["The Saints & Apostles Speak"]
+  Can the intellectual describe Love? No, one must feel Love to understand it.
+collections: ["The Saints & Apostles Speak", "Mind & Soul"]
 door: >
-  A thousand words and a million books will never bring this Truth as it is experienced by that deep Touch from God
-last_edited: 2026-06-29
+  There is no right way to feel God's Love. There is only the way your own soul
+  feels it.
+last_edited: 2026-11-29
 ---
 
 May the Grace of God, which is His Love, envelop and bless you within your souls, beloveds. I am Matthew. I have come to extrapolate upon the reading that you have been speaking of. I have come to speak about the feelings of the soul. For the minds of men find it difficult to speak of feelings, suggesting that a mind cannot feel, rather it perceives a Truth as thoughts. This is untrue when it comes to the understandings of the soul, for a soul can feel its understanding, its comprehension of a Truth. For when a soul understands a Truth, all aspects of that soul are engaged. Thus comes a feeling, with a perception, an awareness, an openness to a Truth from God.
