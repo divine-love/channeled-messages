@@ -42,6 +42,7 @@ questions:
 related_messages:
   - 2017-06-06-af-seretta-kem
   - 2017-08-06-af-jesus-2
+  - 2017-08-12-hm-confucius
 audio_url: ""
 canonical_url: ""
 notes: >
@@ -58,7 +59,7 @@ door: >
   You are not asked to become someone else. Only to notice the dark thought,
   and stop feeding it.
 collections: ["Service & Mission"]
-last_edited: 2026-11-27
+last_edited: 2026-11-29
 ---
 It is your friend Seretta Kem. I too have come to speak to you upon the appointed hour. Is it not a great blessing to have the Master Jesus come to you, to lend his love and support to your efforts? He does know you beloved souls, each one. He knows you and he loves you. He has referred to the events of this day and I wish to comment as well.
 

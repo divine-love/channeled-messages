@@ -327,7 +327,8 @@ only stating it.
   effective and powerful"; 2017-06-28-af-peter, "I come to be with you in
   prayer"; 2017-07-24-af-andrew, "as you beseech the Heavenly Father for His
   Love, so you attract the angels of Love from the Celestial Heavens";
-  2019-01-30-af-seretta-kem, tied to humbly asking to be used as an
+  2017-08-12-hm-confucius, an angel given to each one for the work, with whom
+  to seek "this deep love-bond"; 2019-01-30-af-seretta-kem, tied to humbly asking to be used as an
   instrument, "you will always be assured that an angel will be with you and
   often speak to you"; 2019-02-18-af-augustine, "God assigns an angel to each
   soul that is earnest in their efforts to receive this gift of Love." Those
