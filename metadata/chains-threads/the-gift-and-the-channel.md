@@ -48,6 +48,10 @@
   circle's prayer is what will let it come, "It is the fervency of your
   prayers and desire for success for the Direct Voice that will allow me to
   materialize";
+  2017-08-20-af-seretta-kem says why the gift needs a mind open to the soul:
+  once it comes the circle "will need to be sensitive and highly aware of the
+  guidance that will be given," to go where they are meant to go and meet
+  "the many souls that are awaiting your connection";
   2018-07-22-af-seretta-kem puts the example before the gift, "For you cannot
   bring forth a gift, however remarkable it is, without truly being an
   example of the truth," with the old patterns in the way, "these old issues

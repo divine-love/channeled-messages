@@ -43,6 +43,7 @@ questions:
   - "What does the Bible mean when it says there are different gifts but the same Spirit?"
 related_messages:
   - 2017-08-10-af-lotus-blossom
+  - 2017-08-20-af-seretta-kem
   - 2019-04-03-af-augustine
 audio_url: ""
 canonical_url: ""

@@ -23,6 +23,10 @@
   loving and forgiving you express the change that is happening within your
   souls," so the overcoming is evidence of a strengthening already under way
   rather than its cause, which makes the same events diagnostic;
+  2017-08-20-af-seretta-kem puts the struggle inside the giving, God giving
+  freely while the soul must reach, "in this struggle you learn much and are
+  strengthened greatly," so that the channel of love within "may be clear and
+  beautiful and perfect";
   2019-02-22-af-keea-atta-kem states the principle warmly and clearly, "all
   conspire to bring many insights and lessons, strengthening your soul...
   Every struggle, every opportunity, every challenge is a blessing bringing

@@ -117,7 +117,9 @@
   2016-12-21-af-jesus, the change made permanent, "change you forever and
   bring to you the great liberation from your pain and darkness";
   2017-02-23-af-andrew, the change of nature done "in a way that cannot be
-  done by mere effort of the mind."
+  done by mere effort of the mind"; 2017-08-20-af-seretta-kem, the old
+  conditions rising to be released adding to the confusion, "this, too,
+  adds to your confusion."
   Structural note: the members mostly describe the process and its pain.
   2016-05-16-af-keea-atta-kem describes the completion, "all that is not in
   harmony with God's Love will fall away from you and your souls are redeemed

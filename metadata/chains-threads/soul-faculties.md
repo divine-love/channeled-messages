@@ -29,7 +29,9 @@
   to much interpretation and guesswork"; 2017-08-20-af-augustine has a new
   gift open only a crack at first, "the light seems a bit overwhelming," then
   grow familiar and be used with discipline as it opens wider, "be disciplined
-  in this utilisation"; 2018-06-18-af-matthew has the
+  in this utilisation"; 2017-08-20-af-seretta-kem has the soul speak first in
+  impressions, "insights, visions, thoughts," not yet clear and to be focused
+  "like one would focus a lens"; 2018-06-18-af-matthew has the
   faculties held open as well as opened, "It is only the Divine Love of God
   that not only awakens this new way, but sustains and develops and brings it
   into fruition"; 2018-10-09-af-seretta-kem brings them into line with

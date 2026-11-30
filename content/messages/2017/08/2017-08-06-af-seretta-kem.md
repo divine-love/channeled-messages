@@ -28,7 +28,7 @@ secondary_subjects:
   - "Releasing Judgment"
   - "Spirit Guides & Angels"
 people: []
-spirits: []
+spirits: ["jesus"]
 keywords: ["harmony", "conditions of love", "vigilance", "negative thoughts", "judgments", "biases", "negative forces", "patterns of thought", "diets of thought", "head wind", "discipline", "commitment", "angel friends", "ask for help", "manifestations"]
 questions:
   - "Why does a spiritual gift depend on harmony in a group?"
