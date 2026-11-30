@@ -51,6 +51,12 @@
   toll to the encounter that follows, the drawn soul unable to name what
   moves in it and the seeker's work being to name it, "You must take their
   hand and say 'Do not fear, do not fear.'"
+  Reframe. 2017-08-20-af-augustine turns not knowing around. The seeker who
+  wants a sign that she is gifted is told that "more often you move through
+  your life unaware," and that this is no lack, "This is not a negative
+  thing," since the blessings to others come in that innocence: "Just because
+  your mind is not engaged in this work does not mean your soul does not find
+  its mark as a channel of love in the world."
   Testimony. 2016-01-28-af-francis-of-assisi offers his own Earth life as
   evidence, a soul seeking God's Love bringing a Light that "rings the bell
   and the bell tolls and the souls have a flicker of awakening and respond."

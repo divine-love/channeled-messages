@@ -91,7 +91,9 @@
   trust as part of "the preparation for Direct Voice"; 2017-08-12-hm-confucius,
   what will come waiting on the circle's harmony, "all are factors that will
   be of great importance to what exactly will be presented, and what the steps
-  are"; 2017-10-25-af-yogananda,
+  are"; 2017-08-20-af-augustine, faculties for the work opening as the circle
+  keeps praying together, "as you continue to pray and sincerely come together
+  in love and harmony"; 2017-10-25-af-yogananda,
   the Truth
   carried "whether you are endowed with the gift of Direct Voice or not";
   2018-06-24-af-luke, "But first you must be the epitome of this Love."

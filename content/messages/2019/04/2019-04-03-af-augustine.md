@@ -41,6 +41,7 @@ questions:
   - "How does praying together in a group deepen our spiritual gifts?"
   - "What does the Bible mean when it says eye has not seen what God has prepared?"
 related_messages:
+  - 2017-08-20-af-augustine
   - 2018-07-13-af-keea-atta-kem
   - 2018-09-12-af-augustine
 audio_url: ""
@@ -54,7 +55,7 @@ excerpt: >
 door: >
   What you have become so far is a child barely aware of its surroundings. The awakening has only begun.
 collections: ["The Saints & Apostles Speak"]
-last_edited: 2026-10-29
+last_edited: 2026-11-29
 ---
 
 [Personal to Jeanne]

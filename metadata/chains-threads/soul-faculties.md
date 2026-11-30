@@ -26,7 +26,10 @@
   expression of God's Will, as a camera working in reverse, the image of Truth
   placed in the soul by the Love, "the iris is your will and your desire,"
   "The lens is your mind," clear when all three align and otherwise "leading
-  to much interpretation and guesswork"; 2018-06-18-af-matthew has the
+  to much interpretation and guesswork"; 2017-08-20-af-augustine has a new
+  gift open only a crack at first, "the light seems a bit overwhelming," then
+  grow familiar and be used with discipline as it opens wider, "be disciplined
+  in this utilisation"; 2018-06-18-af-matthew has the
   faculties held open as well as opened, "It is only the Divine Love of God
   that not only awakens this new way, but sustains and develops and brings it
   into fruition"; 2018-10-09-af-seretta-kem brings them into line with
@@ -49,6 +52,12 @@
   to the Divine road, "a place of deep joy and recognition that can only come
   through the gifts and faculties of your soul," where the natural road lacks
   "the depth and acuity of the knowings of the soul."
+  Objection removed. 2017-08-20-af-augustine clears the fear that mistakes
+  with a new gift mean failure. Whatever is done to express the gifts "is the
+  right thing to do," even with "distortions, even error," because "you are
+  learning and growing," and the gift grows clearer with use, the way a child
+  grows sure of the world, "there is a refinement and sophistication that
+  ensues."
   Chrysalis, anchor: 2018-10-16-af-seretta-kem, the gifts as seeds in dry
   chambers, "A soul that is unawakened by God's Divine Love has many chambers
   within it that are dry and inactive... Within each of these chambers are

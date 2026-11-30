@@ -95,6 +95,8 @@
   "to many places within your own self so that you will be able to understand
   your true purpose"; 2017-08-09-af-confucius, the soul given the Love "so
   that your soul may be awakened and understand its true purpose";
+  2017-08-20-af-augustine, the gifts and the purpose coming into view as the
+  seeker grows, "drawing you ever closer to your own soul";
   2019-04-07-af-augustine has the gifts hidden within
   and blocked from awareness by the mind, which "will become self-evident and
   will grow and grow" as the soul awakens, the registry's own word for the

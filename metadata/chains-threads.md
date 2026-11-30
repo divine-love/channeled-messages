@@ -386,7 +386,8 @@ only stating it.
   help you to circumvent these conditions and you are not aware";
   2017-08-13-af-augustine, "we will be accompanying you upon your travels";
   2017-08-16-af-confucius, to those gathered in a church, "I shall always be
-  with you";
+  with you"; 2017-08-20-af-augustine, "Your teacher, Augustine, continues to
+  walk with you by your side";
   2017-12-14-af-jesus, "you shall be accompanied by the angels with every
   step"; 2017-12-18-af-martin-luther, "We will be with you, beloved souls, in
   all your efforts";

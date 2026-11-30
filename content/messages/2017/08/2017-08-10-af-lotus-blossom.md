@@ -41,6 +41,7 @@ questions:
   - "Does God have a plan for me?"
 related_messages:
   - 2016-11-29-af-care
+  - 2017-08-20-af-augustine
   - 2019-02-03-af-andrew
 audio_url: ""
 canonical_url: ""
