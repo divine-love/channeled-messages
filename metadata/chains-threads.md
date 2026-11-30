@@ -575,7 +575,11 @@ only stating it.
   the question recorded in Open questions. 2017-07-22-af-seretta-kem does the
   same for the same work, the giving resting on the circle's harmony, "In
   this harmony and one voice, all will come that is required for you to be
-  successful in this venture". `provision-for-service` holds the
+  successful in this venture". 2017-09-10-af-augustine sets the two parts
+  side by side for the teachings the spirits will give, the spirits doing
+  their part as the people keep their daily appointments in prayer, "we will
+  play our role, fulfill our function, as you commit".
+  `provision-for-service` holds the
   other half
   of the same bargain, what God supplies when the work is His; this candidate
   holds the requirement side, stated as a complete minimum. Mint when a
