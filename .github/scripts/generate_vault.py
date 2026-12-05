@@ -324,7 +324,8 @@ RETIRED_DIRS = ["Chains", "Chains (working)"]
 CHAIN_GROUPS = [
     ("The Divine Love and the two paths", [
         "two-paths", "divine-love-without-knowing", "pentecost",
-        "redemption-universal", "the-fall", "short-life-long-road",
+        "redemption-universal", "the-fall", "comfort-dulls-longing",
+        "short-life-long-road",
         "reincarnation-progression", "death-transition"]),
     ("Prayer", [
         "prayer-soul-longing", "prayer-changes-world-conditions",

@@ -8,7 +8,7 @@ description: >
   file per thread. Companion to chains-log.md, which holds the rules for the
   chronological per-message evidence. This layer is NOT generated and NOT a
   schema. Nothing here is final.
-last_updated: 2026-11-29
+last_updated: 2026-12-05
 status: working notes only, do not generate from this file
 companion: chains-log.md
 ---
@@ -185,6 +185,7 @@ message_ids already carry the dates.
 | `armour-of-the-world` | The soul moves through the world in clothing that is not its own, and it must be exchanged | A person navigates a wounding world in armour: a shield against betrayal, a cloak of accumulated pain, mental assumptions worn as protection → the armour is worn deliberately and for good reason, since the world it answers is real → but it is the same thing that keeps God out, so it cannot be reinforced, only set down → and it is not simply removed and gone, it is exchanged, the cloak of error shed for a cloak of Light | Surrender & Trust in God; Overcoming Fear & Doubt |
 | `bell-toll-instrumentality` | The awakened soul is itself the instrument that awakens others | A soul carrying Divine Love radiates a signal like a tolling bell → this reaches other souls wordlessly and ignites their longing for God → the stronger the Love within, the further it resonates → this silent instrumentality is the greatest gift and the true agent that changes the world | Service, Ministry & Being a Channel of Love; Service & Mission; Awakening Humanity |
 | `challenges-as-blessings` | Every difficulty is a blessing that strengthens the soul | Hardship, whatever its source, is redeemed into soul-growth by God's design → every struggle, test, and challenge brings insights and lessons that strengthen the soul → the strengthened soul becomes a more powerful channel of Love → so the challenge is met with trust rather than resentment | Soul Growth through Challenges |
+| `comfort-dulls-longing` | A good life can make the mind reluctant to pursue the Divine Love path | A soul whose life is already good, even a bright, purified soul on the natural love road, can see nothing of value in the Divine Love path → it is not weak; its life seems so complete that it cannot imagine anything greater, so it turns the gift away → contentment, not sin, is what refuses the gift, from the first parents in paradise to the spirits of the sixth sphere → the good life is not wrong, only not enough, and seekers already on the Divine road could move faster if their desire were greater → contentment holds because a satisfied mind has settled what is real and is hard to change, while an innocent soul is more open | Receiving the Divine Love through Prayer; Natural Love Path vs Divine Love Path |
 | `conditions-of-a-people` | A place and its people carry a collective condition laid down by their own history | A people's shared history of injury lays down a condition that outlasts the events that caused it → the condition attaches to the place and to everyone in it rather than to individuals separately → it passes down the generations and spreads by projection onto whoever is met → it has a signature, a particular fear that marks that people → so it is met by declining to take it on and declining to armour against it, since self-protection is what admits it | Earthly Challenges & Human Condition; Darkness vs Light |
 | `conduit-not-scripture` | The recorded message as living conduit, never sacred object | Guidance reaches the soul by rapport → channelled messages are one form of that guidance → the rapport does not end at delivery but attends every later reader, so the written record is itself an instrument, not a transcript → and the words are never sacred, the rapport is, which keeps the message useful while stripping it of authority | Discernment & Truth-Seeking; Religious Error & Reformation |
 | `death-transition` | Death is not an ending but a seamless transition to an eternal journey | Fear of death arises from the mind's reliance on the senses → death is merely transition → the soul continues through the spheres → Divine Love expands every faculty without limit toward at-onement | Soul Spheres & Progression; The Hells & Dark Spheres |
@@ -252,35 +253,6 @@ only stating it.
   argument from it. 2016-08-19-af-andrew argues it, but as a step in the
   argument of `provision-for-service`. Mint on a message that makes the
   holiness of the everyday task its own argument, apart from provision.
-- `comfort-dulls-longing`, a life whose needs are met produces too little
-  longing to receive Divine Love; contentment, not sin, is what most often
-  refuses the gift. Seen in different registers: 2016-03-31-af-judas (cosmology,
-  the refusal from outside, "the happiness of those original beings was great
-  and full in their existence as it was. And so they decided that they were
-  indeed fulfilled in their lives as they were"); 2016-05-29-af-aman (first
-  person, the refusal itself, "we were so enamoured with our own beings that
-  such a gift seemed unnecessary", in a life he describes as without pain,
-  labour or want); 2017-05-11-af-jesus (pastoral, applied to a living circle,
-  "As you come together in this place of luxury, of abundance, of joyful
-  interaction and Love together, in many ways your needs are met. You do not
-  feel in crisis", against disciples who received the Pentecost out of trauma
-  and confusion); 2017-08-13-af-augustine (humanity at large, the pull of the
-  familiar, "not necessarily into darkness, but into that grayness, that place
-  of mediocrity," with the soul in it "not inspired"). 2017-09-11-af-augustine
-  puts the seeker in the same "greyness and mediocrity," but through the press
-  of daily concerns, not a life whose needs are met. Fenced from `challenges-as-blessings`, which argues that
-  hardship produces growth; the claim here is the converse and does not follow
-  from it, that ease produces shallowness. Fenced from
-  `fear-of-full-immersion`, where the obstacle is what the seeker fears to
-  lose; here there is no fear, only sufficiency. None of these condemns
-  comfort; Jesus is explicit, "This is not wrong, God wants you to have joy."
-  The claim is that the good life is not enough, not that it is sinful, and
-  any member must carry that distinction. Mint when a message develops it,
-  especially one that states the remedy: what a comfortable soul is to do
-  about it. Considered and set aside: 2016-11-28-af-moses, "You are richly
-  blessed. You are given a feast for the soul." Moses uses abundance as the
-  ground of an obligation to give more, the converse of this candidate's
-  claim.
 - `currency-of-love`, love as the true currency between souls, the medium of
   exchange that bridges language, culture, and belief. Seen:
   2016-01-11-af-matthew; also 2016-07-04-af-francis-of-assisi ("Love Is the
@@ -466,6 +438,22 @@ only stating it.
   than to choose the power of Love," which names Love rather than God's Will,
   so it is not the minting case either. Mint when another message states the
   choice in these terms.
+- `in-the-world-not-of-it`, the soul on the Divine Love path is to live among
+  people and not withdraw from them, yet not belong to the conditions of the
+  world, stepping away from what is not of Love a little at a time as it
+  prays. Seen: 2016-03-06-af-jesus, the phrase as part of the commission,
+  "you will be in this world but not of this world, a great and mighty
+  channel of Love"; 2017-08-13-af-augustine, which says it outright and begins
+  to develop it: not a retreat, "you are not required to enter a cave within
+  the mountaintop and to be just with God," but "It is necessary for you to be
+  in this world and as we have said many times, but not of this world," with
+  the stepping away made gradual, "as you continue to pray for God's Love, you
+  incrementally step away from these conditions that are not of love and not
+  of God"; 2017-09-10-af-paul-of-tarsus, the not-withdrawing half, "This is
+  not a time to hide away from humanity". Fenced from `vanguards-of-change`,
+  where the phrase serves a commission to go wherever God guides; here it is
+  how any seeker lives among others. Mint when a message develops how a soul
+  lives in the world without being of it.
 - `love-retained-in-the-channel`, a portion of the love that passes through a
   serving channel is retained and accumulates, so serving others is also how
   the servant grows. Seen: 2015-03-29-af-mary, in a general form ("As you give
@@ -550,6 +538,22 @@ only stating it.
   when a message develops the argument rather than asserting it. Its
   search-level home meanwhile is the subject "Divine Purpose" ("Purpose &
   Meaning of Life" is not a subject in subjects.yml).
+- `the-starved-soul`, when the mind leads, chasing its own desires and
+  material pleasures against God's harmony and Laws, the soul is starved of
+  the Love it needs; in darkness and disharmony it grows small and its cries
+  for God grow faint. Yet a soul that has suffered deeply often longs for
+  God's Love more than others, and once it turns to the Divine Love path it
+  can move quickly. Seen: 2017-05-11-af-jesus, the many who "walk in a land
+  without the waters of life, dry and parched. They don't even know their own
+  thirst"; 2017-08-13-af-augustine, the grey conditions of the world, where "a
+  soul is not inspired, a soul is lost, a soul is unloved". Fenced from
+  `comfort-dulls-longing`, where the soul is bright and turns the gift away
+  because its life seems complete; here the soul is not content but starved.
+  Fenced from `earth-conditions-and-prayer`, where the darkness of the world
+  presses on every soul; here the harm begins with a mind that leads the soul
+  away from God. Mint when a message develops how the soul is starved. A
+  message that tells of a soul that suffered deeply and then moved swiftly on
+  the Divine Love path would stand in the thread as a Testimony.
 - `the-whole-requirement`, what is asked of the human side, stated as a closed
   and sufficient list, with the question of how the work will get done
   refused. Seen: 2016-11-27-af-confucius, "All that we require of you is for

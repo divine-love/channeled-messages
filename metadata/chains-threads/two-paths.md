@@ -41,7 +41,10 @@
   Section members: 2017-07-12-af-seretta-kem clears a second fear, that
   attending to natural love turns a seeker off the Divine Path, since the
   Divine Love refines the natural love and every human part as well, "you must
-  not resist this." 2018-05-12-af-luke honours the natural destination from the
+  not resist this." 2017-09-12-af-leytergus clears the idea that those on the
+  natural road do not know God, "I do not wish for you to think of those in
+  the sixth sphere as not knowing God, for they do," though their knowing is
+  not the knowing the Divine Love brings. 2018-05-12-af-luke honours the natural destination from the
   inside, "Their interactions with one another are harmonious and joyful,"
   while keeping the ceiling, "There is a state of harmony but it can go no
   further than this." So the roads differ in how far they reach, not in
@@ -59,6 +62,11 @@
   love becoming the other in two lives, of Jesus, "Jeshu's love for his family
   was a natural love, purified. It later became Divine through prayer," and of
   herself, her love deepening into the Divine Love only after his death.
+  2017-09-12-af-leytergus lived on the natural road in the sixth sphere before
+  he prayed for the Love, and compares the two from having known both, "I have
+  experienced both, both conditions, both realities," with what he gained on
+  the Divine road "far greater than anything I experienced in the sixth
+  sphere."
   2018-11-22-af-yogananda testifies from the Celestial Kingdom looking back,
   that the natural love spheres are real but not the summit.
   2019-02-12-af-osho-bhagwan testifies from inside the climb, a guru who

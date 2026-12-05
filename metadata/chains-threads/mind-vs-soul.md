@@ -141,7 +141,10 @@
   problems will multiply"; 2017-09-10-af-paul-of-tarsus, answers from the mind
   alone having failed for want of the connection with God, "those things that
   come solely from the mind have been tried over and over again in this world
-  without much success"; and 2019-01-21-af-augustine, the
+  without much success"; 2017-09-12-af-leytergus, why so few seek the Love,
+  "the mind has dominance and what the mind desires and pursues carries the
+  energy and commitment of that soul to its ends"; and 2019-01-21-af-augustine,
+  the
   succession stated
   as humanity's next step, the same claim as 2016-08-31-af-martin-luther. How
   the soul knows: 2016-09-02-af-augustine, the ineffability claim;

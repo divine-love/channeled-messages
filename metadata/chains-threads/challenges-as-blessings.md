@@ -50,7 +50,7 @@
   Fences. Against `soul-growth-through-challenges` as a subject rather than a
   thread, the membership bar is an argument that hardship is redeemed into
   growth, not a reassurance that it will be. Two neighbouring ideas should not
-  be absorbed here: the `comfort-dulls-longing` pen candidate
+  be absorbed here: the `comfort-dulls-longing` thread
   (2017-05-11-af-jesus and others), that ease produces shallowness, which is
   not the same claim as hardship producing growth; and the security-in-God
   pattern at 2016-08-26-af-augustine, the relationship with God as the only

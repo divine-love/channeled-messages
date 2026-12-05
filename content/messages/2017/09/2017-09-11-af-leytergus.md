@@ -42,6 +42,7 @@ questions:
   - "What does the Bible mean when it says God knew us before we were formed in the womb?"
 related_messages:
   - 2015-10-12-af-augustine
+  - 2017-09-12-af-leytergus
 audio_url: ""
 canonical_url: ""
 notes: >
