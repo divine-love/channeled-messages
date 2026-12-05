@@ -49,6 +49,11 @@
   them they already know it when they pray, "You do so in your prayers, you
   feel this connection, this intimacy, this surety, that yes this is who I
   am."
+  Reframe, held as a candidate: 2017-09-11-af-augustine turns the road around
+  in a prayer, from knowing God to knowing oneself, "Bring me close to You
+  that I might know You and in so knowing You, know myself better, that true
+  self, my soul." A message that turns the idea around more fully would take
+  the role.
   Witnesses. 2015-08-17-af-peter gives the exclusive form, "knowing your souls
   you are able to know God... There is no other sure way to do this, my
   beloveds. There is no other way to at-onement with God," held at witness

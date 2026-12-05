@@ -51,6 +51,9 @@
   this simple way"; 2017-01-30-af-augustine, "It is simple," and "seek this
   Love in all its simplicity"; 2017-03-05-af-luke, "A simple act, a simple
   prayer, a willingness to be open... is all that is required";
+  2017-09-11-af-augustine, simple but hard when daily concerns crowd in, "It is
+  so simple, my beloveds, so very simple. Yet for many of you, it is hard to
+  do";
   2018-11-28-af-augustine, "Yes, it is a
   simple path, is it not? It is not adorned with many complex ideas and this
   is for a reason."

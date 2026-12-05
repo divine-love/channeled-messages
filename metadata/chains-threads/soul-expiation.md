@@ -119,7 +119,8 @@
   2017-02-23-af-andrew, the change of nature done "in a way that cannot be
   done by mere effort of the mind"; 2017-08-20-af-seretta-kem, the old
   conditions rising to be released adding to the confusion, "this, too,
-  adds to your confusion."
+  adds to your confusion"; 2017-09-11-af-augustine, "In this gift comes the
+  dissolution of all those conditions that are part of the human condition."
   Structural note: the members mostly describe the process and its pain.
   2016-05-16-af-keea-atta-kem describes the completion, "all that is not in
   harmony with God's Love will fall away from you and your souls are redeemed

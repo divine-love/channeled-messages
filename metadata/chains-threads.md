@@ -266,7 +266,9 @@ only stating it.
   feel in crisis", against disciples who received the Pentecost out of trauma
   and confusion); 2017-08-13-af-augustine (humanity at large, the pull of the
   familiar, "not necessarily into darkness, but into that grayness, that place
-  of mediocrity," with the soul in it "not inspired"). Fenced from `challenges-as-blessings`, which argues that
+  of mediocrity," with the soul in it "not inspired"). 2017-09-11-af-augustine
+  puts the seeker in the same "greyness and mediocrity," but through the press
+  of daily concerns, not a life whose needs are met. Fenced from `challenges-as-blessings`, which argues that
   hardship produces growth; the claim here is the converse and does not follow
   from it, that ease produces shallowness. Fenced from
   `fear-of-full-immersion`, where the obstacle is what the seeker fears to
@@ -390,6 +392,7 @@ only stating it.
   walk with you by your side"; 2017-08-20-af-seretta-kem, "we continue to
   assist you, walk with you, to pray for you"; 2017-09-10-af-seretta-kem, "we
   continue to walk with you, to pray with you, to prepare you";
+  2017-09-11-af-augustine, "So we join you in prayer";
   2017-12-14-af-jesus, "you shall be accompanied by the angels with every
   step"; 2017-12-18-af-martin-luther, "We will be with you, beloved souls, in
   all your efforts";
@@ -521,7 +524,10 @@ only stating it.
   soul has grown, "It would take a great deal to divert you off of this path
   at this time in your spiritual development," and allows a straying that is
   put right, "if you do indeed stray, you will be corrected for you will know
-  within your heart that this is wrong." Fenced from `incremental-journey`,
+  within your heart that this is wrong." 2017-09-11-af-augustine says the gift
+  itself stays, "This gift is one gift that shall never leave, never
+  diminish," though it "may be forgotten if you so choose"; it speaks of the
+  gift staying, not of a point past which a soul cannot fall back. Fenced from `incremental-journey`,
   where the seeker steps back and forward within the path (two steps forward,
   one back); this candidate is about not leaving the path once the Love has
   reached a certain measure. Mint when a message states the threshold: that a
