@@ -41,7 +41,6 @@ related_messages:
   - 2016-10-16-af-augustine
   - 2017-06-28-af-augustine
   - 2017-09-11-af-leytergus
-  - 2018-05-21-af-matthew
   - 2018-12-17-af-mary
   - 2019-03-08-af-andrew
   - 2019-04-04-af-matthew
