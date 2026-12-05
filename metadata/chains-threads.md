@@ -624,8 +624,11 @@ only stating it.
   change that is coming to the world"; 2016-12-05-af-augustine, the
   gathering movement itself, "you will all join together one day in a great
   movement that cries out for healing of this world"; 2017-07-22-af-seretta-kem,
-  the circle "creating a beachhead of light in the darkness"; and
-  2017-07-30-af-seretta-kem, the parched lands of the world "flooded with Love".
+  the circle "creating a beachhead of light in the darkness";
+  2017-07-30-af-seretta-kem, the parched lands of the world "flooded with Love";
+  and 2017-09-13-af-keea-atta-kem, angels, spirits of Light and willing souls
+  gathering into one force, "all of these forces of Light and harmony are
+  coming together to salvage and reclaim humanity".
   Mint when a message develops the two-currents framing rather than restating
   it.
 - `unique-in-harmony`, souls of every tradition who come to the Love keep

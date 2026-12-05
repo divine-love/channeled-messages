@@ -65,7 +65,10 @@
   answer"; 2017-07-30-af-seretta-kem, the circle to "stand up and declare that
   the time has come for the great flood of Love to arrive";
   2017-09-10-af-paul-of-tarsus, "It is time, my beloveds, to step forward and
-  declare the Truth and the power of Love".
+  declare the Truth and the power of Love"; 2017-09-13-af-keea-atta-kem,
+  "So it is for you, my beloveds, to speak the Truth," with what makes people
+  listen being the Love grown in the speaker, "as the Love grows within your
+  soul, this will bring credibility".
   Fences. Against `judgment-to-love`: that thread counsels leaving another's
   honest error uncorrected; this one argues that the truth itself must be
   spoken. 2016-04-12-af-moses draws the line between them, and its exception

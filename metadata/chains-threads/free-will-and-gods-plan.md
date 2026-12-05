@@ -94,7 +94,9 @@
   "You are able to choose, to make of this world what you will";
   2017-03-27-af-james, the seeker's own will set against "the will of all
   humanity which has built a great wave of energy, direction and purpose that
-  is not of God but of man";
+  is not of God but of man"; 2017-09-13-af-keea-atta-kem, the world brought
+  back to harmony while people keep their free will, "This does not mean that
+  their free will be suspended";
   2018-11-29-af-abdullah-latif, the limit on intercession.
   Structural note: the Foundation section holds more than one role from the
   same message, which the revised section structure allows, and

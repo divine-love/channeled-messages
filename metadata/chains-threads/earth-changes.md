@@ -31,10 +31,7 @@
   with creation," and fear and greed take it away, so the harmony comes back
   only "when mankind desires to love themselves, to love their brothers and
   sisters, to love all in this world";
-  2017-09-13-af-keea-atta-kem gives the manifestation material, magnetic
-  shifts, animal disruption, and the closed-system consequences of ignoring
-  the Laws of Creation, and sends those carrying Divine Love to scientists,
-  leaders and seekers; 2018-08-13-af-seretta-kem gives the intensifying
+  2018-08-13-af-seretta-kem gives the intensifying
   imbalance and humanity's blindness to its causes, with the claim that true
   solutions will not come from more inventions or structures but from each
   soul turning honestly inward and seeking God.
@@ -69,6 +66,17 @@
   consequences brought about by the Laws of Creation," which gives the law
   reading that the structural note weighs for 2016-12-21-af-alec-gaunt and
   2017-01-15-af-peter.
+  Capstone, presumptive anchor: 2017-09-13-af-keea-atta-kem carries the
+  whole argument in one message and ends where the registry ends. The cause
+  is the Laws of Creation, "when humanity ignores the Laws of Creation, there
+  is a response," on a planet that "is a closed system." The changes are not
+  a punishment, "not because God wishes to punish humanity," and they are
+  meant to wake people, "the harshness of the response that is coming will
+  jolt mankind into an awakening." The soul that carries the Love meets them
+  as God's channel, "God will place you in the right situations so that you
+  may teach and give clarity and Love." It also says what the changes look
+  like now, "the magnetic polarities are shifting," with animals coming near
+  homes "because they are confused."
   Witnesses. 2016-12-05-af-augustine, the cause and the remedy together,
   humanity having "stressed many places upon this world to the point of
   breaking" and God having "set in motion a change agent that will bring about
@@ -97,4 +105,7 @@
   blessing," so the two fit if the lesson is the working of the law rather
   than a sentence. 2017-01-15-af-peter has the same shape, "Now humanity will
   reap the consequences," and adds "Humanity is not evil," which leans toward
-  the consequence reading. Read together at build.
+  the consequence reading. 2017-09-13-af-keea-atta-kem says it outright: the
+  hard response is the law at work, not a punishment, "No, this is not the
+  case. But when humanity ignores the Laws of Creation, there is a response."
+  Read together at build.

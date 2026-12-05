@@ -83,6 +83,9 @@
   2017-09-10-af-paul-of-tarsus, every willing soul called out into the world,
   "God is recruiting each and every soul who is willing to step forward in
   this way," with "This is not a time to hide away from humanity";
+  2017-09-13-af-keea-atta-kem, the circle guided to scientists, leaders and
+  "those who have influence in this world," "You will be guided to these
+  individuals";
   2018-06-18-af-matthew carries the vanguard title as its door, "You are the
   vanguards seeking to move forward... into a new dawn of Love and Truth that
   God intends for this world," with the circle cast as explorers rather than
