@@ -71,7 +71,10 @@
   given to them, "Each of you has the capacity to receive guidance from these
   angels who are assigned to you"; 2017-09-10-af-augustine, a daily appointment
   in prayer making the condition that lets the spirits speak clearly, "this
-  creates a powerful condition that will allow us to speak clearly."
+  creates a powerful condition that will allow us to speak clearly";
+  2017-09-10-af-seretta-kem, a message through a medium able to carry that
+  person's biases, which is why the Direct Voice gift is sought, "subject to
+  the great and deep biases of any individual."
   Structural note: the Foundation section's anchor is an open choice.
   2016-03-27-af-seretta-kem holds it as a developed statement of the
   mechanism, with 2016-12-06-af-seretta-kem the fuller laws-and-conditions

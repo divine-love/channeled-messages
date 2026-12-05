@@ -97,6 +97,8 @@
   that your soul may be awakened and understand its true purpose";
   2017-08-20-af-augustine, the gifts and the purpose coming into view as the
   seeker grows, "drawing you ever closer to your own soul";
+  2017-09-10-af-seretta-kem, "God has put within each one of you a purpose, a
+  gift, a calling and you are beginning to awaken to this";
   2019-04-07-af-augustine has the gifts hidden within
   and blocked from awareness by the mind, which "will become self-evident and
   will grow and grow" as the soul awakens, the registry's own word for the

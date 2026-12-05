@@ -107,7 +107,9 @@
   maturity come, "You are no longer babies upon this path," with "much work
   requiring a strong instrument, strong in every way"; 2017-08-20-af-augustine, the readying inside
   the seeker, "In order to prepare, changes and shifts are happening within
-  you"; 2019-02-21-af-elijah, the prepared souls as anchors that hold one
+  you"; 2017-09-10-af-seretta-kem, the circle's time together part of getting
+  ready, "a response to what is coming, that you are preparing yourselves";
+  2019-02-21-af-elijah, the prepared souls as anchors that hold one
   another, "As you hold on to one another as the winds blow, so you will
   support and save many from the coming changes," with the bonds forged now
   for later need.

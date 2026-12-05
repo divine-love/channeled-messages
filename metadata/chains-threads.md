@@ -388,7 +388,8 @@ only stating it.
   2017-08-16-af-confucius, to those gathered in a church, "I shall always be
   with you"; 2017-08-20-af-augustine, "Your teacher, Augustine, continues to
   walk with you by your side"; 2017-08-20-af-seretta-kem, "we continue to
-  assist you, walk with you, to pray for you";
+  assist you, walk with you, to pray for you"; 2017-09-10-af-seretta-kem, "we
+  continue to walk with you, to pray with you, to prepare you";
   2017-12-14-af-jesus, "you shall be accompanied by the angels with every
   step"; 2017-12-18-af-martin-luther, "We will be with you, beloved souls, in
   all your efforts";

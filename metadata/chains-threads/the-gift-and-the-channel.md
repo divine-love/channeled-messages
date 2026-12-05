@@ -12,6 +12,10 @@
   clarity and light within." The gift comes out of their whole wish for it,
   "it is in this deep desire and acknowledgement that the power and the
   beauty of this gift will manifest."
+  Elaborations, what the gift is for. 2017-09-10-af-seretta-kem has the gift
+  carry the Truth to the world without passing through a medium's mind, so
+  that no one can say it is "subject to the great and deep biases of any
+  individual," and the Truth reaches people "not distorted".
   Elaborations, the work does not wait on the gift.
   2018-01-21-af-professor-salyards holds the gift worth seeking for the
   attention it draws to the Truth, "this gift will bring great interest and

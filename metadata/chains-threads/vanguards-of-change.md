@@ -106,7 +106,10 @@
   2017-08-05-hm-jesus, the other things that pull at a person, "other
   commitments and works and obligations that you perceive are important in
   your life," taken to God in prayer to ask "what He wishes for you," with the
-  work carried "to different corners of the world, as you will be guided".
+  work carried "to different corners of the world, as you will be guided";
+  2017-09-10-af-seretta-kem, what is to be given up being inside the person,
+  "Can you give up those things within you that hamper your progress and are
+  not of Love?"
   Witnesses, the reach of a small company. 2015-06-15-af-joseph-smith gives it
   a long range, "the reverberations of your efforts will spread through time
   throughout this world. Many generations to come will feel the effects of a
@@ -149,5 +152,9 @@
   security," which leans toward one idea restated. 2017-10-25-af-yogananda
   names the mind's weighing of feasibility, "burden yourselves with assessment
   of the possibilities of success," which sits with the plans step.
+  2017-09-10-af-seretta-kem asks for "those things within you that hamper your
+  progress and are not of Love," the conditions inside the person rather than
+  anything outside; whether that carries the series a step closer to the self
+  is part of the same question.
   Structural note: 2016-01-08-af-jesus also carries a `healing-channel`
   witness for its "great channel of service."

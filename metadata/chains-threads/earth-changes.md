@@ -80,7 +80,9 @@
   effort, "these dilemmas, beloved souls, cannot be cured by the will of man";
   2017-07-17-af-augustine, the fires outside the window as "a manifestation of
   a lack of Love," with the change beginning in the seeker's "own inner world
-  and thus the world around you".
+  and thus the world around you"; 2017-09-10-af-seretta-kem, the world falling
+  apart to make room for the new, "allowing this new Light, this new harmony,
+  this new Love to blossom and heal this world".
   Fences. Against `preparation-to-be-a-rock`: that thread is the readying of
   souls; this is the Earth's own changes and their purpose. Against
   `earth-conditions-and-prayer`: that thread is the man-made darkness-field

@@ -42,6 +42,7 @@ questions:
   - "What does the Bible mean when it says the whole creation groans and waits for the children of God?"
 related_messages:
   - 2016-10-15-af-seretta-kem
+  - 2017-09-10-af-seretta-kem
   - 2017-09-13-af-keea-atta-kem
 audio_url: ""
 canonical_url: ""
@@ -55,7 +56,7 @@ door: >
   The Earth is not suffering from a lack of rules. It is suffering from a lack
   of love.
 collections: ["The Saints & Apostles Speak", "Awakening Humanity", "Service & Mission"]
-last_edited: 2026-11-29
+last_edited: 2026-11-30
 ---
 I am Paul. Indeed the winds of change are blowing upon your world. Much is changing. Yet because you stick resolutely to your perceptions and routines and those conditions within you, it is difficult to discern these changes that are coming. Yet there are obvious signs, are there not? The world is changing, the planet is shifting and restructuring. Life is adjusting to what comes as many experience the fury of Mother Nature bringing changes, responding to conditions in this world. God is bringing His Light and Love, His blessings as well to this planet.
 

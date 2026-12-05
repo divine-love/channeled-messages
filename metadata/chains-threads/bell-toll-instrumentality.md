@@ -39,7 +39,11 @@
   circle"; 2017-07-22-af-seretta-kem has the light seen even by those the
   seeker would hide from, "your light shines for all to see," and the
   attention it draws used by God, "it is this attention that God uses to
-  forge a channel of Love"; 2019-02-04-af-jesus scales it to the collective,
+  forge a channel of Love"; 2017-09-10-af-seretta-kem names what the bell
+  calls to, the yearning for God in every soul, often "stifled and buried in
+  layers of mental condition and disbelief and emotional pain and suffering,"
+  with the bell rung by gifts brought "in innocence and faith";
+  2019-02-04-af-jesus scales it to the collective,
   "God establishes beachheads of Light in a darkened world," nodes expanding as
   the seeker empowers them.
   Where the one-way picture breaks. 2016-08-02-af-augustine turns the bell
