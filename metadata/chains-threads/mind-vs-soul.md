@@ -17,6 +17,10 @@
   constructions as a shadow of truth; 2016-08-25-af-matthew, what the mind is
   made of rather than what it does wrong; 2016-08-27-af-brother-mandus, the
   soul defined against a materialist account the circle had just heard;
+  2017-09-11-af-leytergus, the mind growing with the body as a faculty for
+  life in this world, while the soul is there before birth, and going on after
+  death as "the mind of the spirit," which "is limited and cannot go beyond a
+  certain point of understanding";
   2018-12-02-af-augustine, the scientific-materialist framework as unstable
   and open to manipulation.
   Governance. 2016-03-10-af-confucius, the mind's powers exerted without

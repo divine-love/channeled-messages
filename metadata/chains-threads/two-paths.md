@@ -85,7 +85,11 @@
   2016-11-28-af-seretta-kem, both roads named as roads to the light, "Be it
   upon the path of the Natural Love or the path of God's Divine Love, but
   choose they must a path to the light"; 2017-01-04-af-james, "two distinct
-  pathways leading to two distinct places, endpoints. They are both heavens."
+  pathways leading to two distinct places, endpoints. They are both heavens";
+  2017-09-11-af-leytergus, the natural road ending in the sixth sphere with an
+  understanding that stays limited, "all that can be accomplished is the
+  purification of the soul, the nurturing of the natural love within that
+  soul."
   Structural note: the Capstone section has two candidates and the choice is
   only the anchor, since both belong in the section either way.
   2016-05-02-af-andrew holds it, stating the fork as a choice, carrying the
