@@ -35,7 +35,9 @@
   when that time comes of your passing to spirit."
   Witnesses, the transition lived. 2016-11-27-af-james-reid, a report from the
   fifth sphere, "I am very happy in the realms of spirit," with an invitation
-  to join him there; 2018-09-29-af-goldie, a memorial at which a passing is
+  to join him there; 2017-09-13-af-goldie, a soul who died as a little girl
+  and grew up in spirit until she came into the Celestial Kingdom, "I grew up
+  in spirit"; 2018-09-29-af-goldie, a memorial at which a passing is
   called a birth, "celebrating the birth of Vicky into the world of spirit."
   Fences. Against `reincarnation-progression`: that thread is that the soul
   takes flesh once and does not return; this one is what dying is and what

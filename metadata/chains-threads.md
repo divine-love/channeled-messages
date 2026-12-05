@@ -365,7 +365,8 @@ only stating it.
   assist you, walk with you, to pray for you"; 2017-09-10-af-seretta-kem, "we
   continue to walk with you, to pray with you, to prepare you";
   2017-09-11-af-augustine, "So we join you in prayer"; 2017-09-11-af-leytergus,
-  "you are surrounded by the heavenly angels";
+  "you are surrounded by the heavenly angels"; 2017-09-13-af-goldie, "We will
+  never leave you";
   2017-12-14-af-jesus, "you shall be accompanied by the angels with every
   step"; 2017-12-18-af-martin-luther, "We will be with you, beloved souls, in
   all your efforts";

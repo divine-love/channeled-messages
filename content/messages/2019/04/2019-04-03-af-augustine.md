@@ -27,7 +27,7 @@ secondary_subjects:
   - "Reassurance & Strength"
   - "Circle of Light & Prayer Circles"
   - "Grief & Loss"
-people: []
+people: ["Jeanne"]
 spirits: []
 keywords: ["tip of the iceberg", "soul gifts", "awakening", "much more to come", "service", "prayer", "the passing of a loved one", "the ministrations of angels", "peace in death", "Circle of Light", "unique expressions", "clarity", "God's Love awakening the soul"]
 questions:
@@ -55,7 +55,7 @@ excerpt: >
 door: >
   What you have become so far is a child barely aware of its surroundings. The awakening has only begun.
 collections: ["The Saints & Apostles Speak"]
-last_edited: 2026-11-29
+last_edited: 2026-12-05
 ---
 
 [Personal to Jeanne]
