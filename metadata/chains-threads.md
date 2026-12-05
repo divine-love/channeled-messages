@@ -784,8 +784,8 @@ Recurring observations recorded but not penned as candidate threads.
   life unaware". In both, God is using the person as an instrument where she
   cannot see it. It touches `soul-purpose-emergence`, where the Lotus Blossom
   message is an Objection removed, and `bell-toll-instrumentality`, where the
-  Augustine message is a Reframe, without belonging to either. If more
-  messages say it, the two threads will need a fence between them.
+  Augustine message is a Reframe, without belonging to either. If a message
+  develops it, the two threads will need a fence between them.
 
 ---
 
