@@ -1,7 +1,7 @@
 ---
 title: "Browse All Messages"
 description: "Augustine teaches that hidden within each channeled message is a great door to growing your souls and making yourselves a clearer channel of Love in the world. This index collects those doors - one per message - as an invitation to enter."
-last_updated: 2026-11-30
+last_updated: 2026-12-05
 ---
 
 # Browse All Messages
@@ -488,6 +488,7 @@ last_updated: 2026-11-30
 | [Only the Soul Can Know God's Love](messages/2017/08/2017-08-21-af-matthew.md) | [Matthew](../spirits/matthew.yml) | [Al Fike](../mediums/al-fike.yml) | 2017‑08‑21 | There is no right way to feel God's Love. There is only the way your own soul feels it. |
 | [Invitation to Pray Daily With Lorraine to Receive Teachings](messages/2017/09/2017-09-10-af-augustine.md) | [Augustine](../spirits/augustine.yml) | [Al Fike](../mediums/al-fike.yml) | 2017‑09‑10 | Keep a daily appointment in prayer, and Heaven will keep it with you. |
 | [Restore the Harmony of Creation](messages/2017/09/2017-09-10-af-paul-of-tarsus.md) | [Paul of Tarsus](../spirits/paul-of-tarsus.yml) | [Al Fike](../mediums/al-fike.yml) | 2017‑09‑10 | The Earth is not suffering from a lack of rules. It is suffering from a lack of love. |
+| [More on Preparation, the Various Purposes of the Upcoming Retreat](messages/2017/09/2017-09-10-af-seretta-kem.md) | [Seretta Kem](../spirits/seretta-kem.yml) | [Al Fike](../mediums/al-fike.yml) | 2017‑09‑10 | Every soul carries a yearning for God buried under its pain. Bring your gifts in innocence, and you ring the bell that calls it. |
 | [Release of Limitations](messages/2017/09/2017-09-12-af-augustine.md) | [Augustine](../spirits/augustine.yml) | [Al Fike](../mediums/al-fike.yml) | 2017‑09‑12 | There is so much to learn, and yet there is so much to unlearn. |
 | [The Time Approaches](messages/2017/09/2017-09-12-af-confucius.md) | [Confucius](../spirits/confucius.yml) | [Al Fike](../mediums/al-fike.yml) | 2017‑09‑12 | All those years of prayer are about to open doors you have not yet imagined. |
 | [Understanding the Laws of Love and the Regeneration of Our Souls](messages/2017/09/2017-09-12-af-martin-luther.md) | [Martin Luther](../spirits/martin-luther.yml) | [Al Fike](../mediums/al-fike.yml) | 2017‑09‑12 | To one whose soul is filled with Love, obeying God's Laws is not a burden. It makes perfect sense. |
