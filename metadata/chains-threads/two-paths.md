@@ -97,7 +97,10 @@
   2017-09-11-af-leytergus, the natural road ending in the sixth sphere with an
   understanding that stays limited, "all that can be accomplished is the
   purification of the soul, the nurturing of the natural love within that
-  soul."
+  soul"; 2017-09-15-af-aekarius, real insight on the natural path, held within
+  the natural soul, "that awareness and the capacities of the soul are limited
+  by the natural qualities of the soul," while the Divine Love "makes it into
+  a different creature."
   Structural note: the Capstone section has two candidates and the choice is
   only the anchor, since both belong in the section either way.
   2016-05-02-af-andrew holds it, stating the fork as a choice, carrying the

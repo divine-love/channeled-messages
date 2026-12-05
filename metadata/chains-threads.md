@@ -547,7 +547,10 @@ only stating it.
   can move quickly. Seen: 2017-05-11-af-jesus, the many who "walk in a land
   without the waters of life, dry and parched. They don't even know their own
   thirst"; 2017-08-13-af-augustine, the grey conditions of the world, where "a
-  soul is not inspired, a soul is lost, a soul is unloved". Fenced from
+  soul is not inspired, a soul is lost, a soul is unloved";
+  2017-09-15-af-aekarius, a life lived from the thinking mind alone, "So the
+  flower which is your being becomes stunted and restricted, for its roots
+  cannot grow beyond this limited understanding." Fenced from
   `comfort-dulls-longing`, where the soul is bright and turns the gift away
   because its life seems complete; here the soul is not content but starved.
   Fenced from `earth-conditions-and-prayer`, where the darkness of the world
@@ -682,7 +685,9 @@ only stating it.
   can never receive all of it." 2017-08-01-af-augustine, the soul's capacity
   "of knowing God is infinite given an adequate amount of the blessing of
   Divine Love." 2017-08-16-af-confucius, "you will never quench this thirst,
-  my beloveds."
+  my beloveds." 2017-09-15-af-aekarius draws a consequence from it, "The
+  possibilities of perception and awareness and understanding are unlimited
+  for the capacity to receive Divine Love is unlimited."
 - `world-governed-by-god`, the end state of the Plan stated as a change of
   governance rather than as an awakening: the world passes from being governed
   by man to being governed by God. Seen: 2016-09-05-af-andrew, "the

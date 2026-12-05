@@ -105,16 +105,27 @@
   world. To be able to discern between the two is a powerful step in your
   soul's progression," a struggle shared by every soul on the path, Jesus
   included, "Each and every mortal and spirit must struggle with this."
+  Section member: 2017-09-15-af-aekarius makes the same turn as the anchor
+  and argues it from the other side. The material mind is a gift, "It is a
+  blessing, a beautiful blessing," and the trouble lies only in taking it as
+  the one way to Truth; the two are to work together, each in its place, "One
+  is not lost over the other if they are both given their positions within
+  your awareness."
   Chrysalis, anchor: 2018-10-09-af-seretta-kem, the two minds merging until
   "there will be no sense of separation," with oneness denied the status of an
   ending, "even this is not the end but merely the beginning." Section member:
   2018-06-18-af-matthew, which turns the conflict into an expedition
   ("scientists of the soul") and promises the new perception will hold rather
-  than pass; in date order the section reads as expedition then arrival.
+  than pass. Section member: 2017-09-15-af-aekarius, the joined person seen
+  from inside, "what a dynamic being you become," with the mind working
+  better for following the soul, "So the ability of the mind follows in this
+  Light and awakening," and "Nothing is lost." In date order the section reads
+  as the promise, the expedition, then the arrival.
   Testimony. 2016-11-27-af-james-reid, the claim verified retrospectively by
   a man who spent his Earth life on the mind's side of it, with a usable test
   for any new idea, "how does this increase the love in my life."
   Double roles on separable passages: 2017-08-21-af-matthew,
+  2017-09-15-af-aekarius,
   2018-06-18-af-matthew, 2018-10-09-af-seretta-kem.
   Witnesses. The premise: 2015-05-18-af-augustine, the two selves stated
   pastorally. What the mind is: 2015-05-11-af-andrew, the mind's limit as a
@@ -188,7 +199,10 @@
   carry in a conscious way, the love that you carry, the wisdom and knowledge
   that you carry," with the mind supplying what the soul cannot yet supply
   itself. That same message still describes the mind's resistance, so the two
-  pictures coexist inside one message rather than between messages. Building
+  pictures coexist inside one message rather than between messages.
+  2017-09-15-af-aekarius gives the mind its place as a gift, "The gift of your
+  material mind is a powerful gift," while still holding that the mind alone
+  cannot reach the higher Truths. Building
   the chain around the adversarial picture alone would be tidier than the
   evidence.
   Structural note: no Capstone, and the thread does not appear to want one,

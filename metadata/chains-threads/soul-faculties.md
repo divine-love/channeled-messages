@@ -80,7 +80,9 @@
   knowing";
   2017-08-21-af-matthew, feeling as a faculty of the soul, "a soul can feel
   its understanding, its comprehension of a Truth"; 2017-09-11-af-leytergus,
-  "to discover the mind of your soul"; 2018-05-12-af-luke, the
+  "to discover the mind of your soul"; 2017-09-15-af-aekarius, "the power of
+  the soul mind has an innate ability to understand, to see clearly as the
+  soul expands in Love"; 2018-05-12-af-luke, the
   natural road's bounded development, souls who "refine their gifts in as far
   as their gifts are possibly recognized and expressed";
   2018-05-17-af-augustine, "You will be able to see others for who they are";

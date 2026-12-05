@@ -98,6 +98,9 @@
   more at home in the world, "This is the way of the world and the way of
   growth"; 2017-09-10-af-seretta-kem, those the circle helps waking a little at
   a time, "that their understanding may come in increments";
+  2017-09-15-af-aekarius, the two minds joining slowly, "you cannot expect
+  this synthesis to happen overnight, it happens gradually, it happens
+  incrementally";
   2018-07-14-af-seretta-kem, "this is a slow process, incremental in nature.
   It does not come all at once but in bits and pieces";
   2018-10-09-af-seretta-kem states the beginning as almost imperceptible, "In
