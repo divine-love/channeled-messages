@@ -34,6 +34,7 @@ questions:
   - "What role do angels play in the healing of souls?"
 related_messages:
   - 2015-11-28-af-seretta-kem
+  - 2017-09-15-af-lotus-blossom
   - 2019-01-27-af-sri-yarisupta
 audio_url: ""
 canonical_url: "https://divinelovesanctuary.com/questions-answered-about-divine-love-healing/"

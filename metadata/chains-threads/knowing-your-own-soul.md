@@ -31,6 +31,13 @@
   "this is the first step in coming to know Truth," because the soul is what
   can know God, "For your souls have the capacity to know God in a deep and
   intimate way."
+  2017-09-15-af-lotus-blossom puts knowing the soul ahead of knowing how the
+  body works, for a healer who wants to learn the body first, "it is far more
+  important that you know your true self, your soul and your relationship with
+  God, the Creator, starting from this place and moving out into the layers of
+  complexities of life," and has the other knowing grow out of it, "with a
+  foundation of Love and the blossoming of your soul so much is possible in
+  perception and understanding."
   2018-11-29-af-abdullah-latif extends the Foundation in two
   directions it does not reach. He makes the knowing a prerequisite for action
   rather than a route to God only, "you cannot know what it is to pray until

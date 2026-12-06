@@ -366,7 +366,8 @@ only stating it.
   continue to walk with you, to pray with you, to prepare you";
   2017-09-11-af-augustine, "So we join you in prayer"; 2017-09-11-af-leytergus,
   "you are surrounded by the heavenly angels"; 2017-09-13-af-goldie, "We will
-  never leave you";
+  never leave you"; 2017-09-15-af-lotus-blossom, "We will be with you as you
+  continue to come to know your true selves and your Heavenly Father";
   2017-12-14-af-jesus, "you shall be accompanied by the angels with every
   step"; 2017-12-18-af-martin-luther, "We will be with you, beloved souls, in
   all your efforts";
@@ -539,6 +540,25 @@ only stating it.
   when a message develops the argument rather than asserting it. Its
   search-level home meanwhile is the subject "Divine Purpose" ("Purpose &
   Meaning of Life" is not a subject in subjects.yml).
+- `soul-at-the-centre`, the soul is at the centre of the whole person, and the
+  bodies take their form and their life from it. Each soul begins as a seed,
+  made of energy from God. When it is born into the world it grows into a
+  form: the spirit body and the material body are made from the soul's own
+  essence joined with the building blocks of this world, and without the soul
+  nothing in them is alive. The energy systems that govern the body start in
+  the soul. Seen: 2017-09-15-af-lotus-blossom, "A soul is the seed of the
+  individual," and "without the soul at the centre of this manifestation,
+  there can be no life that is animated," with the body "governed by the
+  systems, the energetic systems which originate from the soul." In that
+  message Lotus Blossom tells it as a fact and gives no reasons for it. She
+  tells it while answering a healer's questions, and it matters for healing,
+  because it means the body's energy comes from the soul. Fenced from
+  `soul-faculties`, which is what the awakened soul can see and know, and from
+  `knowing-your-own-soul`, which is the soul as something to come to know;
+  this candidate is what the soul is to the body. Fenced from
+  `healing-channel` and `divine-love-healing`, which are about where healing
+  comes from and how it flows. Mint when a message argues it, or draws out
+  what it means for healing.
 - `the-starved-soul`, when the mind leads, chasing its own desires and
   material pleasures against God's harmony and Laws, the soul is starved of
   the Love it needs; in darkness and disharmony it grows small and its cries

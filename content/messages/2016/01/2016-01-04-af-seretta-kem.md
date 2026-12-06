@@ -44,6 +44,7 @@ related_messages:
   - 2015-03-29-af-seretta-kem
   - 2016-02-10-af-confucius
   - 2016-05-12-af-augustine
+  - 2017-09-15-af-lotus-blossom
 audio_url: ""
 canonical_url: ""
 notes: ""

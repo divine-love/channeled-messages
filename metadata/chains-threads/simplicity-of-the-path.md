@@ -28,7 +28,12 @@
   Heavenly Father," keeps the simple register for ministry, "simple words,
   simple prayer, simple love is all that is required," and separates simple
   from easy, "It is very simple, my beloveds, but hard to do in a challenging
-  world."
+  world." 2017-09-15-af-lotus-blossom carries it into a healer's learning,
+  where the hard knowledge is not thrown away but waits: she is to "start in a
+  simple way," with "the basics, the foundation of Truth, the efforts of
+  prayer, the knowing that comes with a soul awakened," and God shows the rest
+  "in good time." It shows how the complex things come right in a simple life,
+  which 2016-08-28-af-faith-nyquist says without showing how.
   Objection removed, that the simple path cannot satisfy the mind, anchor:
   2017-07-30-af-augustine names the objection, that the simple touch leaves
   the mind wanting, "So many find this a simple explanation and this

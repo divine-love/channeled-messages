@@ -82,7 +82,9 @@
   its understanding, its comprehension of a Truth"; 2017-09-11-af-leytergus,
   "to discover the mind of your soul"; 2017-09-15-af-aekarius, "the power of
   the soul mind has an innate ability to understand, to see clearly as the
-  soul expands in Love"; 2018-05-12-af-luke, the
+  soul expands in Love"; 2017-09-15-af-lotus-blossom, "Your gifts will open,
+  your understanding will flourish in the Light of an awakened soul";
+  2018-05-12-af-luke, the
   natural road's bounded development, souls who "refine their gifts in as far
   as their gifts are possibly recognized and expressed";
   2018-05-17-af-augustine, "You will be able to see others for who they are";

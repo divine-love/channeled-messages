@@ -27,6 +27,13 @@
   2016-07-25-af-seretta-kem shows the work leaving the circle, "this one great
   beam of Light is multiplied over and over again exponentially and touches
   many, many thousands in the world."
+  Objection removed, that a healer must first understand how the body and its
+  energies work, anchor: 2017-09-15-af-lotus-blossom tells a healer who wants
+  that knowledge first, "You could know nothing at all and still be a powerful
+  healer in this world," because the healing comes through the soul, "it is
+  what is manifest through your soul and that desire of your soul that brings
+  the healing." What the healer needs instead is "to know God, to know one's
+  true self."
   Witnesses. 2015-06-15-af-joseph-smith, the calling without institutional
   standing, "this does not require labels or positions within any church";
   2016-01-08-af-jesus, "a great channel of service for mankind," in a

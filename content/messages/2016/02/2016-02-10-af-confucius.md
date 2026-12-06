@@ -39,6 +39,7 @@ questions:
 related_messages:
   - 2015-03-29-af-seretta-kem
   - 2016-01-04-af-seretta-kem
+  - 2017-09-15-af-lotus-blossom
   - 2019-02-24-af-confucius
 audio_url: ""
 canonical_url: ""
