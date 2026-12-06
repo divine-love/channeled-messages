@@ -614,7 +614,10 @@ only stating it.
   successful in this venture". 2017-09-10-af-augustine sets the two parts
   side by side for the teachings the spirits will give, the spirits doing
   their part as the people keep their daily appointments in prayer, "we will
-  play our role, fulfill our function, as you commit".
+  play our role, fulfill our function, as you commit". 2017-09-15-af-matthew
+  does the same for a journey of service: the people go "in this trust and
+  faith," and then "all will fall into place in harmony and beauty and
+  powerfully," with the work done "as long as you are willing".
   `provision-for-service` holds the
   other half
   of the same bargain, what God supplies when the work is His; this candidate

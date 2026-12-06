@@ -112,7 +112,9 @@
   work carried "to different corners of the world, as you will be guided";
   2017-09-10-af-seretta-kem, what is to be given up being inside the person,
   "Can you give up those things within you that hamper your progress and are
-  not of Love?"
+  not of Love?" 2017-09-15-af-matthew, a journey of service to another land
+  made in trust "that God will guide you where you are meant to be," with the
+  mind's hopes let go, "let go of your mind's expectations."
   Witnesses, the reach of a small company. 2015-06-15-af-joseph-smith gives it
   a long range, "the reverberations of your efforts will spread through time
   throughout this world. Many generations to come will feel the effects of a
@@ -158,6 +160,7 @@
   2017-09-10-af-seretta-kem asks for "those things within you that hamper your
   progress and are not of Love," the conditions inside the person rather than
   anything outside; whether that carries the series a step closer to the self
-  is part of the same question.
+  is part of the same question. 2017-09-15-af-matthew asks the circle to "let
+  go of your mind's expectations," which sits with the plans step too.
   Structural note: 2016-01-08-af-jesus also carries a `healing-channel`
   witness for its "great channel of service."

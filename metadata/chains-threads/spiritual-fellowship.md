@@ -80,7 +80,10 @@
   together by the soul whatever the mind holds, "No matter the thoughts of
   the mind... it is the soul that draws you together";
   2017-07-09-af-matthew, "you will need one another in the coming times, for
-  strength, for wisdom, guidance, support and fellowship."
+  strength, for wisdom, guidance, support and fellowship";
+  2017-09-15-af-matthew, the ones who travel with her giving what she needs
+  for the work, "You will be instrumental in bringing the surety and clarity
+  that is required in order to fulfill this mission."
   Fences. Against `religious-error`: that thread is the error institutions
   accumulate; this one is what gathering does for the seeker. The two meet in
   2015-06-15-af-joseph-smith, where the institution is refused and the

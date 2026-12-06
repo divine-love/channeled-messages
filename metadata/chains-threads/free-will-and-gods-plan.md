@@ -96,7 +96,9 @@
   humanity which has built a great wave of energy, direction and purpose that
   is not of God but of man"; 2017-09-13-af-keea-atta-kem, the world brought
   back to harmony while people keep their free will, "This does not mean that
-  their free will be suspended";
+  their free will be suspended"; 2017-09-15-af-matthew, the plan worked
+  through willing people on both sides of life, "He has many instruments
+  aligned with this plan, both in spirit and in the material world";
   2018-11-29-af-abdullah-latif, the limit on intercession.
   Structural note: the Foundation section holds more than one role from the
   same message, which the revised section structure allows, and

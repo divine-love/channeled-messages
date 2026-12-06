@@ -42,6 +42,7 @@ questions:
   - "Is a life of service to God compatible with a normal life?"
 related_messages:
   - 2017-05-22-af-andrew
+  - 2017-09-15-af-matthew
   - 2018-05-04-af-yogananda
   - 2019-04-06-af-yogananda
 audio_url: ""
