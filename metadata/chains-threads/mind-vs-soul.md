@@ -159,7 +159,9 @@
   energy and commitment of that soul to its ends"; 2017-09-15-af-matthew,
   the parts played "as long as you listen to your souls and let go of your
   mind's expectations"; 2017-09-17-af-seretta-kem, "It is only the mind that
-  sets a restriction that seeks to have the power and control"; and
+  sets a restriction that seeks to have the power and control";
+  2017-09-18-af-seretta-kem, the soul clearing what blocks a healing, "it is
+  the soul that can through its power clear away these conditions"; and
   2019-01-21-af-augustine,
   the
   succession stated

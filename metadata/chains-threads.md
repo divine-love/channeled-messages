@@ -550,7 +550,11 @@ only stating it.
   systems, the energetic systems which originate from the soul." In that
   message Lotus Blossom tells it as a fact and gives no reasons for it. She
   tells it while answering a healer's questions, and it matters for healing,
-  because it means the body's energy comes from the soul. Fenced from
+  because it means the body's energy comes from the soul. Also seen:
+  2017-09-18-af-seretta-kem, the Love received in the soul spreading out
+  through the whole person, "That energy of Love emanates out into all layers
+  and aspects of your being, creating the healing and the harmony that is so
+  desired." It says what this means for healing, but in two sentences. Fenced from
   `soul-faculties`, which is what the awakened soul can see and know, and from
   `knowing-your-own-soul`, which is the soul as something to come to know;
   this candidate is what the soul is to the body. Fenced from
@@ -746,10 +750,12 @@ only stating it.
   you are not loved, or that you cannot love"; 2016-12-05-af-augustine,
   which makes accepting that one is loved the step that clears the way to
   serve, "to accept that you are loved, that you are truly loved and that you
-  are precious in God's sight"; and 2017-07-06-af-seretta-kem, which puts it
+  are precious in God's sight"; 2017-07-06-af-seretta-kem, which puts it
   on progress, "The only thing that will stop you from progressing is your own
   thoughts that you are unworthy or a failure or that you do not love
-  yourself". `fear-of-full-immersion` and
+  yourself"; and 2017-09-18-af-seretta-kem, which puts it on healing, a block
+  in the spirit body "often caused by a sense of unworthiness, a deep
+  anxiety". `fear-of-full-immersion` and
   `self-love-foundation` each touch it without holding it:
   `fear-of-full-immersion` rules unworthiness out of the obstacle it names,
   and `self-love-foundation` is about how a person regards themselves rather

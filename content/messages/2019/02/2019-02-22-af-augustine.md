@@ -45,6 +45,7 @@ related_messages:
   - 2015-11-02-af-augustine
   - 2016-08-15-af-alec-gaunt
   - 2016-09-09-af-andrew
+  - 2017-09-18-af-seretta-kem
 audio_url: ""
 canonical_url: "https://divinelovesanctuary.com/the-power-to-change-needs-your-concious-understanding-of-the-power-of-free-will/"
 notes: ""

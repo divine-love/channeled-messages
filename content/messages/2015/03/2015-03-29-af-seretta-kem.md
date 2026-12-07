@@ -17,7 +17,7 @@ description: >
   which transforms every cell of the body, every energy of the spirit, and every
   aspect of the mind. He teaches that while God's Love will in time clear all
   obstructions, human effort and free will choices in thought, diet, prayer,
-  and daily life are necessary partners in this healing — for spirit assistance
+  and daily life are necessary partners in this healing, for spirit assistance
   alone would not strengthen the soul's own resolve and capacity for growth.
 primary_subjects: "Divine Love Healing"
 secondary_subjects:
@@ -45,6 +45,7 @@ related_messages:
   - 2016-04-13-af-seretta-kem
   - 2016-07-13-af-seretta-kem
   - 2017-01-11-af-luke
+  - 2017-09-18-af-seretta-kem
   - 2017-12-12-af-seretta-kem
 audio_url: ""
 canonical_url: ""

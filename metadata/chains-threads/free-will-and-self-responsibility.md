@@ -48,6 +48,13 @@
   "The only thing that holds you back from the awakening of your soul is you,"
   placed immediately after the assurance that the help is already in place, so
   responsibility is set without abandonment.
+  Objection removed, that God picks who will be healed, anchor:
+  2017-09-18-af-seretta-kem sets the belief aside, "God does not choose who is
+  to be healed," for healing "is governed by particular laws." The person's
+  own desire comes first, "For without this, no healing can take place," and
+  it can live in the soul without the person knowing it. When many pray hard
+  and nothing happens, a part of the person does not want the same thing,
+  "Desire is not altogether in unison."
   Witnesses, the offer side of the same law. 2016-08-26-af-augustine, the
   non-coercion stated as invitation, "God does not command you to love Him but
   God beseeches you to know His Love. It is your choice";

@@ -85,11 +85,14 @@
   without developing it, "Prayer can change conditions.
   Prayer can change the behavior of those who violate and are in ignorance and
   error."
-  Witness, raising an undecided scope question. 2016-09-03-af-mary aims
+  Witnesses, raising an undecided scope question. 2016-09-03-af-mary aims
   intercession at one named person with protection rather than awakening as
   its object, "ask for the cloak of protection to surround her and those who
   are close to her." The same outward direction as the other members, at a
   scale of one, and the effect asked for is a shield rather than a kindling.
+  2017-09-18-af-seretta-kem aims it at one person's healing, the prayer giving
+  "the energetic impetus to those spirits and angels who are working for the
+  benefit of that individual," with the outcome left to God.
   Fences. Against `earth-conditions-and-prayer`: that thread is defensive, the
   darkness-field met by prayer for respite and protection; this one looks
   outward, prayer sent out to change conditions and souls elsewhere. Sightings
@@ -100,8 +103,8 @@
   rather than discharged from it.
   Against `prayer-soul-longing`: that thread is what true prayer is; this is
   what it does once offered.
-  What is awaited. A ruling on scope. If single-target protective intercession
-  belongs, the registry wording needs widening; the thread as written is about
+  What is awaited. A ruling on scope. If single-target intercession, for
+  protection or for healing, belongs, the registry wording needs widening; the thread as written is about
   distant souls and conditions reached at scale.
   Structural note: the Elaboration at 2016-09-01 carries the thread's own
   limit, "This is not the only way to receive Divine Love... it is in your

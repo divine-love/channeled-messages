@@ -43,6 +43,7 @@ questions:
 related_messages:
   - 2016-12-08-af-confucius
   - 2017-01-23-af-alec-gaunt
+  - 2017-09-18-af-seretta-kem
   - 2017-12-12-af-seretta-kem
 audio_url: ""
 canonical_url: ""

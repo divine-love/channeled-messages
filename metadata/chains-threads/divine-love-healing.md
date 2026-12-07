@@ -24,7 +24,9 @@
   "Add this to your understanding."
   Witnesses, the healing developed without the comparison.
   2016-07-13-af-seretta-kem, the cleansing reaching body, spirit and soul
-  together; 2018-10-09-af-seretta-kem, the reach claim in the same terms as
+  together; 2017-09-18-af-seretta-kem, the Love the soul receives healing the
+  whole person, "There is no illness, there is no pain, as you are healed from
+  your soul receiving the Father's Love"; 2018-10-09-af-seretta-kem, the reach claim in the same terms as
   this spirit's own Foundation, with permanence added, "It brings changes that
   are permanent."
   Witnesses, the comparison asserted without development.
