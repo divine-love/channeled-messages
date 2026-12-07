@@ -43,6 +43,12 @@
   lacks comes from the others, "each one has a responsibility to add to the
   whole in terms of clarity and understanding as to what direction must be
   taken," so he is told "to trust the wisdom that you all share together."
+  2017-09-17-af-helen-padgett gives what settles the truth among those who see
+  it differently. No one leads, "No individual is a leader in this respect,"
+  and each adds to "the whole"; the views differ because each mind reads
+  things its own way, so the truth is settled by what the circle receives in
+  prayer together, "It is the experience of receiving this blessing together
+  that affirms the Truth."
   Elaborations, what it costs and what prevents it. 2015-06-15-af-joseph-smith
   defines what a church actually is, which the Foundation does not attempt,
   not a building, an institution or a label but "a true church, a church of

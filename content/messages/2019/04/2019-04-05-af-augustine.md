@@ -44,6 +44,7 @@ questions:
   - "Why does understanding spiritual truth take so long?"
 related_messages:
   - 2016-10-17-af-keea-atta-kem
+  - 2017-09-17-af-helen-padgett
   - 2018-11-26-af-jesus
   - 2019-01-30-af-jesus
 audio_url: ""

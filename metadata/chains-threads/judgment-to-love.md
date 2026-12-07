@@ -62,7 +62,13 @@
   the same exit from the other side, "when another refuses your embrace say a
   prayer for them and move on," but "You cannot turn away forever," and names
   the mind's part in withdrawing, "to fabricate within your minds reasons and
-  explanations for these behaviours"; 2019-04-05-af-augustine turns
+  explanations for these behaviours"; 2017-09-17-af-helen-padgett carries it
+  into the fellowship of those who teach the Truths, where each holds a view
+  shaped by the mind: the soul, not the view, is what to be drawn to,
+  "Whether their perspective and their personality is attractive to you means
+  nothing, but the light of that soul you must be drawn to," and the angels
+  are the measure, "Does an angel judge another? Does an angel withhold
+  love?"; 2019-04-05-af-augustine turns
   the argument inward on the fellowship, where schisms come from differing
   approaches rather than error, the stronger in love must be the example, and
   rejection is met with greater love because it is "a cry for love."

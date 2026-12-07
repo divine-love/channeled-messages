@@ -177,7 +177,9 @@
   soul knows what you need"; 2017-08-12-hm-confucius, the mind rested so the
   soul can be heard, "Listen to your inner knowing bypassing your mind";
   2017-09-15-af-lotus-blossom, the mind that "hungers to know" set beside "a
-  soul that truly knows because it is awakened"; and
+  soul that truly knows because it is awakened"; 2017-09-17-af-helen-padgett,
+  "a true understanding that comes wordlessly with the experience of being
+  close to God"; and
   2018-08-06-af-solomon, the soul's knowing as the test when the mind finds an
   argument sound. Reception: 2016-09-04-af-john-the-beloved, what the Love
   does to perception, with the cost named; 2017-07-17-af-augustine, the soul

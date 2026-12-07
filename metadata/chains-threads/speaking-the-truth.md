@@ -36,6 +36,14 @@
   consequences or reactions from those around them," gives the manner in
   Jesus, who "merely stated the truth with calm resolution," and asks for
   persistence, "to not give up ever but to carry on."
+  Objection removed, that the speaker will be judged, anchor:
+  2017-09-17-af-helen-padgett gives the fear that held James Padgett back,
+  "He found that he was reticent, fearful of judgement," and clears it for
+  the circle's own time, "In your times you are not, because the world is
+  more open to your thinking," with "a great hunger for true spirituality," so
+  they "will bravely go into the world and bring your truth, unworried about
+  what others might think," always speaking from love, "The words you speak,
+  the truth that you give, must always be informed by your love and light."
   Reframe, anchor: 2017-07-22-af-seretta-kem turns the call to speak around.
   What a soul must declare is that it is with God, not every detail of its
   work, "I do not say that they must declare I am preparing for this gift.

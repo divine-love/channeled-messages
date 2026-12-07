@@ -373,6 +373,7 @@ only stating it.
   will help to guide you through"; 2017-09-16-af-martin-luther, "I will
   continue, as will many, to accompany you and guide you and pray with you and
   for you";
+  2017-09-17-af-helen-padgett, "I am close to you and often with you";
   2017-12-14-af-jesus, "you shall be accompanied by the angels with every
   step"; 2017-12-18-af-martin-luther, "We will be with you, beloved souls, in
   all your efforts";
@@ -659,6 +660,10 @@ only stating it.
   world have come to the highest Truth of God's Love" and their trappings are
   "both inconsequential as well as beautiful adornments of the spirit," each
   soul "like a magnificent flower in God's garden, unique and beautiful."
+  2017-09-17-af-helen-padgett has the Love keep each person their own, "Does
+  this change the personality? No, my beloveds, this enhances the experience
+  of each individual," and asks that differences be honoured, without saying
+  they make the Truth fuller.
   Fenced from `divine-love-without-knowing`, which is reception without the
   mind's understanding; from `judgment-to-love`, which is what to do with the
   impulse to judge; and from `religious-error`, which is the error a tradition
@@ -786,7 +791,10 @@ Recurring observations recorded but not penned as candidate threads.
   "There is a sense of rightness when you come upon a truth," guarding against
   spirit explanations as well as human ones; 2018-08-06-af-solomon, "must test the
   truth in their own way"; 2019-01-30-af-jesus, "always test the truth that
-  comes," there for what comes through mediums. It touches
+  comes," there for what comes through mediums. 2017-09-17-af-helen-padgett
+  turns it on disagreement in the circle: a truth is not settled by pressing
+  it on another, "For this is not how God works within the soul," but by the
+  soul's own answer to God. It touches
   `divine-love-mediumship`, which locates verification in the soul, and the
   cost side of `spiritual-fellowship`, without belonging to either.
 

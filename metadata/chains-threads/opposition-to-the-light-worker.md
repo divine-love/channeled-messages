@@ -68,7 +68,9 @@
   patient with those who are impatient with you"; 2017-07-16-af-seretta-kem,
   "attacks from unexpected places" met by caring for how one sees oneself,
   "It matters not the opinions of others. What matters is the opinion you
-  have of yourself".
+  have of yourself"; 2017-09-17-af-helen-padgett, "do not feel their blows,
+  for these things cannot really hurt you unless you provide within your mind
+  a place for them to reside".
   Fences. Against `sensitive-souls-redemptive`, whose claim is that the
   indwelling Love is passive protection and sensitivity a strength: this thread
   is about what opposes and how it is met, not about who the sensitive soul is.

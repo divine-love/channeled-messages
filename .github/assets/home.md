@@ -1,13 +1,13 @@
 # The Divine Love Messages Archive
 
 Within the human soul is a longing that nothing in this world satisfies, a poignant reminder that there is more to life
-than what the material world gives us. Seekers in every age have felt it, and many 
-understand that the desire of the soul was never meant to be answered by the
-world at all.
+than what the world gives us. Seekers in every age have felt it. Many search for purpose and meaning. However, very few
+understand that the call of the soul was never meant to be answered by the
+material world. It was meant to be answered by God.
 
 A longing sincerely felt is already a prayer, and a soul's sincere longing
 for God's Love is always answered. His response... is the path that opens before
-you. It leads inward first, into a territory we forgot to explore, into the
+you. It leads inward first, into a territory we have yet to explore, into the
 beauty and glory of the soul. The road becomes a journey of discovery, rich in
 miracles and wonders, in truths given as the soul is ready to receive them,
 and in the love of God. We come to know God, as a living, loving Presence, and in that same light we come to know
@@ -24,11 +24,11 @@ way one reads a letter from someone who loves you.
 ## Where to start
 
 There is no wrong way in. But if you are standing at the threshold, wondering
-which way to turn, begin with [[Begin Here]]. It is a short page of a few
+which way to turn, [[Begin Here]]. It is a short page of a few
 messages, chosen so that a first visit may be spent reading rather than
 searching.
 
-When you are ready to go further, here are three paths.
+When you are ready to go further, there are three paths.
 
 If you would rather feel your way through the archive than study your way
 through it, open [[Browse|Browse All Messages]]. It is a wide table and reads
@@ -91,9 +91,8 @@ continues to widen. You can learn more at
 
 ## Praying together
 
-Divine Love prayer circles are the living, beating heart of all this.
-Souls gather in prayer, asking for the inflowing of God's Love, and that is
-very nearly the whole of it. The circles are open to anyone, and nothing need
+Divine Love prayer circles are the living, beating heart of this movement.
+Souls gather in prayer, asking for the inflowing of God's Love. The circles are open to anyone, and nothing need
 be prepared beforehand except the longing itself, which you almost certainly
 carry already, or you would not have read this far.
 

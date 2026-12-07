@@ -44,6 +44,7 @@ questions:
   - "What is the legacy of the Padgett Messages today?"
 related_messages:
   - 2016-08-17-af-james-padgett
+  - 2017-09-17-af-helen-padgett
   - 2018-11-05-af-john-wesley
 audio_url: ""
 canonical_url: "https://divinelovesanctuary.com/express-the-truth-to-others-padgett-talks-of-why-this-is-so-important/"
