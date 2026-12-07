@@ -85,7 +85,7 @@
   without developing it, "Prayer can change conditions.
   Prayer can change the behavior of those who violate and are in ignorance and
   error."
-  Witnesses, raising an undecided scope question. 2016-09-03-af-mary aims
+  Witnesses, prayer for one person. 2016-09-03-af-mary aims
   intercession at one named person with protection rather than awakening as
   its object, "ask for the cloak of protection to surround her and those who
   are close to her." The same outward direction as the other members, at a
@@ -103,9 +103,9 @@
   rather than discharged from it.
   Against `prayer-soul-longing`: that thread is what true prayer is; this is
   what it does once offered.
-  What is awaited. A ruling on scope. If single-target intercession, for
-  protection or for healing, belongs, the registry wording needs widening; the thread as written is about
-  distant souls and conditions reached at scale.
+  Ruling: prayer for one person belongs in this thread. Prayer sets the same
+  laws working whether it is for one person or for many, so the thread holds
+  both, and the registry wording says so.
   Structural note: the Elaboration at 2016-09-01 carries the thread's own
   limit, "This is not the only way to receive Divine Love... it is in your
   personal and private prayers that the substantial portion of Love is given,"
