@@ -414,15 +414,17 @@ only stating it.
   separate episodes: God's individuated reflection placed in the first
   parents, the Essence offered and declined, withdrawn, restored through
   Jesus, confirmed at Pentecost, and held open to every soul since as a free
-  choice. Seen: 2016-03-31-af-judas, which narrates the entire sequence in one
+  choice, until a time when the offer ends. Seen: 2016-03-31-af-judas, which narrates the entire sequence in one
   message, "the Gift was withdrawn until another beautiful soul was incarnated
-  into this world free of sin and error." The open question is whether this is
+  into this world free of sin and error." 2017-09-12-af-martin-luther gives
+  that end, "there will come a time when that possibility has ended," as
+  something the circle has read, without saying when or why. The open question is whether this is
   a thread at all. Every episode in the arc already belongs to a minted
   thread, `the-fall` for the refusal, `who-jesus-was` for the restoration,
   `pentecost` for the confirmation, so the candidate earns a place of its own
   only if telling the sequence as one history is itself the argument, rather
-  than a convenient summary of three arguments. That can be judged when
-  another message tells the same lost, found, lost, found story.
+  than a convenient summary of three arguments. That can be judged when a
+  message tells the gift's whole story as one argument.
 - `earth-as-healing-ground`, the natural world as an active agent that draws
   disturbance out of the soul. Seen: 2016-04-19-af-goldie ("let God's
   beautiful Earth draw from you those feelings that disturb you, for the

@@ -1,9 +1,8 @@
 Message notes don't appear on website
 # Messages with no chains log entry
 
-## 2015 (161)
+## 2015 (160)
 
-- 2015-01-05-af-andrew | Cleansing of Your Soul Brings Understanding, Perception and Wisdom
 - 2015-01-05-af-mary | The Desires of Your Soul to Be in the Light
 - 2015-03-23-af-augustine | They Will Fill This Building
 - 2015-03-23-af-goldie | Trust God to Lead You to Solid Ground
