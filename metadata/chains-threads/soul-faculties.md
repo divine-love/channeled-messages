@@ -84,6 +84,8 @@
   the soul mind has an innate ability to understand, to see clearly as the
   soul expands in Love"; 2017-09-15-af-lotus-blossom, "Your gifts will open,
   your understanding will flourish in the Light of an awakened soul";
+  2017-09-16-af-martin-luther, "As you become less affected, your gifts become
+  stronger and they are independent of these earthly conditions";
   2018-05-12-af-luke, the
   natural road's bounded development, souls who "refine their gifts in as far
   as their gifts are possibly recognized and expressed";

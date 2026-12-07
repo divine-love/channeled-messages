@@ -8,7 +8,7 @@ description: >
   file per thread. Companion to chains-log.md, which holds the rules for the
   chronological per-message evidence. This layer is NOT generated and NOT a
   schema. Nothing here is final.
-last_updated: 2026-12-05
+last_updated: 2026-12-06
 status: working notes only, do not generate from this file
 companion: chains-log.md
 ---
@@ -202,6 +202,7 @@ message_ids already carry the dates.
 | `incremental-journey` | Growth in Divine Love is inherently incremental | The soul's growth advances in leaps, then trickles, impeded by world and self yet lifted by God → the oscillation (two steps forward, one back) comes from the mind's fear-driven retreat to the familiar → yet each forward effort reinforces truth → and each step of the gradual awakening is swift in the measure of eternity | Personal Transformation Journey; Perseverance & Steadfastness |
 | `judgment-to-love` | Judgment is incompatible with Love; the soul learns to choose Love instead | Judgment of others reveals our own soul state → beneath judgment lies hidden hurt → the antidote is conscious choice, not suppression → as the soul grows in Love, compassion and forgiveness come reflexively | Compassion & Empathy; Self-Love & Acceptance |
 | `knowing-your-own-soul` | The soul is the part of yourself you know least, and coming to know it is the route to God | Mankind reveres and nurtures the mind and neglects the soul → so the soul lies cloistered, and the mind's own account of who you are is distorted → the path you forge to your own soul is the same path you forge to God → and this self-knowledge is prior to prayer, service and any effort to change the world → so knowing your soul and knowing God are one movement, not two | Soul's True Nature; Knowing God |
+| `love-the-greatest-influence` | Once received, the Divine Love becomes the greatest influence on a life | Many influences bear on a person: the planets, the Earth, the cycles of creation, other people's thoughts, parents, experience and spirit → once the soul opens to the Divine Love, it becomes the greatest of them, because its power comes above the natural laws and cycles that govern the rest → outside conditions are changed or neutralized by the Light within, and touch the soul less and less as it grows → in the end the soul can be freed from the lower laws altogether, as Jesus was | Laws of Creation; Law of Compensation |
 | `mind-vs-soul` | The soul, not the mind, is the seat of truth and the receiver of Divine Love | The mind and soul are distinct faculties → the mind constructs and can obstruct → the soul knows and receives directly → truth and Divine Love come through the soul, not intellectual effort → the two minds are ultimately integrated into one consciousness | Mind vs Soul Conflict; Mind & Soul |
 | `opposition-to-the-light-worker` | The Light a soul carries provokes opposition, and the response is never counter-attack | A soul growing in Divine Love becomes visible, and what is visible is opposed → the opposition arrives from three directions: organized forces that conspire, energies drawn by the seeker's own reactivity, and human hostility from those not close to God → it scales with the Light rather than diminishing as the soul grows, so hostility is a sign of progress and not of error → and the response differs in each case, a fortress of prayer, discipline of thought, non-reaction in love, but is never counter-attack | Darkness vs Light; Earthly Challenges & Human Condition |
 | `pentecost` | The two modes of soul awakening, sudden and gradual | The Pentecost was a real and sudden infilling, a fire that did not burn but healed → it arose from specific conditions of longing and readiness in those present → most seekers instead walk the incremental road of cleansing they have chosen → which mode arrives turns on the depth and urgency of the soul's yearning, not on merit → and a gathering of sufficient longing can still produce it | Soul Awakening; Personal Transformation Journey |
@@ -369,7 +370,9 @@ only stating it.
   never leave you"; 2017-09-15-af-lotus-blossom, "We will be with you as you
   continue to come to know your true selves and your Heavenly Father";
   2017-09-15-af-yogananda, "I will be with you very strongly and many others
-  will help to guide you through";
+  will help to guide you through"; 2017-09-16-af-martin-luther, "I will
+  continue, as will many, to accompany you and guide you and pray with you and
+  for you";
   2017-12-14-af-jesus, "you shall be accompanied by the angels with every
   step"; 2017-12-18-af-martin-luther, "We will be with you, beloved souls, in
   all your efforts";
@@ -473,24 +476,6 @@ only stating it.
   (what makes the channel clear): this is what stays behind in the channel.
   Mint when a message develops the retention mechanism rather than asserting
   the reciprocity.
-- `love-the-greatest-influence`, many influences act on a person, and the
-  Divine Love, once received, becomes the greatest of them. The planets, the
-  Earth's emanations, other people's thoughts and intentions, parents,
-  experience and spirit all bear on a life and on the forming of a
-  personality, most of them subtly; once the soul opens to the Love it
-  becomes "the greatest influence upon your life," and outside influences are
-  "changed or neutralized by the power of the Light within you." Seen:
-  2017-03-09-af-aekarius, which ranks the influences, "The effects of the
-  planets and the stars play a very minor role in this," against "It is Love
-  that is the great influence, far greater than anything else."
-  2017-01-16-af-keea-atta-kem, "With the blessing of God's Love, you have a
-  great deal of immunity and protections from these conditions," points the
-  same way but stays on protection. Fenced from `earth-conditions-and-prayer`,
-  which is the world's darkness-field met by prayer, and from
-  `sensitive-souls-redemptive`, whose step on the Love as protection is about
-  the sensitive soul's safety; this candidate is about which influence shapes
-  a life. Mint when a message develops the ranking of influences rather than
-  promising protection.  
 - `no-turning-back`, once a soul has received enough Divine Love on the Divine
   Love path it can no longer fall back into darkness, while a soul without
   Divine Love can fall from however high its natural love has carried it. The

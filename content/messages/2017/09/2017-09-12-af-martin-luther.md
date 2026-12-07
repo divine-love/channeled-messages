@@ -42,6 +42,7 @@ questions:
   - "What does it mean to obey God's laws joyfully rather than out of obligation?"
 related_messages:
   - 2016-05-02-af-andrew
+  - 2017-09-16-af-martin-luther
   - 2017-12-18-af-martin-luther
 audio_url: ""
 canonical_url: "https://divinelovesanctuary.com/understanding-the-laws-of-love-and-the-regeneration-of-our-souls/"

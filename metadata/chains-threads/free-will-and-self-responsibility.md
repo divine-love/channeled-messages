@@ -60,7 +60,9 @@
   and "It is your will, beloveds, that causes pain"; 2017-08-07-af-augustine,
   the spirits as a parent who lets the child walk and fall, "we will never
   allow you to injure yourselves to any great extent unless, of course, that
-  is your choice."
+  is your choice"; 2017-09-16-af-martin-luther, God not lifting a soul
+  without its own wish, "God does not lift up a soul merely by His Will. It
+  must be your desire."
   Witnesses, the assistance gate. 2016-09-14-af-augustine, help gated on the
   seeker's asking with the spirits' posture in the meantime named as enforced
   waiting, "we in spirit who watch you and watch over you can only wait for

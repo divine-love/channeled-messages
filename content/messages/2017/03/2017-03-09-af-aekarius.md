@@ -42,6 +42,7 @@ questions:
   - "What does the Bible say about astrology and the stars?"
 related_messages:
   - 2017-01-16-af-keea-atta-kem
+  - 2017-09-16-af-martin-luther
   - 2018-11-28-af-augustine
 audio_url: ""
 canonical_url: ""

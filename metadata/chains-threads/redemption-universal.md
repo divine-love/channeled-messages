@@ -21,14 +21,14 @@
   perception that he would turn the tables upon the oppressors and become the
   ruler of our land, a true king. You can imagine my horror at what happened."
   A political misreading rather than malice is a harder and more useful case
-  than a monster redeemed. 2016-05-29-af-aman is the other extreme instance,
-  where the case is made by the speaker's existence: the soul who refused
-  God's Essence at the beginning of the world speaks from the Celestial
-  Kingdom and prays for the circle, having taken the other road once the door
-  reopened. With Judas it gives the thread its two extremes, the soul who
-  betrayed the Master and the soul who declined the Gift at the start; the
-  redemption is a closing clause in a message about the fall, which is why it
-  sits beneath the anchor rather than at it. 2018-03-02-af-andrew gives the
+  than a monster redeemed. 2016-05-29-af-aman makes the case with the
+  speaker's own life: the soul who turned down God's Essence at the beginning
+  of the world now prays for the circle, having taken the other road once the
+  door reopened, "we were able to choose, this time more wisely, the way of
+  the Divine Love." Where Judas is the soul who betrayed the Master, Aman is
+  the soul who declined the Gift at the start. The redemption is a closing
+  clause in a message about the fall, which is why it sits beneath the anchor
+  rather than at it. 2018-03-02-af-andrew gives the
   Judas rescue from the other side, a first-person account of descending from
   the Celestial Heavens to the Hells to fetch his brother, so the thread's
   claim that Love reaches even the Hells is enacted from both ends.
