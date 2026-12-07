@@ -1,7 +1,7 @@
 ---
 title: "Browse All Messages"
 description: "Augustine teaches that hidden within each channeled message is a great door to growing your souls and making yourselves a clearer channel of Love in the world. This index collects those doors - one per message - as an invitation to enter."
-last_updated: 2026-12-06
+last_updated: 2026-12-07
 ---
 
 # Browse All Messages
@@ -500,6 +500,7 @@ last_updated: 2026-12-06
 | [Soul Mind Can Complement Material Mind](messages/2017/09/2017-09-15-af-aekarius.md) | [Aekarius](../spirits/aekarius.yml) | [Al Fike](../mediums/al-fike.yml) | 2017‑09‑15 | Awakening the soul does not cost you your mind. The two were made to work together, and a great deal is gained. |
 | [Healing Comes Through an Awakened Soul](messages/2017/09/2017-09-15-af-lotus-blossom.md) | [Lotus Blossom](../spirits/lotus-blossom.yml) | [Al Fike](../mediums/al-fike.yml) | 2017‑09‑15 | There is a whole universe within one body, and the mind would study all of it before daring to heal. God asks only for a soul that knows Him, and pours His Healing through it. |
 | [Guidance about Going to India](messages/2017/09/2017-09-15-af-matthew.md) | [Matthew](../spirits/matthew.yml) | [Al Fike](../mediums/al-fike.yml) | 2017‑09‑15 | No one is called to go alone. Each brings something the mission needs, and God makes of them one band of Light. |
+| [Guidance Regarding India Travel](messages/2017/09/2017-09-15-af-yogananda.md) | [Yogananda](../spirits/yogananda.yml) | [Al Fike](../mediums/al-fike.yml) | 2017‑09‑15 | What seems ordinary here would look like paradise to many. Go and see, and let the Love you carry speak more powerfully than your words. |
 | [Choice and Accepting the Will of God](messages/2017/10/2017-10-25-af-yogananda.md) | [Yogananda](../spirits/yogananda.yml) | [Al Fike](../mediums/al-fike.yml) | 2017‑10‑25 | God never demands. He invites, and invites again, and waits until you are ready. |
 | [Tesla Talks About the Power of Love](messages/2017/11/2017-11-03-af-nikola-tesla.md) | [Nikola Tesla](../spirits/nikola-tesla.yml) | [Al Fike](../mediums/al-fike.yml) | 2017‑11‑03 | Those who bring the simple truth of God's Love are the greatest scientists of all. |
 | [On Soul Expiation](messages/2017/12/2017-12-12-af-seretta-kem.md) | [Seretta Kem](../spirits/seretta-kem.yml) | [Al Fike](../mediums/al-fike.yml) | 2017‑12‑12 | There is always a crack in the armor. God always finds a way through. |
