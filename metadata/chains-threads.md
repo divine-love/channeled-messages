@@ -813,7 +813,9 @@ Recurring observations recorded but not penned as candidate threads.
   who wants a sign that she is gifted that "more often you move through your
   life unaware". 2017-09-15-af-yogananda tells it of the medium himself, who
   "does not see a clear perspective or purpose to this journey" and goes on
-  faith while God guides. In each, God is using the person as an instrument
+  faith while God guides. 2017-09-17-af-seretta-kem says it of the whole
+  circle's journeys, made "to merely be a channel of Love" without knowing
+  "the exact purpose of your effort." In each, God is using the person as an instrument
   where they cannot see it. It touches `soul-purpose-emergence`, where the Lotus Blossom
   message is an Objection removed, and `bell-toll-instrumentality`, where the
   Augustine message is a Reframe, without belonging to either. If a message

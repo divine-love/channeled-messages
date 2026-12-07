@@ -47,6 +47,7 @@ related_messages:
   - 2017-06-14-af-augustine
   - 2017-07-06-af-seretta-kem
   - 2017-09-10-af-seretta-kem
+  - 2017-09-17-af-seretta-kem
 audio_url: ""
 canonical_url: ""
 notes: ""

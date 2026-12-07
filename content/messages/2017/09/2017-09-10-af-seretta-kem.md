@@ -44,6 +44,7 @@ related_messages:
   - 2016-03-27-af-seretta-kem
   - 2017-06-23-af-seretta-kem
   - 2017-09-10-af-paul-of-tarsus
+  - 2017-09-17-af-seretta-kem
 audio_url: ""
 canonical_url: ""
 notes: >

@@ -69,6 +69,9 @@
   you to climb back out of your condition";
   2016-10-16-af-augustine, the same gate with its law attached, "When you ask
   for our help you receive it... this is how the Law of Attraction works."
+  2017-09-17-af-seretta-kem, the healing waiting on the soul's own yes, "It is
+  for you to say, 'Yes, I accept and I desire this.' Not from your minds, my
+  beloveds, but from deep within your soul."
   Witnesses, the release from other people's choices. 2015-11-02-af-augustine
   states as part of daily choosing what 2016-04-04-af-augustine develops,
   "each soul has their own unique journey in life and lessons to be learned."

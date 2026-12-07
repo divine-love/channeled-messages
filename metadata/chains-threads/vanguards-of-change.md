@@ -29,6 +29,13 @@
   since "if you are not out amongst mankind there is no way that God can use
   you as a channel to touch others," and gives the time together a purpose
   beyond itself, "to replenish and to heal, to strengthen and to teach."
+  2017-09-17-af-seretta-kem says how the going will be done: expectations
+  handed to God, "you must give over your expectations and willful desires to
+  God," not everyone going every time, with those who stay still part of it,
+  "the Love and support and energetic assistance will continue to flow
+  through them to those who are upon a mission," and the purpose often not
+  known ahead, "you will not know the exact purpose of your effort other than
+  to merely be a channel of Love and be guided with each day."
   2017-10-25-af-yogananda meets the commission as one concrete invitation, a
   journey to India, and names the weariness that holds back the going, "Some
   of you are feeling taxed by the commitment you have made already," with the

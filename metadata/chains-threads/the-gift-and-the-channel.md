@@ -68,12 +68,21 @@
   change your personality and your inclinations to a great degree," only
   stopping a dark thought when it comes, "when you fall into negative
   thoughts, that you choose to halt this pattern and to interrupt it."
+  2017-09-17-af-seretta-kem clears the doubt that the venture can succeed,
+  "I tell you now that you have every means for success," while saying it
+  will not be easy, "It requires concentration, requires intense prayer,
+  requires discipline and a deep listening."
   Reframe. 2017-08-05-hm-jesus turns the gift from the end of the work into
   its start. The work is not done when the gift comes, "as the true work
   begins afterwards," and goes on "in bringing it to many, in demonstrating it
   to different corners of the world." Until then the spirits lean on the
   people, "we very much rely on your desire for this gift, on your prayers and
   your degree of harmony, your commitment and dedication to this."
+  2017-09-17-af-seretta-kem turns the circle's one goal into many: the gift is
+  one among "many beautiful manifestations," for "you focus on one thing but
+  God focuses on many things," and the venture itself comes second to the
+  Love, "Even this venture is subordinate to our efforts to receive the
+  Divine Love."
   Testimony. 2017-06-12-af-alec-gaunt tells of his own earth-life attempt at
   Direct Voice and why it failed, "We were not able to bring those gifts
   through because as a group we lacked the soul development to allow this

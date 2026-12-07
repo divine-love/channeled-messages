@@ -127,7 +127,9 @@
   adds to your confusion"; 2017-09-11-af-augustine, "In this gift comes the
   dissolution of all those conditions that are part of the human condition";
   2017-09-16-af-martin-luther, the Love at work without the seeker's effort,
-  "It has its effect without your conscious effort to bring harmony."
+  "It has its effect without your conscious effort to bring harmony";
+  2017-09-17-af-seretta-kem, the old conditions healed and "the inflowing of
+  Love that replaces those conditions."
   Structural note: the members mostly describe the process and its pain.
   2016-05-16-af-keea-atta-kem describes the completion, "all that is not in
   harmony with God's Love will fall away from you and your souls are redeemed

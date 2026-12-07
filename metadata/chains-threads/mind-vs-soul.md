@@ -158,7 +158,9 @@
   "the mind has dominance and what the mind desires and pursues carries the
   energy and commitment of that soul to its ends"; 2017-09-15-af-matthew,
   the parts played "as long as you listen to your souls and let go of your
-  mind's expectations"; and 2019-01-21-af-augustine,
+  mind's expectations"; 2017-09-17-af-seretta-kem, "It is only the mind that
+  sets a restriction that seeks to have the power and control"; and
+  2019-01-21-af-augustine,
   the
   succession stated
   as humanity's next step, the same claim as 2016-08-31-af-martin-luther. How

@@ -44,6 +44,7 @@ questions:
   - "How do I walk with faith in a world very different from my own?"
 related_messages:
   - 2017-09-15-af-matthew
+  - 2017-09-17-af-seretta-kem
   - 2017-10-25-af-yogananda
 audio_url: ""
 canonical_url: ""
