@@ -316,6 +316,7 @@ only stating it.
   have your care and your tutelage"; 2014-12-15-af-mary, "we your Angel
   friends will always be close"; 2015-01-05-af-andrew, "the Angels surround
   you supporting what is in every way the rebirth of the soul";
+  2015-01-05-af-mary, "we will guide you and take you on a wondrous journey";
   2016-11-29-af-andrew, "we who love you and serve God
   and serve you in love will continue to support and carry you through the
   difficult times"; 2016-12-05-af-keea-atta-kem, the support tied to

@@ -77,7 +77,8 @@
   seek in greater depths, in greater yearning";
   2014-12-01-af-john-the-beloved, the circle's yearning answered, "as God
   responds to your prayers, your soul longings and bring you fully into His
-  presence"; 2015-03-29-af-seretta-kem, the gift not imposed, "It is your
+  presence"; 2015-01-05-af-mary, "The desires of your souls bring God's
+  Love"; 2015-03-29-af-seretta-kem, the gift not imposed, "It is your
   choice. It is your prayer. It is your longing"; 2016-08-26-af-augustine,
   response-follows-longing in a single clause, which the Foundation carries
   developed; 2016-09-01-af-seretta-kem, the proportionality form, "the

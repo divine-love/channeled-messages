@@ -72,7 +72,10 @@
   together." Where Joseph Smith has belonging bought at the cost of truth,
   Moses has belonging that never forms, and the cost is named for the work
   rather than for the individual.
-  Witnesses. 2016-03-16-af-jesus gives what binds a circle as shared longing
+  Witnesses. 2015-01-05-af-mary, the circle drawn together by the light in
+  each soul, "you are drawn together because of the beautiful light within
+  you and the desire to acknowledge and to love one another";
+  2016-03-16-af-jesus gives what binds a circle as shared longing
   rather than shared belief, "in your small circle you each long for God...
   and this desire that you share amongst you, my brethren, makes for a
   powerful bond which shall last for all eternity," which 2016-11-28-af-luke
