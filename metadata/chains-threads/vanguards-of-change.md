@@ -90,6 +90,8 @@
   "those who have influence in this world," "You will be guided to these
   individuals"; 2017-09-17-af-helen-padgett, "You will walk through many
   doors opened and you will connect with many, many souls";
+  2017-09-17-af-james-padgett, "these great opportunities to travel the world,
+  to be a clear channel for His Love";
   2018-06-18-af-matthew carries the vanguard title as its door, "You are the
   vanguards seeking to move forward... into a new dawn of Love and Truth that
   God intends for this world," with the circle cast as explorers rather than

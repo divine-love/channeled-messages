@@ -76,7 +76,9 @@
   declare the Truth and the power of Love"; 2017-09-13-af-keea-atta-kem,
   "So it is for you, my beloveds, to speak the Truth," with what makes people
   listen being the Love grown in the speaker, "as the Love grows within your
-  soul, this will bring credibility".
+  soul, this will bring credibility"; 2017-09-17-af-james-padgett, his own
+  word again, "I was reluctant to share these Truths in an overt way," with
+  the work left to his friends.
   Fences. Against `judgment-to-love`: that thread counsels leaving another's
   honest error uncorrected; this one argues that the truth itself must be
   spoken. 2016-04-12-af-moses draws the line between them, and its exception

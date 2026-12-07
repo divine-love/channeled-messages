@@ -374,6 +374,8 @@ only stating it.
   continue, as will many, to accompany you and guide you and pray with you and
   for you";
   2017-09-17-af-helen-padgett, "I am close to you and often with you";
+  2017-09-17-af-james-padgett, "We in the Celestial Kingdom will continue to
+  support and guide you and show you the way";
   2017-12-14-af-jesus, "you shall be accompanied by the angels with every
   step"; 2017-12-18-af-martin-luther, "We will be with you, beloved souls, in
   all your efforts";
@@ -609,6 +611,8 @@ only stating it.
   does the same for a journey of service: the people go "in this trust and
   faith," and then "all will fall into place in harmony and beauty and
   powerfully," with the work done "as long as you are willing".
+  2017-09-17-af-james-padgett puts it for the circle's service in general:
+  "As you listen and obey the guidance that is given, so much will open up."
   `provision-for-service` holds the
   other half
   of the same bargain, what God supplies when the work is His; this candidate
