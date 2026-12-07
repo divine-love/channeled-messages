@@ -38,6 +38,11 @@
   match your own." The failure mode is built into the remedy: a fellowship
   that shares experience will tend to standardise it, and the tendency has to
   be actively resisted for the sharing to be worth anything.
+  2017-09-15-af-yogananda puts the sharing to work in choosing which way to
+  go. The medium cannot see the purpose of the journey, and the clearness he
+  lacks comes from the others, "each one has a responsibility to add to the
+  whole in terms of clarity and understanding as to what direction must be
+  taken," so he is told "to trust the wisdom that you all share together."
   Elaborations, what it costs and what prevents it. 2015-06-15-af-joseph-smith
   defines what a church actually is, which the Foundation does not attempt,
   not a building, an institution or a label but "a true church, a church of

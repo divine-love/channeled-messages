@@ -43,6 +43,7 @@ questions:
   - "Will serving others help my own soul awaken?"
 related_messages:
   - 2017-08-06-af-jesus-2
+  - 2017-09-15-af-yogananda
   - 2017-10-25-af-yogananda
 audio_url: ""
 canonical_url: ""

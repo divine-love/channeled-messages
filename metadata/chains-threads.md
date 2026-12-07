@@ -368,6 +368,8 @@ only stating it.
   "you are surrounded by the heavenly angels"; 2017-09-13-af-goldie, "We will
   never leave you"; 2017-09-15-af-lotus-blossom, "We will be with you as you
   continue to come to know your true selves and your Heavenly Father";
+  2017-09-15-af-yogananda, "I will be with you very strongly and many others
+  will help to guide you through";
   2017-12-14-af-jesus, "you shall be accompanied by the angels with every
   step"; 2017-12-18-af-martin-luther, "We will be with you, beloved souls, in
   all your efforts";
@@ -518,7 +520,10 @@ only stating it.
   within your heart that this is wrong." 2017-09-11-af-augustine says the gift
   itself stays, "This gift is one gift that shall never leave, never
   diminish," though it "may be forgotten if you so choose"; it speaks of the
-  gift staying, not of a point past which a soul cannot fall back. Fenced from `incremental-journey`,
+  gift staying, not of a point past which a soul cannot fall back.
+  2017-09-15-af-yogananda calls the fear of giving up the path "unfounded"
+  for seekers going among other beliefs, without saying what makes it so.
+  Fenced from `incremental-journey`,
   where the seeker steps back and forward within the path (two steps forward,
   one back); this candidate is about not leaving the path once the Love has
   reached a certain measure. Mint when a message states the threshold: that a
@@ -804,8 +809,10 @@ Recurring observations recorded but not penned as candidate threads.
   tells one member who fears she has no calling that "you are working on many
   different levels in this world," and 2017-08-20-af-augustine tells another
   who wants a sign that she is gifted that "more often you move through your
-  life unaware". In both, God is using the person as an instrument where she
-  cannot see it. It touches `soul-purpose-emergence`, where the Lotus Blossom
+  life unaware". 2017-09-15-af-yogananda tells it of the medium himself, who
+  "does not see a clear perspective or purpose to this journey" and goes on
+  faith while God guides. In each, God is using the person as an instrument
+  where they cannot see it. It touches `soul-purpose-emergence`, where the Lotus Blossom
   message is an Objection removed, and `bell-toll-instrumentality`, where the
   Augustine message is a Reframe, without belonging to either. If a message
   develops it, the two threads will need a fence between them.

@@ -46,6 +46,9 @@
   along, "you will bring those who are with you along into that greater
   light." 2016-05-12-af-alec-gaunt gives the same assurance in one sentence
   inside its Elaboration; this message makes it the argument.
+  2017-09-15-af-yogananda clears the fear that living among another people's
+  beliefs will pull the seekers off their own path, "If this is your fear, my
+  beloveds, it is unfounded," and says it without giving a reason.
   Capstone, presumptive anchor: 2017-08-06-af-jesus-2 confirms the name, "your
   name of the vanguards is correct for you are vanguards; you enter forth
   into new territory," and carries the argument to its end. God's Will
@@ -162,5 +165,7 @@
   anything outside; whether that carries the series a step closer to the self
   is part of the same question. 2017-09-15-af-matthew asks the circle to "let
   go of your mind's expectations," which sits with the plans step too.
+  2017-09-15-af-yogananda sets the circle's "very sheltered place" against a
+  land of great need, which sits with the safety step.
   Structural note: 2016-01-08-af-jesus also carries a `healing-channel`
   witness for its "great channel of service."
