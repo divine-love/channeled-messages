@@ -48,7 +48,8 @@ related_messages:
   - 2017-09-12-af-martin-luther
 audio_url: ""
 canonical_url: ""
-notes: ""
+notes: >
+  Martin Luther continues the talk he began in 2017-09-12-af-martin-luther.
 essential_teachings: []
 language: en
 excerpt: >

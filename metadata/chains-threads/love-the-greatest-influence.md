@@ -19,10 +19,12 @@
   anything else, far more powerful in its effects." The others are changed by
   it, "the influence of those outside conditions is changed or neutralized by
   the power of the Light within you."
-  Witness. 2017-01-16-af-keea-atta-kem, the Love within shaping a life and
+  Witnesses. 2017-01-16-af-keea-atta-kem, the Love within shaping a life and
   guarding it, "your motives, your aspirations, your actions are all
   influenced by the power of the Love residing within your soul," with
-  "immunity and protections from these conditions."
+  "immunity and protections from these conditions"; 2017-09-12-af-martin-luther,
+  the Law of Divine Love above all the other laws, "There is one Law that
+  supersedes all others and that is the Law of Divine Love."
   Fences. Against `earth-conditions-and-prayer`: that thread is the world's
   darkness-field and how prayer meets it; this one is which influence shapes
   a life. 2017-09-16-af-martin-luther stands in both, with the heavy days
@@ -32,3 +34,6 @@
   What is awaited: a first-hand account from a soul who lived under the
   influences and was lifted above them by the Love, which would stand as a
   Testimony.
+  Structural note: 2017-09-16-af-martin-luther continues the talk begun in
+  2017-09-12-af-martin-luther, which names the Law of Divine Love as above all
+  others. Read the two together.
