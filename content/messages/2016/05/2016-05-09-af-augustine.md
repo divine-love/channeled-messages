@@ -38,6 +38,7 @@ questions:
   - "What did Jesus mean by redemption?"
   - "How do I let go of something I cannot stop repeating?"
 related_messages:
+  - 2015-01-05-af-andrew
   - 2016-03-11-af-luke
   - 2016-09-12-af-jerome
 audio_url: ""

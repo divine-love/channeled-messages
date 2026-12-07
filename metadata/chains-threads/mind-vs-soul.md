@@ -142,7 +142,9 @@
   2017-03-05-af-luke, the soul "lost in this process" as experience is
   "filtered through your minds and the biases of your minds."
   Governance:
-  2016-03-30-af-augustine, humility as the willful side yielding to the soul;
+  2015-01-05-af-andrew, the soul allowing the cleansing while the mind
+  "resists and wishes to have control over these stray emotions and confusing
+  feelings within"; 2016-03-30-af-augustine, humility as the willful side yielding to the soul;
   2016-10-24-af-confucius, the agency axis restated; 2016-12-05-af-augustine,
   the soul taking "ascendency over your mind" and the mind beginning "to
   acquiesce to your soul"; 2017-01-15-af-peter, "a mind that bows to the

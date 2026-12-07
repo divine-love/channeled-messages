@@ -61,7 +61,10 @@
   that I might know You and in so knowing You, know myself better, that true
   self, my soul." A message that turns the idea around more fully would take
   the role.
-  Witnesses. 2015-08-17-af-peter gives the exclusive form, "knowing your souls
+  Witnesses. 2015-01-05-af-andrew has the cleansing lead to both knowings at
+  once, "You will know God," and "you will know how very loved you are, how
+  very precious and beautiful and glorious is your wondrous soul and being";
+  2015-08-17-af-peter gives the exclusive form, "knowing your souls
   you are able to know God... There is no other sure way to do this, my
   beloveds. There is no other way to at-onement with God," held at witness
   under the scope test because the claim is a clause inside a message arguing

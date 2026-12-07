@@ -40,7 +40,6 @@
   seeker's own resistance, the old coping patterns rising "in a form of
   confrontation as you cling to these old things" and the seeker turning
   "upon yourself in criticism," with the pain placed in the holding on, "The
-  "The
   pain is caused by your desire to hold on to what you see as who you are";
   2017-06-08-af-augustine sorts the conditions in two, some "burnt to ashes,
   requiring no acknowledgement whatsoever" and others that "need to be
@@ -92,6 +91,12 @@
   seeker is "in a way a victim" and should meet their own cleansing with
   compassion.
   Section members, each recasting something different.
+  2015-01-05-af-andrew recasts the restless, unsettled feeling as the
+  cleansing at work, "some of you feel restless and have difficulty feeling
+  comfortable within yourselves. This is because God is preparing you," with
+  the confusion coming from the mind, which feels the change "and casts about
+  seeking for reasons which it does not truly understand," while the soul
+  "allows this expiation to happen."
   2016-03-17-af-alec-gaunt recasts the felt slowness: even when the mind
   cannot reach soul-awareness, "this does not mean that your soul is dormant
   or not growing, or that the encrustations are not falling away."

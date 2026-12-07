@@ -83,7 +83,9 @@
   have within you a compass." The preparation is therefore inner rather than
   informational, which clears the expectation that being a rock depends on
   knowing the future.
-  Witnesses. 2015-05-18-af-augustine, readiness for what is coming tied to the
+  Witnesses. 2015-01-05-af-andrew, the readying felt as restlessness before "a
+  year of great change," "This is because God is preparing you";
+  2015-05-18-af-augustine, readiness for what is coming tied to the
   soul's strength, "if you cannot rise above this to that soulful awareness,
   you will have great difficulties adjusting and dealing with what is to
   come"; 2015-12-21-af-peter, the readying and the rock in a few sentences,

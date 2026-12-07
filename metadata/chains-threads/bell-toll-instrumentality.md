@@ -76,7 +76,8 @@
   with you for it is truly a part of you," and growing with prayer, "calling
   your brothers and sisters to prayer, stimulating that part of their souls
   that longs for God."
-  Witnesses. 2015-10-26-af-faith-nyquist, 2016-03-31-af-judas,
+  Witnesses. 2015-01-05-af-andrew, 2015-10-26-af-faith-nyquist,
+  2016-03-31-af-judas,
   2016-04-12-af-moses, 2016-09-06-af-joseph, 2016-10-17-af-keea-atta-kem,
   2016-10-24-af-confucius, 2016-11-07-af-andrew, 2016-11-26-af-andrew,
   2016-11-28-af-seretta-kem, 2016-12-02-af-augustine,
