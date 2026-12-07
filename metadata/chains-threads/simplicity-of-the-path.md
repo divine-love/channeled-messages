@@ -58,7 +58,8 @@
   prayer, a willingness to be open... is all that is required";
   2017-09-11-af-augustine, simple but hard when daily concerns crowd in, "It is
   so simple, my beloveds, so very simple. Yet for many of you, it is hard to
-  do";
+  do"; 2017-09-18-af-augustine, "It is not so difficult, my beloveds. It is
+  not so difficult";
   2018-11-28-af-augustine, "Yes, it is a
   simple path, is it not? It is not adorned with many complex ideas and this
   is for a reason."

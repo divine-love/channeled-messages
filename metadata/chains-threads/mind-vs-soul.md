@@ -188,7 +188,9 @@
   argument sound. Reception: 2016-09-04-af-john-the-beloved, what the Love
   does to perception, with the cost named; 2017-07-17-af-augustine, the soul
   and not the mind as where the Love abides and flows from, "it is your soul.
-  This is where Love abides". The two held at once:
+  This is where Love abides"; 2017-09-18-af-augustine, the Love received by
+  going "beyond the condition of mind to a place of soul communion with God".
+  The two held at once:
   2016-09-09-af-andrew, the material mind as where the vestiges persist after
   the soul has changed; 2017-01-23-af-alec-gaunt, the soul "already at that
   point of awareness, knowing God's Will" while the mind's conditions "stand

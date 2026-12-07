@@ -91,7 +91,8 @@
   needed, "There is only a need of prayer and longing of the soul";
   2017-09-11-af-augustine, the gift not received without the asking, "For
   without a prayer and a desire, an opening of your soul to God, it cannot be
-  received."
+  received"; 2017-09-18-af-augustine, "It merely requires a focus and a desire
+  and an expression of that desire in the form of prayer."
   Witnesses, the floor corroborated. 2016-09-10-af-andrew states the
   minimum-requirement claim of 2016-09-04-af-john-the-beloved through a
   different spirit, "All it requires is some time, some focus, to come to know

@@ -44,6 +44,7 @@ related_messages:
   - 2017-05-11-af-jesus
   - 2017-07-31-af-andrew
   - 2017-09-11-af-augustine
+  - 2017-09-18-af-augustine
 audio_url: ""
 canonical_url: ""
 notes: ""

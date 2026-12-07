@@ -86,6 +86,8 @@
   your understanding will flourish in the Light of an awakened soul";
   2017-09-16-af-martin-luther, "As you become less affected, your gifts become
   stronger and they are independent of these earthly conditions";
+  2017-09-18-af-augustine, "the Divine Love opens those faculties and
+  capacities of your soul";
   2018-05-12-af-luke, the
   natural road's bounded development, souls who "refine their gifts in as far
   as their gifts are possibly recognized and expressed";
