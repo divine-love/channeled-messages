@@ -53,12 +53,14 @@ What it builds:
       {messages}, {subjects}, {chains} and {questions} become the current
       counts.
   Threads (working)/<Display Title>.md   the curator's mirror of each hub,
-      NOT published. It adds the curatorial asides, the log file and line of
-      every record, and under each record an "In context" fold-out showing
-      the paragraph each quoted passage comes from, with the quoted words
-      highlighted. The published hubs link to whole messages only, never to
-      a passage (the unit of linking is the whole message), and nothing is
-      added to the message notes for this.
+      NOT published. It adds the curatorial asides and the log file and line
+      of every record. Under each record, on both the published hub and the
+      mirror, an "In context" fold-out shows the paragraph each quoted
+      passage comes from, with the quoted words highlighted. On the published
+      hub the fold-out is closed until the reader opens it, and it ends with
+      an invitation to read the whole message. Every link still goes to a
+      whole message, never to a passage (the unit of linking is the whole
+      message), and nothing is added to the message notes for this.
   Find Your Way/Threads Index.md    the minted threads in the groups set by
       CHAIN_GROUPS, each with the argument it traces; holding-pen
       candidates are left off until they are minted
@@ -790,15 +792,16 @@ CHAIN_LINKS = {}
 SLUG_SPAN_RE = re.compile(r"`([a-z0-9]+(?:-[a-z0-9]+)*)`")
 
 
-# ── Quotes in context (working mirror only) ─────────────────────────────────
-# The published chain hubs link to whole messages and never to a passage: the
-# unit of linking is the whole message, so a quote sends the reader to the
-# full text, not to a fragment of it. The working mirror is not published,
-# and there the curator needs to check that a quote says what the record
-# claims. So under each record the mirror carries a fold-out showing the
-# paragraph each quoted passage comes from, with the quoted words
-# highlighted. It is worked out fresh from the message text on every build,
-# and nothing is added to the message notes.
+# ── Quotes in context ───────────────────────────────────────────────────────
+# Under each record, a fold-out shows the paragraph each quoted passage comes
+# from, with the quoted words highlighted, so a reader can see a quote in its
+# setting and the curator can check that it says what the record claims. It
+# is worked out fresh from the message text on every build, and nothing is
+# added to the message notes. The published hub and the working mirror both
+# carry it. On the published hub it is closed until opened and ends with an
+# invitation to read the whole message, since the unit of linking is still
+# the whole message: every link goes to a whole message, never to a passage.
+# Quoted words that cannot be found are listed only in the working mirror.
 
 QUOTED_RE = re.compile(r'"([^"]+)"')
 ANY_QUOTE_MARK = "'\"\u2018\u2019\u201c\u201d"
@@ -908,9 +911,14 @@ def number_list(numbers):
     return "paragraphs " + ", ".join(words[:-1]) + " and " + words[-1]
 
 
-def quote_context(evidence, mid, messages, titles, notenames):
+def quote_context(evidence, mid, messages, titles, notenames, public=False):
     """
     The "In context" fold-out for one record: (lines, located, not located).
+
+    With public=True it is written for the published hub: nothing is shown
+    when no quoted words were found, the list of words not located is left
+    out, and the fold-out ends with a link inviting the reader to read the
+    whole message.
 
     Each quoted passage is looked for in the record's own message first, and
     then in any other message the record names, since a record sometimes
@@ -940,6 +948,8 @@ def quote_context(evidence, mid, messages, titles, notenames):
         title = f"In context: {number_list([i + 1 for i in own])} of {total}"
     elif found:
         title = "In context: quoted from another message"
+    elif public:
+        return [], 0, len(missing)
     else:
         title = "In context: quoted words not located"
     lines = [f"> [!quote]- {title}"]
@@ -952,9 +962,12 @@ def quote_context(evidence, mid, messages, titles, notenames):
             lines += [f"> From {wiki(source, titles, notenames)}:", ">"]
         for index in sorted(spans):
             lines += [f"> **{index + 1}.** {highlight(paras[index], spans[index])}", ">"]
-    if missing:
+    if missing and not public:
         lines += ["> *Not located in the message text:* "
                   + "; ".join(f'"{passage}"' for passage in missing), ">"]
+    if public:
+        name = notenames.get(mid, mid)
+        lines += [f"> [[{name}|Read the whole message →]]", ">"]
     lines[-1] = ""          # the trailing ">" becomes the blank line after
     return lines, len(passages) - len(missing), len(missing)
 
@@ -1854,6 +1867,10 @@ def main():
                 if priv:
                     work += ["> [!note] Curator",
                              "> " + linkify_ids(priv, notenames), ""]
+                # The published fold-out quotes only from the reader-facing
+                # half, so a curator's aside never surfaces on the site.
+                lines += quote_context(pub, mid, messages, titles, notenames,
+                                       public=True)[0]
                 context, located, missing = quote_context(
                     evidence, mid, messages, titles, notenames)
                 work += context
@@ -1875,6 +1892,10 @@ def main():
                          + (f" **[curator]** {linkify_ids(priv, notenames)}" if priv else "")
                          + f" <small>[{log_ref(log_line)}]</small>"]
                 # The fold-out follows its own bullet as a separate block.
+                public_context = quote_context(pub, mid, messages, titles,
+                                               notenames, public=True)[0]
+                if public_context:
+                    lines += [""] + public_context
                 context, located, missing = quote_context(
                     evidence, mid, messages, titles, notenames)
                 if context:
@@ -2219,7 +2240,7 @@ def main():
     if written != len(messages):
         print(f"WARNING: {len(messages)} messages loaded but {written} notes written "
               f"- a filename collision may have overwritten a note.")
-    print(f"Quotes in context (Threads (working) only): {ctx_located} quoted "
+    print(f"Quotes in context: {ctx_located} quoted "
           f"passage(s) shown in their paragraphs, {ctx_missing} not located.")
     print(f"Vault built: {len(messages)} messages, {len(chain_members)} chain hubs, "
           f"{len(by_subject)} subject hubs, {total_q} questions indexed.")

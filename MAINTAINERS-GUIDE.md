@@ -340,7 +340,7 @@ Everything else in the vault is published. The index pages sit together in the `
 
 **After publishing, nothing is changed by hand.** The live site is exactly what Obsidian Publish makes from the vault. If something on the site is wrong, correct it in the repository, rebuild the vault, and publish again.
 
-**On the public site, a chain page links to whole messages and never to a passage.** This is deliberate. The messages are meant to be read in full.
+**On the public site, a chain page links to whole messages and never to a passage.** This is deliberate. The messages are meant to be read in full. Under each entry, a folded box called *In context* shows the paragraph a quotation comes from, with the quoted words highlighted. It stays closed until a reader opens it, and it ends with a link inviting the reader to read the whole message.
 
 ---
 
