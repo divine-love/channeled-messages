@@ -1,7 +1,7 @@
 ---
 title: "Browse All Messages"
 description: "Augustine teaches that hidden within each channeled message is a great door to growing your souls and making yourselves a clearer channel of Love in the world. This index collects those doors - one per message - as an invitation to enter."
-last_updated: 2026-12-07
+last_updated: 2026-12-08
 ---
 
 # Browse All Messages
@@ -507,6 +507,7 @@ last_updated: 2026-12-07
 | [Much Awaits You](messages/2017/09/2017-09-17-af-seretta-kem.md) | [Seretta Kem](../spirits/seretta-kem.yml) | [Al Fike](../mediums/al-fike.yml) | 2017‑09‑17 | You are praying for one gift. God is working on many, and the greatest of them is the Love that makes the rest possible. |
 | [Quenching the Thirst of Your Soul](messages/2017/09/2017-09-18-af-augustine.md) | [Augustine](../spirits/augustine.yml) | [Al Fike](../mediums/al-fike.yml) | 2017‑09‑18 | Finding God is not so difficult. It takes a focus, a desire, and that desire spoken as prayer, and all else follows. |
 | [Healing and the Law of Harmony](messages/2017/09/2017-09-18-af-seretta-kem.md) | [Seretta Kem](../spirits/seretta-kem.yml) | [Al Fike](../mediums/al-fike.yml) | 2017‑09‑18 | When healing does not come, it is not because God chose someone else. Healing must bring harmony to the whole of you, and every part of you has to want it. |
+| [Today Is the Day You Are Serving God](messages/2017/09/2017-09-19-af-samuel.md) | [Samuel](../spirits/samuel.yml) | [Al Fike](../mediums/al-fike.yml) | 2017‑09‑19 | God's Plan is not a map you must work out ahead of time. It is carried out today, in you, each time you open to His Love and let it reach another person. |
 | [Choice and Accepting the Will of God](messages/2017/10/2017-10-25-af-yogananda.md) | [Yogananda](../spirits/yogananda.yml) | [Al Fike](../mediums/al-fike.yml) | 2017‑10‑25 | God never demands. He invites, and invites again, and waits until you are ready. |
 | [Tesla Talks About the Power of Love](messages/2017/11/2017-11-03-af-nikola-tesla.md) | [Nikola Tesla](../spirits/nikola-tesla.yml) | [Al Fike](../mediums/al-fike.yml) | 2017‑11‑03 | Those who bring the simple truth of God's Love are the greatest scientists of all. |
 | [On Soul Expiation](messages/2017/12/2017-12-12-af-seretta-kem.md) | [Seretta Kem](../spirits/seretta-kem.yml) | [Al Fike](../mediums/al-fike.yml) | 2017‑12‑12 | There is always a crack in the armor. God always finds a way through. |
