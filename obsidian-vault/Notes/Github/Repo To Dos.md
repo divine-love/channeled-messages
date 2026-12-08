@@ -1,9 +1,8 @@
 Message notes don't appear on website
 # Messages with no chains log entry
 
-## 2015 (158)
+## 2015 (157)
 
-- 2015-03-23-af-goldie | Trust God to Lead You to Solid Ground
 - 2015-03-27-af-confucius | You Are All Members of a Family
 - 2015-03-27-af-peter | The Door Opens to the Path of Love
 - 2015-03-28-af-jesus | I Come to Bless This Place

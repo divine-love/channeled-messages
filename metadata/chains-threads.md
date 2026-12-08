@@ -295,7 +295,8 @@ only stating it.
 - `divine-accompaniment`, the soul that earnestly seeks Divine Love is
   accompanied from spirit, and how closely depends on how it seeks. The steps
   run from asking, to praying, to persisting, to being assigned a guide. Help
-  comes on the asking: 2016-09-10-af-andrew, "if you ask for help in your
+  comes on the asking: 2015-03-23-af-goldie, "Ask for help, and I know that
+  you do, help will be given"; 2016-09-10-af-andrew, "if you ask for help in your
   prayers... God will send an angel to you, to help you in this struggle";
   2016-11-29-af-judas, a spirit offering himself by name, "Ask for my
   assistance and I will come to you"; 2017-05-19-af-laila, "Pray for my
@@ -334,6 +335,8 @@ only stating it.
   friends will always be close"; 2015-01-05-af-andrew, "the Angels surround
   you supporting what is in every way the rebirth of the soul";
   2015-01-05-af-mary, "we will guide you and take you on a wondrous journey";
+  2015-03-23-af-goldie, "we will walk with you and sing with you as you
+  work";
   2016-11-29-af-andrew, "we who love you and serve God
   and serve you in love will continue to support and carry you through the
   difficult times"; 2016-12-05-af-keea-atta-kem, the support tied to

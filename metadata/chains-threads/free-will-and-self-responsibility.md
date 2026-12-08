@@ -79,7 +79,9 @@
   ask, to pray and to seek and to find this communion";
   2017-09-24-af-lotus-blossom, the pain of knowing and not changing, "You will
   suffer because you resist change and you resist God's Call to change."
-  Witnesses, the assistance gate. 2016-09-14-af-augustine, help gated on the
+  Witnesses, the assistance gate. 2015-03-23-af-goldie, help given on the
+  asking, "Ask for help, and I know that you do, help will be given";
+  2016-09-14-af-augustine, help gated on the
   seeker's asking with the spirits' posture in the meantime named as enforced
   waiting, "we in spirit who watch you and watch over you can only wait for
   you to climb back out of your condition";

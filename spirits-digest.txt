@@ -1,5 +1,5 @@
 SPIRITS DIGEST
-Generated 2026-11-23 from spirits/*.yml (59 files). Read-only reference for biography cross-checks;
+Generated 2026-12-08 from spirits/*.yml (62 files). Read-only reference for biography cross-checks;
 the individual spirit files remain canonical.
 
 ========================================================================
@@ -43,7 +43,7 @@ FILE: spirits/aekarius.yml
 ========================================================================
 spirit_id: aekarius
 spirit_name: "Aekarius"
-spirit_aliases: ["Icarious"]
+spirit_aliases: ["Icarious", "Icarius"]
 spirit_description: >
   Aekarius identifies himself as an inhabitant of the Celestial Kingdom who
   was once an astrologer and an astronomer, "very long days ago," in
@@ -60,6 +60,8 @@ notes: >
   personalities," and of himself, "this old astrologer has come to new
   understandings as he has grown in the Love of God."
   In 2017-05-21-af-aekarius he gives his name as Icarious, "I am Icarious."
+  In 2017-09-15-af-aekarius he gives it as Icarius, "I am Icarius. I am glad
+  to return to speak to you in this way."
 
 ========================================================================
 FILE: spirits/albert-einstein.yml
@@ -401,6 +403,13 @@ spirit_description: >
   Love as those in the present circles do.
 
 
+  She tells of a severe physical condition healed in an instant. She was not
+  a prayerful person then, but entering a church she cried out to God, "If I
+  am your child, you must heal me." In that moment she dedicated herself to
+  serving God, asked each day to be guided, and as God opened doors of
+  service she counselled and inspired many.
+
+
   Her great challenge on Earth was to be heard, to be seen, and to be
   acknowledged while she went about her Father's work. She names this candidly
   and returns to it, drawing on it to encourage anyone meeting the same
@@ -445,6 +454,18 @@ notes: >
   2016-08-26-af-brother-mandus. The identification rests on the message title,
   the shared surname, and the cross-message context rather than on any
   statement she makes herself.
+
+
+  In 2017-09-23-af-faith-nyquist she tells of her healing: "This great
+  blessing came to me in the form of an instantaneous healing. Now I was not
+  a prayerful person at the time but you know that when I entered that church
+  long ago, I exclaimed to God 'If I am your child, you must heal me. I
+  require your attention and healing.' And in that moment of healing I
+  dedicated myself to serving God and I did so with each day." She adds, "I
+  was able to counsel and to bring inspiration to many through my efforts to
+  speak my version of Truth in the world," and that she knew the power of
+  faith in her soul "at an early age when I walked this earth not too long
+  ago."
 
 ========================================================================
 FILE: spirits/francis-of-assisi.yml
@@ -506,20 +527,52 @@ spirit_id: goldie
 spirit_name: "Goldie"
 spirit_aliases: []
 spirit_description: >
-  Goldie is a Celestial spirit whose Earth life background has not been
-  revealed in the messages. She is one of the most distinctive presences in
-  the Divine Love circles, characterized by exuberant joy, warmth, playfulness,
-  and an infectious delight in the beauty of ordinary life. She speaks of
-  daffodils, gardens, birds, and laughter, and encourages those gathered to
-  embrace joy as a spiritual practice rather than something to be earned.
-  She identifies herself as a close friend and companion to Al Fike, promising
-  to be with him in prayer and to walk and sing with him as he works. She
-  describes her presence as felt in the lightness of a step and the joy in
-  the heart.
+  Goldie is a Celestial spirit who died as a little girl in Belgium many
+  years ago and grew up in the spirit world. She serves Jesus and the Father
+  in Love, and says her gift is to bring joy. Her presence in the circles is
+  one of exuberant joy, warmth, playfulness, and an infectious delight in
+  the beauty of ordinary life. She speaks of daffodils, gardens, birds, and
+  laughter, and encourages those gathered to embrace joy as a spiritual
+  practice rather than something to be earned. She describes her presence as
+  felt in the lightness of a step and the joy in the heart.
 notes: >
   In 2017-05-18-af-goldie she says she looks forward to singing and dancing
   with the circle in Direct Voice, and that she and the others in spirit pray
   that the circle and the spirits will come together to bring the gift about.
+  In 2017-09-13-af-goldie she tells of her earth life: "Yes, I died as a little
+  girl in a place that you call Belgium. It was many years ago, and I grew up
+  in spirit. I was taught many things as I developed in the spirit world and
+  came into the Celestial Kingdom. Now I serve the dear Master Jesus and our
+  Heavenly Father in Love." Of herself she says, "I have known such joy, and I
+  am joy. It is my gift to bring joy."
+
+========================================================================
+FILE: spirits/helen-padgett.yml
+========================================================================
+spirit_id: helen-padgett
+spirit_name: "Helen Padgett"
+spirit_aliases: ["Helen"]
+spirit_description: >
+  Helen Padgett was the wife of James E. Padgett, the Washington, D.C. lawyer
+  through whom the foundational Divine Love messages, the Padgett Messages,
+  were received. He describes the work as begun by a man filled with grief
+  for the loss of his wife.
+
+
+  She says she took no part in receiving the teachings from Jesus and the
+  angels of the Celestial Heavens, but that she played her part in spirit,
+  staying close to her husband, speaking to him many times and encouraging
+  him. As she grew in the Divine Love, their rapport and their understanding
+  of the Truth grew with it. She now serves many in the world who seek the
+  Truth of God's Love, praying with those who receive it.
+notes: >
+  In 2017-09-17-af-helen-padgett she says, "I was not a part of my beloved
+  mate's efforts to receive these teachings from the Master and the angels of
+  the Celestial Heavens, but I played my part in spirit and I was close to him
+  often," that "I spoke many times to my beloved mate and gave him
+  encouragement," and that "As I grew in the Divine Love our rapport and
+  understanding of this Truth grew as well." She says she continues "to serve
+  many in this world as they pursue the Truth of God's Love."
 
 ========================================================================
 FILE: spirits/isaiah.yml
@@ -600,6 +653,18 @@ notes: >
   In 2016-08-17-af-james-padgett he says that when the truth came to him he
   was "afraid for my reputation" and wanted to keep it a secret, "only
   letting in those very few that I trusted."
+
+
+  In 2017-09-17-af-helen-padgett his wife Helen says he "was shy and reserved
+  when it came to this venture of bringing forth the Truths to mankind. He did
+  not know how to proceed. He found that he was reticent, fearful of
+  judgement."
+
+
+  In 2017-09-17-af-james-padgett he agrees with her: when he performed his
+  mission, "I was reluctant to share these Truths in an overt way. I relied
+  upon my friends to bring this Truth into the world in whatever way they were
+  able to do."
 
 ========================================================================
 FILE: spirits/james-reid.yml
@@ -768,6 +833,15 @@ notes: >
   violate and violate my flesh. My consciousness was with God at the time." He
   calls his death premature, and says the Father assured him that his mission
   was successful and that his disciples would understand his message.
+
+  In 2017-08-05-hm-jesus, received through Helge Mercker, he names himself
+  "the Master of the Celestial Heavens".
+
+  In 2017-08-06-af-jesus-2 he says it was he who "spoke upon the pedestal in
+  the church," made possible by the conditions in that place and the fervent
+  prayers of the medium and "his beloved mate," and that the fervency of the
+  circle's prayers will allow him "to materialize to those who I am speaking
+  to".
 
 ========================================================================
 FILE: spirits/john-the-beloved.yml
@@ -950,6 +1024,16 @@ notes: >
   are healed and redeemed by the Father's Love reside."
 
 
+  In 2017-07-09-af-matthew, Matthew names her the special advisor to one
+  member of the Direct Voice circle, who has with her "a special rapport and
+  connection."
+
+
+  In 2017-09-20-af-keea-atta-kem she says, "I lived in the times of Rameses
+  II in Egypt many, many years ago. I am now an inhabitant of the Celestial
+  Kingdom."
+
+
   In 2018-07-13-af-keea-atta-kem she commits to always being with the circle:
   "my commitment is that I will always be with you to help you along your
   journey of awakening and service to God."
@@ -962,11 +1046,6 @@ notes: >
   "many hundreds of years ago" in 2016-05-16-af-keea-atta-kem and "many
   thousands of years ago" here. The discrepancy is recorded rather than
   resolved.
-
-
-  In 2017-07-09-af-matthew, Matthew names her the special advisor to one
-  member of the Direct Voice circle, who has with her "a special rapport and
-  connection."
 
 ========================================================================
 FILE: spirits/laila.yml
@@ -987,6 +1066,33 @@ notes: >
   in their work.
 
 ========================================================================
+FILE: spirits/leytergus.yml
+========================================================================
+spirit_id: leytergus
+spirit_name: "Leytergus"
+spirit_aliases: []
+spirit_description: >
+  Leytergus identifies himself as a philosopher of ancient times, long before
+  Jesus came to the world, and as an inhabitant of the Celestial Kingdom. He
+  lived in the Middle East as an Arab, a philosopher and a student, and helped
+  to found a university there. He was in the sixth sphere when Jesus brought
+  the teaching of Divine Love, came to know it as true, prayed for the
+  Father's Love and received it.
+notes: >
+  In 2017-09-11-af-leytergus he introduces himself: "I am Leytergus. I was a
+  philosopher of old, in the ancient times, long before Jesus came to this
+  world. I am now an inhabitant of the Celestial Kingdom."
+  In 2017-09-12-af-leytergus he tells more of his history: "I lived in what you
+  call the Middle East. I was an Arab. I helped to found the university of that
+  area and the beginnings of such studies in the world." He was "a philosopher
+  and a student at that time" and did not know of the Divine Love until Jesus
+  brought the teaching. "I was in the sixth sphere at the time and because of
+  my innate curiosity I became interested in the teachings of Jesus," and he
+  "began to pray for the Father's Love and received it in great abundance."
+  Of the two paths he says, "I have experienced both, both conditions, both
+  realities," and that he has no regrets.
+
+========================================================================
 FILE: spirits/lotus-blossom.yml
 ========================================================================
 spirit_id: lotus-blossom
@@ -998,6 +1104,18 @@ notes: >
   years past with the development of Direct Voice, has special knowledge of
   the energy flows within the body and is a gifted healer, and is a guide to
   one member of the Direct Voice circle.
+
+  In 2017-08-10-af-lotus-blossom she speaks to Maureen Cardoso, the member of
+  the circle she guides, saying "I've been with you often, my daughter," and
+  that they talk together "while you are in your sleep state." She calls
+  herself "your friend and teacher".
+
+  In 2017-09-15-af-lotus-blossom she calls Maureen Cardoso "My charge", and
+  speaks of the meridians as taught "in my culture many, many years ago and
+  understood well."
+
+  In 2017-09-24-af-lotus-blossom she says of herself, "I am a part of this
+  great effort for the salvation of the world."
 
 ========================================================================
 FILE: spirits/luke.yml
@@ -1411,6 +1529,20 @@ spirit_description: "Professor Joseph H. Salyards (d. 1885) was an instructor at
 notes: ""
 
 ========================================================================
+FILE: spirits/samuel.yml
+========================================================================
+spirit_id: samuel
+spirit_name: "Samuel"
+spirit_aliases: []
+spirit_description: >
+  Samuel speaks through Al Fike to encourage the circle as channels of the
+  Father's Love. He gives his name only, and says nothing of who he was in his
+  earth life.
+notes: >
+  In 2017-09-19-af-samuel he introduces himself, "I am Samuel. I have come to
+  encourage you in your efforts to be clear channels of the Father's Love."
+
+========================================================================
 FILE: spirits/seretta-kem.yml
 ========================================================================
 spirit_id: seretta-kem
@@ -1748,6 +1880,14 @@ notes: >
   Truth of God's Love into the world and dedicated his life to soul awakening.
   In the same message he speaks to his friend Jimbeau Walsh, saying he is with
   him often and that they have many conversations in spirit as he sleeps.
+
+
+  In 2017-09-15-af-yogananda he says he "learned much" when he came to this
+  continent and saw "the newness of the world that was being created," and
+  longed to bring "that fresh awakening" to his brothers and sisters in
+  India. He was challenged in America, a world very different from his own,
+  and "God sustained me"; he came "to talk of Love, the power of Love, the
+  power of the ancient wisdoms that I had learned."
 
 
   In 2017-10-25-af-yogananda he recounts choosing to leave India for America,
