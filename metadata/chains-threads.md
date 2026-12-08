@@ -8,7 +8,7 @@ description: >
   file per thread. Companion to chains-log.md, which holds the rules for the
   chronological per-message evidence. This layer is NOT generated and NOT a
   schema. Nothing here is final.
-last_updated: 2026-12-06
+last_updated: 2026-12-07
 status: working notes only, do not generate from this file
 companion: chains-log.md
 ---
@@ -676,7 +676,11 @@ only stating it.
   2017-09-17-af-helen-padgett has the Love keep each person their own, "Does
   this change the personality? No, my beloveds, this enhances the experience
   of each individual," and asks that differences be honoured, without saying
-  they make the Truth fuller.
+  they make the Truth fuller. 2017-09-19-af-samuel gives a reason for the
+  openness, being sure of God, "you are beginning to accept and to be open to
+  those of different faiths, different understandings. Why is this? Because
+  you are secure with God in His Love," also without saying the differences
+  make the Truth fuller.
   Fenced from `divine-love-without-knowing`, which is reception without the
   mind's understanding; from `judgment-to-love`, which is what to do with the
   impulse to judge; and from `religious-error`, which is the error a tradition
@@ -809,7 +813,10 @@ Recurring observations recorded but not penned as candidate threads.
   comes," there for what comes through mediums. 2017-09-17-af-helen-padgett
   turns it on disagreement in the circle: a truth is not settled by pressing
   it on another, "For this is not how God works within the soul," but by the
-  soul's own answer to God. It touches
+  soul's own answer to God. 2017-09-19-af-samuel, "You do not seek the Truth
+  from another. You seek the Truth from God," with the pull toward a person
+  named, "it is the way of mankind to ascribe these gifts of Truth to an
+  individual rather than to ascribe it to God." It touches
   `divine-love-mediumship`, which locates verification in the soul, and the
   cost side of `spiritual-fellowship`, without belonging to either.
 

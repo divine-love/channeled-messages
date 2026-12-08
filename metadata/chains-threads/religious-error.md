@@ -67,6 +67,9 @@
   Truth of Divine Love in these teachings."
   Witnesses. 2016-09-02-af-jesus, the worship-misdirection facet;
   2016-09-10-af-augustine, the corrected term given positive content;
+  2017-09-19-af-samuel, the need for structured religion denied, "is there any
+  need for structured religion? I would say not," since "any soul who has a
+  connection with God can teach another soul";
   2018-11-26-af-jesus, error entering through well-meaning mediums, who have
   "brought forth many errors within the Bible, many errors in doctrines of
   religion."

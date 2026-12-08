@@ -140,7 +140,10 @@
   of the mind; and 2016-12-12-af-augustine, guidance reworked by the mind
   that reviews it, "You filter the information, make it anew at times";
   2017-03-05-af-luke, the soul "lost in this process" as experience is
-  "filtered through your minds and the biases of your minds."
+  "filtered through your minds and the biases of your minds";
+  2017-09-19-af-samuel, the mind "not capable of totally understanding the
+  experience of this connection with God," while "the soul recognizes and
+  flourishes in this flow of Love."
   Governance:
   2015-01-05-af-andrew, the soul allowing the cleansing while the mind
   "resists and wishes to have control over these stray emotions and confusing

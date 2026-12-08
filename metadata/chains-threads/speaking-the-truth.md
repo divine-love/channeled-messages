@@ -31,6 +31,12 @@
   disharmony... and when someone speaks in terms that are grossly in error
   stand up, speak the truth," carried to the institutions that deplete the
   world and to prayer for those who confront them;
+  2017-09-19-af-samuel gets the speaker ready before anyone asks, since a time
+  is coming when "you will be called upon to recite these Truths in clarity
+  and simplicity," by people who "hunger for these Truths." Each is to work
+  out what they truly hold, "not that you recite the truth of others," because
+  seekers first look for the Truth in a person, and "it is this surety, this
+  expression of Love and knowledge that will draw many souls";
   2018-11-05-af-john-wesley makes the claim about how change happens at all,
   "It is that individuals stand up and speak the truth no matter the
   consequences or reactions from those around them," gives the manner in
@@ -98,4 +104,6 @@
   Foundation asks for it "in loving ways" and keeps humility, and
   2018-11-05-af-john-wesley gives Jesus' manner as "calm resolution," without
   anger. 2016-12-21-af-alec-gaunt puts both words in one phrase, "gently and
-  firmly." Held as a reading to weigh at build, not as settled.
+  firmly." 2017-09-19-af-samuel says what the insistence to avoid is: giving
+  the truth "not in insistence, not in judgment that your Truth is higher or
+  better than another's." Held as a reading to weigh at build, not as settled.

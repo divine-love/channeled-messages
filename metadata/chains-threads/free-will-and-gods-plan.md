@@ -73,6 +73,14 @@
   must move in the world," with the failure mode named, "the one who sits and
   waits is lost." It converts Augustine's permission into a condition: God's
   Will does not manifest without the seeker's movement.
+  Reframe, anchor: 2017-09-19-af-samuel turns around the wish to know God's
+  Plan. It is not somewhere else to be found out, "God's Plan for the
+  salvation of mankind resides within each one of you as a channel of His
+  Love," and where the mind wants the details, he gives the day, "today is the
+  day you are serving God and today is the day that God's Plan will be
+  executed in your life. It is that simple." What it asks is "your acceptance
+  of the Will of God and your desire to receive His Love in greater abundance
+  with each day."
   Testimony. 2017-05-19-af-gandhi gives his own life as proof, "one little man
   who changed the course of history in my world, my country," moved "by the
   grace of God," and asks the people listening, "Are you willing?"

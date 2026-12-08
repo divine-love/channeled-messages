@@ -110,7 +110,10 @@
   be of great importance to what exactly will be presented, and what the steps
   are"; 2017-08-20-af-augustine, faculties for the work opening as the circle
   keeps praying together, "as you continue to pray and sincerely come together
-  in love and harmony"; 2017-10-25-af-yogananda,
+  in love and harmony"; 2017-09-19-af-samuel, the Truth made ready before the
+  gift draws people, "when the manifestations come forth that are planned,
+  many will be curious, many will seek to know how you received these Truths";
+  2017-10-25-af-yogananda,
   the Truth
   carried "whether you are endowed with the gift of Direct Voice or not";
   2018-06-24-af-luke, "But first you must be the epitome of this Love."
