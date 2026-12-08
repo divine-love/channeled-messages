@@ -100,13 +100,17 @@
   2019-04-04-af-matthew, the resistance-and-retreat dynamic, which is why
   integration is slow; 2019-04-07-af-augustine, the mind's demand to know
   everything first, with conformity as its ally.
-  Objections removed. 2018-12-17-af-mary, the counterfeit, the mind's inner
-  awareness mistaken for the soul's knowing, which reads as guarding a
-  distinction the Foundation already draws rather than as free-standing.
-  2017-08-21-af-matthew forbids a standard experience, which the thread's own
-  doctrine invites, "There is no formula for this. There is no standard."
-  2018-06-18-af-matthew answers the fear that the shift is a kind of madness,
-  conceding the other side of the case rather than dismissing it.
+  Objections removed, anchor: 2018-06-18-af-matthew answers the fear that the
+  shift is a kind of madness, conceding the other side of the case rather than
+  dismissing it.
+  Section members. 2017-08-21-af-matthew forbids a standard experience, which
+  the thread's own doctrine invites, "There is no formula for this. There is
+  no standard." 2017-09-25-af-matthew answers the fear of losing oneself as
+  perception changes, "You will not lose your faculties. You will gain many
+  more," with the confusion a stage that passes, "this too will pass."
+  2018-12-17-af-mary, the counterfeit, the mind's inner awareness mistaken for
+  the soul's knowing, which reads as guarding a distinction the Foundation
+  already draws rather than as free-standing.
   Reframe. 2018-05-17-af-augustine corrects the misreading that the soul is to
   replace the mind: soul predominance in harmonious intermingling, the yellow
   and the red making an orange. Clear this before the Chrysalis section, which

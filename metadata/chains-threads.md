@@ -228,6 +228,7 @@ message_ids already carry the dates.
 | `two-paths` | The natural love path and the Divine Love path are distinct, and the Divine path is swifter and higher | Every soul carries wounds requiring purification → two paths exist: natural love (long, by full conscious recompense) and Divine Love (swift, by God's transforming fire) → natural love is itself a gift from God and its road leads to real harmony and joy, so the roads differ in how far they reach, not in whether the love is good → Divine Love reaches the Celestial Heavens where natural love cannot → the choice is open to all | Two Paths; Natural Love Path vs Divine Love Path |
 | `vanguards-of-change` | The commission to mobile service | God has commissioned these souls as vanguards and will open the doors in His timing → answering the commission requires releasing material burdens to be free to go wherever guided → the release is operational, mobility at a moment's notice, and the fears blocking it are unfounded → the world changes through changed people walking through opened doors | Preparation for Earth Mission; Service & Mission |
 | `who-jesus-was` | Correcting the record on Jesus' nature and relationships | Jesus was not God incarnate but a man who found the way to the Father's Love → what made him able was the soul he incarnated with, complete and purified by prior agreement with God → so the doctrines resting on his divinity fall with it: the birth record, the soulmate legend, and the worship of him → the record went wrong because those closest to him did not understand him while he lived → what he did was open the door to Divine Love for mankind and all spirits, and he lives still, which is why impersonation is possible | Jesus Speaks; Religious Error & Reformation |
+| `world-in-harmony-with-gods-laws` | The world comes to desire harmony with God's Laws of Love, and His Laws ensure that it will get there | The world runs on an order of man's making, not God's → the goal of God's Plan is a world governed by a desire for harmony, and God's Laws of Harmony and Love ensure that a state of harmony will be reached: a world that desires to live in harmony with God's Laws of Love → God forces no one, so free will decides how long the road takes, and when the world is out of alignment the Laws set a compensating effect in motion, meant in love to bring it back into harmony → the same order is made inside each person first, a life led by the soul and a soul in harmony with God, and changed people give rise to the new world → so harmony will come one way or another, through willing souls or through great struggle | Laws of Creation; Law of Compensation; Redemption of Humanity |
 
 ---
 
@@ -397,7 +398,8 @@ only stating it.
   support and guide you and show you the way";
   2017-09-24-af-seretta-kem, "You will be accompanied by millions of angels
   and you will be protected and guided"; 2017-09-25-af-augustine, "I shall
-  continue to be with you as you journey forth";
+  continue to be with you as you journey forth"; 2017-09-25-af-matthew, "I
+  will continue to be with you for I love you so";
   2017-12-14-af-jesus, "you shall be accompanied by the angels with every
   step"; 2017-12-18-af-martin-luther, "We will be with you, beloved souls, in
   all your efforts";
@@ -799,28 +801,6 @@ only stating it.
   possibilities of perception and awareness and understanding are unlimited
   for the capacity to receive Divine Love is unlimited." 2017-09-25-af-augustine,
   "a journey that is infinite with no limitations".
-- `world-governed-by-god`, the end state of the Plan stated as a change of
-  governance rather than as an awakening: the world passes from being governed
-  by man to being governed by God. Seen: 2016-09-05-af-andrew, "the
-  transformation of this world from a place governed by man to a place
-  governed by God", stated more sharply than the awakening language around it,
-  and as aspiration rather than as a claim. The same message carries a smaller
-  version of the same ordering inside one person, "in time your lives are
-  governed by your soul and your soul is governed by God", which belongs to
-  its `mind-vs-soul` Elaboration and is noted here because a message joining
-  the two scales would make this a thread. 2017-09-10-af-paul-of-tarsus sets
-  the order God made, which must be restored, against "an order within this
-  world that is of man's making and not God's," but as what must happen, not
-  as a claim about how the world will be governed. 2017-09-24-af-lotus-blossom
-  gives the end as a sure thing, "So one way or another a harmony will be
-  obtained in this world," with what people have built brought down "to make
-  way for something that is in alignment with God's Laws of Creation," but it
-  speaks of harmony, not of who governs the world. Distinct from
-  `two-currents-cosmology` (the contest between the currents), `earth-changes`
-  (the planet) and `redemption-universal` (the individual soul); the
-  governance claim is this candidate's own. Alternative slug:
-  `end-state-of-the-plan`. Mint when a message states it as a claim rather
-  than an aspiration.
 - `worthiness-as-gate`, what a person believes about being loved sets the
   limit on what they can receive from God. Seen: 2016-10-26-af-augustine, in a
   clause, "each and every one of you is worthy, is precious and beautiful.

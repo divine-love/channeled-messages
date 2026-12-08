@@ -350,7 +350,7 @@ CHAIN_GROUPS = [
         "spiritual-fellowship", "portals"]),
     ("Truth, tradition and the world's future", [
         "who-jesus-was", "religious-error", "conduit-not-scripture",
-        "conditions-of-a-people", "earth-changes"]),
+        "conditions-of-a-people", "earth-changes", "world-in-harmony-with-gods-laws"]),
 ]
 
 # Standalone pages copied to the top level of the vault, rather than into a

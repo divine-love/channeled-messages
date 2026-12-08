@@ -1,0 +1,43 @@
+### world-in-harmony-with-gods-laws
+
+- `world-in-harmony-with-gods-laws`: running from a world that runs on man's
+  order to a world that desires to live in harmony with God's Laws of Love,
+  made first inside each person.
+  Foundation, anchor: 2016-09-05-af-andrew names the goal, "the
+  transformation of this world from a place governed by man to a place
+  governed by God," and says what it means, that all "may listen to God, may
+  express love in everything that they do, might have unshakeable faith, and
+  are true to the laws and the conditions which God has set out for mankind,
+  for all creation." It sets the same order inside each person, "in time your
+  lives are governed by your soul and your soul is governed by God."
+  Elaborations. 2017-09-10-af-paul-of-tarsus sets God's order against man's,
+  the natural order God created, which "must be restored," against "an order
+  within this world that is of man's making and not God's";
+  2017-09-24-af-lotus-blossom says the harmony will come one way or another,
+  "So one way or another a harmony will be obtained in this world," through
+  willing souls or through great struggle, with what people have built
+  brought down "to make way for something that is in alignment with God's
+  Laws of Creation"; 2017-09-25-af-matthew joins the change in one person to
+  the change in the world, the merging of soul and mind "that will give rise
+  to a new world, a new reality, one that is in harmony with God's Laws."
+  Fences. Against `earth-changes`: that thread is the Earth's own changes and
+  what they are for; this one is who the world answers to. Against
+  `two-currents-cosmology` (holding pen): that candidate is the contest
+  between light and darkness across the world; this one is the order the
+  world comes to live by. Against `mind-vs-soul`: a life governed by the soul
+  is that thread's own step; here it matters as the same order made small.
+  Against `redemption-universal`: that thread is each soul's return to God,
+  not the order of the world.
+  What is awaited: a message that shows what the world governed by God is
+  like once it has come.
+  Structural note: God does not govern in the human sense of the word. He
+  forces no one, and free will decides how long the road takes. His Laws of
+  Harmony and Love ensure that harmony will be reached in time, and when the
+  world is out of alignment they set a compensating effect in motion, meant
+  in love to bring it back into harmony. So a world "governed by God," in the
+  Foundation's words, is a world that desires to live in harmony with God's
+  Laws of Love, and a message that speaks of the world coming into harmony
+  with God's Laws belongs here even where it does not use the word governed.
+  2017-09-24-af-lotus-blossom's "God will ensure that these excesses are no
+  longer available" reads as that compensating effect; see its build note in
+  `earth-changes`.

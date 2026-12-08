@@ -102,7 +102,8 @@
   this synthesis to happen overnight, it happens gradually, it happens
   incrementally"; 2017-09-21-af-seretta-kem, the steady pace that is still
   uneven, "it is often hit and miss, erratic as you struggle to find your way
-  to God";
+  to God"; 2017-09-25-af-matthew, "it will come in increments slowly,
+  gently but powerfully";
   2018-07-14-af-seretta-kem, "this is a slow process, incremental in nature.
   It does not come all at once but in bits and pieces";
   2018-10-09-af-seretta-kem states the beginning as almost imperceptible, "In

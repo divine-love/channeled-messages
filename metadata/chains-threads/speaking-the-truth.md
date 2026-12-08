@@ -84,7 +84,8 @@
   listen being the Love grown in the speaker, "as the Love grows within your
   soul, this will bring credibility"; 2017-09-17-af-james-padgett, his own
   word again, "I was reluctant to share these Truths in an overt way," with
-  the work left to his friends.
+  the work left to his friends; 2017-09-25-af-matthew, the Truth seen before
+  it is taught, "So you must if you are to teach those who are confused".
   Fences. Against `judgment-to-love`: that thread counsels leaving another's
   honest error uncorrected; this one argues that the truth itself must be
   spoken. 2016-04-12-af-moses draws the line between them, and its exception
