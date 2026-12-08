@@ -140,9 +140,13 @@ body.theme-dark .callout[data-callout="question"] {
 
 /* Removing the blank line from the Markdown is not enough on its own: every
    paragraph carries a top margin, and adjacent margins collapse to whichever
-   is larger, so both have to be small. */
+   is larger, so both have to be small. Publish wraps each block in its own
+   div (div.el-h3, div.el-p), so the heading and the paragraph are not
+   siblings there and "h3 + p" alone never matches on the website; the
+   ".el-h3 + .el-p > p" form is the one that applies on Publish. */
 .markdown-preview-view h3 + p,
-.markdown-rendered h3 + p {
+.markdown-rendered h3 + p,
+.el-h3 + .el-p > p {
   margin-block-start: 0.2em;
 }
 

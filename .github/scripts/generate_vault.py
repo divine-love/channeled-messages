@@ -2038,8 +2038,8 @@ def main():
         write_hub("Gatherings", g, items, f"Gathering: {g}", intro)
 
     # Essential-teaching pages are laid out like the thread pages: each message
-    # is an h3, "date - linked title", with the message's door beneath it as a
-    # plain line, so a reader sees what each message teaches before choosing
+    # is an h3, "date - linked title", with the message's door beneath it in
+    # italics, so a reader sees what each message teaches before choosing
     # one. A message with no door gets its heading only.
     for e, items in by_et.items():
         lines = [f"# Essential Teaching: {e}", ""]
@@ -2051,7 +2051,7 @@ def main():
             door = MESSAGE_DOORS.get(m, "")
             lines += [f"### {d} - {link}"]
             if door:
-                lines += [door]
+                lines += ["*" + door.replace("*", "\\*") + "*"]
             lines += [""]
         (VAULT / "Essential Teachings" / f"{filename(e)}.md").write_text(
             "\n".join(lines), encoding="utf-8")
