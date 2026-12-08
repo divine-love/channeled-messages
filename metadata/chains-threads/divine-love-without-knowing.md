@@ -25,6 +25,11 @@
   than within one, those without the teaching "nonetheless... in the light and
   know the light, and are drawn to the light," with "an acknowledgement of
   this common spiritual light and love" on both sides;
+  2017-09-25-af-augustine says what knowing adds: many are touched by the
+  Love "because they have an earnest longing at times," but without knowing
+  how, few receive it "consistently and powerfully enough to bring great
+  changes in them, such as the healing of the soul and the awakening of the
+  soul";
   2017-12-12-af-seretta-kem gives the cause of the not-feeling, the mind's
   fixed structures and the soul's own blockages making "a sort of numbness,"
   while the Love comes in regardless, "this experience is real and happens

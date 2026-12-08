@@ -319,7 +319,9 @@ only stating it.
   prayer"; 2017-07-24-af-andrew, "as you beseech the Heavenly Father for His
   Love, so you attract the angels of Love from the Celestial Heavens";
   2017-08-12-hm-confucius, an angel given to each one for the work, with whom
-  to seek "this deep love-bond"; 2019-01-30-af-seretta-kem, tied to humbly asking to be used as an
+  to seek "this deep love-bond"; 2017-09-25-af-augustine, the angels drawn
+  close as a circle prays together, "You draw amongst you the angels of the
+  Celestial Kingdom"; 2019-01-30-af-seretta-kem, tied to humbly asking to be used as an
   instrument, "you will always be assured that an angel will be with you and
   often speak to you"; 2019-02-18-af-augustine, "God assigns an angel to each
   soul that is earnest in their efforts to receive this gift of Love." Those
@@ -394,7 +396,8 @@ only stating it.
   2017-09-17-af-james-padgett, "We in the Celestial Kingdom will continue to
   support and guide you and show you the way";
   2017-09-24-af-seretta-kem, "You will be accompanied by millions of angels
-  and you will be protected and guided";
+  and you will be protected and guided"; 2017-09-25-af-augustine, "I shall
+  continue to be with you as you journey forth";
   2017-12-14-af-jesus, "you shall be accompanied by the angels with every
   step"; 2017-12-18-af-martin-luther, "We will be with you, beloved souls, in
   all your efforts";
@@ -794,7 +797,8 @@ only stating it.
   Divine Love." 2017-08-16-af-confucius, "you will never quench this thirst,
   my beloveds." 2017-09-15-af-aekarius draws a consequence from it, "The
   possibilities of perception and awareness and understanding are unlimited
-  for the capacity to receive Divine Love is unlimited."
+  for the capacity to receive Divine Love is unlimited." 2017-09-25-af-augustine,
+  "a journey that is infinite with no limitations".
 - `world-governed-by-god`, the end state of the Plan stated as a change of
   governance rather than as an awakening: the world passes from being governed
   by man to being governed by God. Seen: 2016-09-05-af-andrew, "the

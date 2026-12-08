@@ -61,7 +61,8 @@
   do"; 2017-09-18-af-augustine, "It is not so difficult, my beloveds. It is
   not so difficult"; 2017-09-19-af-samuel, "It is that simple. It does not
   require complex plans and understanding"; 2017-09-20-af-augustine, "Life is
-  simple when one is informed by Love";
+  simple when one is informed by Love"; 2017-09-25-af-augustine, "so simple,
+  so beautiful, so powerful and yet so elusive to many";
   2018-11-28-af-augustine, "Yes, it is a
   simple path, is it not? It is not adorned with many complex ideas and this
   is for a reason."
