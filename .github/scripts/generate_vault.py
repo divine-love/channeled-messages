@@ -2037,10 +2037,10 @@ def main():
                  if GATHERING_DESCRIPTIONS.get(g) else [])
         write_hub("Gatherings", g, items, f"Gathering: {g}", intro)
 
-    # Essential-teaching pages: each message is a closed fold-out whose title
-    # is the date and the linked title, and which opens on the message's door,
-    # so a reader sees what each message teaches before choosing one. A message
-    # with no door falls back to a plain list line.
+    # Essential-teaching pages are laid out like the thread pages: each message
+    # is an h3, "date - linked title", followed by a closed fold-out, "The door",
+    # which opens on the message's door, so a reader sees what each message
+    # teaches before choosing one. A message with no door gets its heading only.
     for e, items in by_et.items():
         lines = [f"# Essential Teaching: {e}", ""]
         if et_defs.get(e):
@@ -2049,10 +2049,9 @@ def main():
         for d, m in sorted(items):
             link = wiki(m, titles, notenames)
             door = MESSAGE_DOORS.get(m, "")
+            lines += [f"### {d} - {link}", ""]
             if door:
-                lines += [f"> [!door]- {d} - {link}", f"> {door}", ""]
-            else:
-                lines += [f"- {d} - {link}", ""]
+                lines += ["> [!door]- The door", f"> {door}", ""]
         (VAULT / "Essential Teachings" / f"{filename(e)}.md").write_text(
             "\n".join(lines), encoding="utf-8")
 

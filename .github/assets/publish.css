@@ -118,31 +118,22 @@ body.theme-dark .callout[data-callout="question"] {
   margin-block: 0.25em;
 }
 
-/* The door fold-outs on the essential-teaching pages: one closed fold-out
-   per message, titled with its date and linked title, opening on the
-   message's door. Same blue as the question callout, with a door icon, and
-   a little space between entries so the list reads as separate messages. */
-body:not(.theme-dark) .callout[data-callout="door"] {
-  --callout-color: 46, 127, 190;      /* #2e7fbe */
-  --callout-icon: lucide-door-open;
-}
-
-body.theme-dark .callout[data-callout="door"] {
-  --callout-color: 111, 188, 240;     /* #6fbcf0 */
-  --callout-icon: lucide-door-open;
-}
-
+/* "The door" fold-outs on the essential-teaching pages: one closed fold-out
+   under each message heading, opening on the message's door. Styled like the
+   "In context" fold-outs on the thread pages, which are quote callouts, but
+   with a door icon in place of the quotation mark. */
 .callout[data-callout="door"] {
-  margin-block: 0.5em;
+  --callout-color: var(--callout-quote);
+  --callout-icon: lucide-door-open;
 }
 
 /* ---------------------------------------------------------------------------
-   4. Chain hub member headings
+   4. Chain hub and essential-teaching member headings
 
-   Each member on a chain page is an h3, "2016-05-02 - Message Title", which
-   renders large enough to compete with the evidence beneath it. Chain hubs
-   are the only generated pages using h3, so this is global in form but
-   targeted in effect. Sized to the body text and kept semibold, so it still
+   Each member on a chain page, and each message on an essential-teaching
+   page, is an h3, "2016-05-02 - Message Title", which renders large enough
+   to compete with the evidence beneath it. These are the only generated
+   pages using h3, so this is global in form but targeted in effect. Sized to the body text and kept semibold, so it still
    reads as a label; generous space above, closed up below, which attaches
    each heading to its own evidence.
    --------------------------------------------------------------------------- */
