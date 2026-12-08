@@ -67,11 +67,17 @@
   2019-01-29-af-augustine restates the premise in the register of personal
   calling, the invitation "deep and well-embedded" but "this does not mean
   that the soul will listen."
-  Objection removed. 2016-09-13-af-goldie clears the passivity belief in
+  Objections removed, anchor: 2017-09-22-af-augustine clears the belief that
+  God arranges everything, "Some believe that God orchestrates all within this
+  world. This is error," since "the will of man is powerful and can thwart the
+  Will of God to some degree," and God chooses "to allow the laws of His
+  Creation to have their effects." The plan has fixed ends but no fixed route,
+  "there is no set plan, but there are set goals."
+  Section members. 2016-09-13-af-goldie clears the passivity belief in
   three sentences, "So many sit and wait, thinking that God will make
   manifest His Will without any effort upon their part. This is not true. You
   must move in the world," with the failure mode named, "the one who sits and
-  waits is lost." It converts Augustine's permission into a condition: God's
+  waits is lost." It converts the permission in 2016-05-12-af-augustine into a condition: God's
   Will does not manifest without the seeker's movement.
   Reframe, anchor: 2017-09-19-af-samuel turns around the wish to know God's
   Plan. It is not somewhere else to be found out, "God's Plan for the

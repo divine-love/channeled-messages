@@ -36,6 +36,7 @@ questions:
 related_messages:
   - 2015-11-30-af-augustine
   - 2016-10-15-af-confucius
+  - 2017-09-22-af-augustine
   - 2019-02-03-af-andrew
 audio_url: ""
 canonical_url: "https://divinelovesanctuary.com/does-every-soul-have-a-purpose/"

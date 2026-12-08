@@ -31,7 +31,8 @@ questions:
   - "Does prayer make a difference in the world?"
   - "How do I align my will with God's will?"
   - "Why doesn't God fix the problems in the world?"
-related_messages: []
+related_messages:
+  - 2017-09-22-af-augustine
 audio_url: ""
 canonical_url: "https://divinelovesanctuary.com/free-will-makes-free-wheeling-world-nothing-guaranteed/"
 notes: ""

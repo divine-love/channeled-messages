@@ -62,7 +62,9 @@
   you so elect to receive, to act in this responsible manner";
   2017-07-22-af-seretta-kem, the same work promised all it needs when the
   circle is in harmony, "In this harmony and one voice, all will come that is
-  required for you to be successful in this venture".
+  required for you to be successful in this venture";
+  2017-09-22-af-augustine, "Even on the material plane your needs are matched
+  when you are in harmony with God's Will."
   Sighting, kept for the fence it marks. 2016-09-13-af-goldie, "God will bring
   towards you as you move towards His intention there will be many blessings,
   experiences and opportunities to serve," which is opportunity rather than

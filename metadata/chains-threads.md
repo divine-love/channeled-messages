@@ -493,7 +493,10 @@ only stating it.
   asserts the reciprocity, "You receive as you give. You are loved as you
   love," without the retention. 2017-05-21-af-aekarius says that giving love
   does not drain the giver, "without diminishing yourself," but not that a part
-  of it is kept. Fenced from
+  of it is kept. 2017-09-22-af-augustine names it, "blessings that come
+  through the soul in service and blessings that are retained within that
+  soul," as "the beauty of God's economy," but does not say how it is kept.
+  Fenced from
   `bell-toll-instrumentality` (what radiates outward) and `healing-channel`
   (what makes the channel clear): this is what stays behind in the channel.
   Mint when a message develops the retention mechanism rather than asserting

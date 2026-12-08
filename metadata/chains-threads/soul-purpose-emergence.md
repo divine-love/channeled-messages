@@ -32,6 +32,12 @@
   expectations divert it, "if you decide to plan for God, you will divert
   your efforts," with a plan "for each one of you and all of you together"
   that sits close to the fence with `vanguards-of-change`;
+  2017-09-22-af-augustine has the purpose keep changing as it surfaces: once
+  the soul's faculties are awake "there is no mystery as to what you are meant
+  to do," but the service grows with the soul, "the service that you perform
+  for God may change and evolve, become more refined, more powerful," so it
+  cannot be fixed ahead, and its timing "is reliant upon your will, your
+  efforts";
   2019-02-03-af-andrew restates the Foundation's claim as its
   companion, true self and true purpose coming not as a sudden revelation "but
   comes with the slow awakening and expression of your soul within your lives

@@ -58,7 +58,9 @@
   motivation and intention behind service; 2016-03-10-af-augustine, practical
   decision-making; 2016-03-16-af-jesus, greeting the soul beneath the
   difference; 2016-03-17-af-alec-gaunt, soul-flow against mind-structure;
-  2016-03-28-af-joseph, complication against simplicity.
+  2016-03-28-af-joseph, complication against simplicity;
+  2017-09-22-af-augustine, service that "gratifies the mind" against service
+  that gratifies "not so much the mind, but the soul."
   Reception. 2016-04-02-af-jesus, the migration doctrine, consciousness
   moving bit by bit to soul awareness; 2019-01-31-af-augustine, the mind
   restricting the inflow while the soul receives on its own accord;

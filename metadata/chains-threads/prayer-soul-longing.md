@@ -94,7 +94,9 @@
   received"; 2017-09-18-af-augustine, "It merely requires a focus and a desire
   and an expression of that desire in the form of prayer";
   2017-09-20-af-keea-atta-kem, "As you reach out to God, God's response is in
-  His Love and His healing pouring upon you."
+  His Love and His healing pouring upon you"; 2017-09-22-af-augustine, the
+  Love not brought by service, "that response comes only with a deep desire of
+  the soul to receive in prayer from God."
   Witnesses, the floor corroborated. 2016-09-10-af-andrew states the
   minimum-requirement claim of 2016-09-04-af-john-the-beloved through a
   different spirit, "All it requires is some time, some focus, to come to know
