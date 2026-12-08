@@ -113,7 +113,8 @@
   ready, "a response to what is coming, that you are preparing yourselves";
   2017-09-23-af-faith-nyquist, the steadiness made of faith, "faith is formed
   within you like a rock, a rock that can be relied upon and is strong and
-  unassailable";
+  unassailable"; 2017-09-24-af-jesus, "you have a Light within you that shall
+  guide you through even the darkened times";
   2019-02-21-af-elijah, the prepared souls as anchors that hold one
   another, "As you hold on to one another as the winds blow, so you will
   support and save many from the coming changes," with the bonds forged now

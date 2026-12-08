@@ -113,6 +113,9 @@
   in love and harmony"; 2017-09-19-af-samuel, the Truth made ready before the
   gift draws people, "when the manifestations come forth that are planned,
   many will be curious, many will seek to know how you received these Truths";
+  2017-09-24-af-jesus, the gift promised and its condition named, "I shall
+  speak through the mediums for Direct Voice," and "you must pray hard and
+  seek to be ever closer to God so these gifts may manifest through you";
   2017-10-25-af-yogananda,
   the Truth
   carried "whether you are endowed with the gift of Direct Voice or not";

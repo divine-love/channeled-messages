@@ -45,6 +45,7 @@ related_messages:
   - 2017-06-23-af-seretta-kem
   - 2017-09-10-af-seretta-kem
   - 2017-09-15-af-yogananda
+  - 2017-09-24-af-jesus
 audio_url: ""
 canonical_url: ""
 notes: ""
