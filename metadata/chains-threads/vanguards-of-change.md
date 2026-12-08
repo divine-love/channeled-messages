@@ -99,6 +99,8 @@
   doors opened and you will connect with many, many souls";
   2017-09-17-af-james-padgett, "these great opportunities to travel the world,
   to be a clear channel for His Love";
+  2017-09-24-af-seretta-kem, "You will be doing much travelling," and "your
+  life is about to change";
   2018-06-18-af-matthew carries the vanguard title as its door, "You are the
   vanguards seeking to move forward... into a new dawn of Love and Truth that
   God intends for this world," with the circle cast as explorers rather than

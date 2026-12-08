@@ -393,6 +393,8 @@ only stating it.
   2017-09-17-af-helen-padgett, "I am close to you and often with you";
   2017-09-17-af-james-padgett, "We in the Celestial Kingdom will continue to
   support and guide you and show you the way";
+  2017-09-24-af-seretta-kem, "You will be accompanied by millions of angels
+  and you will be protected and guided";
   2017-12-14-af-jesus, "you shall be accompanied by the angels with every
   step"; 2017-12-18-af-martin-luther, "We will be with you, beloved souls, in
   all your efforts";
@@ -688,6 +690,10 @@ only stating it.
   powerfully," with the work done "as long as you are willing".
   2017-09-17-af-james-padgett puts it for the circle's service in general:
   "As you listen and obey the guidance that is given, so much will open up."
+  2017-09-24-af-seretta-kem sets the two side by side again for the Direct
+  Voice work, "We continue to orchestrate what is required. We merely ask you
+  to listen, to follow your heart, to speak from your soul," without saying
+  the list is enough.
   `provision-for-service` holds the
   other half
   of the same bargain, what God supplies when the work is His; this candidate
@@ -827,9 +833,12 @@ only stating it.
   are precious in God's sight"; 2017-07-06-af-seretta-kem, which puts it
   on progress, "The only thing that will stop you from progressing is your own
   thoughts that you are unworthy or a failure or that you do not love
-  yourself"; and 2017-09-18-af-seretta-kem, which puts it on healing, a block
+  yourself"; 2017-09-18-af-seretta-kem, which puts it on healing, a block
   in the spirit body "often caused by a sense of unworthiness, a deep
-  anxiety". `fear-of-full-immersion` and
+  anxiety"; and 2017-09-24-af-seretta-kem, which calls the feeling false, "If
+  you feel unworthy, this is illusion for you truly are worthy," and a place
+  to hide, without saying it limits what God can give.
+  `fear-of-full-immersion` and
   `self-love-foundation` each touch it without holding it:
   `fear-of-full-immersion` rules unworthiness out of the obstacle it names,
   and `self-love-foundation` is about how a person regards themselves rather

@@ -46,6 +46,7 @@ related_messages:
   - 2017-09-10-af-seretta-kem
   - 2017-09-15-af-yogananda
   - 2017-09-24-af-jesus
+  - 2017-09-24-af-seretta-kem
 audio_url: ""
 canonical_url: ""
 notes: ""
@@ -58,7 +59,7 @@ door: >
   You are praying for one gift. God is working on many, and the greatest of
   them is the Love that makes the rest possible.
 collections: ["Service & Mission", "Prism of the Soul"]
-last_edited: 2026-12-06
+last_edited: 2026-12-08
 ---
 God bless you, beloved souls. I greet you, my daughter (L), who has come to share in this blessing and prayer.
 

@@ -104,6 +104,9 @@
   holding on, "What causes struggle is your own resistance to the true desires
   of your soul," and the release itself need not hurt, "although even this is
   not necessary."
+  2017-09-24-af-seretta-kem recasts the old habits as leftovers the soul has
+  outgrown, "conditions that no longer truly are a part of you. They are
+  remnants of an old time in your life," to be let go with the Father's help.
   2018-07-14-af-seretta-kem recasts the difficulty itself as when the greatest
   progress is made, with the angels as midwives.
   Chrysalis, anchor: 2018-07-14-af-seretta-kem, held as a candidate,

@@ -116,6 +116,8 @@
   2017-09-24-af-jesus, the gift promised and its condition named, "I shall
   speak through the mediums for Direct Voice," and "you must pray hard and
   seek to be ever closer to God so these gifts may manifest through you";
+  2017-09-24-af-seretta-kem, the gift waiting on lives that match the Truth,
+  "if you are to be an ambassador of this Truth, you must live accordingly";
   2017-10-25-af-yogananda,
   the Truth
   carried "whether you are endowed with the gift of Direct Voice or not";

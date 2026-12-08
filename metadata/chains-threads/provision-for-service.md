@@ -65,7 +65,10 @@
   required for you to be successful in this venture";
   2017-09-22-af-augustine, "Even on the material plane your needs are matched
   when you are in harmony with God's Will"; 2017-09-24-af-jesus, "your needs
-  shall be provided for the Truth you have to give is precious."
+  shall be provided for the Truth you have to give is precious";
+  2017-09-24-af-seretta-kem, "God will provide the power and the blessings
+  needed for your success," while the servants clear away "all those
+  obstacles that may inhibit the flow of these gifts and blessings from God."
   Sighting, kept for the fence it marks. 2016-09-13-af-goldie, "God will bring
   towards you as you move towards His intention there will be many blessings,
   experiences and opportunities to serve," which is opportunity rather than
