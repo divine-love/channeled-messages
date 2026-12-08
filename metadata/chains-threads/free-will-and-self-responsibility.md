@@ -69,7 +69,8 @@
   allow you to injure yourselves to any great extent unless, of course, that
   is your choice"; 2017-09-16-af-martin-luther, God not lifting a soul
   without its own wish, "God does not lift up a soul merely by His Will. It
-  must be your desire."
+  must be your desire"; 2017-09-20-af-keea-atta-kem, "God waits for you to
+  ask, to pray and to seek and to find this communion."
   Witnesses, the assistance gate. 2016-09-14-af-augustine, help gated on the
   seeker's asking with the spirits' posture in the meantime named as enforced
   waiting, "we in spirit who watch you and watch over you can only wait for
@@ -78,7 +79,11 @@
   for our help you receive it... this is how the Law of Attraction works."
   2017-09-17-af-seretta-kem, the healing waiting on the soul's own yes, "It is
   for you to say, 'Yes, I accept and I desire this.' Not from your minds, my
-  beloveds, but from deep within your soul."
+  beloveds, but from deep within your soul." 2017-09-20-af-augustine, the
+  spirits' help going to the one who wants it, "Those who are willing, who
+  have within them a strong desire to know God have the benefit of the angels
+  and of the bright spirits," with the blessings "only restricted by your own
+  desire and effort."
   Witnesses, the release from other people's choices. 2015-11-02-af-augustine
   states as part of daily choosing what 2016-04-04-af-augustine develops,
   "each soul has their own unique journey in life and lessons to be learned."

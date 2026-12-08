@@ -89,7 +89,8 @@
   mind may have an idea of what it is you really desire, but the soul knows";
   2017-08-02-hm-augustine, the group told "over and over again to dive into
   your souls"; 2017-09-11-af-leytergus, the soul that "is often neglected in
-  this material world".
+  this material world"; 2017-09-20-af-augustine, "to come to know the true
+  desires of your soul."
   Fences. Against `mind-vs-soul`: that thread asks which faculty perceives
   truth and ends in the two minds integrating; this one asks what must be
   known first, and its move is sequence rather than comparison. The Foundation

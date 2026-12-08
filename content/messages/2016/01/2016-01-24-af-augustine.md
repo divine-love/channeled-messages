@@ -14,7 +14,7 @@ message_type: ["Teaching"]
 description: >
   Augustine teaches that the desires of the soul and the desires of the mind are
   often different, and that this mismatch is the source of inner conflict in
-  prayer — a soul may long for God's Love while the mind feels unworthy of it.
+  prayer: a soul may long for God's Love while the mind feels unworthy of it.
   He calls each seeker to plumb the depths of the soul, set aside the material
   mind's clutter, fear, and sense of unworthiness, and bring forward true
   soul-desire with intensity and clarity so that the soul may truly commune with
@@ -41,6 +41,7 @@ related_messages:
   - 2016-03-10-af-augustine
   - 2016-07-10-af-augustine
   - 2017-05-21-af-aekarius
+  - 2017-09-20-af-augustine
 audio_url: ""
 canonical_url: ""
 language: en

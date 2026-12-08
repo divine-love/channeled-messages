@@ -46,6 +46,7 @@ related_messages:
   - 2016-07-13-af-seretta-kem
   - 2017-01-11-af-luke
   - 2017-09-18-af-seretta-kem
+  - 2017-09-20-af-keea-atta-kem
   - 2017-12-12-af-seretta-kem
 audio_url: ""
 canonical_url: ""

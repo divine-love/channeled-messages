@@ -26,7 +26,11 @@
   2016-07-13-af-seretta-kem, the cleansing reaching body, spirit and soul
   together; 2017-09-18-af-seretta-kem, the Love the soul receives healing the
   whole person, "There is no illness, there is no pain, as you are healed from
-  your soul receiving the Father's Love"; 2018-10-09-af-seretta-kem, the reach claim in the same terms as
+  your soul receiving the Father's Love"; 2017-09-20-af-keea-atta-kem, the
+  Love as one colour among God's healing energies, "the golden light that
+  brings God's Love to your souls," with blue for the mind, red for the body
+  and green for body and spirit, and none set above the others;
+  2018-10-09-af-seretta-kem, the reach claim in the same terms as
   this spirit's own Foundation, with permanence added, "It brings changes that
   are permanent."
   Witnesses, the comparison asserted without development.

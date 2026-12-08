@@ -13,7 +13,9 @@
   stepping stone to greater life"; 2016-05-02-af-andrew, "your journey of life
   upon this Earth-plane is short but has a great bearing upon where you will
   continue life in spirit," with the soul that prays for the Love "creating for
-  yourself a wonderful heritage of Light"; 2019-02-10-af-augustine, the place
+  yourself a wonderful heritage of Light"; 2017-09-20-af-augustine, "when that
+  time comes when you enter into the world of spirit, you will reap the
+  consequences of your actions"; 2019-02-10-af-augustine, the place
   the soul enters in spirit "determined by the condition of your soul," a place
   that "will reinforce your own condition." Read 2019-02-10-af-augustine with
   2019-01-31-af-yogananda, who says progression in spirit "can be swift indeed

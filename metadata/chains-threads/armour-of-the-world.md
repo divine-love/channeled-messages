@@ -48,6 +48,10 @@
   2017-03-27-af-james gives the exchange in words to one man, "you are
   shedding those old ways and soon you will see clearly the new ways that
   will dawn as new garments upon you."
+  2017-09-20-af-augustine has the armour as the self-reliance a culture
+  teaches, "So you build your fortresses, you encapsulate yourself in fear and
+  judgment," worn because the world is hard, "we recognize the conditions of
+  this world."
   Fences. Against `fear-of-full-immersion`, which is the fence that resolves
   the scope question raised four times: that thread argues why a soul will not
   go all the way into the Love and what it believes it will lose, and it keeps

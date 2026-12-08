@@ -254,6 +254,20 @@ only stating it.
   argument from it. 2016-08-19-af-andrew argues it, but as a step in the
   argument of `provision-for-service`. Mint on a message that makes the
   holiness of the everyday task its own argument, apart from provision.
+- `colours-of-healing`, God's healing energies can be known by their colours,
+  each reaching a part of the person. Seen: 2017-09-20-af-keea-atta-kem,
+  which names them one by one: blue for the mind, "this benefits your mental
+  condition and brings peace, calmness"; red for the body, "a very intense
+  red, that brings physical vitality"; green for body and spirit, which
+  "brings the alignment that you have been speaking of," to be meditated on
+  each day; white light for "spiritual awakening"; and gold for the soul,
+  "the golden light that brings God's Love to your souls." The colours are
+  seen "If you have the vision of the spirit." Fenced from
+  `divine-love-healing`, which is Divine Love as the greatest healing; here
+  Divine Love is one colour among God's healing energies. Fenced from
+  2016-04-04-af-keea-atta-kem, where the colours are a soul's gifts shown
+  through the prism of Divine Love, not healing energies. Mint when another
+  message describes the healing colours and what they do.
 - `currency-of-love`, love as the true currency between souls, the medium of
   exchange that bridges language, culture, and belief. Seen:
   2016-01-11-af-matthew; also 2016-07-04-af-francis-of-assisi ("Love Is the
@@ -572,7 +586,12 @@ only stating it.
   soul is not inspired, a soul is lost, a soul is unloved";
   2017-09-15-af-aekarius, a life lived from the thinking mind alone, "So the
   flower which is your being becomes stunted and restricted, for its roots
-  cannot grow beyond this limited understanding." Fenced from
+  cannot grow beyond this limited understanding." 2017-09-20-af-augustine
+  has the mind lead and the soul left in the dark, "When the mind has
+  dominance, the desires of the mind and the desires of the flesh are all
+  that is attended to. Often the condition of that soul, in that being, is in
+  a place that is not of Light," and says how the soul's longing gets buried,
+  but not that the soul is starved of the Love. Fenced from
   `comfort-dulls-longing`, where the soul is bright and turns the gift away
   because its life seems complete; here the soul is not content but starved.
   Fenced from `earth-conditions-and-prayer`, where the darkness of the world

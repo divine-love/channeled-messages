@@ -30,7 +30,13 @@
   attached, "your lives are governed by your soul and your soul is governed by
   God"; 2016-10-29-af-andrew, why the mind ends up in charge, which is that
   the soul is left untended, and the argument then run at the scale of the
-  whole world; 2019-02-04-af-jesus, the hierarchy stated as something to be
+  whole world; 2017-09-20-af-augustine, the two minds put as two desires,
+  "There is soul desire and there is the desire of the material mind," the
+  mind "in its dominance" able to "subvert the desire of the soul," the soul's
+  "simple perception" buried under what others put into the mind from
+  childhood, and the way back being the soul's desires allowed "to well up
+  within your consciousness, to invade your minds and find a way to God";
+  2019-02-04-af-jesus, the hierarchy stated as something to be
   taught to others.
   How the soul knows. 2016-03-27-af-seretta-kem, the wordless truth filtered
   and distorted as it passes into the material mind; 2017-01-04-af-james, a
