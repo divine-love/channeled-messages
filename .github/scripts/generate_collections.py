@@ -30,7 +30,7 @@ MESSAGES_DIR    = Path("content/messages")
 OUTPUT_DIR      = Path("content/collections")
 COLLECTIONS_YML = Path("metadata/collections.yml")
 
-# Valid collections and their slugs — order determines file sort order
+# Valid collections and their slugs; order determines file sort order
 COLLECTIONS = {
     "Awakening Humanity":          "awakening-humanity",
     "Healing Path":                "healing-path",
@@ -46,13 +46,13 @@ COLLECTIONS = {
 # Descriptions for each collection (shown at top of each generated file)
 DESCRIPTIONS = {
     "Awakening Humanity": (
-        "Messages concerning the broader spiritual awakening of humanity — "
+        "Messages concerning the broader spiritual awakening of humanity: "
         "the global shift in consciousness that the Divine Love teachings "
         "anticipate and call forth. Includes teachings on the role of prayer "
         "circles, light workers, and the awakening mission in the world."
     ),
     "Healing Path": (
-        "Messages about healing in all its dimensions — physical, emotional, "
+        "Messages about healing in all its dimensions: physical, emotional, "
         "and spiritual. Includes teachings on how Divine Love heals, the "
         "mechanics of spirit healing, and the restoration of the soul and body "
         "through prayer and God's Love."
@@ -64,19 +64,19 @@ DESCRIPTIONS = {
         "heart of his original mission."
     ),
     "Letters from History": (
-        "Messages from historical figures beyond the biblical canon — "
+        "Messages from historical figures beyond the biblical canon: "
         "philosophers, rulers, mystics, scientists, and others speaking "
         "from their perspective in spirit about Divine Love, truth, and the "
         "soul's journey."
     ),
     "Mind & Soul": (
         "Messages exploring the relationship between the material mind and "
-        "the soul — how the mind can assist or obstruct the soul's growth, "
+        "the soul: how the mind can assist or obstruct the soul's growth, "
         "the integration of mind and soul, and the soul's faculties of "
         "perception and knowing."
     ),
     "Prism of the Soul": (
-        "Messages exploring the nature, faculties, and gifts of the soul — "
+        "Messages exploring the nature, faculties, and gifts of the soul: "
         "its capacity for Divine Love, its unique expression, its senses, "
         "and the gifts that emerge as it is awakened and transformed."
     ),
@@ -88,13 +88,13 @@ DESCRIPTIONS = {
     ),
     "The Saints & Apostles Speak": (
         "Messages from the biblical apostles and saints speaking directly "
-        "from their perspective in spirit — Andrew, James, John the Beloved, "
+        "from their perspective in spirit: Andrew, James, John the Beloved, "
         "Peter, Matthew, Mark, Luke, Francis of Assisi, and others. These "
         "spirits offer personal testimony, teaching, and encouragement "
         "grounded in their own experience of Divine Love."
     ),
     "Two Paths": (
-        "Messages contrasting the natural love path and the Divine Love path — "
+        "Messages contrasting the natural love path and the Divine Love path: "
         "the two ways a soul may progress after physical life. Clarifies the "
         "distinction between natural love (which leads to the soul spheres) "
         "and Divine Love (which leads to the Celestial Heavens and "

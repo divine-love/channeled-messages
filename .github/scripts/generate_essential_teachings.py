@@ -43,18 +43,18 @@ DESCRIPTIONS = {
     "Core Teaching": (
         "Messages that establish or clarify core doctrine, vision, or mission "
         "of the Divine Love path. These are the messages that form the "
-        "theological and spiritual foundation of the archive — teachings a "
+        "theological and spiritual foundation of the archive: teachings a "
         "newcomer would be directed to first, and that curators return to "
         "when seeking clarity on the path's central truths."
     ),
     "Divine Healing": (
         "Messages that describe, demonstrate, or teach the mechanics of divine "
         "healing. Includes both accounts of healing events and instruction on "
-        "how divine healing works — through prayer, soul purity, and the "
+        "how divine healing works, through prayer, soul purity, and the "
         "inflowing of God's Love."
     ),
     "Historical": (
-        "Messages of particular historical importance in the archive — marking "
+        "Messages of particular historical importance in the archive, marking "
         "a significant moment in the history of the Divine Love movement, the "
         "development of a circle, or the record of an event that will be of "
         "lasting interest to researchers and historians of the movement."
