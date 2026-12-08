@@ -36,7 +36,13 @@
   the helper, the release of a wound "subject to your free will," with no
   healing "Without a true desire to be healed," and what one sees in another
   no leave to say it, "If one forces their insight upon another, this is a
-  violation, not an act of love."
+  violation, not an act of love"; 2017-09-21-af-seretta-kem carries the law
+  into what causes illness, "physical problems are caused by the choices that
+  each individual makes," without judgment from God, "God pours forth His
+  healing to all those who ask," and into what the person owes, "You expect a
+  great deal from God and yet often you do not expect a great deal of
+  yourself," with how much is received left to the person, "You determine how
+  much you receive from God in every way."
   Elaborations, what is at stake in the choosing. 2016-05-29-af-aman states
   the consequences at the scale of history rather than of a life, "Millennia
   upon millennia of disharmonious choices and unloving acts have made this

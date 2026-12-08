@@ -22,6 +22,14 @@
   in eternality, "what else in the universe of God's creation is eternal?
   Nothing, my beloveds, only this Touch"; and it instructs practitioners to
   "Add this to your understanding."
+  Objection removed, that the promise fails when healing does not come,
+  anchor: 2017-09-21-af-seretta-kem keeps the claim, "We have said that Divine
+  Love will heal everything and this is the truth," and says what falls
+  short, "the amount of Divine Love that is required within a soul to do so is
+  tremendous and will require a great deal of effort and prayer," with the
+  world pulling souls away from receiving it. Healing still comes "on all
+  levels of your being," and he ends on the claim itself, "It is the greatest
+  power in all of the universe."
   Witnesses, the healing developed without the comparison.
   2016-07-13-af-seretta-kem, the cleansing reaching body, spirit and soul
   together; 2017-09-18-af-seretta-kem, the Love the soul receives healing the

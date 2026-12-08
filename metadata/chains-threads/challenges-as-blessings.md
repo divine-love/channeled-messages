@@ -44,7 +44,10 @@
   Foundation's failure, turning away from the challenge to love, named
   alongside;
   2016-12-12-af-augustine, "you have grown stronger with each day, each
-  prayer, each struggle, each triumph";
+  prayer, each struggle, each triumph"; 2017-09-21-af-seretta-kem, "Is this
+  not a part of your growing soul's experience? So you grow stronger each time
+  you realize that you have created a condition for yourselves which is not in
+  harmony";
   2018-07-14-af-seretta-kem names what the hard tests did, "these things have
   carried you forward, strengthened you, built wisdom within you."
   Fences. Against `soul-growth-through-challenges` as a subject rather than a

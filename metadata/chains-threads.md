@@ -568,13 +568,16 @@ only stating it.
   2017-09-18-af-seretta-kem, the Love received in the soul spreading out
   through the whole person, "That energy of Love emanates out into all layers
   and aspects of your being, creating the healing and the harmony that is so
-  desired." It says what this means for healing, but in two sentences. Fenced from
+  desired." It says what this means for healing, but in two sentences.
+  2017-09-21-af-seretta-kem, "the source of healing that you so desire is
+  within your soul." Fenced from
   `soul-faculties`, which is what the awakened soul can see and know, and from
   `knowing-your-own-soul`, which is the soul as something to come to know;
   this candidate is what the soul is to the body. Fenced from
   `healing-channel` and `divine-love-healing`, which are about where healing
-  comes from and how it flows. Mint when a message argues it, or draws out
-  what it means for healing.
+  comes from and how it flows. Mint when a message argues it, develops at
+  length what it means for healing, or develops at length how the soul's
+  condition affects the spirit body and the physical body.
 - `the-starved-soul`, when the mind leads, chasing its own desires and
   material pleasures against God's harmony and Laws, the soul is starved of
   the Love it needs; in darkness and disharmony it grows small and its cries

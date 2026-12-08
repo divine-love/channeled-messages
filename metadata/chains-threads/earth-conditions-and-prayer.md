@@ -52,7 +52,8 @@
   humanity has a great influence upon the reality that you all see in this
   world"; 2017-09-20-af-keea-atta-kem, the effort it takes to meet God in such
   a world, "it requires effort to rise above the conditions of this world";
-  2018-06-18-af-matthew.
+  2017-09-21-af-seretta-kem, "So it is a constant push and pull, having to
+  navigate the conditions of this world"; 2018-06-18-af-matthew.
   Structural note: the remedy wording is under pressure from three
   directions, none of them a prayer practice. The registry line says daily
   prayer neutralizes the conditions, but 2016-08-27-af-brother-mandus widens
