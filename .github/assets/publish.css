@@ -118,15 +118,6 @@ body.theme-dark .callout[data-callout="question"] {
   margin-block: 0.25em;
 }
 
-/* "The door" fold-outs on the essential-teaching pages: one closed fold-out
-   under each message heading, opening on the message's door. Styled like the
-   "In context" fold-outs on the thread pages, which are quote callouts, but
-   with a door icon in place of the quotation mark. */
-.callout[data-callout="door"] {
-  --callout-color: var(--callout-quote);
-  --callout-icon: lucide-door-open;
-}
-
 /* ---------------------------------------------------------------------------
    4. Chain hub and essential-teaching member headings
 
