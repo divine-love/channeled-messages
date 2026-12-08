@@ -1,12 +1,12 @@
 ---
 title: "Prism of the Soul"
-description: "Messages exploring the nature, faculties, and gifts of the soul — its capacity for Divine Love, its unique expression, its senses, and the gifts that emerge as it is awakened and transformed."
+description: "Messages exploring the nature, faculties, and gifts of the soul: its capacity for Divine Love, its unique expression, its senses, and the gifts that emerge as it is awakened and transformed."
 last_updated: 2026-12-08
 ---
 
 # Prism of the Soul
 
-Messages exploring the nature, faculties, and gifts of the soul — its capacity for Divine Love, its unique expression, its senses, and the gifts that emerge as it is awakened and transformed.
+Messages exploring the nature, faculties, and gifts of the soul: its capacity for Divine Love, its unique expression, its senses, and the gifts that emerge as it is awakened and transformed.
 
 ---
 

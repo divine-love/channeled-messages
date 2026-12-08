@@ -1,12 +1,12 @@
 ---
 title: "Letters from History"
-description: "Messages from historical figures beyond the biblical canon — philosophers, rulers, mystics, scientists, and others speaking from their perspective in spirit about Divine Love, truth, and the soul's journey."
+description: "Messages from historical figures beyond the biblical canon: philosophers, rulers, mystics, scientists, and others speaking from their perspective in spirit about Divine Love, truth, and the soul's journey."
 last_updated: 2026-12-08
 ---
 
 # Letters from History
 
-Messages from historical figures beyond the biblical canon — philosophers, rulers, mystics, scientists, and others speaking from their perspective in spirit about Divine Love, truth, and the soul's journey.
+Messages from historical figures beyond the biblical canon: philosophers, rulers, mystics, scientists, and others speaking from their perspective in spirit about Divine Love, truth, and the soul's journey.
 
 ---
 

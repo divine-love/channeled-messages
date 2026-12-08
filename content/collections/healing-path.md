@@ -1,12 +1,12 @@
 ---
 title: "Healing Path"
-description: "Messages about healing in all its dimensions — physical, emotional, and spiritual. Includes teachings on how Divine Love heals, the mechanics of spirit healing, and the restoration of the soul and body through prayer and God's Love."
+description: "Messages about healing in all its dimensions: physical, emotional, and spiritual. Includes teachings on how Divine Love heals, the mechanics of spirit healing, and the restoration of the soul and body through prayer and God's Love."
 last_updated: 2026-12-08
 ---
 
 # Healing Path
 
-Messages about healing in all its dimensions — physical, emotional, and spiritual. Includes teachings on how Divine Love heals, the mechanics of spirit healing, and the restoration of the soul and body through prayer and God's Love.
+Messages about healing in all its dimensions: physical, emotional, and spiritual. Includes teachings on how Divine Love heals, the mechanics of spirit healing, and the restoration of the soul and body through prayer and God's Love.
 
 ---
 
