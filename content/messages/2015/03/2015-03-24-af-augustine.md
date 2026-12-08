@@ -9,7 +9,7 @@ location:
   city: New York
   region: NY
   country: United States of America
-gathering:
+gathering: ""
 message_type: ["Teaching"]
 description: >
   Augustine delivers a philosophically rich teaching on the relationship between
@@ -41,14 +41,11 @@ questions:
   - "How do angels orchestrate events in the world?"
   - "Is there such a thing as destiny in a spiritual sense?"
 related_messages:
-  - 2015-03-23-af-augustine
-  - 2018-05-09-af-alec-gaunt
   - 2016-05-02-af-andrew
+  - 2018-05-09-af-alec-gaunt
 audio_url: ""
 canonical_url: ""
-notes: >
-  Delivered in New York, NY — the day following the March 23 New York
-  gathering.
+notes: ""
 essential_teachings: ["Core Teaching"]
 language: en
 excerpt: >
@@ -59,7 +56,7 @@ excerpt: >
 collections: ["The Saints & Apostles Speak"]
 door: >
   There is fate and yet there is no fate. God sees all and anticipates all, and in time, His Will is enacted
-last_edited: 2026-10-29
+last_edited: 2026-12-08
 ---
 
 My beloved souls, it is your teacher, Augustine. So we embark on another adventure together, which will in time open up into a whole entire chapter and many series of events which you will not anticipate but will unfold as the will of God manifests in your lives and in this place. Do not try and anticipate these events but accept and go upon your guidance, allow this flow of God's will to manifest as it should be in all its beauty and grace and perfection. Indeed, this instrument has thanked God for all the series of events that have brought him and his dear mate here, and this is an insightful prayer of gratitude for many things, many acts and actions had to take place for you to arrive at this very moment, and the angels indeed are kept very busy to orchestrate many, many things in this world and at times to allow the results to take place that are required may take circuitous routes and more time than anticipated and different players.
