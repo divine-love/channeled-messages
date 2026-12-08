@@ -150,6 +150,16 @@ body.theme-dark .callout[data-callout="question"] {
   margin-block-start: 0.2em;
 }
 
+/* Publish puts a small "copy link" icon at the end of every heading. It
+   takes up space even while it is hidden, so when a title almost fills the
+   line the icon drops onto a second, empty-looking line, and the text under
+   the heading seems to sit further away. Taking the icon out of the flow
+   keeps it where it was, at the end of the title, without it ever forcing a
+   line of its own. */
+.markdown-rendered h3 > .clickable-icon {
+  position: absolute;
+}
+
 /* ---------------------------------------------------------------------------
    5. Links
    --------------------------------------------------------------------------- */
