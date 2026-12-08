@@ -8,7 +8,7 @@ description: >
   file per thread. Companion to chains-log.md, which holds the rules for the
   chronological per-message evidence. This layer is NOT generated and NOT a
   schema. Nothing here is final.
-last_updated: 2026-12-07
+last_updated: 2026-12-08
 status: working notes only, do not generate from this file
 companion: chains-log.md
 ---
@@ -801,7 +801,11 @@ only stating it.
   the two scales would make this a thread. 2017-09-10-af-paul-of-tarsus sets
   the order God made, which must be restored, against "an order within this
   world that is of man's making and not God's," but as what must happen, not
-  as a claim about how the world will be governed. Distinct from
+  as a claim about how the world will be governed. 2017-09-24-af-lotus-blossom
+  gives the end as a sure thing, "So one way or another a harmony will be
+  obtained in this world," with what people have built brought down "to make
+  way for something that is in alignment with God's Laws of Creation," but it
+  speaks of harmony, not of who governs the world. Distinct from
   `two-currents-cosmology` (the contest between the currents), `earth-changes`
   (the planet) and `redemption-universal` (the individual soul); the
   governance claim is this candidate's own. Alternative slug:

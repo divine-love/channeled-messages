@@ -76,7 +76,9 @@
   is your choice"; 2017-09-16-af-martin-luther, God not lifting a soul
   without its own wish, "God does not lift up a soul merely by His Will. It
   must be your desire"; 2017-09-20-af-keea-atta-kem, "God waits for you to
-  ask, to pray and to seek and to find this communion."
+  ask, to pray and to seek and to find this communion";
+  2017-09-24-af-lotus-blossom, the pain of knowing and not changing, "You will
+  suffer because you resist change and you resist God's Call to change."
   Witnesses, the assistance gate. 2016-09-14-af-augustine, help gated on the
   seeker's asking with the spirits' posture in the meantime named as enforced
   waiting, "we in spirit who watch you and watch over you can only wait for

@@ -66,6 +66,12 @@
   consequences brought about by the Laws of Creation," which gives the law
   reading that the structural note weighs for 2016-12-21-af-alec-gaunt and
   2017-01-15-af-peter.
+  Reframe, presumptive anchor: 2017-09-24-af-lotus-blossom turns the idea of
+  salvation around, so that the Earth is part of what is saved. "When you
+  speak of the salvation of mankind, you must also include the salvation of
+  your world," because every creature suffers from the imbalance people make
+  in seeking more comfort, and "The oceans and the air and the land all must
+  come into harmony before true salvation can be."
   Capstone, presumptive anchor: 2017-09-13-af-keea-atta-kem carries the
   whole argument in one message and ends where the registry ends. The cause
   is the Laws of Creation, "when humanity ignores the Laws of Creation, there

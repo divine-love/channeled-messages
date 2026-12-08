@@ -9,13 +9,13 @@ location:
   city: West Vancouver
   region: BC
   country: Canada
-gathering:
+gathering: ""
 message_type: ["Guidance"]
 description: >
   Francis of Assisi opens by describing a quiet moment with the medium in the
   garden, then calls the gathered souls to bring healing, beauty, Love and Light
-  to a world that struggles in darkness. He speaks of coming changes to the Earth
-  — disruptions and adjustments necessary for the survival of all creatures — and
+  to a world that struggles in darkness. He speaks of coming changes to the Earth,
+  disruptions and adjustments necessary for the survival of all creatures, and
   assures those present that with the eyes and ears of their souls they will
   guide many through these changes as God's channels of Love.
 primary_subjects: "Reverence for the Earth"
@@ -37,7 +37,7 @@ questions:
   - "How do I overcome my fears and be open to serve?"
   - "What is my creative gift and how do I use it in God's service?"
   - "How do I educate others about why the world needs to change?"
-related_messages: ["2015-08-17-af-jesus"]
+related_messages: ["2015-08-17-af-jesus", "2017-09-24-af-lotus-blossom"]
 audio_url: ""
 canonical_url: "https://divinelovesanctuary.com/healing-for-this-precious-world-is-required/"
 notes: >
@@ -47,7 +47,7 @@ essential_teachings: []
 door: >
   The world is not beyond healing, but it needs souls willing to be instruments of that healing
 collections: ["The Saints & Apostles Speak"]
-last_edited: 2026-10-29
+last_edited: 2026-12-08
 ---
 
 It is Francis of Assisi and I was with this instrument in the garden and we enjoyed some moments together in the sunlight surrounded by God's beautiful creation and his beautiful creations which he has made in his place of residence.

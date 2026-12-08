@@ -105,7 +105,10 @@
   as the route. 2016-10-16-af-augustine is a sighting only, since it argues
   the two awarenesses, which is `mind-vs-soul`, and it is recorded so the
   assessment is not made twice, the vocabulary being close enough to invite
-  it.
+  it. 2017-09-24-af-lotus-blossom marks another edge: a going
+  within that stops short of God "does bring a certain peace and awareness of
+  the higher self but it does not complete the picture," so this road is the
+  road to the soul with God, not a turning inward that ends there.
   What is awaited. A Capstone, saying what a soul that has come to know itself
   then does, or what the knowing feels like once arrived.
   2016-12-05-af-keea-atta-kem points toward the first, the gathered knowing

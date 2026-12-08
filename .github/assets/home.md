@@ -7,7 +7,7 @@ material world. It was meant to be answered by God.
 
 A longing sincerely felt is already a prayer, and a soul's sincere longing
 for God's Love is always answered. His response... is the path that opens before
-you. It leads inward first, into a territory we have yet to explore, into the
+you. It leads inward first, into territory we have yet to explore, into the
 beauty and glory of the soul. The road becomes a journey of discovery, rich in
 miracles and wonders, in truths given as the soul is ready to receive them,
 and in the love of God. We come to know God, as a living, loving Presence, and in that same light we come to know
@@ -18,17 +18,16 @@ The messages gathered here are an invitation to begin. They speak of God, of the
 healing, of truth and error, of faith and service, and of love. This archive
 holds {messages} messages, each catalogued so that it may be found by the
 seeker, the teacher, the minister, the historian, the translator, and anyone
-whose soul is searching for something more. They are best read slowly, the
-way one reads a letter from someone who loves you.
+whose soul is searching for something more.
 
 ## Where to start
 
-There is no wrong way in. But if you are standing at the threshold, wondering
+There are many truths within this archive. If you are standing at the threshold, wondering
 which way to turn, [[Begin Here]]. It is a short page of a few
 messages, chosen so that a first visit may be spent reading rather than
 searching.
 
-When you are ready to go further, there are three paths.
+When you are ready to go further, here are three paths.
 
 If you would rather feel your way through the archive than study your way
 through it, open [[Browse|Browse All Messages]]. It is a wide table and reads
@@ -37,19 +36,18 @@ single line that points toward where that message leads. The word is
 @spirit[Augustine]'s: hidden within each lesson, he said, is a great door to
 growing your souls and making yourselves a clearer channel of Love in the
 world. Seeking out that door in each message, and setting it down in a single
-line, is how the browse index came to be. Read through the list slowly and
-prayerfully, and when something stirs your soul, follow it. That pull is worth
+line, is how the browse index came to be. Read through the list, and when something stirs your soul, follow it. That pull is worth
 trusting. It is often the soul recognizing a truth long before the mind has
 caught up.
 
-If you arrived carrying a question, begin typing it in the search bar. Every message carries the questions it answers, so the search will lead you to them.
+If you arrived with a question, begin typing it in the search bar. If the answer is within a message, the search will lead you to it.
 
 If you long for the heart of the archive, turn to the
 [[Essential Teachings Index|Essential Teachings]]. These are the messages I
-would place in your hands if you had only an hour and wished to understand
+would place in your hands if you wished to understand
 what this is all about. If you read nothing else here, read those.
 
-To see how the whole archive is laid out, and who speaks in it, turn to
+To see how the whole archive is laid out, and who speaks in it, go to
 [[How This Archive Is Organized]].
 
 ## What Is Divine Love
@@ -82,7 +80,7 @@ us begin to open.
 
 ## Where the messages come from
 
-Most of these messages have come through @medium[Al Fike], a spiritual
+Most of these messages were received through @medium[Al Fike], a spiritual
 teacher, prophet, author, and ordained minister with the Foundation Church of Divine
 Truth, and co-founder of the Divine Love Sanctuary Foundation. Al has given
 his life to this work. Others have received messages as well, and that circle
