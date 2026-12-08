@@ -38,9 +38,10 @@ questions:
   - "What does the Bible mean when it says God's ways are not our ways?"
   - "How do I stay at peace when I cannot control the outcome of something important to me?"
 related_messages:
+  - 2015-03-24-af-augustine
   - 2015-09-27-af-faith-nyquist
   - 2015-12-14-af-faith-nyquist
-  - 2015-03-24-af-augustine
+  - 2017-09-23-af-faith-nyquist
 audio_url: ""
 canonical_url: ""
 notes: >

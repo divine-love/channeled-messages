@@ -449,6 +449,21 @@ only stating it.
   2015-05-27-af-goldie, a garden message, is a joy blessing and only adjacent;
   2016-09-13-af-goldie carries the image without the argument. Mint when a
   message says how the healing works.
+- `faith-of-the-soul`, faith is a knowing of the soul, not a belief of the
+  mind: it is formed by the soul's own experience of God's Love, grows as the
+  Love grows, and becomes a rock that cannot be swayed. Seen:
+  2017-09-23-af-faith-nyquist, which develops it: faith "is a thing of the
+  soul for faith comes from a knowing from within, a true understanding of
+  God"; it cannot be had another way, "faith can only come in prayer and in
+  the reception of the Father's Divine Love"; it grows in an order, "Faith
+  grows out of Love, Love grows out of prayer and prayer grows out of
+  desire"; it is not detachment, "Faith has a passion, a joy, a surety and a
+  connection with God"; and "A soul cannot enter the Celestial Kingdom without
+  obtaining this component of faith." Fenced from `mind-vs-soul`, which is
+  which part of a person knows truth; from `soul-faculties`, which is what
+  the awakened soul can do; and from `preparation-to-be-a-rock`, which is the
+  readying for what is coming: this candidate is what faith is and how it
+  grows. Mint when a second message develops what faith is or how it grows.
 - `god-or-the-human-condition`, the choice put as God's Will against the human
   condition, which is a different pair from the natural love path against the
   Divine Love path (the curator's ruling that set this apart from
@@ -581,6 +596,32 @@ only stating it.
   comes from and how it flows. Mint when a message argues it, develops at
   length what it means for healing, or develops at length how the soul's
   condition affects the spirit body and the physical body.
+- `testing-truth-with-god`, a truth is tested in the soul with God, not
+  settled by other people. People lean first on someone they trust, and the
+  seeker learns to take what they hear to God and to the soul's own knowing,
+  because an experience of God is personal and cannot be checked by others'
+  agreement. Seen: 2016-12-28-af-alec-gaunt, "Remember to test the truth. Do
+  not be sidetracked with what another may wish to give to you in the way of
+  guidance or explanation," with the pull toward borrowed authority named,
+  "you are often vulnerable to strong personalities who have great
+  convictions as to what is truth"; 2017-01-04-af-james, the soul's own test,
+  "There is a sense of rightness when you come upon a truth," guarding against
+  spirit explanations as well as human ones; 2017-09-17-af-helen-padgett turns
+  it on disagreement in the circle: a truth is not settled by pressing it on
+  another, "For this is not how God works within the soul," but by the soul's
+  own answer to God; 2017-09-19-af-samuel gives why people lean on others,
+  "it is the way of mankind to ascribe these gifts of Truth to an individual
+  rather than to ascribe it to God," and the remedy, "You do not seek the
+  Truth from another. You seek the Truth from God"; 2017-09-23-af-faith-nyquist
+  gives why the test must be the soul's own, since a spiritual truth cannot be
+  checked by others' agreement, "an experience with God is intimate and
+  personal"; 2018-08-06-af-solomon, "must test the truth in their own way";
+  2019-01-30-af-jesus, "always test the truth that comes," there for what
+  comes through mediums. It touches `divine-love-mediumship`, which locates
+  verification in the soul, and the cost side of `spiritual-fellowship`,
+  without belonging to either. Mint when a message develops both halves
+  together, why people lean on others and why the soul's own test is the sure
+  one, or argues the test at length.
 - `the-starved-soul`, when the mind leads, chasing its own desires and
   material pleasures against God's harmony and Laws, the soul is starved of
   the Love it needs; in darkness and disharmony it grows small and its cries
@@ -825,25 +866,6 @@ Recurring observations recorded but not penned as candidate threads.
   outward direction as well, which bears on the same fence. A decision is
   wanted at build time on whether the lattice becomes a thread or stays a
   layer.
-
-- **Testing the truth against God rather than against other people.**
-  2016-12-28-af-alec-gaunt, "Remember to test the truth. Do not be
-  sidetracked with what another may wish to give to you in the way of
-  guidance or explanation," with the pull toward borrowed authority named,
-  "you are often vulnerable to strong personalities who have great
-  convictions as to what is truth"; 2017-01-04-af-james, the soul's own test,
-  "There is a sense of rightness when you come upon a truth," guarding against
-  spirit explanations as well as human ones; 2018-08-06-af-solomon, "must test the
-  truth in their own way"; 2019-01-30-af-jesus, "always test the truth that
-  comes," there for what comes through mediums. 2017-09-17-af-helen-padgett
-  turns it on disagreement in the circle: a truth is not settled by pressing
-  it on another, "For this is not how God works within the soul," but by the
-  soul's own answer to God. 2017-09-19-af-samuel, "You do not seek the Truth
-  from another. You seek the Truth from God," with the pull toward a person
-  named, "it is the way of mankind to ascribe these gifts of Truth to an
-  individual rather than to ascribe it to God." It touches
-  `divine-love-mediumship`, which locates verification in the soul, and the
-  cost side of `spiritual-fellowship`, without belonging to either.
 
 - **God using a person in ways they cannot see.** 2017-08-10-af-lotus-blossom
   tells one member who fears she has no calling that "you are working on many

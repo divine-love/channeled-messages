@@ -37,6 +37,7 @@ questions:
 related_messages:
   - 2017-01-04-af-james
   - 2017-03-09-af-aekarius
+  - 2017-09-23-af-faith-nyquist
   - 2018-12-02-af-augustine
 audio_url: ""
 canonical_url: "https://divinelovesanctuary.com/all-truth-comes-from-the-soul/"

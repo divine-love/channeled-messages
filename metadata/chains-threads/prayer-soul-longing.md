@@ -96,7 +96,9 @@
   2017-09-20-af-keea-atta-kem, "As you reach out to God, God's response is in
   His Love and His healing pouring upon you"; 2017-09-22-af-augustine, the
   Love not brought by service, "that response comes only with a deep desire of
-  the soul to receive in prayer from God."
+  the soul to receive in prayer from God"; 2017-09-23-af-faith-nyquist, the
+  order of growth, "Faith grows out of Love, Love grows out of prayer and
+  prayer grows out of desire."
   Witnesses, the floor corroborated. 2016-09-10-af-andrew states the
   minimum-requirement claim of 2016-09-04-af-john-the-beloved through a
   different spirit, "All it requires is some time, some focus, to come to know

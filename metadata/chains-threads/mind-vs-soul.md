@@ -46,6 +46,11 @@
   the mind, yet very deep and profound perceptions of the soul";
   2017-08-21-af-matthew,
   soul-knowing arriving as feeling because the whole soul is engaged in it;
+  2017-09-23-af-faith-nyquist, how a spiritual truth is known when the mind's
+  test, agreement "by the majority," cannot reach it, "through the experience
+  and the opening of awareness of the soul, there comes a Truth that is
+  unshakeable within oneself," with "no seeking of corroboration from
+  another";
   2018-03-02-af-andrew, impressions coloured by the receiver's own condition;
   2018-11-28-af-augustine, the soul absorbing truth where the mind constructs
   it, with resonance in the soul as the test for what others say;
