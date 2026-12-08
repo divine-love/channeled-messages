@@ -118,6 +118,24 @@ body.theme-dark .callout[data-callout="question"] {
   margin-block: 0.25em;
 }
 
+/* The door fold-outs on the essential-teaching pages: one closed fold-out
+   per message, titled with its date and linked title, opening on the
+   message's door. Same blue as the question callout, with a door icon, and
+   a little space between entries so the list reads as separate messages. */
+body:not(.theme-dark) .callout[data-callout="door"] {
+  --callout-color: 46, 127, 190;      /* #2e7fbe */
+  --callout-icon: lucide-door-open;
+}
+
+body.theme-dark .callout[data-callout="door"] {
+  --callout-color: 111, 188, 240;     /* #6fbcf0 */
+  --callout-icon: lucide-door-open;
+}
+
+.callout[data-callout="door"] {
+  margin-block: 0.5em;
+}
+
 /* ---------------------------------------------------------------------------
    4. Chain hub member headings
 
