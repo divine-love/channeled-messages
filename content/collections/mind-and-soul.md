@@ -1,12 +1,12 @@
 ---
 title: "Mind & Soul"
-description: "Messages exploring the relationship between the material mind and the soul — how the mind can assist or obstruct the soul's growth, the integration of mind and soul, and the soul's faculties of perception and knowing."
+description: "Messages exploring the relationship between the material mind and the soul: how the mind can assist or obstruct the soul's growth, the integration of mind and soul, and the soul's faculties of perception and knowing."
 last_updated: 2026-12-08
 ---
 
 # Mind & Soul
 
-Messages exploring the relationship between the material mind and the soul — how the mind can assist or obstruct the soul's growth, the integration of mind and soul, and the soul's faculties of perception and knowing.
+Messages exploring the relationship between the material mind and the soul: how the mind can assist or obstruct the soul's growth, the integration of mind and soul, and the soul's faculties of perception and knowing.
 
 ---
 

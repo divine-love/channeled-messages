@@ -1,12 +1,12 @@
 ---
 title: "Core Teaching"
-description: "Messages that establish or clarify core doctrine, vision, or mission of the Divine Love path. These are the messages that form the theological and spiritual foundation of the archive — teachings a newcomer would be directed to first, and that curators return to when seeking clarity on the path's central truths."
+description: "Messages that establish or clarify core doctrine, vision, or mission of the Divine Love path. These are the messages that form the theological and spiritual foundation of the archive: teachings a newcomer would be directed to first, and that curators return to when seeking clarity on the path's central truths."
 last_updated: 2026-12-08
 ---
 
 # Core Teaching
 
-Messages that establish or clarify core doctrine, vision, or mission of the Divine Love path. These are the messages that form the theological and spiritual foundation of the archive — teachings a newcomer would be directed to first, and that curators return to when seeking clarity on the path's central truths.
+Messages that establish or clarify core doctrine, vision, or mission of the Divine Love path. These are the messages that form the theological and spiritual foundation of the archive: teachings a newcomer would be directed to first, and that curators return to when seeking clarity on the path's central truths.
 
 ---
 
