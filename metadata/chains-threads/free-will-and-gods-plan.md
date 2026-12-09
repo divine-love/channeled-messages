@@ -125,6 +125,9 @@
   aligned with this plan, both in spirit and in the material world";
   2017-09-24-af-lotus-blossom, the end set and the road chosen, "one way or
   another a harmony will be obtained in this world";
+  2018-10-23-af-andrew, the free will that keeps the world from the harmony
+  God made it for, "each soul is given the gift of free will, there is a lack
+  of harmony";
   2018-11-29-af-abdullah-latif, the limit on intercession.
   Structural note: the Foundation section holds more than one role from the
   same message, which the revised section structure allows, and

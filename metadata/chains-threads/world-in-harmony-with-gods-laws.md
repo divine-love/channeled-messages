@@ -20,6 +20,19 @@
   Laws of Creation"; 2017-09-25-af-matthew joins the change in one person to
   the change in the world, the merging of soul and mind "that will give rise
   to a new world, a new reality, one that is in harmony with God's Laws."
+  Objection removed, that God is to blame for the world's suffering, anchor:
+  2018-10-23-af-andrew sets the belief aside, "So many in your world blame God
+  for all injustice, the pain, the suffering of humanity." Everything God made
+  seeks harmony except people, "There is only one creature in God's universe
+  that does not seek harmony and that is the souls of mankind," because the
+  mind leads and each soul is free, "each soul is given the gift of free will,
+  there is a lack of harmony." The suffering comes from that disharmony,
+  "Where there is suffering, there is disharmony," and if people would listen
+  to God, "your world would be a different place, would it not?" This bears
+  out the structural note: God forces no one, and the world stays out of
+  harmony while people choose against it. `earth-changes` clears a like belief
+  about the Earth's changes, at 2017-06-06-af-seretta-kem; this one is about
+  the suffering and injustice among people.
   Fences. Against `earth-changes`: that thread is the Earth's own changes and
   what they are for; this one is who the world answers to. Against
   `two-currents-cosmology` (holding pen): that candidate is the contest

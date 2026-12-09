@@ -197,7 +197,10 @@
   2017-12-18-af-martin-luther, the choice made at each moment, "that you may
   consciously choose to express yourselves more fully within your soul rather
   than your mind"; 2018-06-24-af-luke, "continue to be dominated by the soul
-  and to allow the mind to acquiesce to this new way of being"; and
+  and to allow the mind to acquiesce to this new way of being";
+  2018-10-23-af-andrew, the soul's desire for love "suppressed by the mind,"
+  with the two "harmonized and focused upon the great desire of the soul to be
+  with God"; and
   2019-01-21-af-augustine, the succession stated as humanity's next step, the
   same claim as 2016-08-31-af-martin-luther. How the soul knows:
   2016-09-02-af-augustine, the ineffability claim;

@@ -77,6 +77,8 @@
   so beautiful, so powerful and yet so elusive to many";
   2017-12-12-af-seretta-kem, the work done the same way, "It is not so
   complicated my beloveds";
+  2018-10-23-af-andrew, the message the circle carries, "Seek harmony. Seek
+  harmony through love. Seek love through God. Such a simple message";
   2018-11-28-af-augustine, "Yes, it is a
   simple path, is it not? It is not adorned with many complex ideas and this
   is for a reason."

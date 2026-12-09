@@ -93,7 +93,10 @@
   it is taught, "So you must if you are to teach those who are confused";
   2017-12-12-af-seretta-kem, the Truth spoken as one's own witness, "it is
   your testimony, your acknowledgement of the power of this Love that you must
-  bring forth to your brothers and sisters in this world."
+  bring forth to your brothers and sisters in this world";
+  2018-10-23-af-andrew, the truth taught and lived, "So you must go out, my
+  beloved, beloved friends and teach this truth and be an example of this
+  truth."
   Fences. Against `judgment-to-love`: that thread counsels leaving another's
   honest error uncorrected; this one argues that the truth itself must be
   spoken. 2016-04-12-af-moses draws the line between them, and its exception

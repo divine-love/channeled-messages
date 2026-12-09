@@ -626,6 +626,9 @@ only stating it.
   gives why the test must be the soul's own, since a spiritual truth cannot be
   checked by others' agreement, "an experience with God is intimate and
   personal"; 2018-08-06-af-solomon, "must test the truth in their own way";
+  2018-10-23-af-andrew, "So you must discern for yourselves, beloved souls,
+  what is of God and what is not?" with the soul's own growth as the means,
+  though not set against what others say;
   2019-01-30-af-jesus, "always test the truth that comes," there for what
   comes through mediums. It touches `divine-love-mediumship`, which locates
   verification in the soul, and the cost side of `spiritual-fellowship`,
@@ -803,7 +806,8 @@ only stating it.
   my beloveds." 2017-09-15-af-aekarius draws a consequence from it, "The
   possibilities of perception and awareness and understanding are unlimited
   for the capacity to receive Divine Love is unlimited." 2017-09-25-af-augustine,
-  "a journey that is infinite with no limitations".
+  "a journey that is infinite with no limitations"; 2018-10-23-af-andrew,
+  "for this journey is for all eternity."
 - `worthiness-as-gate`, what a person believes about being loved sets the
   limit on what they can receive from God. Seen: 2016-10-26-af-augustine, in a
   clause, "each and every one of you is worthy, is precious and beautiful.

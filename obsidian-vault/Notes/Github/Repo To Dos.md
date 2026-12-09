@@ -6,10 +6,6 @@ Message notes don't appear on website
 
 # Messages with no chains log entry
 
-## Priority
-
-- 2018-10-23-af-andrew | Seek Harmony Through God's Love (all creation is drawn to harmony except mankind; likely a member of `world-in-harmony-with-gods-laws`)
-
 ## 2015 (157)
 
 - 2015-03-27-af-confucius | You Are All Members of a Family
