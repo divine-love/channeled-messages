@@ -71,6 +71,11 @@
   snowflake, and the whole a kaleidoscope whose progression "is infinite."
   Witnesses. 2015-10-12-af-augustine, the expansion without end, "This
   awareness, this consciousness goes on for all eternity";
+  2016-12-05-af-keea-atta-kem, the faculties used and not only opened, "the
+  faculties of your souls have been exercised and utilized";
+  2016-12-08-af-augustine, the first thing an awakened soul gains, "a greater
+  sensitivity to the energetic conditions of this material world and to what
+  influences surround you as you move through the world";
   2016-12-12-af-augustine, sensing God's Will, "the faculties that enable you
   to hear and see and understand in a clear way what that will is";
   2016-12-21-af-alec-gaunt, the perceptions flowering as the Love ignites the
@@ -79,6 +84,11 @@
   self," "not of the mind but a knowing of the soul";
   2017-05-11-af-jesus, the awakened soul known by what it does, "a soul
   awakened knows far greater than the greatest minds on your planet";
+  2017-05-21-af-aekarius, "As your souls are awakened in love, so your souls,
+  the faculties of your soul become ignited, opened, they become a part of
+  your reality"; 2017-06-28-af-augustine, "those faculties deep within you
+  come alive"; 2017-07-03-af-andrew, the Love "igniting the mind of your soul,
+  the perceptions and faculties of the soul";
   2017-07-16-af-seretta-kem, gifts of perception beginning as the light
   grows, "you feel waves of insight and emotion, of understanding and
   knowing";
@@ -93,6 +103,9 @@
   2017-09-18-af-augustine, "the Divine Love opens those faculties and
   capacities of your soul"; 2017-09-23-af-faith-nyquist, faith as one of
   them, "a capacity of the soul that builds with time and experience";
+  2017-11-03-af-nikola-tesla, knowing that comes as the soul draws near God,
+  "revelations, deep understandings will come forth in your consciousness as
+  you come closer to God";
   2018-05-12-af-luke, the
   natural road's bounded development, souls who "refine their gifts in as far
   as their gifts are possibly recognized and expressed";

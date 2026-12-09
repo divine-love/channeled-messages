@@ -9,7 +9,7 @@ location:
   city: Gibsons
   region: BC
   country: Canada
-gathering:
+gathering: ""
 message_type: ["Guidance"]
 description: >
   Augustine encourages all who have committed to bringing the Truth of God's
@@ -21,7 +21,7 @@ description: >
 primary_subjects: "Confidence in the Path"
 secondary_subjects:
   - "Teaching & Sharing the Message"
-  - "Spiritual Community & Fellowship"
+  - "Supporting One Another"
   - "Humility"
 people: []
 spirits: []
@@ -50,7 +50,7 @@ excerpt: >
 collections: ["Service & Mission", "The Saints & Apostles Speak"]
 door: >
   Any small effort you make, even in prayer, is blessed ten times over by God. This is the generosity of God's Love for you
-last_edited: 2026-10-29
+last_edited: 2026-12-09
 ---
 
 I am your teacher Augustine. All those who commit to doing this work shall receive the blessings and support of the angels. How few there are in this world, who are willing to step forward in this way. How few are prepared to engage in this great task of bringing the truth of God's Love to the world in ways and means that are clear and loving and consistent. How precious are all of you, beloved souls, who have committed your soul to seeking at-onement with God through His Love.

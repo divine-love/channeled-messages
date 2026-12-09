@@ -90,7 +90,10 @@
   great Love of God sparks and brings them alive"; 2016-12-02-af-augustine,
   the purpose grasped by quieting the mind to listen to the Will of God, and
   the path walked before it is recognized, "You are already on it and some of
-  you do not realize it"; 2017-01-23-af-alec-gaunt, "As you come closer, what
+  you do not realize it";
+  2016-12-10-af-james, each one's road its own, "each follows a road which is
+  unique to them. It is for you to discover your particular road";
+  2017-01-23-af-alec-gaunt, "As you come closer, what
   comes next will become clearer"; 2017-04-20-af-augustine, the plans laid
   "within your soul" and "revealed to your consciousness in bits and drips,
   day by day"; 2017-08-05-hm-jesus, each one coming to "the clear
@@ -128,6 +131,9 @@
   felt now as a calling, "you feel the calling, you feel like you are meant
   to do something important," and chosen again now, "you have now chosen to
   utilise your gifts."
+  2017-06-23-af-seretta-kem, the soul already decided and the mind still to
+  accept it, "your souls have already chosen. It is time for your minds to
+  accept the great desires of your soul."
   2017-07-09-af-matthew, the choice made before birth and the gifts given for
   it, "You chose this before you were even incarnated. God has given you a
   purpose, a plan, the gifts and abilities to bring this forth in the world."

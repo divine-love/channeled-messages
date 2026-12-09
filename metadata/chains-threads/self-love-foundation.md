@@ -47,7 +47,10 @@
   2017-06-15-af-augustine, "For a soul that truly loves itself and is embedded
   within this pure Love of God there can be no judgment"; 2017-07-10-af-augustine,
   being precious to God as the ground for how the seekers see themselves, "See
-  yourselves as children of God, truly know this, believe it, embrace it."
+  yourselves as children of God, truly know this, believe it, embrace it";
+  2018-09-30-af-augustine, the order of the loves as what follows when mind
+  and soul come together, "In this way, you will truly love yourselves. In
+  this way, you will have a tremendous capacity to love others."
   Witnesses, compassion in place of condemnation. 2014-12-15-af-mary, "you are
   willing to condemn yourselves for those imperfections which are within and
   this my children is not required"; 2016-03-11-af-luke, "You
@@ -60,9 +63,18 @@
   "you are worthy, you are loved, and you are beautiful"; 2017-01-11-af-luke,
   "You must be patient, you must forgive yourselves"; 2017-01-23-af-alec-gaunt,
   "Have patience and compassion for yourselves, for each other";
+  2017-05-21-af-aekarius, what sounds like complaint heard as a need for love,
+  "it is really a cry for more love, to be loved and to love yourself";
+  2017-06-08-af-augustine, "Have compassion for yourselves";
+  2017-09-12-af-augustine, self-love deepening as "self-judgment,
+  self-recrimination" are shed, "you begin to love yourselves with greater
+  depth";
   2018-06-24-af-luke,
   "you must have compassion for yourselves, beloveds"; 2018-06-26-af-matthew,
-  "Stop judging yourselves. Stop condemning yourselves and condemning others."
+  "Stop judging yourselves. Stop condemning yourselves and condemning others";
+  2018-07-22-af-seretta-kem, the habit of turning on oneself named, "your
+  common response to seeing these patterns enacted in a conscious way is
+  self-deprecation and depreciation of your being."
   Witness, the subject on its own. 2016-03-16-af-seretta-kem, a short message
   wholly on it, "I hope that someday you can truly accept this, how beautiful
   you are, and to love yourselves fully with great joy and true knowledge that

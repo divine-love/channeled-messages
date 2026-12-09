@@ -26,7 +26,6 @@ secondary_subjects:
   - "Readiness & Spiritual Maturity"
   - "Sanctuary & Sacred Space"
   - "Overcoming Fear & Doubt"
-  - "Service, Ministry & Being a Channel of Love"
 people: []
 spirits: []
 keywords: ["critical juncture", "window of opportunity", "trustees", "negotiation", "resistance", "breakthrough", "the writing is on the wall", "harmony", "prayer into action", "threshold", "a piece of the puzzle", "letting go of barriers", "walk naked as a child", "protection", "visions"]
@@ -57,7 +56,7 @@ door: >
   Years of prayer have brought you to a door standing open. The last barrier
   left is the one you are still holding.
 collections: ["Service & Mission"]
-last_edited: 2026-08-06
+last_edited: 2026-12-09
 ---
 
 God bless you, I am Faith. Yes, you have come to a critical juncture in your efforts to bring God’s Will into my home and you are somewhat anxious because you, like us, see the window of opportunity that is laid before you and you wonder when to act and how to act. What are the barriers in your way?

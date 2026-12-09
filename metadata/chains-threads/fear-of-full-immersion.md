@@ -53,11 +53,19 @@
   as you never have been before"; 2016-05-02-af-andrew names the holding back
   without diagnosing the fear, "Do not hold back from God, but open yourself
   completely to His Touch," the fear that 2016-08-15-af-alec-gaunt diagnoses;
+  2016-12-08-af-confucius places the holding back in the mind's need for
+  control, "their minds struggling for control and yet it is indeed this
+  release of that need for control and mental surety that will bring greater
+  understanding";
   2017-05-11-af-jesus names vulnerability as the cost of the full opening, "In
   this opening comes a great vulnerability and an acknowledgment of those
   conditions within your souls that are not in harmony with God," where the
   Foundation treats vulnerability as an imagined loss and Jesus treats it as a
-  real requirement, promotable if a message develops that difference.
+  real requirement, promotable if a message develops that difference;
+  2018-07-22-af-seretta-kem, the feared loss reaching existence itself, "there
+  is such fear that without this you will not continue to exist," with the
+  call to live this Love "not in half measure, not in three quarters measure
+  but in full measure."
   Sighting, Chrysalis-shaped and kept for what it may become.
   2016-09-09-af-francis-of-assisi is not a Chrysalis, and the reason is scope
   rather than content: it is a pastoral aside to one man and it opens nothing.

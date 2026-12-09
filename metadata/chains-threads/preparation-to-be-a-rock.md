@@ -83,18 +83,46 @@
   have within you a compass." The preparation is therefore inner rather than
   informational, which clears the expectation that being a rock depends on
   knowing the future.
-  Witnesses. 2015-01-05-af-andrew, the readying felt as restlessness before "a
+  Witnesses.
+  2014-07-26-af-augustine, the readying worked through the soul's own sight,
+  "You will understand to some extent the events to come and will adjust
+  accordingly";
+  2015-01-05-af-andrew, the readying felt as restlessness before "a
   year of great change," "This is because God is preparing you";
   2015-05-18-af-augustine, readiness for what is coming tied to the
   soul's strength, "if you cannot rise above this to that soulful awareness,
   you will have great difficulties adjusting and dealing with what is to
-  come"; 2015-12-21-af-peter, the readying and the rock in a few sentences,
+  come";
+  2015-10-26-af-faith-nyquist, guidance given ahead of the work, "in subtle,
+  yet powerful ways to help you along your path and the work that awaits you";
+  2015-12-21-af-peter, the readying and the rock in a few sentences,
   "You will become important anchors in this world for God to utilize, to
-  bring stability"; 2016-09-05-af-andrew, with the widening detail that others
+  bring stability";
+  2016-03-16-af-jesus, the readying named and given its content, "This is
+  preparation for what is to come and we need for you, my beloveds, to be
+  strong and clear, unfettered by error and the human condition";
+  2016-05-16-af-simon, the soul's wisdom as what will steer through the coming
+  changes, "you will need the wisdom of your soul to navigate these changes
+  and adjust to that which is coming"; 2016-08-02-af-augustine, "the time
+  grows short for you to reach out into the world"; 2016-08-26-af-augustine,
+  the seeker's own steadiness when outward security is gone, "when all that
+  around you changes and your comfort and your sense of security is gone
+  you're able to have this strength within you"; 2016-08-26-af-jesus, the
+  circle "poised upon a threshold," much of the readying already done;
+  2016-08-27-af-augustine, "The time grows short, the need is great";
+  2016-09-05-af-andrew, with the widening detail that others
   unknown are coming to join the work; 2016-09-06-af-mary, which names
   at-onement specifically as the qualifying condition, more doctrinally
-  precise than the thread's usual framing; 2016-10-15-af-seretta-kem, the
-  readying strand of an earth-changes message, carried with the fence;
+  precise than the thread's usual framing;
+  2016-09-14-af-augustine, what the inner readying is made of, "it is time to
+  step ever further forward upon this Path, to walk with maturity, wisdom and
+  strength"; 2016-10-15-af-confucius, "though the storm rages around you,
+  God's love and protection, His peace and Light, surround you";
+  2016-10-15-af-seretta-kem, the readying strand of an earth-changes message,
+  carried with the fence;
+  2016-12-07-af-jesus, the gathering itself as the readying, "you have been
+  brought together to be replenished and nourished, strengthened and to
+  strengthen your bonds together for indeed you will need one another";
   2016-12-28-af-alec-gaunt, "for you will be a rock. You will be steady in the
   storms to come," with awareness of the world asked for alongside the gaze
   on God; 2017-01-15-af-peter, "You must prepare within yourselves," with the
@@ -117,6 +145,9 @@
   guide you through even the darkened times";
   2017-09-24-af-seretta-kem, the readying done by spirit inside each one, "We
   continue to prepare you, each one, even those who are travelling";
+  2018-01-21-af-professor-salyards, "You are being well prepared, my friends,
+  to bring this message of Truth in conjunction with the earth changes that
+  are coming";
   2019-02-21-af-elijah, the prepared souls as anchors that hold one
   another, "As you hold on to one another as the winds blow, so you will
   support and save many from the coming changes," with the bonds forged now

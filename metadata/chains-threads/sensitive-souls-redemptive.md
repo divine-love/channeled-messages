@@ -31,12 +31,19 @@
   sensitivity-and-absorption claim in passing, the thread's territory without
   its argument; 2017-01-11-af-luke, the sensitivity given by the Love's touch
   and not to be carried as weight, "do not let these things be a burden to
-  you, my beloveds"; 2017-07-22-af-seretta-kem, the sensitive who "prefer the
+  you, my beloveds";
+  2017-05-21-af-aekarius, feeling deeply as a sign of growth, "You feel, my
+  beloveds, you feel";
+  2017-07-22-af-seretta-kem, the sensitive who "prefer the
   quiet life" asked to step into the world all the same, "But God has
-  different ideas, plans for you"; 2019-01-21-af-augustine carries the sorrow
-  facet pastorally,
-  "do you not feel saddened that your brothers and sisters cannot experience
-  this Holy Blessing."
+  different ideas, plans for you";
+  2018-07-14-af-seretta-kem, the sensitive as those who take up the call, "it
+  is those who are sensitive and have acute feelings and intuitions,
+  understandings of the soul, who take on this invitation from God to be a
+  channel for the truth";
+  2019-01-21-af-augustine carries the sorrow facet pastorally, "do you not
+  feel saddened that your brothers and sisters cannot experience this Holy
+  Blessing."
   Fences. Against `opposition-to-the-light-worker`: that thread is the
   opposition a soul's Light provokes and the response to it, including the
   daily fortress of prayer under targeting; this one is the sensitive soul's

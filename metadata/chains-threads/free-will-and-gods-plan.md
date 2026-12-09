@@ -108,7 +108,17 @@
   "You are able to choose, to make of this world what you will";
   2017-03-27-af-james, the seeker's own will set against "the will of all
   humanity which has built a great wave of energy, direction and purpose that
-  is not of God but of man"; 2017-09-13-af-keea-atta-kem, the world brought
+  is not of God but of man";
+  2017-05-22-af-andrew, the willing soul as the way the plan is carried, "God
+  needs many instruments, many instruments that are willing to do so";
+  2017-06-06-af-seretta-kem, the plan meeting the world's choices, "like any
+  plan in this world it is subject to the influences and variables of this
+  world," yet carried out through willing people, "God's Will will manifest
+  through your lives into this world"; 2017-06-14-af-augustine, trusting that
+  God leads the work, "to have faith that all is guided by God, that you are
+  merely enacting God's Will and in so doing expressing your own soul's
+  desires";
+  2017-09-13-af-keea-atta-kem, the world brought
   back to harmony while people keep their free will, "This does not mean that
   their free will be suspended"; 2017-09-15-af-matthew, the plan worked
   through willing people on both sides of life, "He has many instruments

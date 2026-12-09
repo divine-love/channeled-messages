@@ -98,8 +98,14 @@
   God away, you push love away"; 2016-12-02-af-augustine, "rather than insist
   that another change, love them, be the Love"; 2017-01-16-af-keea-atta-kem,
   learning "to not judge those who you find different in this world" and to
-  let each soul walk its own path; 2017-07-16-af-seretta-kem, judging others
-  falling away as judging oneself does, "As the inner judgments fade away";
+  let each soul walk its own path;
+  2017-05-13-af-yogananda, bias against another's truth, "Do not let your
+  biases get in the way of your acceptance of the Truth";
+  2017-05-21-af-aekarius, judging others as a sign of not yet accepting
+  oneself, "it is because you still cannot accept your own beautiful being in
+  perfect love";
+  2017-07-16-af-seretta-kem, judging others falling away as judging oneself
+  does, "As the inner judgments fade away";
   2017-09-12-af-leytergus, not judging those who seek truth another way, since
   there are "many routes to take to God";
   2017-09-24-af-seretta-kem, Love chosen in place of the old judging, "It is

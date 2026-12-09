@@ -36,15 +36,16 @@
   penetrate this light," and a person who knows who they are is not touched,
   "they will not touch you because you will know who you are, you will know
   that God is guiding you".
-  Witnesses, human hostility offered as precedent. 2016-09-11-af-francis-of-
-  assisi and 2016-09-12-af-jerome both give their own rejection to the same
-  man, Francis shunned and thought "not right within my mind" and answering
-  with persistence and disregard, Jerome martyred and converting his own fate
-  into a prediction, "it is very unlikely you will have my fate, still the
-  arrows of criticism and scorn will come your way." The scorn in both is
-  human and undirected, and it is in scope: a servant's exposure to scorn is
-  one of the three directions the opposition comes from, alongside the
-  organized forces and the energies drawn by the seeker's own reactivity.
+  Witnesses, human hostility offered as precedent.
+  2016-09-11-af-francis-of-assisi and 2016-09-12-af-jerome both give their own
+  rejection to the same man, Francis shunned and thought "not right within my
+  mind" and answering with persistence and disregard, Jerome martyred and
+  converting his own fate into a prediction, "it is very unlikely you will
+  have my fate, still the arrows of criticism and scorn will come your way."
+  The scorn in both is human and undirected, and it is in scope: a servant's
+  exposure to scorn is one of the three directions the opposition comes from,
+  alongside the organized forces and the energies drawn by the seeker's own
+  reactivity.
   2018-09-01-af-augustine gives the same split reaction to the light itself,
   "Some are intrigued, while others respond with suspicion, some with anger
   because you challenge the world."
@@ -63,14 +64,16 @@
   cause disharmony"; 2017-08-13-af-augustine, "each of you have doors open
   within you that allow these conditions that are not altogether in harmony
   to affect you".
-  Witnesses, human hostility not taken in. 2017-07-12-af-seretta-kem,
-  derision "reflecting their own state of being," met with patience, "be
-  patient with those who are impatient with you"; 2017-07-16-af-seretta-kem,
-  "attacks from unexpected places" met by caring for how one sees oneself,
-  "It matters not the opinions of others. What matters is the opinion you
-  have of yourself"; 2017-09-17-af-helen-padgett, "do not feel their blows,
-  for these things cannot really hurt you unless you provide within your mind
-  a place for them to reside".
+  Witnesses, human hostility not taken in.
+  2016-12-10-af-james, people who do not understand met with no reaction,
+  "Some will be puzzled by your motivations and actions but pay them no heed";
+  2017-07-12-af-seretta-kem, derision "reflecting their own state of being,"
+  met with patience, "be patient with those who are impatient with you";
+  2017-07-16-af-seretta-kem, "attacks from unexpected places" met by caring
+  for how one sees oneself, "It matters not the opinions of others. What
+  matters is the opinion you have of yourself"; 2017-09-17-af-helen-padgett,
+  "do not feel their blows, for these things cannot really hurt you unless you
+  provide within your mind a place for them to reside".
   Fences. Against `sensitive-souls-redemptive`, whose claim is that the
   indwelling Love is passive protection and sensitivity a strength: this thread
   is about what opposes and how it is met, not about who the sensitive soul is.

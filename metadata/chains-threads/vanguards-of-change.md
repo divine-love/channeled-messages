@@ -80,12 +80,22 @@
   you with all the loving souls," which is what Jesus said in
   2016-01-08-af-jesus; 2016-12-01-af-john-the-beloved, "the doors will open
   and you will find your way as disciples of the Master," for souls "destined
-  to be lights in the world"; 2017-02-12-af-augustine, travel to knit the
-  network, "God has entrusted you with this job, this role," and "to travel
-  in order to forge those connections"; 2017-03-27-af-james, "you are at the
-  front of this line, this wave of change, and this is not easy";
+  to be lights in the world";
+  2016-12-05-af-keea-atta-kem, travel to every continent, "Many of you will
+  travel to many places, to all the continents of the world";
+  2016-12-08-af-confucius, the road widened for those who follow, "the more
+  there are of you, my beloveds, the wider will be the road, the easier it
+  will be for those who follow"; 2016-12-09-af-martin-luther, "It will lift
+  you up in surprising ways and carry you to surprising places and set you
+  down where you are needed";
+  2017-02-12-af-augustine, travel to knit the network, "God has entrusted you
+  with this job, this role," and "to travel in order to forge those
+  connections"; 2017-03-27-af-james, "you are at the front of this line, this
+  wave of change, and this is not easy";
   2017-04-20-af-augustine, "surprising opportunities, unanticipated, that will
   allow you to take this leap forward in a very overt and recognized way";
+  2017-05-19-af-gandhi, "There is a great door that is about to open, my
+  friend, for you in service";
   2017-07-09-af-matthew, the circle "guided to those places in this world
   where you are needed"; 2017-07-30-af-seretta-kem, the circle sent "into the
   parched lands of this world"; 2017-08-01-af-augustine, the calling put as a
@@ -93,6 +103,8 @@
   2017-09-10-af-paul-of-tarsus, every willing soul called out into the world,
   "God is recruiting each and every soul who is willing to step forward in
   this way," with "This is not a time to hide away from humanity";
+  2017-09-12-af-confucius, "many doors will open, many opportunities to speak
+  and to love, to bring Light and Peace";
   2017-09-13-af-keea-atta-kem, the circle guided to scientists, leaders and
   "those who have influence in this world," "You will be guided to these
   individuals"; 2017-09-17-af-helen-padgett, "You will walk through many

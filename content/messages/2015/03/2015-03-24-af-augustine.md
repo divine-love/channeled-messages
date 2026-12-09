@@ -23,9 +23,9 @@ description: >
 primary_subjects: "Free Will & Human Error"
 secondary_subjects:
   - "Divine Plan & Timing"
-  - "Preparation for Earth Mission"
+  - "Being a Channel of Love"
   - "Redemption of Humanity"
-  - "Celestial Governance & Spiritual Law"
+  - "Law of Free Will"
 people: []
 spirits: []
 keywords: ["fate", "free will", "cause and effect", "circuitous routes", "orchestration", "willing souls", "New York", "new chapter", "generations", "darkness", "injustice", "angels busy", "manifestation", "redemption of mankind"]
@@ -56,7 +56,7 @@ excerpt: >
 collections: ["The Saints & Apostles Speak"]
 door: >
   There is fate and yet there is no fate. God sees all and anticipates all, and in time, His Will is enacted
-last_edited: 2026-12-08
+last_edited: 2026-12-09
 ---
 
 My beloved souls, it is your teacher, Augustine. So we embark on another adventure together, which will in time open up into a whole entire chapter and many series of events which you will not anticipate but will unfold as the will of God manifests in your lives and in this place. Do not try and anticipate these events but accept and go upon your guidance, allow this flow of God's will to manifest as it should be in all its beauty and grace and perfection. Indeed, this instrument has thanked God for all the series of events that have brought him and his dear mate here, and this is an insightful prayer of gratitude for many things, many acts and actions had to take place for you to arrive at this very moment, and the angels indeed are kept very busy to orchestrate many, many things in this world and at times to allow the results to take place that are required may take circuitous routes and more time than anticipated and different players.

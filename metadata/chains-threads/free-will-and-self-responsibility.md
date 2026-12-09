@@ -68,6 +68,10 @@
   repetition can be found; 2016-12-05-af-augustine, the choice to follow
   guidance with no penalty for refusing, "it is always your choice. If you
   refuse, it does not mean that God loves you any less";
+  2017-06-12-af-seretta-kem, the choice above everything else given, "the most
+  powerful element of all is your free will, your choice," for "every moment
+  is a choice"; 2017-06-23-af-seretta-kem, the instructions offered and not
+  forced, "it is your choice to follow or not";
   2017-07-12-af-seretta-kem, the non-coercion with the cost of resisting it,
   "God always allows you to choose, my beloveds. He does not force anything,"
   and "It is your will, beloveds, that causes pain"; 2017-08-07-af-augustine,
@@ -78,7 +82,13 @@
   must be your desire"; 2017-09-20-af-keea-atta-kem, "God waits for you to
   ask, to pray and to seek and to find this communion";
   2017-09-24-af-lotus-blossom, the pain of knowing and not changing, "You will
-  suffer because you resist change and you resist God's Call to change."
+  suffer because you resist change and you resist God's Call to change";
+  2018-06-24-af-luke, "it is always your decision that brings the healings and
+  upliftments and blessings that you so desire"; 2018-07-14-af-seretta-kem,
+  the one thing in the way, "the only thing that stands in the way of this
+  healing, this journey towards harmony, are your insistence upon holding on
+  to error and darkness"; 2018-07-22-af-seretta-kem, "God and His angels will
+  respond accordingly for your choice is all powerful."
   Witnesses, the assistance gate. 2015-03-23-af-goldie, help given on the
   asking, "Ask for help, and I know that you do, help will be given";
   2016-09-14-af-augustine, help gated on the
@@ -87,13 +97,18 @@
   you to climb back out of your condition";
   2016-10-16-af-augustine, the same gate with its law attached, "When you ask
   for our help you receive it... this is how the Law of Attraction works."
+  2017-09-12-af-martin-luther, why the spirits will not do the work for the
+  seeker, "The angels cannot spoon feed you forever. This would not facilitate
+  a strengthening of your being."
   2017-09-17-af-seretta-kem, the healing waiting on the soul's own yes, "It is
   for you to say, 'Yes, I accept and I desire this.' Not from your minds, my
   beloveds, but from deep within your soul." 2017-09-20-af-augustine, the
   spirits' help going to the one who wants it, "Those who are willing, who
   have within them a strong desire to know God have the benefit of the angels
   and of the bright spirits," with the blessings "only restricted by your own
-  desire and effort."
+  desire and effort." 2017-12-18-af-martin-luther, help that waits on a
+  conscious asking, "You will receive all the assistance that you require if
+  asked. You must consciously ask."
   Witnesses, the release from other people's choices. 2015-11-02-af-augustine
   states as part of daily choosing what 2016-04-04-af-augustine develops,
   "each soul has their own unique journey in life and lessons to be learned."
@@ -103,6 +118,10 @@
   the released seeker does instead, "it is your responsibility to lead your
   own soul into the light and in so doing you become an example for other
   souls and it then becomes their choice to open their eyes and to see."
+  2017-12-12-af-seretta-kem applies the release to sharing the Truth, "It is
+  not your responsibility to ensure that they follow one route or another,
+  merely that you give them the Truth of the Father's Love and demonstrate to
+  them your own Light and understanding."
   Fences. Against `free-will-and-gods-plan`: that thread is God's
   orchestration of His plan across generations through willing souls; this one
   is the individual's own will as the pivot of their own healing. The

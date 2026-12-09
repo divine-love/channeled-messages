@@ -52,6 +52,10 @@
   teaches, "So you build your fortresses, you encapsulate yourself in fear and
   judgment," worn because the world is hard, "we recognize the conditions of
   this world."
+  2017-12-12-af-seretta-kem has the armour as what seals the soul off from
+  God, with God still finding a way in, "these encrustations are like an armor
+  protecting the soul and sealing off the soul from God. Yet God may find a
+  way through this seemingly impenetrable condition of encrustations."
   Fences. Against `fear-of-full-immersion`, which is the fence that resolves
   the scope question raised four times: that thread argues why a soul will not
   go all the way into the Love and what it believes it will lose, and it keeps

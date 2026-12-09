@@ -67,21 +67,32 @@
   eternity-perspective reframe in blessing form, "This gradual awakening...
   may feel at times tedious or slow, but you grow with each step... and that
   awakening, my beloveds, is swift in terms of the measure of eternity," and
-  stands in the Foundation section; 2016-10-26-af-augustine states it plainly,
-  "It does not come all at once, my beloveds. It comes with each prayer, each
-  longing you make to God";
+  stands in the Foundation section;
+  2016-04-02-af-jesus, "This comes gradually";
+  2016-10-26-af-augustine states it plainly, "It does not come all at once, my
+  beloveds. It comes with each prayer, each longing you make to God";
   2016-11-21-af-confucius itemizes what changes each time, "your consciousness
   shifts, your soul awakens, your understanding grows, your perceptions deepen
   and you are changed"; 2016-11-29-af-andrew, "Bit by bit, incrementally you
   will rise up above your own human condition," with the reassurance "You are
-  further along this journey than you may think"; 2017-01-11-af-luke, "This
-  is an incremental unfolding and opening of the channel of God's Love within
-  you"; 2017-01-23-af-alec-gaunt, "Each new awareness, though ever so faint,
-  is a jewel," with one day "different from the next"; 2017-03-27-af-james,
-  "at times it is a struggle and at times it is a joy, but you are always
-  moving forward"; 2017-05-11-af-jesus names and dignifies the gradual road,
-  "in many cases it is a gradual experience. Bit by bit, you continue to inch
-  your way forward";
+  further along this journey than you may think";
+  2016-12-05-af-keea-atta-kem, the slowness given two reasons, momentum,
+  "think of it as creating a wheel in motion, think of the momentum that is
+  required," and readiness, "this takes time for you to be ready to receive
+  them"; 2016-12-08-af-augustine, "This is an incremental journey and
+  awarenesses come bit by bit"; 2016-12-08-af-confucius, the pace quickening
+  as momentum builds, "It comes step by step and there is much to follow and
+  will come quickly and swiftly as you gain momentum in the transformation of
+  your souls";
+  2017-01-11-af-luke, "This is an incremental unfolding and opening of the
+  channel of God's Love within you"; 2017-01-23-af-alec-gaunt, "Each new
+  awareness, though ever so faint, is a jewel," with one day "different from
+  the next"; 2017-03-27-af-james, "at times it is a struggle and at times it
+  is a joy, but you are always moving forward"; 2017-05-11-af-jesus names and
+  dignifies the gradual road, "in many cases it is a gradual experience. Bit
+  by bit, you continue to inch your way forward";
+  2017-05-20-af-jesus, "And it will build, this blessing, this life will build
+  within your soul";
   2017-07-16-af-seretta-kem, prayer that seemed to change nothing not wasted,
   "if you could see the light within you, you would know that those hours
   were not wasted"; 2017-07-30-af-augustine, a first touch "somewhat mild"
@@ -96,14 +107,24 @@
   mediocrity";
   2017-08-20-af-augustine, growth a little at a time, the way a child grows
   more at home in the world, "This is the way of the world and the way of
-  growth"; 2017-09-10-af-seretta-kem, those the circle helps waking a little at
+  growth";
+  2017-09-10-af-seretta-kem, those the circle helps waking a little at
   a time, "that their understanding may come in increments";
+  2017-09-12-af-augustine, "Divine Love incrementally builds within you";
+  2017-09-12-af-martin-luther, the seeker with "one foot upon the Divine Path
+  and one foot in the human condition," still moving forward, "the progress
+  continues forward and you become a little stronger with each day";
   2017-09-15-af-aekarius, the two minds joining slowly, "you cannot expect
   this synthesis to happen overnight, it happens gradually, it happens
   incrementally"; 2017-09-21-af-seretta-kem, the steady pace that is still
   uneven, "it is often hit and miss, erratic as you struggle to find your way
   to God"; 2017-09-25-af-matthew, "it will come in increments slowly,
   gently but powerfully";
+  2017-12-18-af-martin-luther, momentum built through successes and failures,
+  "In this effort and in these successes a momentum will build and the
+  transition will come"; 2018-06-24-af-luke, the back and forth, "At times you
+  allow these conditions to get the better of you and at other times you are
+  able to overcome";
   2018-07-14-af-seretta-kem, "this is a slow process, incremental in nature.
   It does not come all at once but in bits and pieces";
   2018-10-09-af-seretta-kem states the beginning as almost imperceptible, "In

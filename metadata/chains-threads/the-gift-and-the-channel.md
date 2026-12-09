@@ -108,7 +108,11 @@
   trust as part of "the preparation for Direct Voice"; 2017-08-12-hm-confucius,
   what will come waiting on the circle's harmony, "all are factors that will
   be of great importance to what exactly will be presented, and what the steps
-  are"; 2017-08-20-af-augustine, faculties for the work opening as the circle
+  are";
+  2017-08-13-af-augustine, the gift asking for the whole person, "It requires
+  that you do indeed climb those stairs into light, in every aspect of your
+  life and being";
+  2017-08-20-af-augustine, faculties for the work opening as the circle
   keeps praying together, "as you continue to pray and sincerely come together
   in love and harmony"; 2017-09-19-af-samuel, the Truth made ready before the
   gift draws people, "when the manifestations come forth that are planned,
@@ -118,9 +122,8 @@
   seek to be ever closer to God so these gifts may manifest through you";
   2017-09-24-af-seretta-kem, the gift waiting on lives that match the Truth,
   "if you are to be an ambassador of this Truth, you must live accordingly";
-  2017-10-25-af-yogananda,
-  the Truth
-  carried "whether you are endowed with the gift of Direct Voice or not";
+  2017-10-25-af-yogananda, the Truth carried "whether you are endowed with the
+  gift of Direct Voice or not";
   2018-06-24-af-luke, "But first you must be the epitome of this Love."
   Fences. Against `divine-love-mediumship`: that thread is how a medium
   becomes a clear channel and why every message comes through a person; this

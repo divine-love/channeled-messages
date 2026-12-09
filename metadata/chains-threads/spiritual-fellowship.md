@@ -83,6 +83,9 @@
   to bond together in love for you need one another"; 2016-12-05-af-augustine,
   the gathering as what holds the awakening in place, "you come together
   because your souls draw you together to reinforce this new awakening";
+  2016-12-10-af-andrew, what the bond gives after the gathering ends, "With
+  this bond between your souls you now have access to more powerful channels
+  of love to support you";
   2017-01-02-af-jesus, the bond as a shared experience of the Love, "you are
   forever bonded in this Love for you are each touched deeply in this way";
   2017-02-12-af-augustine, a gathering held by the felt blessing across
@@ -93,6 +96,12 @@
   this great Law of Attraction"; 2017-03-05-af-luke, a diverse circle drawn
   together by the soul whatever the mind holds, "No matter the thoughts of
   the mind... it is the soul that draws you together";
+  2017-05-20-af-jesus, many seeking the company of others who pray, "I urge
+  you to come together in love, seek the fellowship that comes with prayer and
+  longing together"; 2017-05-21-af-mary, "there will be times in the future
+  where you will need one another and you will help one another";
+  2017-06-24-af-confucius, no one carrying the work alone, "It does not
+  require for one to carry all but all to carry each other in this effort";
   2017-07-09-af-matthew, "you will need one another in the coming times, for
   strength, for wisdom, guidance, support and fellowship";
   2017-09-15-af-matthew, the ones who travel with her giving what she needs

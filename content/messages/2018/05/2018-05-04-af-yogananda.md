@@ -9,7 +9,7 @@ location:
   city: Punaluu
   region: HI
   country: United States of America
-gathering:
+gathering: ""
 message_type: ["Guidance"]
 description: >
   Yogananda speaks personally to one member of the circle, affirming that God
@@ -21,7 +21,7 @@ description: >
 primary_subjects: "Unique Soul Gifts"
 secondary_subjects:
   - "Divine Plan & Timing"
-  - "Service, Ministry & Being a Channel of Love"
+  - "Teaching & Sharing the Message"
   - "Faith & Trust"
 people: []
 spirits: []
@@ -55,7 +55,7 @@ excerpt: >
 collections: ["Letters from History", "Service & Mission"]
 door: >
   Everything has led to this point. From this point many things will flow in harmony. You will not have to struggle to find your way - the path will open
-last_edited: 2026-10-29
+last_edited: 2026-12-09
 ---
 
 I was pleased that you reviewed my message of some months back and my invitation to proceed to India to do your work. As you can see, God has timing in His Plans, the sense of the right time and the right place, the right attitude and the right motivation. It is important to take all of these things into consideration when one dedicates oneself to service to humanity.

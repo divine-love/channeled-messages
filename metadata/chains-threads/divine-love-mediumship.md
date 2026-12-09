@@ -56,7 +56,9 @@
   "written by me, but not of me, but by spirit who used me... in ways similar
   to that way I use this instrument", drawing the line from the archive's
   historical root to its present channel.
-  Witnesses. 2016-03-31-af-judas, why the truth cannot be demonstrated;
+  Witnesses. 2015-08-20-af-james-padgett, his own doubt as the receiving
+  instrument, "It took me some years to believe that what was being written
+  was true"; 2016-03-31-af-judas, why the truth cannot be demonstrated;
   2016-04-12-af-keea-atta-kem, the rapport-and-influence claim;
   2016-08-31-af-martin-luther, flagged promotion watch;
   2016-10-16-af-augustine, the every-soul avenue and the modes it uses;
@@ -67,6 +69,9 @@
   focussed";
   2017-05-13-af-yogananda, a rapport with a living man already under way from
   the spirit's side, "we have many conversations in spirit as you sleep";
+  2017-06-14-af-augustine, the gift shaped by the soul that carries it, "When
+  one prays and develops their souls in the flow of God's Love it changes
+  every gift";
   2017-07-09-af-matthew, each member of a circle able to hear from the angels
   given to them, "Each of you has the capacity to receive guidance from these
   angels who are assigned to you"; 2017-09-10-af-augustine, a daily appointment

@@ -9,11 +9,11 @@ location:
   city: Gibsons
   region: BC
   country: Canada
-gathering:
+gathering: ""
 message_type: ["Guidance"]
 description: >
   Alec Gaunt adds his encouragement to the group, affirming that surprising turns of events await those who continue riding the wave of God's Love and pursuing His work in the world. He holds up a vision of what the world would be if all people could trust, give, and share with one another in love, and calls each soul to walk in the world as a loving channel acknowledging the beauty and uniqueness of every person they meet.
-primary_subjects: "Service, Ministry & Being a Channel of Love"
+primary_subjects: "Being a Channel of Love"
 secondary_subjects:
   - "Perseverance & Steadfastness"
   - "Unity in Diversity"
@@ -40,7 +40,7 @@ excerpt: >
 door: >
   What if every soul acknowledged every other in their beauty? That is what the world is meant to be.
 collections: []
-last_edited: 2026-06-26
+last_edited: 2026-12-09
 ---
 
 ... and I too wish to add my love and my appreciation for your efforts, beautiful souls, and I want you to know that many surprising turn of events will take place in your lives as you continue on as you do in pursuing God's Love, in exploring the possibilities of being His channel of Love in the world. Yes, you are riding a wonderful wave of Light and Love and it will bring you to many beautiful souls and wonderful places and great circles of Love and Light in your world. I merely wish to encourage you to carry on in your prayers and efforts, in your desire to connect with one another and to share with one another in loving ways. For how different the world would be if all the peoples of the world were able to do this with one another - trusting in love, giving in love, sharing your thoughts, your efforts, your desires, your Light, your gifts, the beauty of your souls. This is what is meant to be, my beautiful children, to walk in the world in this way, to acknowledge every soul in their beauty and their uniqueness, to truly be a channel of Love in the world.

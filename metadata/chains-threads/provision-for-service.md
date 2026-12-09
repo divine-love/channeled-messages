@@ -55,11 +55,17 @@
   undertaking, "God will provide you with the means to deal with any and all
   circumstances but you must have faith that this will be so," in a message
   that also states what is asked as a short list;
+  2016-12-10-af-james, the assurance given to those who answer the call, "Know
+  that God has you firmly in His grasp and will guide you through. You will
+  not suffer"; 2017-05-19-af-gandhi, "God will give all that is required for
+  those who are willing to serve";
   2017-06-06-af-seretta-kem promises provision for the Direct Voice work and
   the hard times around it, "Your material needs will be met, the needs of
   your soul and spirit, all will be provided," and ties it to the people's
   part, "All the resources that are available to us are available to you if
   you so elect to receive, to act in this responsible manner";
+  2017-06-24-af-confucius, "the Angels will be in full support of you and will
+  give you what you require to fulfill your roles in this venture";
   2017-07-22-af-seretta-kem, the same work promised all it needs when the
   circle is in harmony, "In this harmony and one voice, all will come that is
   required for you to be successful in this venture";
@@ -68,7 +74,10 @@
   shall be provided for the Truth you have to give is precious";
   2017-09-24-af-seretta-kem, "God will provide the power and the blessings
   needed for your success," while the servants clear away "all those
-  obstacles that may inhibit the flow of these gifts and blessings from God."
+  obstacles that may inhibit the flow of these gifts and blessings from God";
+  2018-01-21-af-professor-salyards, "those who are willing and eager to do
+  this work will be given all means necessary to accomplish these tasks and
+  bring forth these Truths."
   Sighting, kept for the fence it marks. 2016-09-13-af-goldie, "God will bring
   towards you as you move towards His intention there will be many blessings,
   experiences and opportunities to serve," which is opportunity rather than

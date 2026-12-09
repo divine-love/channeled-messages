@@ -89,14 +89,25 @@
   a balancing of the world, a healing of this planet"; 2016-12-07-af-andrew,
   the world and the soul changing together, "The world is changing and you are
   changing," with the Earth to be "healed and brought back into balance";
+  2016-12-08-af-augustine, the cause and the limit together, humanity having
+  "ignored the laws of God's creation," and yet "This is not to say that there
+  will be a collapse," for "God in His Mercy will give all an opportunity to
+  rebuild in a more harmonious way";
   2017-01-15-af-peter, the cause as humanity's collective will and its
   "desire for the material above all else," the remedy placed outside human
   effort, "these dilemmas, beloved souls, cannot be cured by the will of man";
+  2017-06-23-af-seretta-kem, the change as a wave from God for healing, not
+  for ruin, "God is sweeping over this Earth a great wave that will disrupt
+  the conditions that mankind has built and bring about greater harmony and
+  healing";
   2017-07-17-af-augustine, the fires outside the window as "a manifestation of
   a lack of Love," with the change beginning in the seeker's "own inner world
   and thus the world around you"; 2017-09-10-af-seretta-kem, the world falling
   apart to make room for the new, "allowing this new Light, this new harmony,
-  this new Love to blossom and heal this world".
+  this new Love to blossom and heal this world";
+  2018-01-21-af-professor-salyards, the changes as warnings meant to wake
+  people, "Certain changes and influences and occurrences are about to happen
+  that will bring their warnings and their message to awaken."
   Fences. Against `preparation-to-be-a-rock`: that thread is the readying of
   souls; this is the Earth's own changes and their purpose. Against
   `earth-conditions-and-prayer`: that thread is the man-made darkness-field

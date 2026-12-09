@@ -46,8 +46,19 @@
   later, often in spirit, planted by those who speak the truth, "a seed is
   planted, something has changed, a shift, an opening"; 2016-12-02-af-jesus,
   the hunger named in a prayer, "those who hunger and know not what they
-  hunger for"; 2017-05-11-af-jesus, the thirst that does not know itself,
+  hunger for";
+  2016-12-09-af-martin-luther, the Love received and credited to other things,
+  "They have received it because their longings of the soul have reached God
+  and the Holy Spirit has responded and they have experienced that moment of
+  the touch of God but most often they credit it to other things";
+  2017-05-11-af-jesus, the thirst that does not know itself,
   "They don't even know their own thirst, they don't know where to turn";
+  2017-05-13-af-yogananda, the Love carried in another tradition's words,
+  "Yes, my words were different, my teachings reflected my life and
+  background"; 2017-05-20-af-jesus, no knowledge of prayer needed to begin,
+  "Even if you are unknowledgeable of prayer, set some time aside in your life
+  each day and talk to God for you will receive an answer, a sign, an
+  acknowledgement";
   2017-08-16-af-confucius, nothing the mind holds being required, "There is
   no need for belief of the mind. There is no need for knowledge of books.
   There is no need for ritual."

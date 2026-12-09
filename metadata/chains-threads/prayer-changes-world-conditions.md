@@ -59,6 +59,9 @@
   2016-12-02-af-white-cloud names the whole world as what is prayed for, "This
   world needs your prayers," and traces its abuses to a lack of love, the
   target and grounding 2016-09-03-af-james develops;
+  2016-12-09-af-martin-luther, "The power of prayer, my beloveds, will bring
+  change not only to yourselves but to this world," with the effect unseen,
+  "the seeds are sown";
   2018-08-13-af-seretta-kem asks intercession for the whole suffering world,
   "You must pray for these lost souls. You must pray for the leaders of your
   world."
@@ -74,17 +77,26 @@
   "From each one of you a great network of light extends out to those you
   love," multiplied "exponentially" when the circle gathers, and sees the same
   spirit company at the circle, the ancestors of those prayed for "observing
-  and being taught the way of God's Love"; 2017-02-23-af-andrew has the
-  circle as the means by which God answers others' prayers, "You... have been
-  used by God to answer prayer," the souls touched being "those who are
-  connected to you," in this world and in spirit; 2017-03-08-af-confucius,
-  the Light flowing out along the circle's own bonds, "All those connected to
-  you are touched by your prayers and efforts together in this Circle of
-  Light"; 2019-02-06-af-francis-of-assisi
-  states the argument strongly
-  without developing it, "Prayer can change conditions.
-  Prayer can change the behavior of those who violate and are in ignorance and
-  error."
+  and being taught the way of God's Love";
+  2016-12-07-af-jesus, the blessing travelling along bonds, "as he blesses you
+  so he shall bless those who are connected to you"; 2016-12-10-af-andrew, the
+  circle's joined prayer used "to flood this world with light, and to flood
+  this world with love," with the bond between them "a sort of channel for the
+  world to bring blessings through to many";
+  2017-02-23-af-andrew has the circle as the means by which God answers
+  others' prayers, "You... have been used by God to answer prayer," the souls
+  touched being "those who are connected to you," in this world and in spirit;
+  2017-03-08-af-confucius, the Light flowing out along the circle's own bonds,
+  "All those connected to you are touched by your prayers and efforts together
+  in this Circle of Light";
+  2017-05-19-af-laila, a small circle's prayer warming many outside it, "To
+  form this little circle is to bring a blessing to many others";
+  2017-06-28-af-peter, the Light in the circle flowing out, "it may flow out
+  to others, to many places in the world, to many peoples, many who are
+  connected to each one, many who are in need";
+  2019-02-06-af-francis-of-assisi states the argument strongly without
+  developing it, "Prayer can change conditions. Prayer can change the behavior
+  of those who violate and are in ignorance and error."
   Witnesses, prayer for one person. 2016-09-03-af-mary aims
   intercession at one named person with protection rather than awakening as
   its object, "ask for the cloak of protection to surround her and those who
@@ -93,6 +105,10 @@
   2017-09-18-af-seretta-kem aims it at one person's healing, the prayer giving
   "the energetic impetus to those spirits and angels who are working for the
   benefit of that individual," with the outcome left to God.
+  2017-12-12-af-seretta-kem asks prayer for each soul to find its own longing,
+  "You can pray for each individual soul however and pray that they may
+  recognize that desire within them and turn that desire in prayer to receive
+  this gift of Love."
   Fences. Against `earth-conditions-and-prayer`: that thread is defensive, the
   darkness-field met by prayer for respite and protection; this one looks
   outward, prayer sent out to change conditions and souls elsewhere. Sightings

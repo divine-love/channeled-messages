@@ -20,7 +20,7 @@ description: >
   show the way.
 primary_subjects: "Circle of Light & Prayer Circles"
 secondary_subjects:
-  - "Service, Ministry & Being a Channel of Love"
+  - "Being a Channel of Love"
   - "Healing Through Prayer"
   - "Lattice of Light & Global Prayer Network"
 people: []
@@ -52,7 +52,7 @@ door: >
 collections:
   - "Service & Mission"
   - "Awakening Humanity"
-last_edited: 2026-11-27
+last_edited: 2026-12-09
 ---
 
 Beloved, beautiful souls, I am Confucius. You did indeed come together to give healing to the world and healing to yourselves. And it was demonstrated to you the power of group prayer and the wonderment of this blessing that came through you for the world. Much was accomplished in this effort that you made together and some of you felt the power of it and perceived its beauty.

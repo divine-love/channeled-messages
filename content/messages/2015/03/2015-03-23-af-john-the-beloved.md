@@ -18,9 +18,9 @@ description: >
   their experiences with God as testimony, promises that what they are building
   now is a small portion of what is to come, and assures them that each step
   of the gradual awakening is swift in the measure of eternity.
-primary_subjects: "Prayer & Devotion"
+primary_subjects: "Teaching the Prayer Practice"
 secondary_subjects:
-  - "Preparation for Earth Mission"
+  - "Prayer & Devotion"
   - "Teaching & Sharing the Message"
   - "Faith & Trust"
 people: []
@@ -51,7 +51,7 @@ excerpt: >
 collections: ["The Saints & Apostles Speak"]
 door: >
   Your purpose in this gathering is to teach the prayer practice. This is but a small portion of what is to come
-last_edited: 2026-12-08
+last_edited: 2026-12-09
 ---
 
 And a blessing upon you, my beloveds, for your efforts to bring light into this place, to draw the lost souls together so that they may be nurtured and given shelter and love and comfort. Blessings to you, my beloveds, for your prayers for them and your prayers for yourselves and for this world. Yes indeed this world is in need of prayer and every soul upon it may benefit from this. And you will teach the prayer, how to pray, how to focus, how to reach out for the love of God, and this, my beloveds, is your purpose in this gathering. And in between those times of prayer you may talk about your experiences with God and the growing of your souls and the opening of your consciousness to the laws of God, to the laws of love, and be a testimony towards these truths.

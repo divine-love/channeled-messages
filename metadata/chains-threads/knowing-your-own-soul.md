@@ -81,6 +81,11 @@
   soul grows, "you will come to truly know yourselves and come to know how
   God loves you"; 2017-04-10-af-james makes the knowing prior to knowing God's
   Will, "To know the Will of God, you must know your own soul";
+  2017-05-21-af-aekarius, knowing one's own soul asked together with knowing
+  its bond with God's, "God desires for you, my beloved souls, to come to know
+  your own soul, and as well as this He asks that you come to know the
+  relationship between your soul and God's soul"; 2017-05-21-af-augustine, "to
+  come to know the longings of your souls, to come to know God in this way";
   2017-07-16-af-seretta-kem asks the seekers to know "who you truly are and
   where you are going and why," and to ask for the answer, "Ask your soul,
   ask God"; 2017-07-17-af-augustine puts the two side by side as what matters
@@ -90,7 +95,10 @@
   2017-08-02-hm-augustine, the group told "over and over again to dive into
   your souls"; 2017-09-11-af-leytergus, the soul that "is often neglected in
   this material world"; 2017-09-20-af-augustine, "to come to know the true
-  desires of your soul."
+  desires of your soul"; 2017-11-03-af-nikola-tesla, knowing oneself with God
+  set before every scientific aim, "You must understand that this must come
+  first. Not to kowtow to some religion, but to truly come to know your own
+  selves in relationship with God."
   Fences. Against `mind-vs-soul`: that thread asks which faculty perceives
   truth and ends in the two minds integrating; this one asks what must be
   known first, and its move is sequence rather than comparison. The Foundation

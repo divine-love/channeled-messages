@@ -22,7 +22,7 @@ secondary_subjects:
   - "Receiving the Divine Love through Prayer"
   - "Soul Awakening"
   - "God's Mercy & Unconditional Love"
-  - "Nature, Environment & God's Creation"
+  - "Beauty & Spiritual Joy"
 people: []
 spirits: []
 keywords: ["seeds of love", "sowing", "presence", "channel of love", "nature", "whales", "perception", "gifts", "open"]
@@ -54,7 +54,7 @@ door: >
   see yet which ones will bloom.
 collections:
   - "Service & Mission"
-last_edited: 2026-10-29
+last_edited: 2026-12-09
 ---
 
 Precious and beloved souls, I am Confucius and I come to greet you this morning with my love and to give you some guidance.

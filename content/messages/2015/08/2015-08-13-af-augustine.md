@@ -19,7 +19,7 @@ description: >
   them to use their time together openly, lovingly, and purposefully.
 primary_subjects: "Mediumship & Developing as an Instrument"
 secondary_subjects:
-  - "Divine Will, Guidance & Orchestration"
+  - "Supporting One Another"
   - "Circle of Light & Prayer Circles"
   - "Receiving the Divine Love through Prayer"
 people: []
@@ -47,7 +47,7 @@ door: >
   God's preparation goes deeper than you know, right down to the cellular
   level; the work ahead has already begun within you.
 collections: ["The Saints & Apostles Speak"]
-last_edited: 2026-11-27
+last_edited: 2026-12-09
 ---
 
 It is Augustine here.

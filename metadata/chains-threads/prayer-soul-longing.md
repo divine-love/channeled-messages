@@ -83,7 +83,15 @@
   response-follows-longing in a single clause, which the Foundation carries
   developed; 2016-09-01-af-seretta-kem, the proportionality form, "the
   capacity to receive this Love is unlimited, only restricted by your own
-  desires and longings"; 2017-07-17-af-augustine, the Love received lighting a
+  desires and longings";
+  2016-12-07-af-jesus, the form of prayer set aside for the longing behind it,
+  "a prayer from the heart, a longing from the soul is a longing to God";
+  2017-05-20-af-jesus, "It is the yearning of the soul, the yearning of the
+  soul"; 2017-06-28-af-augustine, the inflow measured by the longing, "in
+  accordance to this intensity and sincerity will come the inflow of this
+  great gift"; 2017-06-28-af-peter, "you are touched by God because your souls
+  long and you pray for this inflowing";
+  2017-07-17-af-augustine, the Love received lighting a
   longing for more, "It ignites a thirst of longing and desire for more";
   2017-07-24-af-andrew, the longing felt as what joins the seeker to God,
   "feel that yearning from within you that brings you a connection with your

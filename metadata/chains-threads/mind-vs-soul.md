@@ -147,6 +147,8 @@
   Witnesses. The premise: 2015-05-18-af-augustine, the two selves stated
   pastorally. What the mind is: 2015-05-11-af-andrew, the mind's limit as a
   missing dimension; 2016-07-11-af-confucius, the durability claim;
+  2016-08-17-af-james-padgett, the two hungers, "The minds of men hunger for
+  the reality that words create but the soul hungers for Love";
   2016-10-16-af-augustine, the provenance of the mind's contents traced to
   other people's ideas arriving through education, with the consequence that
   inaccurate perception yields inaccurate choice;
@@ -168,7 +170,17 @@
   2016-10-24-af-confucius, the agency axis restated; 2016-12-05-af-augustine,
   the soul taking "ascendency over your mind" and the mind beginning "to
   acquiesce to your soul"; 2017-01-15-af-peter, "a mind that bows to the
-  soul"; 2017-08-01-af-augustine, the strength for the work drawn from the soul
+  soul";
+  2017-05-19-af-gandhi, "Most are locked away in their minds, believing this
+  is all there is," with the way out, "if you can unlock that door and migrate
+  your consciousness to your soul, great wonders await";
+  2017-06-12-af-seretta-kem, the old habits as habits of mind that can be
+  ruled, "these old habits are but habits of mind and you have come to a level
+  of maturity where you can control your thoughts"; 2017-06-24-af-confucius,
+  the soul's expression "unencumbered by the machinations of your mind";
+  2017-07-03-af-andrew, the slow move "from those long adhered to perceptions
+  and beliefs of your mind to a place of soulful understanding";
+  2017-08-01-af-augustine, the strength for the work drawn from the soul
   each day rather than willed from the mind; 2017-08-06-af-jesus-2, the
   world's problems taken up by the mind without the soul's love, "your
   problems will multiply"; 2017-09-10-af-paul-of-tarsus, answers from the mind
@@ -181,12 +193,14 @@
   mind's expectations"; 2017-09-17-af-seretta-kem, "It is only the mind that
   sets a restriction that seeks to have the power and control";
   2017-09-18-af-seretta-kem, the soul clearing what blocks a healing, "it is
-  the soul that can through its power clear away these conditions"; and
-  2019-01-21-af-augustine,
-  the
-  succession stated
-  as humanity's next step, the same claim as 2016-08-31-af-martin-luther. How
-  the soul knows: 2016-09-02-af-augustine, the ineffability claim;
+  the soul that can through its power clear away these conditions";
+  2017-12-18-af-martin-luther, the choice made at each moment, "that you may
+  consciously choose to express yourselves more fully within your soul rather
+  than your mind"; 2018-06-24-af-luke, "continue to be dominated by the soul
+  and to allow the mind to acquiesce to this new way of being"; and
+  2019-01-21-af-augustine, the succession stated as humanity's next step, the
+  same claim as 2016-08-31-af-martin-luther. How the soul knows:
+  2016-09-02-af-augustine, the ineffability claim;
   2016-10-26-af-augustine, the soul as the image of God offered as the reason
   the recognition faculty sits there; 2016-11-29-af-andrew, seeing and knowing
   as capacities of the soul once the Love awakens it; 2016-12-02-af-augustine,
@@ -195,6 +209,8 @@
   "through your connection with God"; 2017-03-09-af-aekarius, "a desire to
   know not from the mind, but from the soul"; 2017-04-10-af-james, the mind's
   image "merely the reflection of the mind," to be discerned from the soul's;
+  2017-06-28-af-augustine, "your souls know and your soul will inform your
+  mind";
   2017-07-29-af-confucius, the mind's answers as speculation and the soul's
   knowing as firm, "Truth that is solid as the ground you have your feet
   upon"; 2017-08-02-hm-augustine, the soul's knowing and trusting as something
@@ -205,25 +221,41 @@
   2017-09-15-af-lotus-blossom, the mind that "hungers to know" set beside "a
   soul that truly knows because it is awakened"; 2017-09-17-af-helen-padgett,
   "a true understanding that comes wordlessly with the experience of being
-  close to God"; and
+  close to God";
+  2017-10-25-af-yogananda, a decision taken to the soul rather than weighed in
+  the mind, "I merely ask you to go into your souls and seek clarification.
+  There you will find the answer"; and
   2018-08-06-af-solomon, the soul's knowing as the test when the mind finds an
   argument sound. Reception: 2016-09-04-af-john-the-beloved, what the Love
   does to perception, with the cost named; 2017-07-17-af-augustine, the soul
   and not the mind as where the Love abides and flows from, "it is your soul.
-  This is where Love abides"; 2017-09-18-af-augustine, the Love received by
-  going "beyond the condition of mind to a place of soul communion with God".
+  This is where Love abides";
+  2017-09-12-af-augustine, the mind changed by the Love rather than lost, "It
+  gives a different perspective, one that is not so complex, but simple and
+  pure";
+  2017-09-18-af-augustine, the Love received by going "beyond the condition of
+  mind to a place of soul communion with God".
   The two held at once:
   2016-09-09-af-andrew, the material mind as where the vestiges persist after
   the soul has changed; 2017-01-23-af-alec-gaunt, the soul "already at that
   point of awareness, knowing God's Will" while the mind's conditions "stand
   in the way"; 2017-02-12-af-augustine, the steadiness of the soul "anchored
   with God" passed over for "your own thinking and imagination";
+  2017-06-08-af-augustine, the mind lagging behind the soul, "it is often the
+  case that your minds need to catch up to the progress of your souls";
+  2017-06-23-af-seretta-kem, the soul bright while the mind holds the old, "it
+  is not your souls, for your souls, each one, burns bright in Love. No, my
+  beloveds, it is your material mind"; 2017-07-06-af-seretta-kem, "You are in
+  the Light and your minds do not recognise this often";
   2018-05-12-af-luke, a candidate for promotion, which
   runs the counterfeit the other way, the soul healed while the mind still
   remembers; and 2018-06-26-af-matthew, the same asymmetry, "because of the
   well-worn patterns of the mind, these conditions continue to be active."
   These with 2016-05-02-af-andrew give the full asymmetry, and if a message
   builds it they would make a strong section read together.
+  Toward integration: 2018-09-30-af-augustine, the joined state promised
+  rather than described, "merging mind and soul into one harmonious and
+  powerful being."
   The rest are sightings, search-level adjacencies, and the anti-double-count
   records that sit with their own member lines.
   Structural note: the thread carries two pictures of the mind and should keep

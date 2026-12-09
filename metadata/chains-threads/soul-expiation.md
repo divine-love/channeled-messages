@@ -125,10 +125,19 @@
   2016-12-21-af-jesus, the change made permanent, "change you forever and
   bring to you the great liberation from your pain and darkness";
   2017-02-23-af-andrew, the change of nature done "in a way that cannot be
-  done by mere effort of the mind"; 2017-08-20-af-seretta-kem, the old
-  conditions rising to be released adding to the confusion, "this, too,
-  adds to your confusion"; 2017-09-11-af-augustine, "In this gift comes the
-  dissolution of all those conditions that are part of the human condition";
+  done by mere effort of the mind";
+  2017-05-21-af-aekarius, holding on as what hurts most, "the greatest pain of
+  all is when you hold on and make it difficult to follow";
+  2017-07-03-af-andrew, the letting go as renewal, "this is a time of renewal,
+  of new life, of releasing those old and tired ways, perceptions,
+  understandings";
+  2017-08-20-af-seretta-kem, the old conditions rising to be released adding
+  to the confusion, "this, too, adds to your confusion";
+  2017-09-11-af-augustine, "In this gift comes the dissolution of all those
+  conditions that are part of the human condition";
+  2017-09-12-af-augustine, the change made from within, "as Divine Love
+  incrementally builds within you and changes these conditions from the inside
+  outward";
   2017-09-16-af-martin-luther, the Love at work without the seeker's effort,
   "It has its effect without your conscious effort to bring harmony";
   2017-09-17-af-seretta-kem, the old conditions healed and "the inflowing of

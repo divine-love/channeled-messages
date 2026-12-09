@@ -73,10 +73,15 @@
   not argue with others. Be sure of the Love"; 2016-11-06-af-jesus, "Each of
   you must stand up and be counted, each must speak these truths where the
   opportunity and God's guiding hand brings you forth in this world";
+  2016-12-08-af-augustine, "Many will seek you out for your wisdom and you
+  must share your wisdom liberally and bravely";
   2016-12-21-af-alec-gaunt, the truth told when it is sought, "not to
   reprimand and judge, but to show the way gently and firmly to God";
   2017-04-20-af-augustine, many speaking "in one voice that Love is truly the
-  answer"; 2017-07-30-af-seretta-kem, the circle to "stand up and declare that
+  answer";
+  2017-06-12-af-seretta-kem, "You must be strong, forthright and unambiguous
+  about the truth";
+  2017-07-30-af-seretta-kem, the circle to "stand up and declare that
   the time has come for the great flood of Love to arrive";
   2017-09-10-af-paul-of-tarsus, "It is time, my beloveds, to step forward and
   declare the Truth and the power of Love"; 2017-09-13-af-keea-atta-kem,
@@ -85,7 +90,10 @@
   soul, this will bring credibility"; 2017-09-17-af-james-padgett, his own
   word again, "I was reluctant to share these Truths in an overt way," with
   the work left to his friends; 2017-09-25-af-matthew, the Truth seen before
-  it is taught, "So you must if you are to teach those who are confused".
+  it is taught, "So you must if you are to teach those who are confused";
+  2017-12-12-af-seretta-kem, the Truth spoken as one's own witness, "it is
+  your testimony, your acknowledgement of the power of this Love that you must
+  bring forth to your brothers and sisters in this world."
   Fences. Against `judgment-to-love`: that thread counsels leaving another's
   honest error uncorrected; this one argues that the truth itself must be
   spoken. 2016-04-12-af-moses draws the line between them, and its exception

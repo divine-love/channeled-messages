@@ -9,14 +9,14 @@ location:
   city: Gibsons
   region: BC
   country: Canada
-gathering:
+gathering: ""
 message_type: ["Guidance"]
 description: >
   Confucius blesses the harmony the circle has built in prayer and urges them to gather again in the coming year to sit, contemplate, and formulate their questions and their desire for more truth. He reassures the circle host that she is not lost but set upon the path God designed for her purpose and service, that more souls will be drawn to the Light she builds within, and that many gifts are coming as the portal opens wide.
 primary_subjects: "Circle of Light & Prayer Circles"
 secondary_subjects:
-  - "Divine Will, Guidance & Orchestration"
-  - "Service, Ministry & Being a Channel of Love"
+  - "Divine Purpose"
+  - "Portals of Light"
   - "Soul Awakening"
   - "Reassurance & Strength"
 people: []
@@ -44,7 +44,7 @@ excerpt: >
 door: >
   You think you may be lost. Confucius answers: no, you have gained the world of God, and the portal is opening wide.
 collections: ["Service & Mission"]
-last_edited: 2026-10-29
+last_edited: 2026-12-09
 ---
 
 Beloved souls, this is Confucius. We are very happy that you have spent this time together in prayer, to listen to our words, to contemplate these Truths, to understand in deeper ways the progression of the soul through the Father's Love. We are happy that you have dedicated some time to be together in this prayerful way. For as this instrument has commented, there is a harmony amongst you, a blessing that comes with your presence together. I would urge you, beloved brothers and sisters, to be together again in some time coming in this year so that you may sit as you have and listen and formulate your questions, formulate your desire for more truth, given in prayer and quiet contemplation together.

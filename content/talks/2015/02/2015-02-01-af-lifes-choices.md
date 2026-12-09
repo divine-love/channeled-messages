@@ -7,15 +7,14 @@ location:
   city: Gibsons
   region: BC
   country: Canada
-gathering:
+gathering: ""
 talk_type: Speech
 description: "Al Fike reflects on the choices available to each generation — particularly the young — to resist passivity, pursue truth, and enact reform from a foundation of personal responsibility and spiritual awareness, arguing that genuine change requires both inner self-knowledge and the courage to act."
 primary_subjects: "Free Will & Human Error"
 secondary_subjects:
   - "Mind vs Soul Conflict"
-  - "Spiritual Identity & Destiny"
-  - "Earthly Challenges & Human Condition"
-  - "Collective Awakening & Redemption"
+  - "Soul's True Nature"
+  - "Awakening Mass Consciousness"
 keywords: ["choices", "free will", "youth", "reform", "passivity", "truth", "soul awareness", "society", "change", "personal responsibility", "spiritual maturity", "distraction", "social media", "environment", "humanity"]
 questions:
   - "How do I make choices that lead to real change in my life and the world?"
@@ -31,7 +30,7 @@ questions:
 canonical_url: ""
 notes: "Date approximate — delivered February 2015; exact day unknown. Placeholder date 2015-02-01 used."
 significance: []
-last_edited: 2026-04-17
+last_edited: 2026-12-09
 ---
 
 When we are born we are set into the river of life which carries us to destinations and experiences which are hard to anticipate. Some of us go along unwilling to resist the current and often content to be carried. Others rail and flail as they fight this destiny with all their will. Most of us do a bit of both depending on our comfort level with what is happening at the time. Life is a powerful gift. It is precious beyond price. We cannot waste a drop of it yet we tend to abdicate from the obvious invitation to make something more of it outside of the cultural templates of the day. Doing so would involve scrutinizing ourselves and our lives on a deep level and if fault is found to act upon it. Taking this tact rather than following the path of least resistance involves accepting personal responsibility for all of our actions. In our youth we may focus energies on reform and change both in society and in our immediate environs. The fresh perspective offered by young adults is a gift to the established order. Society does not change quickly or easily. It requires deep commitment and energy. Too often these new perspectives are dismissed as youthful idealism, unfeasible and lacking in wisdom. Yet each generation brings a shift to the cultural norms and perspectives. Some shifts are profound while others more subtle or do not show up until years later.

@@ -24,7 +24,7 @@ primary_subjects: "Receiving the Divine Love through Prayer"
 secondary_subjects:
   - "At-onement"
   - "Spirit Testimony & Personal Story"
-  - "Spiritual Community & Fellowship"
+  - "Supporting One Another"
   - "Soul Spheres & Progression"
 people: []
 spirits: []
@@ -61,7 +61,7 @@ excerpt: >
 collections: ["Letters from History", "The Saints & Apostles Speak"]
 door: >
   Once I entered spirit and learned of this Truth, I prayed earnestly to receive this Love and ascended into the Celestial Kingdom
-last_edited: 2026-12-08
+last_edited: 2026-12-09
 ---
 
 Bless you beautiful souls, I am Augustine, once the bishop of Hippo while on Earth. I played a great part in developing the church of Christ, and in so doing I encouraged many erroneous beliefs and understandings of Jesus' true message. And so today I work with souls on the Earth and souls in spirit to bring this Truth and clarity, the Truth of God's Love, which is the message that Jesus brought to the world. This simple Truth of Love, the power of it, the redemption of it, the Truth that shall set you free my beloved souls.

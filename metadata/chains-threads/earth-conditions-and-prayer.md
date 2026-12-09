@@ -34,14 +34,22 @@
   darkness will not beset you and cause you strife. But until that day, you
   are mortal"; 2015-03-29-af-seretta-kem; 2016-09-03-af-james, the generating
   side stated actively, humanity as an ongoing contributor rather than an
-  inheritor; 2016-11-07-af-andrew; 2016-12-12-af-augustine, the field
-  clouding God's guidance, "that clear sky often gets covered again by the
-  human condition"; 2017-01-16-af-keea-atta-kem, the field met on going out,
-  "You cannot go out your door and be immune to these conditions and energies
-  completely," neutralised with prayer, in the thread's weather image, "these
-  clouds will move on and the sun returns"; 2017-03-09-af-aekarius, outside
-  conditions "changed or neutralized by the power of the Light within you,"
-  with another's condition reaching the seeker only "if you allow this";
+  inheritor; 2016-11-07-af-andrew;
+  2016-12-05-af-keea-atta-kem, the world's pull as a fact of life, not the
+  seeker's fault, "in many cases this is not of your fault or your desire but
+  is a fact of life," met by starting each day "with a prayer, with the desire
+  to be close to God";
+  2016-12-12-af-augustine, the field clouding God's guidance, "that clear sky
+  often gets covered again by the human condition";
+  2017-01-16-af-keea-atta-kem, the field met on going out, "You cannot go out
+  your door and be immune to these conditions and energies completely,"
+  neutralised with prayer, in the thread's weather image, "these clouds will
+  move on and the sun returns"; 2017-03-09-af-aekarius, outside conditions
+  "changed or neutralized by the power of the Light within you," with
+  another's condition reaching the seeker only "if you allow this";
+  2017-05-25-af-seretta-kem, daily prayer clearing what the day leaves behind,
+  "God may bless you and cleanse you of many conditions that you may have
+  taken on during your day";
   2017-08-06-af-seretta-kem, the dark conditions of the world carried in each
   person too, "you do harbour some of those conditions that are dark, that
   are inherent within this plane," so that "you fight against a head wind";

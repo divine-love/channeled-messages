@@ -77,17 +77,16 @@
   your brothers and sisters to prayer, stimulating that part of their souls
   that longs for God."
   Witnesses. 2015-01-05-af-andrew, 2015-01-05-af-mary,
-  2015-10-26-af-faith-nyquist, 2016-03-31-af-judas,
-  2016-04-12-af-moses, 2016-09-06-af-joseph, 2016-10-17-af-keea-atta-kem,
-  2016-10-24-af-confucius, 2016-11-07-af-andrew, 2016-11-26-af-andrew,
-  2016-11-28-af-seretta-kem, 2016-12-02-af-augustine,
+  2015-10-26-af-faith-nyquist, 2016-03-31-af-judas, 2016-04-12-af-moses,
+  2016-08-17-af-james-padgett, 2016-09-06-af-joseph,
+  2016-10-17-af-keea-atta-kem, 2016-10-24-af-confucius, 2016-11-07-af-andrew,
+  2016-11-26-af-andrew, 2016-11-28-af-seretta-kem, 2016-12-02-af-augustine,
   2016-12-02-af-white-cloud, 2016-12-28-af-alec-gaunt,
-  2017-01-02-af-seretta-kem, 2017-02-15-af-confucius,
-  2017-07-16-af-seretta-kem, 2017-07-30-af-seretta-kem,
+  2017-01-02-af-seretta-kem, 2017-02-15-af-confucius, 2017-03-30-af-jesus,
+  2017-05-22-af-andrew, 2017-07-16-af-seretta-kem, 2017-07-30-af-seretta-kem,
   2017-08-01-af-augustine, 2017-09-10-af-paul-of-tarsus,
-  2017-09-15-af-yogananda, 2017-09-24-af-jesus,
-  2017-09-24-af-lotus-blossom, 2017-09-25-af-augustine,
-  2019-01-21-af-augustine.
+  2017-09-15-af-yogananda, 2017-09-24-af-jesus, 2017-09-24-af-lotus-blossom,
+  2017-09-25-af-augustine, 2019-01-21-af-augustine.
   Structural note: the thread holds a deliberate tension and both sides
   stand. The Capstone has the signal going out even in idle silence, while
   2016-08-02-af-augustine grounds the toll in active expression, "It matters

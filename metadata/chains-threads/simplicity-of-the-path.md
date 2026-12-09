@@ -42,11 +42,15 @@
   beauty, for every soul has the capacity to understand this simple Truth."
   The simple way meets the mind too, "to fulfill the curiosity of your
   minds."
-  Witnesses, the claim asserted. 2016-08-26-af-augustine, "It is a simple
-  opening of yourselves to this blessing of Love... Powerfully, beautifully,
-  simply"; 2016-08-28-af-faith-nyquist, the path-and-life assertion with a
-  consequence attached, "it really is so very simple and as you live this
-  simple life all the complexities will fall away or fall into place";
+  Witnesses, the claim asserted.
+  2015-08-20-af-james-padgett, the Truth to be given simply, "Can you do this,
+  to express the Truth so simply, to give so willingly, to walk so boldly?";
+  2016-08-17-af-james-padgett, "It is always simple; it is always simple";
+  2016-08-26-af-augustine, "It is a simple opening of yourselves to this
+  blessing of Love... Powerfully, beautifully, simply";
+  2016-08-28-af-faith-nyquist, the path-and-life assertion with a consequence
+  attached, "it really is so very simple and as you live this simple life all
+  the complexities will fall away or fall into place";
   2016-11-26-af-andrew, "It is so simple, my beloveds, so simple," with the
   manner named as innocence, simplicity and grace; 2016-12-03-af-matthew, the
   simplicity put in terms of time and effort, "it is simple, it takes little
@@ -56,6 +60,14 @@
   this simple way"; 2017-01-30-af-augustine, "It is simple," and "seek this
   Love in all its simplicity"; 2017-03-05-af-luke, "A simple act, a simple
   prayer, a willingness to be open... is all that is required";
+  2017-05-13-af-yogananda, "It is so simple. Even a little yogi like me may
+  understand it"; 2017-05-19-af-laila, "Keep it simple"; 2017-05-20-af-jesus,
+  "It is a simple, simple question"; 2017-05-21-af-augustine, "This act is
+  simple. This act is honest," with "Life will become simple, your desires
+  different"; 2017-05-22-af-andrew, the day walked without analysis, "There is
+  no need to be analytical or highly intentional"; 2017-06-04-af-jesus, "to
+  know God in a pure and simple way"; 2017-06-28-af-augustine, "It does not
+  require a great deal of dissection or analysis";
   2017-09-11-af-augustine, simple but hard when daily concerns crowd in, "It is
   so simple, my beloveds, so very simple. Yet for many of you, it is hard to
   do"; 2017-09-18-af-augustine, "It is not so difficult, my beloveds. It is
@@ -63,6 +75,8 @@
   require complex plans and understanding"; 2017-09-20-af-augustine, "Life is
   simple when one is informed by Love"; 2017-09-25-af-augustine, "so simple,
   so beautiful, so powerful and yet so elusive to many";
+  2017-12-12-af-seretta-kem, the work done the same way, "It is not so
+  complicated my beloveds";
   2018-11-28-af-augustine, "Yes, it is a
   simple path, is it not? It is not adorned with many complex ideas and this
   is for a reason."

@@ -9,7 +9,7 @@ location:
   city: Gibsons
   region: BC
   country: Canada
-gathering:
+gathering: ""
 message_type: ["Guidance"]
 description: >
   Einstein explains why spirits are so eager to work with this circle, noting that opportunities for communication with receptive mortals are rare. He reveals that those gathered will be guided to serve as intermediaries — connecting spirits in the higher realms with specific souls who have the potential to bring important scientific and spiritual truths to the world, as part of God's overarching plan.
@@ -17,7 +17,7 @@ primary_subjects: "Divine Plan & Timing"
 secondary_subjects:
   - "Mediumship & Developing as an Instrument"
   - "Lattice of Light & Global Prayer Network"
-  - "Service, Ministry & Being a Channel of Love"
+  - "Teaching & Sharing the Message"
 people: []
 spirits: ["augustine"]
 keywords: ["scientists", "intermediaries", "truth", "higher spheres", "communication", "God's plan", "orchestra", "ballet", "Celestial Kingdom", "guiding souls"]
@@ -40,7 +40,7 @@ excerpt: >
 door: >
   Einstein is not looking for famous channels. He is looking for friends who can introduce him to the right souls.
 collections: ["Letters from History"]
-last_edited: 2026-06-26
+last_edited: 2026-12-09
 ---
 
 My friends, I am Albert Einstein, and you may ask, why we are so interested in you. And I ask you, how many opportunities are there in your world to communicate with mortals? Very few indeed. So, we work with what materials we have, my friends. I will tell you that you will feel guided to many souls that we will encourage you to connect and befriend. These souls will have the potential to bring forth information that we so very much desire to give to the world. Yes, you may not be the direct conduits for these valuable pieces of truth and information to help your world in this way. You will be the intermediaries that will connect us with the precious souls that await.
