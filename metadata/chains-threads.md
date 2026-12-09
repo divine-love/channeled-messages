@@ -627,7 +627,7 @@ only stating it.
   checked by others' agreement, "an experience with God is intimate and
   personal"; 2018-08-06-af-solomon, "must test the truth in their own way";
   2018-10-23-af-andrew, "So you must discern for yourselves, beloved souls,
-  what is of God and what is not?" with the soul's own growth as the means,
+  what is of God and what is not," with the soul's own growth as the means,
   though not set against what others say;
   2019-01-30-af-jesus, "always test the truth that comes," there for what
   comes through mediums. It touches `divine-love-mediumship`, which locates
