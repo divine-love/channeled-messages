@@ -9,14 +9,14 @@ location:
   city: Gibsons
   region: BC
   country: Canada
-gathering:
+gathering: ""
 message_type: ["Teaching"]
 description: >
   Matthew speaks prophetically of changes coming in the new year for the circle
-  and the world, urging them to release the illusions and mental constructs built
-  up over a lifetime and accept the new reality of soul-centred truth — for they
-  are being prepared to lead others through the same transformative process in
-  the times ahead.
+  and the world, urging them to release the illusions and mental constructs
+  built up over a lifetime and accept the new reality of soul-centred truth, for
+  they are being prepared to lead others through the same transformative process
+  in the times ahead.
 primary_subjects: "Personal Transformation Journey"
 secondary_subjects:
   - "Mind vs Soul Conflict"
@@ -39,10 +39,10 @@ questions:
   - "How do I balance functioning in the material world with developing my soul?"
   - "What does God have planned for those who commit to soul awakening?"
 related_messages:
-  - 2016-12-07-af-andrew
+  - 2016-03-21-af-augustine
   - 2016-04-27-af-alec-gaunt
   - 2016-07-10-af-augustine
-  - 2016-03-21-af-augustine
+  - 2016-12-07-af-andrew
 audio_url: ""
 canonical_url: "https://divinelovesanctuary.com/time-accept-new-way/"
 notes: >
@@ -50,13 +50,14 @@ notes: >
 essential_teachings: ["Prophecy"]
 language: en
 excerpt: >
-  You live in a very special time — a time of further awakening of mankind, a
-  time of healing this world, a time of bringing more truth and light and love.
-  You have been asked to forge this path.
+  You live in a very special time, my beloveds, a time of further awakening of
+  mankind, a time of healing this world, a time of bringing more truth and light
+  and love.
 collections: ["Mind & Soul", "The Saints & Apostles Speak"]
 door: >
-  The reality you have built in your mind is not the only reality. Letting go of it is liberation, not loss
-last_edited: 2026-10-29
+  The reality you have built in your mind is not the only reality. Letting go of
+  it is liberation, not loss.
+last_edited: 2026-12-09
 ---
 
 God bless you, and I have come because this instrument read a message of mine within the book, the Judas book. I have come to speak to you about change, for the coming year will reflect many changes for you personally and for this world.

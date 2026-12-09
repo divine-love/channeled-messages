@@ -12,8 +12,8 @@ location:
 message_type: ["Guidance"]
 description: >
   Augustine prepares the group for their upcoming gathering, urging them to
-  release preconceived notions and old soul encrustations so that God — not human
-  orchestration — may direct the event. He promises that those who enter with
+  release preconceived notions and old soul encrustations so that God, not human
+  orchestration, may direct the event. He promises that those who enter with
   sincere openness and loving desire will receive unique gifts, revelatory
   awarenesses, and a dawning Light that will change them irrevocably.
 primary_subjects: "Readiness & Spiritual Maturity"
@@ -41,9 +41,10 @@ notes: >
   to 2015-07-06-af-augustine which also addresses retreat preparation.
 essential_teachings: []
 door: >
-  The door is already open. The only question is whether you will walk through it
+  The door is already open. The only question is whether you will walk through
+  it.
 collections: ["The Saints & Apostles Speak"]
-last_edited: 2026-10-29
+last_edited: 2026-12-09
 ---
 
 It is your teacher Augustine here. God bless you, my beloved students. Your coming gathering has great import. You are all aware of this and you want to be a part of whatever it is that is meant to come from this and you will be, my beloveds, you will be. But now is a time of preparation, of prayer, of releasing those old ways that cling to you, the encrustations of your soul that are cracking and peeling and falling away. And at times you feel the emotional stress of this, the discomfort of this, but I tell you all of these emotions and discomforts are well worth the pain that you feel, for in the end you will come to that place of liberation that our Master speaks of, and in this much is possible, great works will be accomplished as you struggle for this elevated place above the conditions of this world and in the conditions of harmony with our Heavenly Father.

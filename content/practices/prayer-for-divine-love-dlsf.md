@@ -1,10 +1,10 @@
 # The Prayer for Divine Love
 
-The Prayer for Divine Love is the foundational prayer practice of the Divine Love path. It is a heartfelt petition to God to open the soul and receive an inflowing of His Divine Love — the very Essence of His Soul — as a transformative gift that heals, awakens, and brings the soul into greater harmony and at-onement with the Creator.
+The Prayer for Divine Love is the foundational prayer practice of the Divine Love path. It is a heartfelt petition to God to open the soul and receive an inflowing of His Divine Love, the very Essence of His Soul, as a transformative gift that heals, awakens, and brings the soul into greater harmony and at-onement with the Creator.
 
 ## How to Pray
 
-Find a quiet, comfortable space where you can sit undisturbed. Quiet your thoughts and invite God to be present with you. The prayer below is offered as a guide — feel free to personalize it in your own words. What matters most is sincerity and the genuine longing of your soul, not the perfection of the words.
+Find a quiet, comfortable space where you can sit undisturbed. Quiet your thoughts and invite God to be present with you. The prayer below is offered as a guide; feel free to personalize it in your own words. What matters most is sincerity and the genuine longing of your soul, not the perfection of the words.
 
 ---
 
@@ -18,11 +18,11 @@ Please open my soul to an inflowing of Your Love. I am here to be with You and k
 
 ## Guidance for Practice
 
-- **Set aside time daily** — ideally several times a day if possible. Even a few quiet minutes of sincere longing is meaningful.
-- **Be sincere** — approach prayer with honesty and openness. Sincerity is the key to receiving Divine Love.
-- **Don't be discouraged** — you may not feel immediate effects, especially at first. Over time, as you persist, barriers break down and prayer becomes a cherished, deeply felt part of your day.
-- **Let it be simple** — as the soul begins to inform the mind, prayer can become wordless — a quiet turning of the heart toward God, a longing beyond language.
-- **Angels will support you** — as you pray, angels draw close to assist and uplift you in ways you may not always be aware of.
+- **Set aside time daily**: ideally several times a day if possible. Even a few quiet minutes of sincere longing is meaningful.
+- **Be sincere**: approach prayer with honesty and openness. Sincerity is the key to receiving Divine Love.
+- **Don't be discouraged**: you may not feel immediate effects, especially at first. Over time, as you persist, barriers break down and prayer becomes a cherished, deeply felt part of your day.
+- **Let it be simple**: as the soul begins to inform the mind, prayer can become wordless: a quiet turning of the heart toward God, a longing beyond language.
+- **Angels will support you**: as you pray, angels draw close to assist and uplift you in ways you may not always be aware of.
 
 ## About This Prayer
 

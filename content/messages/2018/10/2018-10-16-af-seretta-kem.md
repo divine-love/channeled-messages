@@ -9,16 +9,16 @@ location:
   city: Gibsons
   region: BC
   country: Canada
-gathering:
+gathering: ""
 message_type: ["Teaching"]
 description: >
   Seretta Kem describes the gifts of the soul as seeds in chambers, dry and
   dormant until God's Divine Love flows in like living water, germinating each
-  one gradually. He teaches that every soul is utterly unique — like a diamond
-  whose facets are its own, or a snowflake unlike any other — and that the
+  one gradually. He teaches that every soul is utterly unique, like a diamond
+  whose facets are its own or a snowflake unlike any other, and that the
   kaleidoscope of light and colour expressed through each soul in prayer is too
-  vast and ever-changing to be fully described. He calls the circle to trust
-  the upward progression and accept with joy the wonderment of their ever-evolving
+  vast and ever-changing to be fully described. He calls the circle to trust the
+  upward progression and accept with joy the wonderment of their ever-evolving
   being in God's Love.
 primary_subjects: "Unique Soul Gifts"
 secondary_subjects:
@@ -54,12 +54,12 @@ notes: ""
 essential_teachings: ["Core Teaching"]
 language: en
 excerpt: >
-  An entire garden of gifts lays within your soul, these seeds varied and unique.
+  An entire garden of gifts lay within your soul, these seeds varied and unique.
   What may come will be surprising and delightful.
 door: >
   An entire garden of gifts lays within your soul. As God brings His living waters in, the seeds germinate and the flora of your soul bears fruit that will nurture many others.
 collections: []
-last_edited: 2026-10-29
+last_edited: 2026-12-09
 ---
 
 You have asked me to speak of the gifts of the soul and I shall do so this day, which is a gift to your soul. A soul that is unawakened by God's Divine Love has many chambers within it that are dry and inactive, like some fruit that has been mummified. Though the potential exists within it, there is no life within that may activate these various chambers in the soul. Within each of these chambers are seeds, God's gifts to your soul beloveds. These gifts are unique. Though they may be similar to another's, how they are combined within your soul is unique and how they may be expressed through your unique individual self is determined by your beautiful soul. So as God brings His loving waters into your soul, bringing life, your soul awakens and is able to function because the needed energies within the soul are present. These seeds within germinate and grow, clusters of seeds together bringing different aspects of your soul alive. This does not happen all at once, the chambers are in-filled gradually and awakened in this way. So, what comes apparent to your consciousness is determined by what the Divine Love accesses within you and touches you. Some places are difficult to reach in the beginning, but still the potential lies within it and eventually all comes to life.

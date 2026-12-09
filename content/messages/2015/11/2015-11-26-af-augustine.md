@@ -9,7 +9,7 @@ location:
   city: Gibsons
   region: BC
   country: Canada
-gathering:
+gathering: ""
 message_type: ["Guidance"]
 description: >
   Augustine explains why celestial spirits do not reveal the full scope of what lies ahead, teaching that foreknowledge would distort rather than assist the free flow of human choices in harmony with God's Plan. He calls the group to stay grounded in daily prayer, love, and patience, trusting that God carries them and will reveal what is needed at the right moment.
@@ -37,11 +37,13 @@ notes: ""
 essential_teachings: []
 language: en
 excerpt: >
-  You cannot see the events forthcoming, but we are able to see what is coming over the horizon — and it is not helpful to give you all of this information, for it would influence your choices in ways not in harmony with God's Plan.
+  You cannot see the events forthcoming, but we are able to see what is indeed
+  coming over the horizon and it is not helpful for us to give you all of this
+  information
 door: >
   God withholds the future not to hide it, but to keep your choices free.
 collections: ["The Saints & Apostles Speak"]
-last_edited: 2026-10-29
+last_edited: 2026-12-09
 ---
 
 God bless you. When the time comes you will know what to do, my children. You cannot see the events forthcoming, but we are able to see what is indeed coming over the horizon and it is not helpful for us to give you all of this information because it would influence your thinking and decisions in ways that are not in harmony with the flow of God's Plan and Will for you. For with your limited perceptions you are not able to make those choices which would be of the most benefit and assistance towards the goals of bringing greater Light and Truth to mankind.

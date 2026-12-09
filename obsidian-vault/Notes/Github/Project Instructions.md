@@ -2,7 +2,7 @@
 
 # For use as project knowledge in Claude conversations
 
-# Last updated: 2026-12-08
+# Last updated: 2026-12-09
 
 # THE REPOSITORY IS CANONICAL. These instructions carry only what the repo
 
@@ -62,13 +62,13 @@ For published messages: the curator sends the URL; fetch and verify against the 
 
 - Order of work: messages are not added in date order. The curator chooses each message, so any year may have gaps, and messages arrive at both ends of the archive and in the middle. Never describe the work as a "catch-up" or say where it "resumes". Before cataloguing, check the index for a collision rather than assuming a message is new because of its date
 - Chains reading: every message in the archive should end up with a log entry. The messages still to be read for chains are exactly those with no entry in `metadata/chains-log/`; compare the log headings with `content/messages/` to list them
-- Chains layer: 47 minted threads, each with its own roster file; 22 candidates in the holding pen; 2 patterns recorded and not penned. All validator debt counters are at 0, so a newly minted thread needs its registry row, its roster file and its `CHAIN_GROUPS` entry in `generate_vault.py` in the same commit
+- Chains layer: 48 minted threads, each with its own roster file; 21 candidates in the holding pen; 2 patterns recorded and not penned. All validator debt counters are at 0, so a newly minted thread needs its registry row, its roster file and its `CHAIN_GROUPS` entry in `generate_vault.py` in the same commit
 - Chains layout (split 2026-11-14): `chains-log.md` and `chains-threads.md` hold the rules, registry, holding pen, patterns and open questions; entries are in `metadata/chains-log/` by year, rosters in `metadata/chains-threads/` by slug. `chains_io.py` reads them together for `validate_chains.py` and `generate_vault.py`. `last_updated` is carried by the two front-door files only
 - Context notes are retired (2026-11-20): the log holds only what develops threads. Older context notes stay until the context-note audit moves them (see Deferred); the validator still accepts the kind until then
 - Quotes in context: every record on the thread pages, the published Threads and the unpublished Threads (working) alike, has a fold-out showing the paragraph its quoted words come from. On the published pages it is closed until opened and ends with "Read the whole message →"; the pages still never link to a passage (curator's decision, 2026-12-06). `generate_vault.py` reports how many quoted passages it could not locate; that number is 0 and should stay 0
 - Read the project doc `claude/chains-layer-handoff.md` before any chains work: it carries the standing rulings (no counts, intervals or rank claims; plain language; quotes are the message's own words; the NOTE kinds), how the validator works, what was noticed and not yet dealt with, and the open questions
 - No rank claims anywhere in the repository (2026-11-20): never call a message the first, earliest or latest, whether in the archive or "in hand", in notes, spirit files or the chains layer
-- Subjects are subcategory names only (2026-11-20): main category names are never used as subjects. Some older messages still carry one (the subject census at the end of `validate_messages.py` counts them)
+- Subjects are subcategory names only (2026-11-20): main category names are never used as subjects. The sweep of older messages is done (2026-12-09); the subject census at the end of `validate_messages.py` should show none
 - The door is one or two sentences within 300 characters (ruling 2026-11-15)
 - Direct Voice: a "(DV)" in a source title means a Direct Voice sitting. Set `gathering: "Direct Voice"` and leave "(DV)" out of the catalogued title. A Direct Voice sitting held during a retreat keeps the retreat name, with the setting in `notes`. These sittings become frequent in the later years. A Direct Voice sitting can be one person praying alone at the same hour as others elsewhere; mark it the same way
 - Spirit-given prayers, including words a group is given to say together, get a practice file (`content/practices/prayer-{message_id}.md`, from `content/templates/prayer-template.md`, checked by `validate_prayers.py`), and nothing else points to it. Declarations to affirm, and a circle's own prayer that a spirit quotes, get no practice file
@@ -99,7 +99,6 @@ For published messages: the curator sends the URL; fetch and verify against the 
 - Chains reading of the messages that have no log entry (the handoff lists the 2016 ones)
 - Context-note audit: move each older context note in the log to the message's `notes` or the spirit or medium file, drop the prayer-file pointers, then retire the `(context)` kind in `validate_chains.py`, the `chains-log.md` design block and the handoff together. Propose the moves to the curator first
 - Message notes review: 8 questions wait for the curator's answers, then her approval of the whole worklist, then one zip (see `claude/message-notes-review.md`)
-- Main category sweep: give each older message that carries a main category name a subcategory instead (the subject census at the end of `validate_messages.py` shows which main category names are still used)
 - Chrysalis audit (the handoff lists the candidates; `soul-expiation` holds 2018-07-14-af-seretta-kem and `two-paths` holds 2017-07-30-af-augustine as candidates)
 - The Cowork Prompt Kit is retired in favour of the Conversation Prompt Kit; remove it when ready
 - audio_url to be populated as recordings are found

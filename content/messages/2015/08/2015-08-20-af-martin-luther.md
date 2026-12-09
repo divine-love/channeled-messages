@@ -12,11 +12,11 @@ location:
 message_type: ["Teaching"]
 description: >
   Martin Luther speaks to the diverse gathering at the retreat, urging them to
-  release all judgment of one another and to love as God loves — unconditionally.
+  release all judgment of one another and to love as God loves, unconditionally.
   He teaches that a soul filled with God's Love gives without depletion and
-  receives more in return, and calls each person to take up the flame of Love and
-  carry it boldly into the world, touching even those in darkness with compassion
-  rather than condemnation.
+  receives more in return, and calls each person to take up the flame of Love
+  and carry it boldly into the world, touching even those in darkness with
+  compassion rather than condemnation.
 primary_subjects: "Being a Channel of Love"
 secondary_subjects:
   - "Self-Love & Acceptance"
@@ -38,17 +38,18 @@ questions:
   - "How do I put aside my repulsion or judgment of difficult people?"
   - "How does a smile or a touch become a channel of God's Love?"
   - "Why does God love every soul regardless of where they are spiritually?"
-related_messages: ["2015-08-20-af-andrew", "2015-08-20-af-james-padgett", "2015-08-20-af-mary", "2015-06-21-af-martin-luther"]
+related_messages: [2015-06-21-af-martin-luther, 2015-08-20-af-andrew, 2015-08-20-af-james-padgett, 2015-08-20-af-mary]
 audio_url: ""
 canonical_url: "https://divinelovesanctuary.com/give-to-others-but-do-not-do-so-with-an-empty-basket/"
 notes: >
-  Message given on the final day of the August 2015 international retreat. Martin
-  Luther acknowledges the great diversity of souls gathered — from newcomers to
-  long-time practitioners — and speaks to them all equally.
+  Message given on the final day of the August 2015 international retreat.
+  Martin Luther acknowledges the great diversity of souls gathered, from
+  newcomers to long-time practitioners, and speaks to them all equally.
 essential_teachings: []
 door: >
-  You cannot give what you do not have. Fill yourself with Love before you try to fill others
-last_edited: 2026-10-29
+  You cannot give what you do not have. Fill yourself with Love before you try
+  to fill others.
+last_edited: 2026-12-09
 ---
 
 God bless you, beloved souls, I am Martin Luther and I come to be with you this day to assure you that you all have within your souls a drop of the Father's Love, a touch of His Light. You have received this in your prayers together.

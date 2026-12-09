@@ -9,7 +9,7 @@ location:
   country: Canada
 gathering: ""
 talk_type: Speech
-description: "Al Fike reflects on the choices available to each generation — particularly the young — to resist passivity, pursue truth, and enact reform from a foundation of personal responsibility and spiritual awareness, arguing that genuine change requires both inner self-knowledge and the courage to act."
+description: "Al Fike reflects on the choices available to each generation, particularly the young, to resist passivity, pursue truth, and enact reform from a foundation of personal responsibility and spiritual awareness, arguing that genuine change requires both inner self-knowledge and the courage to act."
 primary_subjects: "Free Will & Human Error"
 secondary_subjects:
   - "Mind vs Soul Conflict"
@@ -28,7 +28,7 @@ questions:
   - "How do I access the wisdom of my soul rather than just my mind?"
   - "What does it mean to live life as a gift rather than letting it carry you along?"
 canonical_url: ""
-notes: "Date approximate — delivered February 2015; exact day unknown. Placeholder date 2015-02-01 used."
+notes: "Date approximate: delivered February 2015; exact day unknown. Placeholder date 2015-02-01 used."
 significance: []
 last_edited: 2026-12-09
 ---

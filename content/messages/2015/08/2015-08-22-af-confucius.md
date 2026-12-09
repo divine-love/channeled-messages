@@ -14,8 +14,8 @@ message_type: ["Guidance"]
 description: >
   Confucius tells the retreat participants that each has been uniquely blessed
   and is now ready to uncover their individual path and purpose. He urges each
-  one to start their own Circle of Light where they live — to pray, serve, and
-  teach the Truth — and assures them that God will clear their path, lift their
+  one to start their own Circle of Light where they live, to pray, serve, and
+  teach the Truth, and assures them that God will clear their path, lift their
   burdens, and provide all resources needed if they step forward in faith and
   love.
 primary_subjects: "Circle of Light & Prayer Circles"
@@ -47,7 +47,7 @@ notes: >
   participant home with a unique calling to start their own Circle of Light.
 essential_teachings: []
 door: >
-  Every city, every town, every home can become a point of Light in the world
+  Every city, every town, every home can become a point of Light in the world.
 last_edited: 2026-12-09
 ---
 

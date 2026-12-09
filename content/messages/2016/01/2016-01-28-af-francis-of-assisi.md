@@ -13,12 +13,13 @@ gathering: ""
 message_type: ["Teaching"]
 description: >
   Francis of Assisi recounts how he found God's Love while on Earth, renouncing
-  the pleasures and allurements of the material world for a humble life of prayer,
-  communion with nature, and walking among many souls as a channel of Love. He
-  describes the Celestial Heavens where all commune equally in their love of God
-  under Jesus, and assures the gathered that this same Gift — requiring no church
-  or dogma, only an earnest request from the depths of the soul — is available to
-  every soul and leads to at-onement with God for all eternity.
+  the pleasures and allurements of the material world for a humble life of
+  prayer, communion with nature, and walking among many souls as a channel of
+  Love. He describes the Celestial Heavens where all commune equally in their
+  love of God under Jesus, and assures the gathered that this same Gift
+  (requiring no church or dogma, only an earnest request from the depths of the
+  soul) is available to every soul and leads to at-onement with God for all
+  eternity.
 primary_subjects: "Receiving the Divine Love through Prayer"
 secondary_subjects:
   - "At-onement"
@@ -40,14 +41,15 @@ questions:
   - "How does one soul seeking God awaken others to seek as well?"
   - "What does it mean to reach at-onement with God?"
 related_messages:
-  - 2016-07-04-af-francis-of-assisi
   - 2015-08-20-af-francis-of-assisi
+  - 2016-07-04-af-francis-of-assisi
 audio_url: ""
 canonical_url: ""
 language: en
 excerpt: >
-  It is this Love from God that was the key to my life, the power to my
-  spirituality, the great opening to my relationship with my Heavenly Father.
+  And I tell you, that it is this Love from God that was the key to my life, the
+  power to my spirituality, the great opening to my relationship with my
+  Heavenly Father
 door: >
   The man who spoke to the birds did not begin holy. He began wealthy, restless, and hungry for something he could not name.
 collections: ["Letters from History", "The Saints & Apostles Speak"]
@@ -57,7 +59,7 @@ notes: >
   animals and plants, and walking to many places reaching out to many souls in a
   humble life. He names Jesus as head of the Celestial Heavens. Transcription
   artifact corrected silently: "to each one., eEach" to "to each one. Each".
-last_edited: 2026-10-29
+last_edited: 2026-12-09
 ---
 
 God bless you and I am with you because you have requested my presence, because you prayed to know the Truth, because within your hearts you know that you love God and within my heart, I love God. And there are many in the Celestial Heavens, all within the Celestial Heavens, who love God, for those who reside there are close to God, are seeking to be close to God through knowing Him and receiving His Essence of Love.

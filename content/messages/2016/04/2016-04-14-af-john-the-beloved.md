@@ -9,12 +9,12 @@ location:
   city: Abbotsford
   region: BC
   country: Canada
-gathering:
+gathering: ""
 message_type: ["Teaching"]
 description: >
   John the Beloved teaches on the power of intention, showing how a soul's
   sincere desire to seek the highest, serve others, embrace all they meet, and
-  push back the darkness creates real and lasting change in the world — magnified
+  push back the darkness creates real and lasting change in the world, magnified
   over and over as Divine Love deepens within.
 primary_subjects: "Discipleship"
 secondary_subjects:
@@ -47,12 +47,14 @@ notes: >
 essential_teachings: []
 language: en
 excerpt: >
-  Like the butterfly that flutters its wings and in some place creates the
-  hurricane, so it is — these tiny flutters of Light will create change in time.
+  As you create Circles of Light, as you speak to others, your actions, your
+  thoughts, your deeds, your prayers, all that you do with the highest of
+  intentions creates change in this world.
 collections: ["The Saints & Apostles Speak"]
 door: >
-  Like the butterfly that flutters its wings and creates the hurricane, these tiny flutters of Light will create change
-last_edited: 2026-11-18
+  Like the butterfly that flutters its wings and creates the hurricane, these
+  tiny flutters of Light will create change.
+last_edited: 2026-12-09
 ---
 
 God bless you, I am John the beloved.

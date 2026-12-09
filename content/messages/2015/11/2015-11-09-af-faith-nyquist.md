@@ -9,7 +9,7 @@ location:
   city: West Vancouver
   region: BC
   country: Canada
-gathering:
+gathering: ""
 message_type: ["Guidance"]
 description: >
   Faith opens with a prayer to God on behalf of the group before addressing their discouragement about the difficult work of establishing Centers of Light in the world. Drawing on her own Earth life experience of struggling to be heard while doing God's work, she calls them to persist through setbacks and narrow thinking, assuring them that spirits are actively clearing the path and that God's Will cannot ultimately be thwarted.
@@ -35,15 +35,21 @@ related_messages: []
 audio_url: ""
 canonical_url: ""
 notes: >
-  Message opens with Faith praying directly to God on behalf of the group before addressing them. Personally addressed to a group engaged in a specific effort to establish or support a Center of Light at a distant location; questions reframed universally. Faith discloses that during her Earth life she struggled to be heard and acknowledged while doing God's work — see faith-nyquist.yml.
+  Message opens with Faith praying directly to God on behalf of the group before
+  addressing them. Personally addressed to a group engaged in a specific effort
+  to establish or support a Center of Light at a distant location; questions
+  reframed universally. Faith discloses that during her Earth life she struggled
+  to be heard and acknowledged while doing God's work (see faith-nyquist.yml).
 essential_teachings: ["Spirit Biography"]
 collections: []
 language: en
 excerpt: >
-  It is often a difficult task and may take circuitous routes but God's Will will prevail, it will prevail, my beloveds, as long as you are willing to walk this road and to be steadfast in the Truth.
+  It is often a difficult task and may take circuitous routes but God's Will
+  will prevail, it will prevail, my beloveds as long as you are willing to walk
+  this road
 door: >
   God's Will cannot be thwarted. Keep going.
-last_edited: 2026-06-26
+last_edited: 2026-12-09
 ---
 
 Dear God, may you bless these earnest souls who come together from far and wide that have Your Love burning within their souls and desire to be Your channels of Love in this world. Bless them, keep them under Your cloak of protection with Your Loving Hand upon each beautiful soul in this circle and may Your Peace that passes all understanding be with them as they traverse this world, as they deal with the conditions in this world and help them to shed all that which is not in harmony with Your Love.

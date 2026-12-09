@@ -9,14 +9,14 @@ location:
   city: Gibsons
   region: BC
   country: Canada
-gathering:
+gathering: ""
 message_type: ["Guidance"]
 description: >
   Confucius addresses a period of inner uncertainty following deep soul shifts,
-  reassuring the group — and the medium specifically — that feeling groundless is
-  a natural part of the transition as new soul perceptions open. He calls them to
-  stop speculating about the future, continue in daily prayer for God's Love, and
-  wait patiently in peace as God's plan unfolds in His good time.
+  reassuring the group, and the medium specifically, that feeling groundless is
+  a natural part of the transition as new soul perceptions open. He calls them
+  to stop speculating about the future, continue in daily prayer for God's Love,
+  and wait patiently in peace as God's plan unfolds in His good time.
 primary_subjects: "Surrender & Trust in God"
 secondary_subjects: ["Prayer & Devotion", "Soul Awakening", "Faith & Trust"]
 people: []
@@ -41,8 +41,9 @@ notes: >
   address the post-retreat experience of inner shifting and uncertainty.
 essential_teachings: []
 door: >
-  Stillness is not inaction. It is the foundation from which all true action comes
-last_edited: 2026-04-13
+  Stillness is not inaction. It is the foundation from which all true action
+  comes.
+last_edited: 2026-12-09
 ---
 
 Continue to pray together, my beloveds, to form this bond of Love in this Circle of Light. For as you do so you open the perceptions of your souls, you come to a clear understanding of God's Will, and you receive ever more of His Love. Remember, my beloveds, to take time each day to pray for God's Love. This is so crucial in the opening and development of your souls. It is the very foundation of this journey. Long for this Love; long for this Love. Drink it in at every opportunity.

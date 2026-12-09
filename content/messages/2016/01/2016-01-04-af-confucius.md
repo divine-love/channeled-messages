@@ -9,7 +9,7 @@ location:
   city: Gibsons
   region: BC
   country: Canada
-gathering:
+gathering: ""
 message_type: ["Teaching"]
 description: >
   Confucius teaches that the great challenge of the spiritual life is allowing
@@ -30,7 +30,7 @@ questions:
   - "How do I allow my soul to communicate directly with my mind?"
   - "What does it feel like when soul awareness begins to merge with the mind?"
   - "How does God's Love dissolve the filters and prejudices of the mind?"
-  - "Will I see darkness more clearly as my soul opens — and how do I cope with that?"
+  - "Will I see darkness more clearly as my soul opens, and how do I cope with that?"
   - "How do I stay anchored in God's Love when I perceive the darkness of the world?"
   - "What is the difference between how the soul sees reality and how the mind sees it?"
   - "How do I release my judgements and walk in Love toward what I find repulsive?"
@@ -49,12 +49,12 @@ notes: ""
 essential_teachings: ["Core Teaching"]
 language: en
 excerpt: >
-  There may be nothing between your mind and your soul — a merging of
-  consciousness, if you will.
+  There will be glimpses, flickerings, times when you are aware of this merging
+  of awarenesses
 collections: ["Mind & Soul"]
 door: >
   There may be nothing between your mind and your soul, strive for this merging of consciousness.
-last_edited: 2026-10-29
+last_edited: 2026-12-09
 ---
 
 Every moment, every effort you make is an opportunity to learn and to grow within your souls, and your sincere desire to increase the channel of healing and Love in this world is beautiful to behold, my beloveds.

@@ -9,7 +9,7 @@ location:
   city: Gibsons
   region: BC
   country: Canada
-gathering:
+gathering: ""
 message_type: ["Teaching"]
 description: >
   Matthew teaches that death is not an ending but a seamless and celebrated transition
@@ -50,12 +50,14 @@ notes: ""
 essential_teachings: ["Core Teaching"]
 language: en
 excerpt: >
-  The transition to the world of spirit will be celebrated — a changing of the conditions
-  in which a soul lives and operates. It is nothing more than this.
+  Instead, the transition to the world of spirit will be celebrated, a changing
+  of the conditions in which a soul lives and operates, which is the truth. It
+  is nothing more than this.
 collections: ["Mind & Soul", "The Saints & Apostles Speak"]
 door: >
-  The transition to the world of spirit will be celebrated — a changing of the conditions in which a soul lives and operates. It is nothing more than this
-last_edited: 2026-10-29
+  The transition to the world of spirit will be celebrated, a changing of the
+  conditions in which a soul lives and operates. It is nothing more than this.
+last_edited: 2026-12-09
 ---
 
 God bless you, I am Matthew. There will come a time in the existence of the Earth where death will not be feared but accepted as a normal part of the progression of life by all peoples in your world and there will not be a fear of death, a loathing of death, and the feeling that it is the end of all. Instead, the transition to the world of spirit will be celebrated, a changing of the conditions in which a soul lives and operates, which is the truth. It is nothing more than this. There may not be a great distance between those who pass and those who love that soul from this earth plane. It will be a smooth and seamless progression in life, seen with joy and wisdom rather than fear and ignorance.

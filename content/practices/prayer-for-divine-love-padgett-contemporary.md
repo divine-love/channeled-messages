@@ -1,4 +1,4 @@
-# The Prayer for Divine Love — Padgett's Prayer in Contemporary Language
+# The Prayer for Divine Love: Padgett's Prayer in Contemporary Language
 
 This is Padgett's prayer for Divine Love, given by Jesus through James Padgett (1914–1922), rendered in contemporary language. It is the foundational prayer of the Divine Love path and is recommended for those beginning the practice of praying for God's Divine Love.
 
@@ -30,16 +30,16 @@ Amen.
 
 ## The Great Experiment
 
-The prayer above is recommended as part of what is known as the Great Experiment — a simple, powerful practice for experiencing God's Divine Love:
+The prayer above is recommended as part of what is known as the Great Experiment, a simple, powerful practice for experiencing God's Divine Love:
 
-Pray three times a day, every day for three weeks, as earnestly as you can. Focus on your soul crying out to the Father to send His Divine Love into your soul. You do not need any particular words — simply make up your own prayer if you prefer.
+Pray three times a day, every day for three weeks, as earnestly as you can. Focus on your soul crying out to the Father to send His Divine Love into your soul. You do not need any particular words; simply make up your own prayer if you prefer.
 
-Many who try this experiment begin to feel something entering them — often described as warmth, a feeling of being held close, or a deep peace. This is the beginning of the experience of Divine Love in the soul.
+Many who try this experiment begin to feel something entering them, often described as warmth, a feeling of being held close, or a deep peace. This is the beginning of the experience of Divine Love in the soul.
 
 The practice does not require you to change your beliefs or join any organization. It simply requires sincerity and persistence.
 
 ---
 
-*Source: new-birth.net — The Prayer Perfect / A Modern Version of the Prayer given by Jesus*
-*See also: [prayer-for-divine-love-original.md](prayer-for-divine-love-original.md) — the original 1916 Padgett version*
-*See also: [prayer-for-divine-love-dlsf.md](prayer-for-divine-love-dlsf.md) — the DLSF modern version of the prayer*
+*Source: new-birth.net, The Prayer Perfect / A Modern Version of the Prayer given by Jesus*
+*See also: [prayer-for-divine-love-original.md](prayer-for-divine-love-original.md): the original 1916 Padgett version*
+*See also: [prayer-for-divine-love-dlsf.md](prayer-for-divine-love-dlsf.md): the DLSF modern version of the prayer*

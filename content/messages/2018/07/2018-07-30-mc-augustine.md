@@ -9,15 +9,16 @@ location:
   city: West Vancouver
   region: BC
   country: Canada
-gathering:
+gathering: ""
 message_type: ["Teaching"]
 description: >
-  Augustine teaches that as Divine Love accumulates drop by drop in the soul through
-  sincere prayer and longing, the soul awakens — cleansing conditions that once clung
-  to it and replacing them with God's permanent Essence. He describes the harmonization
-  that gradually emerges between the awakening soul and the material mind, and calls
-  each listener to give their soul a voice, trusting that as the soul grows stronger
-  it will transform how they see, speak, and move through the world.
+  Augustine teaches that as Divine Love accumulates drop by drop in the soul
+  through sincere prayer and longing, the soul awakens, cleansing conditions
+  that once clung to it and replacing them with God's permanent Essence. He
+  describes the harmonization that gradually emerges between the awakening soul
+  and the material mind, and calls each listener to give their soul a voice,
+  trusting that as the soul grows stronger it will transform how they see,
+  speak, and move through the world.
 primary_subjects: "Soul Awakening"
 secondary_subjects:
   - "Receiving the Divine Love through Prayer"
@@ -49,12 +50,14 @@ notes: ""
 essential_teachings: []
 language: en
 excerpt: >
-  Drop by drop, the soul begins to awaken. Allow your soul to come forth and share its
+  Allow your souls to awaken by the grace of God's great gift of Divine Love and
+  give your souls a voice. Allow your soul to come forth and to share its
   wisdom, its truths and gifts.
 collections: ["Mind & Soul", "The Saints & Apostles Speak"]
 door: >
-  You see with the eyes of your soul-love, you speak with the words of your soul-love, you touch with the gentleness of your soul in love
-last_edited: 2026-07-08
+  You see with the eyes of your soul-love, you speak with the words of your
+  soul-love, you touch with the gentleness of your soul in love.
+last_edited: 2026-12-09
 ---
 
 My beloved students, I am Augustine. I wish to talk about the awakening soul. By receiving the great gift of Divine Love upon your souls the condition of your soul changes, a cleansing happens. Those conditions that once enveloped and were stuck upon your soul begin to dislodge and lift off. This then, this space in the soul is replaced by the Love of God and remains forever more. As one continues to come to prayer yearning at a soul level, offering a heartfelt invitation for this extraordinary healing gift of God's Love to enter into their souls, an accumulation happens. With this accumulation, drop by drop, the soul begins to awaken.

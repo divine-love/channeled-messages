@@ -13,8 +13,8 @@ gathering: "August 2015 Gibsons Retreat"
 message_type: ["Blessing"]
 description: >
   Six Celestial spirits speak in sequence to bless the August 2015 Gibsons
-  Retreat gathering — Confucius, Mary, John the Beloved, Peter, Goldie, and
-  Jesus — each offering their love, support, and encouragement to carry the
+  Retreat gathering (Confucius, Mary, John the Beloved, Peter, Goldie, and
+  Jesus), each offering their love, support, and encouragement to carry the
   truth of Divine Love boldly into the world.
 primary_subjects: "Spirit Guides & Angels"
 secondary_subjects:
@@ -50,7 +50,7 @@ door: >
 collections:
   - "The Saints & Apostles Speak"
   - "Jesus Speaks"
-last_edited: 2026-10-29
+last_edited: 2026-12-09
 ---
 
 I am Confucius, I bring my Love. Precious, precious souls. Continue to walk together and many will walk with you….. many, many await you upon the Path. God bless you.

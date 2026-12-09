@@ -9,7 +9,7 @@ location:
   city: Gibsons
   region: BC
   country: Canada
-gathering:
+gathering: ""
 message_type: ["Guidance"]
 description: >
   Confucius urges the group to prepare earnestly for the times ahead, when doors will open for each soul to express their gifts in service to a world in deep need. He teaches that each humble step taken in desire to serve builds momentum, and that revelations, visions, and soul knowings will come as God's Love deepens, leading each person into opportunities they could not have imagined.
@@ -38,11 +38,13 @@ notes: ""
 essential_teachings: []
 language: en
 excerpt: >
-  You will find yourself in situations and conditions that you have not dreamed of to this time but are coming — opening doors that God may use you in powerful ways as your souls come into greater alignment.
+  You will find yourself in situations and conditions that you have not dreamed
+  of to this time but are coming. Opening doors that God may use you in powerful
+  ways as your souls come into greater alignment.
 door: >
   One humble step. Then another. The momentum builds and the doors you cannot yet imagine will open.
 collections: ["Letters from History", "Awakening Humanity"]
-last_edited: 2026-06-26
+last_edited: 2026-12-09
 ---
 
 Welcome, brothers and sisters. I am Confucius. We have work to do, do we not, beloved souls? For the world is in deep need and God has great blessings to bestow upon this world. But he needs His channels of Love, His beautiful souls, children who are a part of His Grace and Love, so that this may flow into the world and bring healing, soothe the pain, and vanish the darkness in your world.

@@ -21,7 +21,7 @@ FRONT_MATTER_RE = re.compile(r'^---\n(.*?)\n---\n', re.DOTALL)
 
 def yaml_scalar(value: str) -> str:
     """Return a properly quoted YAML scalar for the given string value."""
-    # Wrap in a dict so PyYAML produces "k: <scalar>\n" — no document markers
+    # Wrap in a dict so PyYAML produces "k: <scalar>\n"; no document markers
     dumped = yaml.dump({"k": value}, allow_unicode=True, width=float("inf"))
     _, scalar = dumped.split("k: ", 1)
     return scalar.rstrip("\n")

@@ -9,7 +9,7 @@ location:
   city: Gibsons
   region: BC
   country: Canada
-gathering:
+gathering: ""
 message_type: ["Teaching"]
 description: >
   Augustine teaches that the human mind alone cannot know God's Will, and that
@@ -49,18 +49,19 @@ related_messages:
 audio_url: ""
 canonical_url: "https://divinelovesanctuary.com/free-will-versus-gods-will/"
 notes: >
-  Possible transcription artifact: 'the answers that what they do in the world' —
+  Possible transcription artifact: 'the answers that what they do in the world',
   left as-is; may reflect spoken cadence.
 essential_teachings: ["Core Teaching"]
 language: en
 excerpt: >
-  You cannot know God's Will from your mind — the faculties of the mind were not
-  gifted to mankind for this purpose. The faculties of the soul, enlivened by
-  God's Touch of Love, are quite capable.
+  The faculties of the mind were not gifted to mankind for this purpose. The
+  faculties of the soul, however, enlivened by God's Touch of Love are quite
+  capable of understanding God's Will.
 collections: ["Mind & Soul", "The Saints & Apostles Speak"]
 door: >
-  You cannot know God's Will from your mind. You can only know it from your soul
-last_edited: 2026-11-02
+  You cannot know God's Will from your mind. You can only know it from your
+  soul.
+last_edited: 2026-12-09
 ---
 
 God bless you beloveds, it is your teacher Augustine.

@@ -9,12 +9,12 @@ location:
   city: Selah
   region: WA
   country: USA
-gathering:
+gathering: ""
 message_type: ["Guidance"]
 description: >
   John the Beloved encourages the circle never to doubt their service to God,
-  teaching that every soul aligned with God's Will serves Him in many ways — seen
-  and unseen — and that as the soul deepens in Divine Love, service becomes
+  teaching that every soul aligned with God's Will serves Him in many ways, seen
+  and unseen, and that as the soul deepens in Divine Love, service becomes
   clearer, more powerful, and more joyfully aligned with God's unfolding plan.
 primary_subjects: "Discipleship"
 secondary_subjects:
@@ -37,8 +37,8 @@ questions:
   - "How do I align my will with God's Will?"
   - "How does my soul's growth affect my ability to serve God?"
 related_messages:
-  - 2015-10-19-af-john-the-beloved
   - 2015-08-22-af-john-the-beloved
+  - 2015-10-19-af-john-the-beloved
   - 2015-12-07-af-john-the-beloved
 audio_url: ""
 canonical_url: "https://divinelovesanctuary.com/talk-on-service-to-god-2/"
@@ -46,12 +46,14 @@ notes: ""
 essential_teachings: []
 language: en
 excerpt: >
-  You and God are bonded for all eternity, and you shall continue to serve Him in
-  ever greater, deeper and more wondrous ways as you become closer to Him.
+  You and God are bonded for all eternity, my beloveds. And you shall continue
+  to serve Him in ever greater, deeper and more wondrous ways as you become
+  closer to Him
 collections: ["Service & Mission", "The Saints & Apostles Speak"]
 door: >
-  You and God are bonded for all eternity and you shall continue to serve Him in ever greater ways
-last_edited: 2026-10-29
+  You and God are bonded for all eternity and you shall continue to serve Him in
+  ever greater ways.
+last_edited: 2026-12-09
 ---
 
 God bless you, beloved souls, it is John, John the Beloved, and I come to encourage you to serve God, to serve God with each day, to be His instruments and channels of Love with each day that passes. And service comes in many ways and many forms. God uses you in ways that you do not even know, but your soul knows. Your soul which resonates with the Touch of God's Love and that deep connection that you have with your Heavenly Father makes many things possible, my beloveds, makes many things possible.

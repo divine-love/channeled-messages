@@ -9,7 +9,7 @@ location:
   city: Sydney
   region: NSW
   country: Australia
-gathering:
+gathering: ""
 message_type: ["Guidance"]
 description: >
   Matthew offers practical guidance to two men resting after a healing session, suggesting a day structured around three prayer sessions and rest so they may absorb spiritual blessings and open themselves to conscious soul awakenings. He speaks of angels building a portal of light at their location and urges them to give priority to spiritual work while the conditions are exceptionally favourable.
@@ -39,11 +39,13 @@ notes: >
 essential_teachings: []
 language: en
 excerpt: >
-  Give over your time to allow the workings of the angels and the blessings of God to assist you in your soul growth — this flow is easily recognized, it is not complicated, it merely needs your attention.
+  Give over your time to allow the workings of the angels and the blessings of
+  God to assist you in your soul growth and to be used as a channel of love in
+  this world
 door: >
   Stop. Rest. Pray. It is the most productive thing you can do right now.
 collections: ["The Saints & Apostles Speak"]
-last_edited: 2026-10-29
+last_edited: 2026-12-09
 ---
 
 May I suggest an agenda for tomorrow? Since the two of you have indeed had a powerful healing and treatment, I would suggest that you take a day to absorb and integrate this blessing from the dear soul. I would further suggest that you take time to pray three times tomorrow and if this day is restful in between these sessions then you are assured to receive some of the messages that you are anticipating. To take time for this work and these efforts will bring the fruits of your labours.

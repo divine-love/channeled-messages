@@ -9,7 +9,7 @@ location:
   city: Gibsons
   region: BC
   country: Canada
-gathering:
+gathering: ""
 message_type: ["Teaching"]
 description: >
   Martin Luther teaches that compassion is an attribute of the soul that wells
@@ -41,22 +41,24 @@ questions:
   - "How do I offer compassion without taking on another's pain?"
   - "What does it mean that God has compassion for all and knows the inner secrets of every soul?"
 related_messages:
-  - 2018-10-25-af-augustine
-  - 2018-06-24-af-luke
   - 2017-06-15-af-augustine
+  - 2018-06-24-af-luke
+  - 2018-10-25-af-augustine
 audio_url: ""
 canonical_url: "https://divinelovesanctuary.com/compassion-as-an-expression-of-love-for-self-and-others/"
 notes: ""
 essential_teachings: []
 language: en
 excerpt: >
-  Compassion is an act of love. It wells up from the soul and is a loving gesture
-  to another, feeling connected, responsive, love for another, especially those
-  who are in pain.
+  Compassion is an act of love. Compassion wells up from the soul and is a
+  loving gesture to another, feeling connected, responsive, love for another,
+  especially those who are in pain.
 door: >
-  When you gaze upon another with eyes of love, compassion often accompanies your interaction. It is a signal that God is working through you — for this gift of compassion is the Hand of God reaching through you to others.
+  When you gaze upon another with eyes of love, compassion often accompanies
+  your interaction. It is a signal that God is working through you, for this
+  gift of compassion is the Hand of God reaching through you to others.
 collections: []
-last_edited: 2026-06-26
+last_edited: 2026-12-09
 ---
 
 God bless you beloved Souls and guten morgen. I come to speak about compassion. The ways of men in this world do not include compassion for others to any great extent. There is such a separation between each soul in your world. This separation comes from fear, comes from a desire to be safe and independent. Separation is sought after rather than connection with others. Where in this distance between each others there is a sense of personal power and control in one's life. To reveal one's self to another, to truly be honest, is something that is very difficult for those of you in your world and your culture. For it is often difficult even to reveal oneself to oneself, as one is inclined to wall off one's feelings, to separate again even within yourselves, to not truly be honest.

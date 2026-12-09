@@ -9,7 +9,7 @@ location:
   city: Gibsons
   region: BC
   country: Canada
-gathering:
+gathering: ""
 message_type: ["Teaching"]
 description: >
   Augustine calls his students to release the mind's need to control outcomes and
@@ -49,12 +49,13 @@ notes: ""
 essential_teachings: ["Core Teaching"]
 language: en
 excerpt: >
-  Just think how much freedom you will obtain by letting go — this is not
-  relinquishing action, but releasing your mind's desire to control outcomes.
+  Just think, my beloveds, how much freedom you will obtain by letting go in
+  this way. This is not to say that you should not act appropriately and use
+  your gifts and resolve problems and bring about harmonious outcomes.
 collections: ["Mind & Soul", "The Saints & Apostles Speak"]
 door: >
-  Think how much freedom you will obtain by simply letting go
-last_edited: 2026-10-13
+  Think how much freedom you will obtain by simply letting go.
+last_edited: 2026-12-09
 ---
 
 God bless you, it is your teacher Augustine.

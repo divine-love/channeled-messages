@@ -9,7 +9,7 @@ location:
   city: Gibsons
   region: BC
   country: Canada
-gathering:
+gathering: ""
 message_type: ["Guidance"]
 description: >
   Yogananda reflects on the loss of deep spiritual understanding in his homeland of India as material Western thinking spreads, expressing sorrow that the world is turning away from closeness to spirit. He then invites those gathered to drink deeply from the fountainhead of God's Love, which he did not fully understand in his Earth life but now knows, and affirms that this gift is available to all who come with innocence and sincere desire.
@@ -31,15 +31,19 @@ related_messages: []
 audio_url: ""
 canonical_url: "https://divinelovesanctuary.com/divine-love-is-yours-for-the-asking/"
 notes: >
-  Yogananda opens by acknowledging a visit from his own teacher, referring to him as a great man and beautiful spirit of light, with a "(Sri ?)" notation in the source — likely Sri Yukteswar, Yogananda's guru. This has not been confirmed; details kept general.
+  Yogananda opens by acknowledging a visit from his own teacher, referring to
+  him as a great man and beautiful spirit of light, with a "(Sri ?)" notation in
+  the source, likely Sri Yukteswar, Yogananda's guru. This has not been
+  confirmed; details kept general.
 essential_teachings: []
 language: en
 excerpt: >
-  Though I did not truly understand this while I was in your world, I know it now and my heart rejoices in Love. Open your hearts and your souls to this gift.
+  Though I did not truly understand this while I was in your world, I know it
+  now and my heart rejoices in Love.
 door: >
   One of the great yogis of the twentieth century has come to tell you that what he taught on Earth was only the beginning of what he now knows.
 collections: ["Letters from History"]
-last_edited: 2026-05-28
+last_edited: 2026-12-09
 ---
 
 I am Yogananda. Indeed my teacher did come to visit you dear son. He was a great man and still is a beautiful spirit of light [Sri ?]. He plowed many spiritual fields in my country of origin, a place where spiritual understanding was much more prevalent than in the Western world. Unfortunately, even my country seems to have come to the Western thought, the material thought. Many are giving up these old ways of living their lives closer to the spirit than the material and this saddens me. It saddens me that the entire world seems so consumed with material thinking and doing, leaving behind understandings that are deeper and of God.

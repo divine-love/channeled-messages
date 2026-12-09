@@ -9,13 +9,13 @@ location:
   city: Gibsons
   region: BC
   country: Canada
-gathering:
+gathering: ""
 message_type: ["Guidance"]
 description: >
   Confucius welcomes a circle of souls seeking Truth and gently directs them
-  inward — to plumb the depths of their own souls — teaching that it is God's
-  Love that ignites a soul to awaken, and that the awakened soul has a capacity
-  to understand Truth that the mind alone simply cannot access.
+  inward, to plumb the depths of their own souls, teaching that it is God's Love
+  that ignites a soul to awaken, and that the awakened soul has a capacity to
+  understand Truth that the mind alone simply cannot access.
 primary_subjects: "Soul Awakening"
 secondary_subjects:
   - "Knowing God"
@@ -34,23 +34,22 @@ questions:
   - "How do I love myself truly and spiritually?"
 related_messages:
   - 2015-12-27-af-augustine
-  - 2016-07-04-af-francis-of-assisi
   - 2016-01-04-af-confucius
+  - 2016-07-04-af-francis-of-assisi
 audio_url: ""
 canonical_url: "https://divinelovesanctuary.com/the-awakened-soul/"
 notes: >
-  Appears to be addressed to a new or smaller circle — 'welcome to this little
+  Appears to be addressed to a new or smaller circle: 'welcome to this little
   Circle of Light.'
 essential_teachings: []
 language: en
 excerpt: >
-  It is the touch of God's Essence, His Love, that ignites a soul to awaken — and
-  the awakened soul has the capacity to understand Truth in ways that the mind
+  The awakened soul has the capacity to understand Truth in ways that the mind
   cannot.
 collections: ["Mind & Soul"]
 door: >
-  The awakened soul understands Truth in ways the mind simply cannot
-last_edited: 2026-04-17
+  The awakened soul understands Truth in ways the mind simply cannot.
+last_edited: 2026-12-09
 ---
 
 God bless you, precious souls, I am Confucius and I come to bless you as you gather together in your desire to understand this Truth of Love, this redeeming Touch from God. Beloved souls, ask your questions, speak your truth, come to know your true selves, that place within you that is your soul. Plummet deep within this place, for you are drawn to this Light that shall open the doors of Truth, of true understanding and come to a place where you can truly love yourselves and all within your world.

@@ -9,14 +9,15 @@ location:
   city: Gibsons
   region: BC
   country: Canada
-gathering:
+gathering: ""
 message_type: ["Guidance"]
 description: >
-  John the Beloved blesses those who continue to rise above the conditions of the
-  world and encourages them to release the parts within themselves that are of
-  error and pain. He describes how God's Love heals wounds, awakens the soul's
-  faculties, and breaks the chain of error passed from generation to generation —
-  calling each soul to shout 'I am Loved' and walk boldly toward the Light.
+  John the Beloved blesses those who continue to rise above the conditions of
+  the world and encourages them to release the parts within themselves that are
+  of error and pain. He describes how God's Love heals wounds, awakens the
+  soul's faculties, and breaks the chain of error passed from generation to
+  generation, calling each soul to shout 'I am Loved' and walk boldly toward the
+  Light.
 primary_subjects: "Cleansing & Expiation"
 secondary_subjects: ["Self-Love & Acceptance", "Soul Awakening", "Rebirth of the Soul (New Birth)", "Guilt & Regret"]
 people: []
@@ -35,14 +36,14 @@ related_messages: ["2015-11-02-af-augustine"]
 audio_url: ""
 canonical_url: "https://divinelovesanctuary.com/release-the-yolk-of-error-and-lack-of-self-love/"
 notes: >
-  The website title and message body used 'yolk' — corrected to 'yoke' (a burden
+  The website title and message body used 'yolk', corrected to 'yoke' (a burden
   or chain) throughout. A missing closing quotation mark was also added after 'I
   am in it.'
 essential_teachings: []
 door: >
-  The yoke you are carrying was never meant for you. It can be laid down
+  The yoke you are carrying was never meant for you. It can be laid down.
 collections: ["The Saints & Apostles Speak"]
-last_edited: 2026-04-13
+last_edited: 2026-12-09
 ---
 
 Beloved souls, I am John. Blessings of Love to you, my beloved dear children, who seek Truth and desire to live by the precepts of God's Love. Blessings to you who continue to rise above those conditions of the world, to seek something higher and better, purer and more beautiful in your lives.

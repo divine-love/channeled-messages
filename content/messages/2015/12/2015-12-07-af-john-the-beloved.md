@@ -9,7 +9,7 @@ location:
   city: Vancouver
   region: BC
   country: Canada
-gathering:
+gathering: ""
 message_type: ["Guidance"]
 description: >
   John the Beloved urges the circle to open themselves fully to the powerful
@@ -31,8 +31,8 @@ questions:
   - "What are the living waters in spiritual teaching?"
   - "How do I take full advantage of a powerful moment of blessing?"
 related_messages:
-  - 2015-10-19-af-john-the-beloved
   - 2015-08-22-af-john-the-beloved
+  - 2015-10-19-af-john-the-beloved
 audio_url: ""
 canonical_url: "https://divinelovesanctuary.com/drink-deep-living-waters/"
 notes: >
@@ -41,11 +41,12 @@ notes: >
 language: en
 excerpt: >
   Drink deep these Living waters and open yourselves wide, truly feel this Love
-  my beloveds — it is yours, a Gift, a blessing, a touch.
+  my beloveds, it is yours, a Gift, a blessing, a touch.
 collections: ["The Saints & Apostles Speak"]
 door: >
-  Drink deep these Living waters and open yourselves wide. It is yours, a Gift, a blessing, a touch
-last_edited: 2026-10-29
+  Drink deep these Living waters and open yourselves wide. It is yours, a Gift,
+  a blessing, a touch.
+last_edited: 2026-12-09
 ---
 
 I am John.

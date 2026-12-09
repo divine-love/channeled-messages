@@ -1,5 +1,5 @@
 SPIRITS DIGEST
-Generated 2026-12-08 from spirits/*.yml (62 files). Read-only reference for biography cross-checks;
+Generated 2026-12-09 from spirits/*.yml (62 files). Read-only reference for biography cross-checks;
 the individual spirit files remain canonical.
 
 ========================================================================
@@ -33,8 +33,8 @@ spirit_description: >
   understands both the life of the mind and the deeper knowing that comes only
   through the soul.
 notes: >
-  Key biographical message: 2018-11-29-af-abdullah-latif (The Power of Prayer)
-  — Abdullah identifies himself as a former philosopher, teacher, and
+  Key biographical message: 2018-11-29-af-abdullah-latif (The Power of Prayer).
+  Abdullah identifies himself as a former philosopher, teacher, and
   mathematician from the Middle East who had influence in the courts of his
   time, and confirms he is now an inhabitant of the Celestial Kingdom.
 
@@ -82,8 +82,8 @@ spirit_description: >
   of the universe.
 notes: >
   Key biographical message: 2019-01-25-af-albert-einstein (Many Scientists
-  in Spirit Are Working to Forge Greater Communications between Worlds)
-  — Einstein identifies himself as part of a group of scientists in spirit
+  in Spirit Are Working to Forge Greater Communications between Worlds).
+  Einstein identifies himself as part of a group of scientists in spirit
   working collaboratively to bring truth and understanding to the physical
   world.
 
@@ -473,7 +473,7 @@ FILE: spirits/francis-of-assisi.yml
 spirit_id: francis-of-assisi
 spirit_name: "Francis of Assisi"
 spirit_aliases: ["Francis", "Saint Francis"]
-spirit_description: "Francis of Assisi (1181–1226), Italian mystic and founder of the Franciscan Order, renowned for his radical embrace of poverty, love of nature, and care for all of God's creatures. In the Divine Love messages he confirms his own account: he walked away from material wealth and comfort to commune with God, going from ease and power to aloneness and innocence, finding that in doing so his gifts flourished, he found contentment and joy, and he came to know God deeply. He describes gaining the world by giving it up. Now a Celestial spirit, he communicates in the Divine Love messages as a gentle advocate for loving all of creation — people, creatures, and the Earth itself — as an expression of God's Love."
+spirit_description: "Francis of Assisi (1181–1226), Italian mystic and founder of the Franciscan Order, renowned for his radical embrace of poverty, love of nature, and care for all of God's creatures. In the Divine Love messages he confirms his own account: he walked away from material wealth and comfort to commune with God, going from ease and power to aloneness and innocence, finding that in doing so his gifts flourished, he found contentment and joy, and he came to know God deeply. He describes gaining the world by giving it up. Now a Celestial spirit, he communicates in the Divine Love messages as a gentle advocate for loving all of creation (people, creatures, and the Earth itself) as an expression of God's Love."
 notes: >
   Biographical details confirmed in 2015-08-20-af-francis-of-assisi: walked
   away from material wealth and comfort to follow God's Will; went from wealth
@@ -857,8 +857,8 @@ spirit_description: >
   messages he appears as a deeply lyrical and contemplative teacher, delivering
   some of the archive's most evocative teachings on the soul's longing for
   God, the nature of Divine Love, and the invitation to at-onement. He speaks
-  with great tenderness and depth, often using rich imagery — bees seeking
-  nectar, living waters, the fountainhead of all love — to convey the
+  with great tenderness and depth, often using rich imagery (bees seeking
+  nectar, living waters, the fountainhead of all love) to convey the
   inexpressible reality of God's Love. He is a frequent and beloved presence
   in the circles, and discloses that he tutors those gathered in their sleep
   state, carrying a personal responsibility for their spiritual betterment and
@@ -1189,7 +1189,7 @@ FILE: spirits/mark.yml
 spirit_id: mark
 spirit_name: "Mark"
 spirit_aliases: ["Mark the Evangelist", "John Mark"]
-spirit_description: "Mark the Evangelist (d. c. 68 AD), traditionally identified as the author of the Gospel of Mark — the earliest of the four canonical gospels — and a companion of both Peter and Paul in the early Christian church. Also known as John Mark in the Acts of the Apostles. Now a celestial spirit, he communicates in the Divine Love messages with deep tenderness and personal care, offering encouragement and affirmation to individual souls on their spiritual journey. He identifies himself as the guardian spirit of the First United Spiritualist Church in Burnaby, BC."
+spirit_description: "Mark the Evangelist (d. c. 68 AD), traditionally identified as the author of the Gospel of Mark, the earliest of the four canonical gospels, and a companion of both Peter and Paul in the early Christian church. Also known as John Mark in the Acts of the Apostles. Now a celestial spirit, he communicates in the Divine Love messages with deep tenderness and personal care, offering encouragement and affirmation to individual souls on their spiritual journey. He identifies himself as the guardian spirit of the First United Spiritualist Church in Burnaby, BC."
 notes: >
   Mark identifies himself as the guardian spirit of the church in Burnaby, BC
   (the First United Spiritualist Church) in 2018-08-05-af-mark and 2019-03-29-af-mark.
@@ -1289,7 +1289,7 @@ spirit_description: >
   great joy and fulfillment in the brightness of the Father's Love.
 notes: >
   Key biographical message: 2019-01-29-af-mary-magdalene (Mary Magdalene Is
-  Not Jesus' Soulmate) — Mary confirms she was a devoted follower and
+  Not Jesus' Soulmate). Mary confirms she was a devoted follower and
   minister to Jesus, not his soulmate, wife, or lover, and that she is now
   an inhabitant of the Celestial Kingdom. Delivered as a direct confirmation
   of the disclosure in 2019-01-27-af-jesus.
@@ -1507,7 +1507,7 @@ spirit_id: peter
 spirit_name: "Peter"
 spirit_aliases: ["Simon Peter", "Saint Peter", "Peter the Apostle"]
 spirit_description: >
-  Peter was the most prominent of the twelve apostles of Jesus — a fisherman
+  Peter was the most prominent of the twelve apostles of Jesus: a fisherman
   from Galilee, brother of Andrew, and the one upon whom Jesus declared he
   would build his church. His journey from impulsive denier to rock of the
   early church is one of the most dramatic in scripture. In the Divine Love
@@ -1637,7 +1637,7 @@ spirit_description: >
   not been confirmed in the messages; he may be Simon the Zealot, one of the
   twelve apostles of Jesus, though this has not been stated explicitly. In the
   Divine Love messages he appears as a warm and thoughtful teacher, particularly
-  on the nature of being a channel of God's Love — distinguishing genuine soul
+  on the nature of being a channel of God's Love, distinguishing genuine soul
   openness from ego-driven assumptions about vocation, titles, and planning.
 notes: >
   Identity unconfirmed. Possibly Simon the Zealot (apostle, mentioned in Luke
@@ -1659,7 +1659,7 @@ spirit_description: >
   built the First Temple in Jerusalem and presided over Israel's golden age of
   prosperity and learning. In the Divine Love messages, Solomon speaks candidly
   about the limits of his famous Earth life wisdom, describing it as the product
-  of the intellect rather than the soul — myth and legend built on mental
+  of the intellect rather than the soul: myth and legend built on mental
   faculties rather than soul perception. He has since progressed in spirit and
   become a Celestial Angel through the redemption of God's Love within his soul,
   and now comes as a guide to seekers whose intellectual hunger outpaces their
@@ -1667,7 +1667,7 @@ spirit_description: >
   mental speculation to the deeper knowing that comes through Divine Love.
 notes: >
   Key biographical message: 2015-11-23-af-solomon (King Solomon Talks about How
-  to Obtain True Wisdom) — Solomon identifies himself as now a Celestial Angel
+  to Obtain True Wisdom). Solomon identifies himself as now a Celestial Angel
   through Divine Love redemption, and reflects that his legendary Earth life
   wisdom was intellectual rather than soul-based.
 
@@ -1691,8 +1691,8 @@ spirit_description: >
   Western ears.
 notes: >
   Key biographical messages: 2019-01-26-af-sri-yarisupta (Questions Answered
-  about Divine Love Healing); 2019-01-27-af-sri-yarisupta (What's in a Name?)
-  — clarifies that Sri Yarigupta is his formal name and Sri Yarisupta a
+  about Divine Love Healing); 2019-01-27-af-sri-yarisupta (What's in a Name?),
+  which clarifies that Sri Yarigupta is his formal name and Sri Yarisupta a
   childhood familiar name. Identified as a Celestial Kingdom inhabitant and
   wonderful teacher and healer by Augustine in 2019-01-26-af-augustine.
 
@@ -1806,8 +1806,8 @@ spirit_description: >
   presence, moved by the quality of light she witnesses in the circle and
   eager to support its work from the spirit world.
 notes: >
-  Key biographical message: 2019-01-25-af-victoria (Continue Your Efforts)
-  — Victoria identifies herself as once Queen of England and discloses that
+  Key biographical message: 2019-01-25-af-victoria (Continue Your Efforts).
+  Victoria identifies herself as once Queen of England and discloses that
   she participated in spirit circles during her Earth life, describing them
   as of lower calibre and light than this circle.
 

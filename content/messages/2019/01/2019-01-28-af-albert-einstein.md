@@ -12,7 +12,12 @@ location:
 gathering: ""
 message_type: ["Guidance"]
 description: >
-  Einstein explains why spirits are so eager to work with this circle, noting that opportunities for communication with receptive mortals are rare. He reveals that those gathered will be guided to serve as intermediaries — connecting spirits in the higher realms with specific souls who have the potential to bring important scientific and spiritual truths to the world, as part of God's overarching plan.
+  Einstein explains why spirits are so eager to work with this circle, noting
+  that opportunities for communication with receptive mortals are rare. He
+  reveals that those gathered will be guided to serve as intermediaries,
+  connecting spirits in the higher realms with specific souls who have the
+  potential to bring important scientific and spiritual truths to the world, as
+  part of God's overarching plan.
 primary_subjects: "Divine Plan & Timing"
 secondary_subjects:
   - "Mediumship & Developing as an Instrument"
@@ -36,7 +41,9 @@ notes: >
 essential_teachings: []
 language: en
 excerpt: >
-  You may not be the direct conduits for these valuable pieces of truth. You will be the intermediaries that will connect us with the precious souls that await.
+  Yes, you may not be the direct conduits for these valuable pieces of truth and
+  information to help your world in this way. You will be the intermediaries
+  that will connect us with the precious souls that await.
 door: >
   Einstein is not looking for famous channels. He is looking for friends who can introduce him to the right souls.
 collections: ["Letters from History"]

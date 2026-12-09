@@ -9,10 +9,15 @@ location:
   city: Gibsons
   region: BC
   country: Canada
-gathering:
+gathering: ""
 message_type: ["Guidance"]
 description: >
-  Augustine delivers an urgent call to move beyond casual commitment, warning that rapid world changes are coming and that each soul must be fervent in prayer, self-examination, and alignment with God's Will to be ready. He teaches that spirits cannot do this preparation for those gathered — it requires the free will choice of each individual to step forward in passionate and consistent dedication to the path.
+  Augustine delivers an urgent call to move beyond casual commitment, warning
+  that rapid world changes are coming and that each soul must be fervent in
+  prayer, self-examination, and alignment with God's Will to be ready. He
+  teaches that spirits cannot do this preparation for those gathered; it
+  requires the free will choice of each individual to step forward in passionate
+  and consistent dedication to the path.
 primary_subjects: "Perseverance & Steadfastness"
 secondary_subjects:
   - "Law of Free Will"
@@ -32,8 +37,8 @@ questions:
   - "What are the consequences of resisting God's transforming work in the world?"
   - "How do I take my spiritual life from occasional practice to daily discipline?"
 related_messages:
-  - 2019-01-04-af-augustine
   - 2016-03-28-af-joseph
+  - 2019-01-04-af-augustine
 audio_url: ""
 canonical_url: ""
 notes: ""
@@ -44,7 +49,7 @@ excerpt: >
 door: >
   The time for casual commitment is over. The world is already changing.
 collections: ["Awakening Humanity", "The Saints & Apostles Speak"]
-last_edited: 2026-10-29
+last_edited: 2026-12-09
 ---
 
 Bless you, your teacher Augustine is with you.

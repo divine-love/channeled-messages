@@ -9,14 +9,14 @@ location:
   city: Gibsons
   region: BC
   country: Canada
-gathering:
+gathering: ""
 message_type: ["Guidance"]
 description: >
   John the Beloved assures the gathered souls that God carries them upon the
   Divine Path in a mighty flow of Love, and calls them to honor every soul as
   God's unique creation. He affirms that they have arrived at a place of deep
   faith and soul Light and are now walking as God's instruments, agents of
-  change, and channels of Love — part of a chain of Light that flows through them
+  change, and channels of Love, part of a chain of Light that flows through them
   and touches many souls.
 primary_subjects: "Discipleship"
 secondary_subjects:
@@ -43,9 +43,9 @@ canonical_url: "https://divinelovesanctuary.com/you-are-becoming-gods-instrument
 notes: ""
 essential_teachings: []
 door: >
-  Becoming a channel of Love is not a destination. It is a continuous unfolding
+  Becoming a channel of Love is not a destination. It is a continuous unfolding.
 collections: ["The Saints & Apostles Speak"]
-last_edited: 2026-10-29
+last_edited: 2026-12-09
 ---
 
 I am John and I love you. You are enfolded by your Heavenly Father, my beloveds. He carries you in this world and He lifts you above the conditions of this world to that place of Light and communion. He lights your way and He meets your every need, my beloveds, and all because you are willing to be open to Him, all because you are prayerful and longing for His Love. And this is given in abundance, this is given in a mighty flow that cascades upon you and over you, through you and within you; it cascades in mighty rivers and waters of Love sweeping you away upon the Path Divine, ever closer to His fountainhead of Love; it carries you and you are upheld.

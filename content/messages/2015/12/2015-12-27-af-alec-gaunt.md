@@ -9,7 +9,7 @@ location:
   city: Gibsons
   region: BC
   country: Canada
-gathering:
+gathering: ""
 message_type: ["Guidance"]
 description: >
   Alec Gaunt encourages the group to embrace and pray for all who serve as God's instruments of Light in the world, regardless of whether their beliefs align with those of the circle. He teaches that the soul's expression always matters more than the mind's understanding, and calls those gathered to release the fear and willfulness that restrict love from flowing freely through them into the world.
@@ -39,11 +39,13 @@ notes: >
 essential_teachings: []
 language: en
 excerpt: >
-  It is your mind that restricts this, my beloveds — much of that is based in fear and ignorance and a wilful desire that all things should comply with your thinking.
+  It opens the floodgates for much to come through you to others and it is your
+  mind that restricts this, my beloveds, it is your mind and much of that is
+  based in fear and ignorance
 door: >
   Fear and wilfulness are the locks. Love is the key. Your soul has always known this.
 collections: []
-last_edited: 2026-10-29
+last_edited: 2026-12-09
 ---
 
 I'm so pleased to see you come together in this way for prayer and I want to assure you that an angel is with those precious souls you are praying for. Indeed, your support of the soul who has suffered much, but has overcome much and has dedicated his life to help others in their suffering, in their struggles and who is in need of your prayers and your support, your love, we will bring blessings to him.

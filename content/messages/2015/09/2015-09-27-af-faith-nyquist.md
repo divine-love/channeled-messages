@@ -9,15 +9,16 @@ location:
   city: Gibsons
   region: BC
   country: Canada
-gathering:
+gathering: ""
 message_type: ["Guidance"]
 description: >
-  Faith reflects on her own Earth life — its challenges, blessings, and the
-  limitations of her understanding of Divine Love — and uses it to encourage
+  Faith reflects on her own Earth life (its challenges, blessings, and the
+  limitations of her understanding of Divine Love) and uses it to encourage
   those gathered to live each day as a prayer, embrace their soul's natural
   expression, and release the mental constructs that bring disappointment. She
-  assures them that God is never disappointed in them and that as they accept who
-  they truly are, they become a clear and beautiful channel of Love in the world.
+  assures them that God is never disappointed in them and that as they accept
+  who they truly are, they become a clear and beautiful channel of Love in the
+  world.
 primary_subjects: "Soul's True Nature"
 secondary_subjects: ["Self-Love & Acceptance", "Walking the Divine Path", "Joyful Living", "Spirit Testimony & Personal Story"]
 people: []
@@ -44,8 +45,8 @@ notes: >
   Divine Love clearly due to the indoctrinations of her time.
 essential_teachings: []
 door: >
-  God is never disappointed in you. Only your own expectations disappoint you
-last_edited: 2026-04-13
+  God is never disappointed in you. Only your own expectations disappoint you.
+last_edited: 2026-12-09
 ---
 
 You have drawn me to you with your conversations and I am never too far for I love you and I guide you and I am with you in your efforts to bring Light and Love into the world. And yes, my life was filled with challenges and with great blessings. I was not afraid to speak or follow my guidance for I believed it to be the Will of God, and in many ways it was the Will of God to do what I did, to act as I did, to speak as I did. Yet I did not fully understand the depth of the Truth of God's Love, though I possessed this Love while I walked this Earth. My mind was filled with other concerns, and approaches, and indoctrinations, so I did not speak the Truth of this Love clearly and succinctly as you may, my beloveds. Though I lived the Love in many ways and this is the most powerful teacher of all, to live this Love with every moment of every day, to be in prayer, to live your life as a prayer to God, to be that channel of Love in the world as a dedication to your Heavenly Father who Loves you so.

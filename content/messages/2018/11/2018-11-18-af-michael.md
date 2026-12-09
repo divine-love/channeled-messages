@@ -12,11 +12,11 @@ location:
 gathering: ""
 message_type: ["Teaching"]
 description: >
-  Michael, a Celestial spirit guiding two souls on a prayer mission in
-  Sydney, teaches that the most powerful way to share Divine Love truth
-  is through simplicity, authenticity, and the soul's own light — not
-  argument or persuasion. He encourages patience, humility, and trust
-  that God does the work of touching souls.
+  Michael, a Celestial spirit guiding two souls on a prayer mission in Sydney,
+  teaches that the most powerful way to share Divine Love truth is through
+  simplicity, authenticity, and the soul's own light, not argument or
+  persuasion. He encourages patience, humility, and trust that God does the work
+  of touching souls.
 primary_subjects: "Teaching & Sharing the Message"
 secondary_subjects:
   - "Discernment & Truth-Seeking"
@@ -54,7 +54,7 @@ door: >
   and let God do the rest.
 collections:
   - "Service & Mission"
-last_edited: 2026-10-29
+last_edited: 2026-12-09
 ---
 
 God bless you my friends, my name is Michael and I am guiding the two dear souls whom you will meet. I am an inhabitant of the Celestial Kingdom, another angel amongst many who work with you all on earth. You have been invited in earnest to speak to those dear souls who will gather and be a part of your Circle of Light. We are busy arranging and urging others to come to be a part of this circle and we are very pleased that you have taken up this call.

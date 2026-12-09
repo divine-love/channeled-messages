@@ -9,7 +9,7 @@ location:
   city: Gibsons
   region: BC
   country: Canada
-gathering:
+gathering: ""
 message_type: ["Teaching"]
 description: >
   Augustine delivers a comprehensive teaching on the soul's yearning as the true
@@ -63,12 +63,13 @@ notes: >
 essential_teachings: ["Core Teaching"]
 language: en
 excerpt: >
-  A yearning soul is the key that will unlock the door to God — and a curious
+  A yearning soul is the key that will unlock the door to God, and a curious
   mind is but a symptom of the yearning soul.
 collections: ["Mind & Soul", "The Saints & Apostles Speak"]
 door: >
-  The yearning itself is the prayer, and the crack in the armor of the mind is where God enters
-last_edited: 2026-11-29
+  The yearning itself is the prayer, and the crack in the armor of the mind is
+  where God enters.
+last_edited: 2026-12-09
 ---
 
 Your teacher Augustine is with you.

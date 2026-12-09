@@ -9,12 +9,12 @@ location:
   city: West Vancouver
   region: BC
   country: Canada
-gathering:
+gathering: ""
 message_type: ["Teaching"]
 description: >
   Alec Gaunt teaches that change is a fundamental law of the universe, and that
   the key to navigating it is not resistance but a willing, faith-filled
-  acceptance of God's hand in all transitions — for when God's Love is within
+  acceptance of God's hand in all transitions, for when God's Love is within
   you, even the most unexpected changes become joyous doorways to greater Light
   and growth.
 primary_subjects: "Faith & Trust"
@@ -46,13 +46,13 @@ notes: ""
 essential_teachings: []
 language: en
 excerpt: >
-  When you resist, then comes the pain — but as you go with the flow of change
-  which in your hearts and souls you know is right, there will be no pain but a
-  rejoicing for what will come.
+  For when you resist, then comes the pain, but as you go with the flow of
+  change which in your hearts and in your souls you know it is right, then there
+  will be no pain but a rejoicing for what will come
 collections: []
 door: >
-  Change itself is the path, not an obstacle to it
-last_edited: 2026-10-29
+  Change itself is the path, not an obstacle to it.
+last_edited: 2026-12-09
 ---
 
 May the Divine Love find a deep inflowing to your souls, my friends, and may you continue to come together in these Circles of Light, of prayer for Love. How important they are in this world and how few there are in this world that pray for the Father's Love in such a direct way. Connecting with God in this way brings powerful Light and all that comes with this Love and Light, brings powerful change within you, beloved souls, and brings the opportunity for we in spirit to come close to all of you, those who are just beginning upon this Path and those who are my old friends. Yes, we have journeyed a great distance, praying together, working together, allowing God's Will to manifest through us, each one of us working His Will into our lives and us learning to allow His Will to manifest unimpeded, allowing His Love to change us.

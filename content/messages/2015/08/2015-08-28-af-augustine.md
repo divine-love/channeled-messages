@@ -9,15 +9,15 @@ location:
   city: Gibsons
   region: BC
   country: Canada
-gathering:
+gathering: ""
 message_type: ["Guidance"]
 description: >
   Augustine sends the retreat participants home with a final word of guidance,
-  urging them to continue communicating and strengthening their bonds even across
-  great distances. He assures them that their souls are forever bonded in Love,
-  that as one gains insight all benefit, and that a new phase of their journey
-  has begun — one filled with rapidly opening gifts, new perceptions, and many
-  souls awaiting their presence.
+  urging them to continue communicating and strengthening their bonds even
+  across great distances. He assures them that their souls are forever bonded in
+  Love, that as one gains insight all benefit, and that a new phase of their
+  journey has begun, one filled with rapidly opening gifts, new perceptions, and
+  many souls awaiting their presence.
 primary_subjects: "Supporting One Another"
 secondary_subjects:
   - "Soul Awakening"
@@ -43,9 +43,9 @@ canonical_url: "https://divinelovesanctuary.com/work-together-in-love/"
 notes: ""
 essential_teachings: []
 door: >
-  Working together in Love creates something none of you could create alone
+  Working together in Love creates something none of you could create alone.
 collections: ["The Saints & Apostles Speak"]
-last_edited: 2026-10-29
+last_edited: 2026-12-09
 ---
 
 My beloveds, precious students of Truth, you have been given a great deal of guidance as you have been together. Each day another piece of the puzzle and we have given you a clear picture of what you must do.

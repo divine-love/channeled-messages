@@ -9,13 +9,13 @@ location:
   city: Gibsons
   region: BC
   country: Canada
-gathering:
+gathering: ""
 message_type: ["Teaching"]
 description: >
   Keea atta Kem teaches that Divine Love acts as a prism through which the light
   of the soul is refracted into many unique gifts and colors, and that each soul
-  possesses a distinct combination of these gifts — healing, perception, empathy,
-  wisdom, communication — which God enlivens and orchestrates in beautiful and
+  possesses a distinct combination of these gifts (healing, perception, empathy,
+  wisdom, communication), which God enlivens and orchestrates in beautiful and
   wondrous ways.
 primary_subjects: "Unique Soul Gifts"
 secondary_subjects:
@@ -39,26 +39,26 @@ questions:
   - "How do I develop my gift of spiritual perception or communication?"
   - "Why do some people have stronger gifts of empathy or healing than others?"
 related_messages:
-  - 2015-08-03-af-confucius
   - 2015-06-24-af-confucius
+  - 2015-08-03-af-confucius
   - 2016-03-29-af-james
 audio_url: ""
 canonical_url: "https://divinelovesanctuary.com/the-prism-of-our-souls/"
 notes: >
-  Keea atta Kem opens as 'Keea' — source text had 'Kea' which is a typo,
+  Keea atta Kem opens as 'Keea'; source text had 'Kea', which is a typo,
   corrected throughout. She addresses three individuals by initial only (J., H.,
-  and A. — the last being Al Fike, the instrument). Personal messages have been
+  and A., the last being Al Fike, the instrument). Personal messages have been
   retained as received; names withheld per convention.
 essential_teachings: ["Core Teaching"]
 language: en
 excerpt: >
-  If you think of light passing through a prism — the light within your soul
-  brings this effect, refracted and changed by the prism of God's Love, each
-  beautiful color a gift.
+  If you think of light passing through a prism and how that light is refracted
+  into many different colors, the light within your soul brings this effect
 collections: ["Prism of the Soul"]
 door: >
-  The light within your soul refracts through the prism of God's Love, each colour a unique gift
-last_edited: 2026-10-29
+  The light within your soul refracts through the prism of God's Love, each
+  colour a unique gift.
+last_edited: 2026-12-09
 ---
 
 I am Keea and I have come to speak on the subject of the gifts of the soul.

@@ -9,7 +9,7 @@ location:
   city: Gibsons
   region: BC
   country: Canada
-gathering:
+gathering: ""
 message_type: ["Teaching"]
 description: >
   Paul of Tarsus explains the distinction between the natural love already within
@@ -43,21 +43,23 @@ questions:
   - "Is it true that everyone can receive Divine Love regardless of their background?"
   - "What does Paul teach in the Bible about love and how does it relate to Divine Love?"
 related_messages:
-  - 2018-09-22-af-luke
   - 2016-05-02-af-andrew
   - 2018-05-12-af-luke
+  - 2018-09-22-af-luke
 audio_url: ""
 canonical_url: "https://divinelovesanctuary.com/the-value-and-purpose-of-your-soul/"
 notes: ""
 essential_teachings: ["Core Teaching"]
 language: en
 excerpt: >
-  A soul ignited in this blessing of Love will find that it craves and longs
-  for it, this nurturance, this Divine Elixir that is the Essence of God.
+  A soul that is ignited in this blessing of Love will find that it craves and
+  longs for it, this nurturance, this Divine Elixir that is the Essence of God.
 door: >
-  Jesus said "seek ye the kingdom and all things shall come to you." His words refer to the blessing of Divine Love — for this creates the kingdom within your soul.
+  Jesus said "seek ye the kingdom and all things shall come to you." His words
+  refer to the blessing of Divine Love, for this creates the kingdom within your
+  soul.
 collections: ["Two Paths", "The Saints & Apostles Speak"]
-last_edited: 2026-10-29
+last_edited: 2026-12-09
 ---
 
 I am Paul, Paul of Tarsus, Paul of the bible. I've come to speak to you about the value and purpose of your soul. When you pray together in a circle such as this you bring your spiritual energies and intentions into the circle. Depending upon your beliefs and your desires, you bring in certain energies, influences and blessings to you.

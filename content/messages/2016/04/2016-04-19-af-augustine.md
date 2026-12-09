@@ -9,12 +9,12 @@ location:
   city: Gibsons
   region: BC
   country: Canada
-gathering:
+gathering: ""
 message_type: ["Guidance"]
 description: >
   Augustine closes a season of intense teaching and fellowship by affirming how
   much has been accomplished, promising the group will be summoned together
-  again, and urging them to carry the treasure of Truth they have received —
+  again, and urging them to carry the treasure of Truth they have received,
   sharing it in love, humility, and joy.
 primary_subjects: "Circle of Light & Prayer Circles"
 secondary_subjects:
@@ -32,21 +32,21 @@ questions:
   - "What does it mean to be an agent for change in the world?"
   - "How do I share truth in humility and love rather than with force?"
 related_messages:
-  - 2016-04-12-af-augustine
   - 2016-04-04-af-jesus
+  - 2016-04-12-af-augustine
 audio_url: ""
 canonical_url: "https://divinelovesanctuary.com/will-come-together/"
 notes: ""
 essential_teachings: []
 language: en
 excerpt: >
-  Remember the words we have spoken to you, beloveds — hidden within each lesson
-  is a great door to growing your souls and making yourselves a clearer channel
-  of Love in the world.
+  Contemplate these words, these teachings, for hidden within each lesson is a
+  great door to growing your souls and making yourselves a clearer channel of
+  Love in the world.
 collections: ["Service & Mission", "The Saints & Apostles Speak"]
 door: >
-  Hidden within each lesson is a great door to growing your souls
-last_edited: 2026-10-29
+  Hidden within each lesson is a great door to growing your souls.
+last_edited: 2026-12-09
 ---
 
 God bless you, it is your teacher Augustine.

@@ -1,4 +1,4 @@
-# The Prayer for Divine Love — Original Version
+# The Prayer for Divine Love: Original Version
 
 This is the original prayer for Divine Love, given by Jesus through the medium James Padgett on December 2, 1916. It is considered the foundational prayer of the Divine Love path and the most important prayer a soul can offer to the Father.
 
@@ -48,9 +48,9 @@ I am in very great rapport with you tonight, and see that the Father's love is w
 
 ---
 
-**Received by James Padgett — December 2, 1916**
+**Received by James Padgett, December 2, 1916**
 
 *Source: [thepadgettmessages.org/prayer-for-divine-love](https://thepadgettmessages.org/prayer-for-divine-love/)*
 *See also: [thepadgettmessages.org/take-the-test](https://thepadgettmessages.org/take-the-test/)*
-*See also: [prayer-for-divine-love-padgett-contemporary.md](prayer-for-divine-love-padgett-contemporary.md) — Padgett's prayer in contemporary language*
-*See also: [prayer-for-divine-love-dlsf.md](prayer-for-divine-love-dlsf.md) — the DLSF version of the prayer*
+*See also: [prayer-for-divine-love-padgett-contemporary.md](prayer-for-divine-love-padgett-contemporary.md): Padgett's prayer in contemporary language*
+*See also: [prayer-for-divine-love-dlsf.md](prayer-for-divine-love-dlsf.md): the DLSF version of the prayer*

@@ -9,7 +9,7 @@ location:
   city: Gibsons
   region: BC
   country: Canada
-gathering:
+gathering: ""
 message_type: ["Guidance"]
 description: >
   Augustine urges each soul to ask God to reveal the unique purpose He placed within them, teaching that this discovery brings the deepest joy and a life that falls into harmony. He reassures those who feel fear about what that purpose might require, promising that walking in God's Will brings not devastation but peace, strength, and a love beyond what the mind can currently imagine.
@@ -42,11 +42,12 @@ notes: >
 essential_teachings: []
 language: en
 excerpt: >
-  Each of you has a great purpose — and when you discover this and it blossoms within you, you will find a deep fulfillment and joy in the manifestation of this purposeful blessing in the world.
+  For to know your purpose, my beloveds, and to express this, brings the deepest
+  joy as it is magnified by the Heavenly Father's Love within you.
 door: >
   God placed your purpose within you before you were born. It is still there, waiting.
 collections: ["Prism of the Soul", "The Saints & Apostles Speak"]
-last_edited: 2026-10-29
+last_edited: 2026-12-09
 ---
 
 God bless you, your teacher Augustine is with you in your morning prayers in your small gathering of Love.

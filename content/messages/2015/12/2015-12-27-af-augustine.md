@@ -9,7 +9,7 @@ location:
   city: Gibsons
   region: BC
   country: Canada
-gathering:
+gathering: ""
 message_type: ["Teaching"]
 description: >
   Augustine describes a gift given to the circle to strengthen their ability to
@@ -34,23 +34,23 @@ questions:
   - "How does God's Love open new channels of awareness within me?"
   - "Can I learn to recognize truth through my soul rather than my intellect?"
 related_messages:
-  - 2015-12-14-af-augustine
   - 2015-09-27-af-augustine
+  - 2015-12-14-af-augustine
 audio_url: ""
 canonical_url: "https://divinelovesanctuary.com/awakening-of-the-soul-mind/"
 notes: >
-  Transcription artifact corrected: comma added after 'understandings' —
+  Transcription artifact corrected: comma added after 'understandings':
   'understandings knowledge of Truth' changed to 'understandings, knowledge of
   Truth'.
 essential_teachings: []
 language: en
 excerpt: >
-  It will come clear like a newborn whose vision is blurry and indistinct — you
-  will come to know this part of you, your soul mind.
+  It will come clear like a newborn whose vision is blurry and indistinct.
 collections: ["Mind & Soul", "The Saints & Apostles Speak"]
 door: >
-  The soul mind is awakening within you, like a newborn whose vision is blurry but becoming clear
-last_edited: 2026-04-17
+  The soul mind is awakening within you, like a newborn whose vision is blurry
+  but becoming clear.
+last_edited: 2026-12-09
 ---
 
 Your teacher Augustine here, my beloveds. Each of you have received the blessing of God's Love, the blessing of God's healing and peace lay upon you, beloved souls. And you have been given a Gift to help strengthen your ability to delineate between what is happening within your souls and what is within your minds. You will come to see the difference, you will come to see how the operations of the soul are so very different from that of the mind, and you will come to know your soul mind, my beloveds. It will come clear like a newborn whose vision is blurry and indistinct. You will come to know this part of you, it will come into focus and you will see and know the difference between these two parts of your being which motivates you in different ways and creates different realities.

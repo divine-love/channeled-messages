@@ -9,11 +9,11 @@ location:
   city: Gibsons
   region: BC
   country: Canada
-gathering:
+gathering: ""
 message_type: ["Guidance"]
 description: >
   Augustine teaches that many of the conditions troubling the circle are not of
-  the soul but of the mind — patterns implanted by others and the world that
+  the soul but of the mind: patterns implanted by others and the world that
   masquerade as truth. He calls each soul to draw a firm line against darkness
   and self-hatred, to reject the illusions of the mind with the strength of free
   will, and to trust the awakening soul's truer perception of reality, knowing
@@ -42,22 +42,23 @@ questions:
   - "How do I accept a new reality when the old one feels so familiar?"
   - "What does it feel like when the soul's consciousness begins to overshadow the mind?"
 related_messages:
+  - 2016-07-10-af-augustine
   - 2018-08-27-af-augustine
   - 2018-10-09-af-seretta-kem
-  - 2016-07-10-af-augustine
 audio_url: ""
 canonical_url: "https://divinelovesanctuary.com/listen-to-your-soul-not-the-illusions-of-your-mind/"
 notes: ""
 essential_teachings: []
 language: en
 excerpt: >
-  The true reality is within you, within your soul and your relationship with
-  God. This can be trusted. It is consistent. It is powerful and it will change
-  your perceptions of yourself and the world.
+  Beloved souls, the true reality is within you, within your soul and your
+  relationship with God. This can be trusted. It is consistent. It is powerful
+  and it will change your perceptions
 door: >
-  Draw your line, beloved souls — your line against darkness and error, your line against self-hatred. I am a child of God and I shall live accordingly.
+  Draw your line, beloved souls, your line against darkness and error, your line
+  against self-hatred. I am a child of God and I shall live accordingly.
 collections: ["Mind & Soul", "The Saints & Apostles Speak"]
-last_edited: 2026-06-26
+last_edited: 2026-12-09
 ---
 
 There are deep changes happening within your souls, my beloveds. As the Father's Love continues to be infused into your soul, so there are corresponding shifts, healings and awakenings that bring change to your consciousness, your being. You must accept and embrace these changes, to be curious about them, to desire them not just from your mind but from that aching part of your soul, that part that longs so deeply, so powerfully for redemption and healings from all conditions that are not of love. With every step forward that you take, it is crucial that you do so with a longing heart, a deep desire to move forward and to release all conditions that are not in harmony with the love that continues to grow within you.

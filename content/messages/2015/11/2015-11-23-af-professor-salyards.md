@@ -9,7 +9,7 @@ location:
   city: Gibsons
   region: BC
   country: Canada
-gathering:
+gathering: ""
 message_type: ["Guidance"]
 description: >
   Professor Salyards, known through the Padgett messages, follows Solomon to confirm that true wisdom and the ability to perceive spiritual truth can only come through the soul faculties opened by Divine Love. He encourages the group to redouble their prayers, promising that as these faculties open they will become credible and inspiring teachers of truth to the world.
@@ -35,15 +35,21 @@ related_messages:
 audio_url: ""
 canonical_url: ""
 notes: >
-  Delivered immediately after 2015-11-23-af-solomon, explicitly confirming Solomon's teaching. Professor Salyards identifies himself as having written essays through James Padgett, referring to the Padgett messages — a foundational body of Divine Love channeled writings received in the early 20th century.
+  Delivered immediately after 2015-11-23-af-solomon, explicitly confirming
+  Solomon's teaching. Professor Salyards identifies himself as having written
+  essays through James Padgett, referring to the Padgett messages, a
+  foundational body of Divine Love channeled writings received in the early 20th
+  century.
 essential_teachings: []
 language: en
 excerpt: >
-  True wisdom and an ability to understand the Truth can only be had through the soul — the mind of the soul must become truly a part of you and your consciousness.
+  True wisdom and an ability to understand the Truth can only be had through the
+  soul and in order for this to be accomplished you must have the faculties of
+  the soul ignited by God's Love.
 door: >
   Solomon said it first. Salyards confirms it: the soul sees what the intellect can never reach.
 collections: []
-last_edited: 2026-10-29
+last_edited: 2026-12-09
 ---
 
 I am Professor Salyards and some of you know me through the writings of James Padgett for I did many essays through him regarding the Truth of God's Love as I took my journey of discovery and prayer towards God and His Great Soul, and I wish to confirm what Solomon has shared with you.

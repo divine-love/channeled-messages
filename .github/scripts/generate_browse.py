@@ -47,7 +47,7 @@ last_updated: {today}
 # Browse All Messages
 
 > "Remember the words we have spoken to you, beloveds. Contemplate these words, these teachings, for hidden within each lesson is a great door to growing your souls and making yourselves a clearer channel of Love in the world."
-> — Augustine, April 19, 2016
+> Augustine, April 19, 2016
 
 ---
 
