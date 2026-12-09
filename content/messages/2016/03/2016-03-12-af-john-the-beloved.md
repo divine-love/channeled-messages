@@ -38,19 +38,21 @@ questions:
   - "What does it mean to be God's Touch in the world?"
   - "What does the Bible mean about not looking back once you put your hand to the plow?"
 related_messages:
+  - 2016-04-14-af-john-the-beloved
   - 2016-12-01-af-john-the-beloved
 audio_url: ""
 canonical_url: ""
 language: en
 excerpt: >
-  Whenever you put your loving intentions together and send them to God you are
-  causing change, you are bringing Light, you are touching other souls.
+  Remember this, my beloveds, whenever you pray, whenever you put your loving
+  intentions together and send them to God you are causing change, you are
+  bringing Light, you are touching other souls.
 door: >
   Your prayers are sending ripples to souls you will never meet. You feel nothing happen, and yet it is the most powerful thing you do.
 collections: ["Service & Mission", "The Saints & Apostles Speak"]
 essential_teachings: []
 notes: ""
-last_edited: 2026-10-29
+last_edited: 2026-12-09
 ---
 
 It is John. So you see how God works in your lives and there are times when God works in ways that are readily perceived, but God is working in your lives every moment, my beloveds. Every moment He Touches your life; He leads the way into Light; He opens doors, and opportunities. His invitation is always there, my beloveds, to receive His Love, to listen to His Voice, to be guided, to be shown the way, and to be embraced fully by your Heavenly Father whose love for you is greater than all the love of the angels, and all the love that you perceive in the world. It is greater, a mighty force in this universe, and in your life. God's Love carries you, embraces you, and keeps you within this Light of His presence.

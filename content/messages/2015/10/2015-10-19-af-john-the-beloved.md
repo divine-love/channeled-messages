@@ -37,7 +37,10 @@ questions:
   - "Do I know how much God loves me as His unique creation?"
   - "How do spirit guides use us as channels of Light without our always knowing it?"
   - "What does it feel like to be carried by God's Love?"
-related_messages: ["2015-10-19-af-augustine"]
+related_messages:
+  - 2015-10-19-af-augustine
+  - 2016-04-14-af-john-the-beloved
+
 audio_url: ""
 canonical_url: "https://divinelovesanctuary.com/you-are-becoming-gods-instruments-and-channels-of-love/"
 notes: ""

@@ -51,6 +51,9 @@
   Foundation; 2015-12-21-af-peter, distance no bar, "just because you reside
   in one part of your planet does not mean that through your collective
   efforts you may not influence the conditions in anyplace in this world";
+  2016-04-14-af-john-the-beloved, the darkness pushed back by prayer, "The
+  intention to bring change to this world by pushing back the darkness,
+  beloveds, pushing back the darkness. This is done through your prayers";
   2016-07-27-af-confucius asserts the outward discharge without the mechanism
   2016-07-25-af-seretta-kem supplies, "the world is touched with Light as you
   make these efforts to connect with God";

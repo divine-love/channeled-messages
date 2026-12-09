@@ -69,6 +69,7 @@
   awakening, my beloveds, is swift in terms of the measure of eternity," and
   stands in the Foundation section;
   2016-04-02-af-jesus, "This comes gradually";
+  2016-04-14-af-john-the-beloved, "Yes, indeed it is a process";
   2016-10-26-af-augustine states it plainly, "It does not come all at once, my
   beloveds. It comes with each prayer, each longing you make to God";
   2016-11-21-af-confucius itemizes what changes each time, "your consciousness

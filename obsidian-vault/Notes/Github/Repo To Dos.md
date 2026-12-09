@@ -166,7 +166,7 @@ Message notes don't appear on website
 - 2015-12-28-af-keea-atta-kem | The Time Comes for You to Express These Gifts
 - 2015-12-30-af-alec-gaunt | Look Forward to New Opportunities in the Coming Year
 
-## 2016 (42)
+## 2016 (41)
 
 - 2016-01-04-af-confucius | Accepting the New Awarenesses of an Opening Soul
 - 2016-01-09-af-augustine | You Are Gardeners in God's Beautiful Garden
@@ -197,7 +197,6 @@ Message notes don't appear on website
 - 2016-04-05-af-gandhi | Talk on Compassion and Service
 - 2016-04-12-af-augustine | Expectations of the Mind: On Releasing Control
 - 2016-04-13-af-confucius | Breath of God
-- 2016-04-14-af-john-the-beloved | Each Day Has the Potential to Bring Light Given the Right Intentions
 - 2016-04-14-af-mary | Nurture Those You Encounter
 - 2016-04-19-af-augustine | You Will Come Together Again
 - 2016-04-27-af-alec-gaunt | The Law of Change

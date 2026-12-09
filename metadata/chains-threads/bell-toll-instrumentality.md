@@ -55,6 +55,13 @@
   toll to the encounter that follows, the drawn soul unable to name what
   moves in it and the seeker's work being to name it, "You must take their
   hand and say 'Do not fear, do not fear.'"
+  Objection removed, anchor: 2016-04-14-af-john-the-beloved answers the worry
+  that one's part is too small to matter. The changes "may seem too subtle to
+  acknowledge yet like the butterfly that flutters its wings and in some place
+  creates the hurricane, so it is, these tiny flutters of Light will create
+  change in time," so "Be not discouraged, but encouraged," and the reach
+  grows with the Love, all one does and is "will be magnified over and over
+  again as you grow in this Love."
   Reframe. 2017-08-20-af-augustine turns not knowing around. The seeker who
   wants a sign that she is gifted is told that "more often you move through
   your life unaware," and that this is no lack, "This is not a negative

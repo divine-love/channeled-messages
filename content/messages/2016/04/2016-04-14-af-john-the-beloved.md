@@ -21,9 +21,10 @@ secondary_subjects:
   - "Walking the Divine Path"
   - "Confidence in the Path"
   - "Circle of Light & Prayer Circles"
+  - "Law of Desire"
 people: []
 spirits: []
-keywords: ["intention", "power of intention", "fellowship", "butterfly effect", "darkness", "light", "channel of love", "prayer", "teaching", "change", "harmony", "soul intentions", "mind", "God's will"]
+keywords: ["intention", "power of intention", "fellowship", "butterfly effect", "darkness", "light", "channel of love", "prayer", "teaching", "change", "harmony", "soul intentions", "mind", "God's will", "Law of Attraction"]
 questions:
   - "How do my intentions affect my spiritual life and service?"
   - "Can small acts of love really change the world?"
@@ -37,6 +38,7 @@ questions:
   - "What is the relationship between intention and being a channel of Love?"
 related_messages:
   - 2015-10-19-af-john-the-beloved
+  - 2016-03-12-af-john-the-beloved
   - 2016-03-18-af-john-the-beloved
   - 2017-05-22-af-andrew
 audio_url: ""
@@ -57,7 +59,7 @@ door: >
 last_edited: 2026-12-09
 ---
 
-God bless you, I am John the beloved.
+God bless you, I am John the Beloved.
 
 It is so beautiful to see the love that you share, beloved souls. To have this friendship, this fellowship, to work together in this way, creates a powerful Light. A light that shines forth and will draw many to you. As you have witnessed the night before [prayer circle in Abbotsford], souls are drawn and will continue to be drawn by this Light, by your intentions to serve others and this is what I wish to speak upon this day: The Power of Intention.
 

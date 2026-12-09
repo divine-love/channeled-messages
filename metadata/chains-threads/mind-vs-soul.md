@@ -256,9 +256,12 @@
   well-worn patterns of the mind, these conditions continue to be active."
   These with 2016-05-02-af-andrew give the full asymmetry, and if a message
   builds it they would make a strong section read together.
-  Toward integration: 2018-09-30-af-augustine, the joined state promised
-  rather than described, "merging mind and soul into one harmonious and
-  powerful being."
+  Toward integration: 2016-04-14-af-john-the-beloved, the soul's intentions
+  and the mind's not yet one, with harmony promised as the Love grows, "in
+  time as you grow in the Love, there will be a harmonious, purposeful,
+  coordinated expression of your soul's intentions through your mind";
+  2018-09-30-af-augustine, the joined state promised rather than described,
+  "merging mind and soul into one harmonious and powerful being."
   The rest are sightings, search-level adjacencies, and the anti-double-count
   records that sit with their own member lines.
   Structural note: the thread carries two pictures of the mind and should keep

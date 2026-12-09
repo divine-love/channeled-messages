@@ -8,7 +8,7 @@ description: >
   file per thread. Companion to chains-log.md, which holds the rules for the
   chronological per-message evidence. This layer is NOT generated and NOT a
   schema. Nothing here is final.
-last_updated: 2026-12-08
+last_updated: 2026-12-09
 status: working notes only, do not generate from this file
 companion: chains-log.md
 ---
@@ -275,6 +275,29 @@ only stating it.
   True Currency of Life") and 2015-07-25-af-john-the-beloved. An image more
   than a developed argument. Mint when a message builds an argument from it
   rather than invoking it.
+- `desire-shapes-a-life`, what a person truly desires shapes the course of their
+  life and what comes to them. Desire rises from the soul or from the material
+  mind, and whichever leads becomes what drives the life; what the soul desires
+  draws the help that answers it, and the blessings are held back only by how
+  much the person wants them and works for them. It is the Law of Desire as the
+  messages teach it, apart from the Law of Attraction and the Law of Activation.
+  Seen: 2016-04-14-af-john-the-beloved, the teaching put as intention, seeking
+  the highest "is a powerful intention" that "draws the angels to you";
+  2017-09-20-af-augustine, which names the law and develops it, "the desires of
+  the individual inform very much the outcomes of their lives," with the
+  blessings "only restricted by your own desire and effort";
+  2017-09-20-af-keea-atta-kem, "What restricts His Touch is the limitations of
+  your mind and the desires of your soul"; 2017-09-21-af-seretta-kem, healing
+  that "starts with a choice and a desire"; 2017-09-24-af-lotus-blossom,
+  mankind's desires and what they bring on the world, "if man does not moderate
+  his desires"; 2017-09-25-af-augustine, "you will be mightily blessed in
+  accordance to your efforts and desires"; 2018-10-23-af-andrew, mankind's
+  growing desires "for power and control, for wealth, for all things material"
+  as what loses it the harmony. Fenced from `mind-vs-soul`, which holds
+  2017-09-20-af-augustine as an Elaboration for the two kinds of desire; here
+  the claim is that what a person wants shapes what their life becomes. Mint
+  when a message other than 2017-09-20-af-augustine develops how desire shapes a
+  life.
 - `disturbance-in-the-circle`, what a praying circle should do when one of its
   own members is the disturbance, as distinct from what it does about the
   world outside it. Seen: 2016-09-03-af-mary, which prescribes a whole
@@ -494,20 +517,22 @@ only stating it.
   choice in these terms.
 - `in-the-world-not-of-it`, the soul on the Divine Love path is to live among
   people and not withdraw from them, yet not belong to the conditions of the
-  world, stepping away from what is not of Love a little at a time as it
-  prays. Seen: 2016-03-06-af-jesus, the phrase as part of the commission,
-  "you will be in this world but not of this world, a great and mighty
-  channel of Love"; 2017-08-13-af-augustine, which says it outright and begins
-  to develop it: not a retreat, "you are not required to enter a cave within
-  the mountaintop and to be just with God," but "It is necessary for you to be
-  in this world and as we have said many times, but not of this world," with
-  the stepping away made gradual, "as you continue to pray for God's Love, you
-  incrementally step away from these conditions that are not of love and not
-  of God"; 2017-09-10-af-paul-of-tarsus, the not-withdrawing half, "This is
-  not a time to hide away from humanity". Fenced from `vanguards-of-change`,
-  where the phrase serves a commission to go wherever God guides; here it is
-  how any seeker lives among others. Mint when a message develops how a soul
-  lives in the world without being of it.
+  world, stepping away from what is not of Love a little at a time as it prays.
+  Seen: 2016-03-06-af-jesus, the phrase as part of the commission, "you will be
+  in this world but not of this world, a great and mighty channel of Love";
+  2016-04-14-af-john-the-beloved, the phrase used of the seeker's intentions,
+  "to be *in* this world but not *of* the conditions that are so dark, but to be
+  in Light"; 2017-08-13-af-augustine, which says it outright and begins to
+  develop it: not a retreat, "you are not required to enter a cave within the
+  mountaintop and to be just with God," but "It is necessary for you to be in
+  this world and as we have said many times, but not of this world," with the
+  stepping away made gradual, "as you continue to pray for God's Love, you
+  incrementally step away from these conditions that are not of love and not of
+  God"; 2017-09-10-af-paul-of-tarsus, the not-withdrawing half, "This is not a
+  time to hide away from humanity". Fenced from `vanguards-of-change`, where the
+  phrase serves a commission to go wherever God guides; here it is how any
+  seeker lives among others. Mint when a message develops how a soul lives in
+  the world without being of it.
 - `love-retained-in-the-channel`, a portion of the love that passes through a
   serving channel is retained and accumulates, so serving others is also how
   the servant grows. Seen: 2015-03-29-af-mary, in a general form ("As you give
@@ -879,7 +904,10 @@ Recurring observations recorded but not penned as candidate threads.
   "does not see a clear perspective or purpose to this journey" and goes on
   faith while God guides. 2017-09-17-af-seretta-kem says it of the whole
   circle's journeys, made "to merely be a channel of Love" without knowing
-  "the exact purpose of your effort." In each, God is using the person as an instrument
+  "the exact purpose of your effort." 2016-04-14-af-john-the-beloved says it of
+  the circle's intentions, "God can manifest many things that you are not
+  consciously aware of but can be done through your intention and desire to be
+  His channel in the world." In each, God is using the person as an instrument
   where they cannot see it. It touches `soul-purpose-emergence`, where the Lotus Blossom
   message is an Objection removed, and `bell-toll-instrumentality`, where the
   Augustine message is a Reframe, without belonging to either. If a message
