@@ -28,7 +28,11 @@
   the transmission in ordinary contact, "not just in words but in a smile, a
   look, a gaze of love, a touch, an embrace," then shifts what the person
   carrying it is doing, making them the completion of a circuit rather than
-  its source.
+  its source. 2017-09-30-af-joshua carries it across language and culture,
+  because the soul is "not reliant upon these fixtures of society," so "It is
+  Love that all can understand," and what is given outlasts words, "Another
+  may forget all of your words, even your appearance, but if Love is given,
+  this is never forgotten."
   Whom it reaches, and unknowingly. 2016-03-18-af-john-the-beloved gives the
   subtle-instrumentality humility, "God uses you in ways that you do not even
   know," with the chain of Love passing soul to soul; 2016-07-27-af-confucius

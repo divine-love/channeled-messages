@@ -413,7 +413,8 @@ only stating it.
   accompany you upon your journeys"; 2017-09-27-af-mary, "the angels will
   accompany you"; 2017-09-27-af-samuel, "I continue to monitor
   your progress and to assist you when I can"; 2017-09-30-af-augustine, "ever by
-  your side as you continue to serve God in this way";
+  your side as you continue to serve God in this way"; 2017-09-30-af-joshua,
+  the seekers "escorted by angels";
   2017-12-14-af-jesus, "you shall be accompanied by the angels with every
   step"; 2017-12-18-af-martin-luther, "We will be with you, beloved souls, in
   all your efforts";
@@ -528,7 +529,8 @@ only stating it.
   effort and less will be a mystery." 2017-09-27-af-samuel has a soul's
   purpose plain to some and out of sight for others, "expressed in ways that
   you may often not be aware," yet "still a natural function of your unique
-  soul." Fenced from `soul-purpose-emergence`,
+  soul." 2017-09-30-af-joshua, "You will touch many others, often without
+  even knowing." Fenced from `soul-purpose-emergence`,
   which is a soul's own purpose coming to light as it awakens: here the
   person does not need to know the purpose for God to be using them.
   2017-08-10-af-lotus-blossom is an Objection removed there and a sighting
@@ -832,7 +834,10 @@ only stating it.
   circle, "to acknowledge that each one is unique. This is beautiful," with
   the gifts joined "in a beautiful circle of Light, a beautiful expression
   that makes the circle whole," rather than of souls from different
-  traditions.
+  traditions. 2017-09-30-af-joshua has the variety of humanity as God's
+  beauty, "in this diversity is such beauty, such an overwhelming amount of
+  creative expression," and calls the differences "superficial" beside the
+  soul, speaking of cultures rather than traditions.
   Fenced from `divine-love-without-knowing`, which is reception without the
   mind's understanding; from `judgment-to-love`, which is what to do with the
   impulse to judge; and from `religious-error`, which is the error a tradition

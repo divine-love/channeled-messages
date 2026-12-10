@@ -114,6 +114,8 @@
   2017-09-24-af-seretta-kem, "You will be doing much travelling," and "your
   life is about to change"; 2017-09-25-af-jesus, the circle going first,
   "Thus, you forge the path for others," and "Many will follow";
+  2017-09-30-af-joshua, sent to souls unlike themselves, "God sends you forth
+  into the world so that you may be used to touch many souls";
   2018-06-18-af-matthew carries the vanguard title as its door, "You are the
   vanguards seeking to move forward... into a new dawn of Love and Truth that
   God intends for this world," with the circle cast as explorers rather than

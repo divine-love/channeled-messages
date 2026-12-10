@@ -42,6 +42,7 @@ questions:
 related_messages:
   - 2017-05-13-af-yogananda
   - 2017-08-06-af-jesus
+  - 2017-09-30-af-joshua
 audio_url: ""
 canonical_url: ""
 notes: >
@@ -56,7 +57,7 @@ door: >
   The differences between people lie on the surface. Love goes deeper, and the
   barriers fall.
 collections: []
-last_edited: 2026-11-29
+last_edited: 2026-12-10
 ---
 Blessed children, children of God, I am Confucius.
 
