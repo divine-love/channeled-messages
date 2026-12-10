@@ -150,7 +150,8 @@
   "a steadiness and a surety to those who are seeking the truth";
   2017-10-02-af-tahlia, the changes inside the seekers making them strong,
   "This will provide you with the strength and ability to withstand the
-  upheavals";
+  upheavals"; 2017-10-04-af-matthew, "a light that will carry you through all
+  that will come";
   2018-01-21-af-professor-salyards, "You are being well prepared, my friends,
   to bring this message of Truth in conjunction with the earth changes that
   are coming";

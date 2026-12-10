@@ -416,7 +416,8 @@ only stating it.
   your side as you continue to serve God in this way"; 2017-09-30-af-joshua,
   the seekers "escorted by angels"; 2017-10-01-af-seretta-kem, "We continue to
   walk with you on this journey"; 2017-10-02-af-tahlia, "So I stand by your
-  side to help you to be a channel of Love in the world";
+  side to help you to be a channel of Love in the world"; 2017-10-04-af-matthew,
+  "We will, as always, stand by you";
   2017-12-14-af-jesus, "you shall be accompanied by the angels with every
   step"; 2017-12-18-af-martin-luther, "We will be with you, beloved souls, in
   all your efforts";
@@ -839,7 +840,10 @@ only stating it.
   traditions. 2017-09-30-af-joshua has the variety of humanity as God's
   beauty, "in this diversity is such beauty, such an overwhelming amount of
   creative expression," and calls the differences "superficial" beside the
-  soul, speaking of cultures rather than traditions.
+  soul, speaking of cultures rather than traditions. 2017-10-04-af-matthew
+  has those who see differently still add to the whole, "they bring a light,
+  they bring a piece of the puzzle," without saying why the differences make
+  the Truth fuller.
   Fenced from `divine-love-without-knowing`, which is reception without the
   mind's understanding; from `judgment-to-love`, which is what to do with the
   impulse to judge; and from `religious-error`, which is the error a tradition

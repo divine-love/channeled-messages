@@ -20,7 +20,10 @@
   that you will speak," of "little purpose if it does not point towards the
   higher truths," and asks for strength and humility once it comes, "you must
   give God credit and not see this as a manifestation of your own personal
-  power."
+  power"; 2017-10-04-af-matthew has the gift carry guidance "to leaders of
+  this world and to those who have a great deal of influence and power in
+  this world," with "such compelling truth and evidence" that few can turn
+  away, and the circle's credibility "the light within your souls."
   Elaborations, the work does not wait on the gift.
   2018-01-21-af-professor-salyards holds the gift worth seeking for the
   attention it draws to the Truth, "this gift will bring great interest and

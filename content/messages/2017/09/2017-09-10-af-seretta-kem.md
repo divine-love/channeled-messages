@@ -45,6 +45,7 @@ related_messages:
   - 2017-06-23-af-seretta-kem
   - 2017-09-10-af-paul-of-tarsus
   - 2017-09-17-af-seretta-kem
+  - 2017-10-04-af-matthew
 audio_url: ""
 canonical_url: ""
 notes: >
@@ -58,7 +59,7 @@ door: >
   Every soul carries a yearning for God buried under its pain. Bring your gifts
   in innocence, and you ring the bell that calls it.
 collections: ["Service & Mission", "Awakening Humanity"]
-last_edited: 2026-11-30
+last_edited: 2026-12-10
 ---
 I come at the appointed hour to speak with you and to encourage you upon your endeavors to prepare for this great gift and the coming together of each of you to create with the circle that will bring about the gift of Direct Voice. Each of you continue to prepare yourselves, to seek out times of prayer, to be in good physical condition, to walk on this earth in harmony, to think about and send love to one another so that when you come together you will be in harmony, so that the conditions will be harmonious and ideal for this effort.
 

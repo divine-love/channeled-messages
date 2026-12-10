@@ -48,6 +48,7 @@ related_messages:
   - 2017-07-06-af-seretta-kem
   - 2017-09-10-af-seretta-kem
   - 2017-09-17-af-seretta-kem
+  - 2017-10-04-af-matthew
 audio_url: ""
 canonical_url: ""
 notes: ""
@@ -60,7 +61,7 @@ door: >
   Your soul has already said yes. What is left is for your mind to stop
   arguing.
 collections: ["Service & Mission", "Awakening Humanity"]
-last_edited: 2026-11-30
+last_edited: 2026-12-10
 ---
 
 It is Seretta Kem here and you and the dear soul over the waters have invited me to answer some questions which I will attempt to do. As for the need for a cabinet and trumpets, this is a lower vibrational mechanism which we hope will not be needed in your efforts, but I must emphasize that preparation and soul condition and harmony amongst you will determine these factors. These mechanisms can be helpful but we are hopeful that they will not be needed. So, it is important that you continue in your prayers and efforts to bring light and harmony amongst you and within you, and that you focus on the highest always so that these material mechanisms are not necessary, and should not be necessary for the development of this gift.

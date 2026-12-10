@@ -38,6 +38,12 @@
   doctrinal weight sits on the offer being declined by souls who were doing
   well, which makes the refusal a live possibility rather than a historical
   mistake.
+  Elaboration. 2017-10-04-af-matthew carries the fall past the first parents,
+  to how far it went and to its happening again: "this was rejected and so His
+  beautiful creation devolved into an animalistic state, which your science
+  calls primitive man." People rose again, and the same choice is before
+  them now, to "evolve into a being of light, of wisdom, and harmony," or to
+  "devolve once again into something that is not fully human."
   Witness. 2016-09-02-af-jesus states the reopening in the first person and
   extends it past mankind, "in my discovery opened the doors to its existence
   amongst mankind and all spirits," which adds a further reach, that the

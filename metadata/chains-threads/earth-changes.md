@@ -106,7 +106,8 @@
   apart to make room for the new, "allowing this new Light, this new harmony,
   this new Love to blossom and heal this world"; 2017-10-02-af-tahlia, the
   world pushing back, "Mankind through its efforts to subvert this planet to
-  his wishes will be awakening the giant";
+  his wishes will be awakening the giant"; 2017-10-04-af-matthew, human
+  cleverness not enough in the time left, "Alas, God must intervene";
   2018-01-21-af-professor-salyards, the changes as warnings meant to wake
   people, "Certain changes and influences and occurrences are about to happen
   that will bring their warnings and their message to awaken."
