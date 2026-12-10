@@ -118,7 +118,8 @@
   of you carries a power and a gift that complements the whole";
   2017-09-27-af-samuel, the gifts serving one another, "what you have to give
   benefits your brothers and sisters and what they have to give benefits
-  yourself."
+  yourself"; 2017-10-08-af-seretta-kem, "each has a light, a beauty and a
+  gift to give, that you may work together in singleness of purpose."
   Sighting, kept for the limit it marks. 2017-09-22-af-augustine has the Love
   still come to one who stays apart, "those who isolate themselves and yet
   pray for this Love shall still receive it." Being with others is not what

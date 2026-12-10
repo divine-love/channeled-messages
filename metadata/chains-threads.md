@@ -417,7 +417,8 @@ only stating it.
   the seekers "escorted by angels"; 2017-10-01-af-seretta-kem, "We continue to
   walk with you on this journey"; 2017-10-02-af-tahlia, "So I stand by your
   side to help you to be a channel of Love in the world"; 2017-10-04-af-matthew,
-  "We will, as always, stand by you";
+  "We will, as always, stand by you"; 2017-10-08-af-seretta-kem, Jesus, "I
+  will continue to be with you and I will never leave";
   2017-12-14-af-jesus, "you shall be accompanied by the angels with every
   step"; 2017-12-18-af-martin-luther, "We will be with you, beloved souls, in
   all your efforts";
@@ -564,6 +565,10 @@ only stating it.
   belonging to something else, "For you are of something else that grows
   within you, the remaking of your being from mortal to angelic," with the
   doubts, self-recriminations and feelings of unworthiness to be put aside.
+  2017-10-08-af-seretta-kem asks the circle to step back from the world for a
+  time, "This is a time to withdraw from those obligations of this material
+  world," but "I am not suggesting that you be a hermit": advice for the
+  weeks before the gathering, not a teaching on living among people.
   Fenced from
   `vanguards-of-change`, where the phrase serves a commission to go wherever God
   guides; here it is how any seeker lives among others. Mint when a message

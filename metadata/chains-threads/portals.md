@@ -62,6 +62,9 @@
   2016-08-28-af-faith-nyquist, the attractive function, a facet the Foundation
   does not carry, to promote if another message develops it;
   2016-08-29-af-faith-nyquist, visions as the epistemology;
+  2017-10-08-af-seretta-kem, the angels building the portal for the gift,
+  "the angels will work together to create an opening, a portal of light and
+  energy that will manifest the direct voice";
   2019-02-01-af-confucius, the term in developed use, "This portal opens wide.
   Many gifts are coming."
   Fences. Against `divine-love-mediumship`: that thread is how a message

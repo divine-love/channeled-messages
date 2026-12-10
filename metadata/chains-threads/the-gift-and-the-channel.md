@@ -64,6 +64,11 @@
   once it comes the circle "will need to be sensitive and highly aware of the
   guidance that will be given," to go where they are meant to go and meet
   "the many souls that are awaiting your connection";
+  2017-10-08-af-seretta-kem has the gift wait on a harmony kept every day,
+  "a condition of harmony within you that is consistent and builds one day to
+  the next," with a step back from the world for a time, "This is a time to
+  withdraw from those obligations of this material world and be more
+  spiritually attuned";
   2018-07-22-af-seretta-kem puts the example before the gift, "For you cannot
   bring forth a gift, however remarkable it is, without truly being an
   example of the truth," with the old patterns in the way, "these old issues

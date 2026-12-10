@@ -40,7 +40,7 @@ questions:
   - "Is serving God a sacrifice?"
   - "How do I know my soul is awakening?"
   - "What does the Bible say about pride in spiritual gifts?"
-related_messages: ["2017-05-25-af-seretta-kem", "2017-06-14-af-augustine"]
+related_messages: ["2017-05-25-af-seretta-kem", "2017-06-14-af-augustine", "2017-10-08-af-seretta-kem"]
 audio_url: ""
 canonical_url: ""
 notes: ""

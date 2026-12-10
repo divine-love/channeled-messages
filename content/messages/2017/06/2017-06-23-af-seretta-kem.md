@@ -49,6 +49,7 @@ related_messages:
   - 2017-09-10-af-seretta-kem
   - 2017-09-17-af-seretta-kem
   - 2017-10-04-af-matthew
+  - 2017-10-08-af-seretta-kem
 audio_url: ""
 canonical_url: ""
 notes: ""

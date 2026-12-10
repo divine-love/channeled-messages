@@ -15,6 +15,10 @@
   your soul of joy." 2017-10-01-af-seretta-kem asks the seekers to learn the
   feeling so they will know it again, the joy as "the indicators of your
   souls’ awakening," and "the touchstone for your life."
+  2017-10-08-af-seretta-kem gives the feeling as a guide both ways, peace when
+  the seeker is in tune, "it will feel like you are home, a place of peace,"
+  and unease when they wander, "When you feel disturbed, it is an indication
+  that you are moving away from that place, that condition."
   Witnesses. 2016-09-02-af-andrew, peace as God's own mark, "when you feel
   this great and deep peace you know that God has touched you... for His mark
   is the peace that passes all understanding"; 2017-07-16-af-goldie, the
