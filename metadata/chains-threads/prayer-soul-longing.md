@@ -108,7 +108,8 @@
   order of growth, "Faith grows out of Love, Love grows out of prayer and
   prayer grows out of desire"; 2017-09-25-af-augustine, the longing that
   needs no words, "an uttered prayer that may be wordless, a longing of the
-  soul expressed powerfully to God."
+  soul expressed powerfully to God"; 2017-09-27-af-jesus, "so much pours
+  forth to those who yearn and are open to this Touch."
   Witnesses, the floor corroborated. 2016-09-10-af-andrew states the
   minimum-requirement claim of 2016-09-04-af-john-the-beloved through a
   different spirit, "All it requires is some time, some focus, to come to know

@@ -408,7 +408,8 @@ only stating it.
   2017-09-26-af-alec-gaunt, "I have been with you, very often, observing your
   efforts"; 2017-09-26-af-augustine, "I continue to walk with you and shall
   continue for all eternity"; 2017-09-27-af-goldie, "I will never be away,
-  always be close when you need me"; 2017-09-27-af-samuel, "I continue to monitor
+  always be close when you need me"; 2017-09-27-af-jesus, "I shall walk with
+  you, beloved souls. I shall be with you"; 2017-09-27-af-samuel, "I continue to monitor
   your progress and to assist you when I can";
   2017-12-14-af-jesus, "you shall be accompanied by the angels with every
   step"; 2017-12-18-af-martin-luther, "We will be with you, beloved souls, in
@@ -871,7 +872,8 @@ only stating it.
   my beloveds." 2017-09-15-af-aekarius draws a consequence from it, "The
   possibilities of perception and awareness and understanding are unlimited
   for the capacity to receive Divine Love is unlimited." 2017-09-25-af-augustine,
-  "a journey that is infinite with no limitations"; 2018-10-23-af-andrew,
+  "a journey that is infinite with no limitations"; 2017-09-27-af-jesus, "the
+  bounty of His Love is endless"; 2018-10-23-af-andrew,
   "for this journey is for all eternity."
 - `worthiness-as-gate`, what a person believes about being loved sets the
   limit on what they can receive from God. Seen: 2016-10-26-af-augustine, in a
