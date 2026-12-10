@@ -410,7 +410,8 @@ only stating it.
   continue for all eternity"; 2017-09-27-af-goldie, "I will never be away,
   always be close when you need me"; 2017-09-27-af-jesus, "I shall walk with
   you, beloved souls. I shall be with you"; 2017-09-27-af-joseph, "I too
-  accompany you upon your journeys"; 2017-09-27-af-samuel, "I continue to monitor
+  accompany you upon your journeys"; 2017-09-27-af-mary, "the angels will
+  accompany you"; 2017-09-27-af-samuel, "I continue to monitor
   your progress and to assist you when I can";
   2017-12-14-af-jesus, "you shall be accompanied by the angels with every
   step"; 2017-12-18-af-martin-luther, "We will be with you, beloved souls, in

@@ -43,6 +43,7 @@ questions:
 related_messages:
   - 2016-01-18-af-confucius
   - 2017-07-24-af-andrew
+  - 2017-09-27-af-mary
   - 2018-08-20-af-augustine
 audio_url: ""
 canonical_url: ""
@@ -56,7 +57,7 @@ door: >
   The fires burning the forests show a lack of Love. The fire that warms
   another soul is the Love itself.
 collections: ["The Saints & Apostles Speak", "Service & Mission", "Mind & Soul"]
-last_edited: 2026-11-22
+last_edited: 2026-12-10
 ---
 Yes, you all desire to love, my beloveds, to be a channel of Love, to love yourselves, to love those around you, to be in harmony with God's Love and to love God. This world would be much better if more would take on this challenge, to learn to love, to give love, for love brings harmony, does it not? Love washes away judgment. It allows the Light to flow amongst you, within you. As you walk in this world do you not sense the darkness and the Light? For it is such a mixture of conditions in this world of love, such a mixture, for many who lack Love walk in darkness and many of you who seek to be a channel of Love walk in Light. So you encounter many experiences upon your journey of life. You are in the Light. You seek to get Love; the Law of Attraction brings many to you who also seek to love and who are desirous of Love. God guides you to those many who are in need and open to what you have to give.
 

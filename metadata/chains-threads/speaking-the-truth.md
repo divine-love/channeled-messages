@@ -93,7 +93,8 @@
   it is taught, "So you must if you are to teach those who are confused";
   2017-09-26-af-augustine, what to say and how, "it is a choice that comes
   with the desire of the soul," in words "that are true and authentic to your
-  experience and knowledge and wisdom";
+  experience and knowledge and wisdom"; 2017-09-27-af-mary, "The time is now
+  to speak up and talk of Love";
   2017-12-12-af-seretta-kem, the Truth spoken as one's own witness, "it is
   your testimony, your acknowledgement of the power of this Love that you must
   bring forth to your brothers and sisters in this world";
