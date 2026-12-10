@@ -75,14 +75,18 @@
   Witnesses. 2015-01-05-af-mary, the circle drawn together by the light in
   each soul, "you are drawn together because of the beautiful light within
   you and the desire to acknowledge and to love one another";
-  2016-04-14-af-john-the-beloved, the circle's friendship as a Light that
-  draws others, "To have this friendship, this fellowship, to work together in
-  this way, creates a powerful Light";
+  2016-01-04-af-confucius, the circle's wish to grow kept under its purpose,
+  "do not neglect the very foundation of why you are there, my beloveds. You
+  are not here to please others, you are here to please God";
   2016-03-16-af-jesus gives what binds a circle as shared longing
   rather than shared belief, "in your small circle you each long for God...
   and this desire that you share amongst you, my brethren, makes for a
   powerful bond which shall last for all eternity," which 2016-11-28-af-luke
-  carries developed; 2016-12-02-af-confucius, fellowship as a need, "continue
+  carries developed;
+  2016-04-14-af-john-the-beloved, the circle's friendship as a Light that
+  draws others, "To have this friendship, this fellowship, to work together in
+  this way, creates a powerful Light";
+  2016-12-02-af-confucius, fellowship as a need, "continue
   to bond together in love for you need one another"; 2016-12-05-af-augustine,
   the gathering as what holds the awakening in place, "you come together
   because your souls draw you together to reinforce this new awakening";

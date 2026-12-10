@@ -166,9 +166,8 @@ Message notes don't appear on website
 - 2015-12-28-af-keea-atta-kem | The Time Comes for You to Express These Gifts
 - 2015-12-30-af-alec-gaunt | Look Forward to New Opportunities in the Coming Year
 
-## 2016 (41)
+## 2016 (40)
 
-- 2016-01-04-af-confucius | Accepting the New Awarenesses of an Opening Soul
 - 2016-01-09-af-augustine | You Are Gardeners in God's Beautiful Garden
 - 2016-01-09-af-confucius | Your Beautiful Souls Are Eager
 - 2016-01-09-af-faith-nyquist | The Simple Journey Awaits

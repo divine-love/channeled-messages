@@ -360,6 +360,7 @@ only stating it.
   2015-01-05-af-mary, "we will guide you and take you on a wondrous journey";
   2015-03-23-af-goldie, "we will walk with you and sing with you as you
   work";
+  2016-01-04-af-confucius, "aware that you are surrounded by the angels";
   2016-11-29-af-andrew, "we who love you and serve God
   and serve you in love will continue to support and carry you through the
   difficult times"; 2016-12-05-af-keea-atta-kem, the support tied to
@@ -518,21 +519,23 @@ only stating it.
 - `in-the-world-not-of-it`, the soul on the Divine Love path is to live among
   people and not withdraw from them, yet not belong to the conditions of the
   world, stepping away from what is not of Love a little at a time as it prays.
-  Seen: 2016-03-06-af-jesus, the phrase as part of the commission, "you will be
-  in this world but not of this world, a great and mighty channel of Love";
-  2016-04-14-af-john-the-beloved, the phrase used of the seeker's intentions,
-  "to be *in* this world but not *of* the conditions that are so dark, but to be
-  in Light"; 2017-08-13-af-augustine, which says it outright and begins to
-  develop it: not a retreat, "you are not required to enter a cave within the
-  mountaintop and to be just with God," but "It is necessary for you to be in
-  this world and as we have said many times, but not of this world," with the
-  stepping away made gradual, "as you continue to pray for God's Love, you
-  incrementally step away from these conditions that are not of love and not of
-  God"; 2017-09-10-af-paul-of-tarsus, the not-withdrawing half, "This is not a
-  time to hide away from humanity". Fenced from `vanguards-of-change`, where the
-  phrase serves a commission to go wherever God guides; here it is how any
-  seeker lives among others. Mint when a message develops how a soul lives in
-  the world without being of it.
+  Seen: 2016-01-04-af-confucius, the darkness seen and not taken in, "Though you
+  will perceive them, you will not be influenced by them," with no word yet on
+  living among people; 2016-03-06-af-jesus, the phrase as part of the
+  commission, "you will be in this world but not of this world, a great and
+  mighty channel of Love"; 2016-04-14-af-john-the-beloved, the phrase used of
+  the seeker's intentions, "to be *in* this world but not *of* the conditions
+  that are so dark, but to be in Light"; 2017-08-13-af-augustine, which says it
+  outright and begins to develop it: not a retreat, "you are not required to
+  enter a cave within the mountaintop and to be just with God," but "It is
+  necessary for you to be in this world and as we have said many times, but not
+  of this world," with the stepping away made gradual, "as you continue to pray
+  for God's Love, you incrementally step away from these conditions that are not
+  of love and not of God"; 2017-09-10-af-paul-of-tarsus, the not-withdrawing
+  half, "This is not a time to hide away from humanity". Fenced from
+  `vanguards-of-change`, where the phrase serves a commission to go wherever God
+  guides; here it is how any seeker lives among others. Mint when a message
+  develops how a soul lives in the world without being of it.
 - `love-retained-in-the-channel`, a portion of the love that passes through a
   serving channel is retained and accumulates, so serving others is also how
   the servant grows. Seen: 2015-03-29-af-mary, in a general form ("As you give

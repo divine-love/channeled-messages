@@ -71,6 +71,10 @@
   snowflake, and the whole a kaleidoscope whose progression "is infinite."
   Witnesses. 2015-10-12-af-augustine, the expansion without end, "This
   awareness, this consciousness goes on for all eternity";
+  2016-01-04-af-confucius, the faculties waiting to rise into awareness, "the
+  mind of your soul, the vision of your soul, the wisdom of your soul and all
+  the faculties which lay within bursting to come forth into your
+  consciousness";
   2016-12-05-af-keea-atta-kem, the faculties used and not only opened, "the
   faculties of your souls have been exercised and utilized";
   2016-12-08-af-augustine, the first thing an awakened soul gains, "a greater

@@ -88,7 +88,10 @@
   and others named together; 2014-12-15-af-mary, criticism measured by
   whether it helps the one criticized, "Is your criticism helpful or a
   hindrance?"; 2015-06-15-af-faith-nyquist, judging others'
-  behaviour as what diverts "the flow of God's Love"; 2016-02-29-af-confucius,
+  behaviour as what diverts "the flow of God's Love";
+  2016-01-04-af-confucius, judgment let fall before what repels, "that which
+  you find repulsive you must love and give love and allow your judgements to
+  fall away"; 2016-02-29-af-confucius,
   judgment named among the conditions that pull a soul from the Light;
   2016-08-26-af-brother-mandus; 2016-09-01-af-jesus, on which see the
   structural note; 2016-09-12-af-jerome, participation in a service whose

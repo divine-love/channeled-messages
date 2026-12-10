@@ -36,6 +36,7 @@ questions:
 related_messages:
   - 2015-09-27-af-augustine
   - 2015-12-14-af-augustine
+  - 2016-01-04-af-confucius
 audio_url: ""
 canonical_url: "https://divinelovesanctuary.com/awakening-of-the-soul-mind/"
 notes: >

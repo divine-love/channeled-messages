@@ -6,7 +6,13 @@
   and actions of mankind, arriving like weather in waves and buffeting every
   soul, which accounts for feeling close to God one day and burdened the next,
   with daily prayer neutralizing it both within and around the soul.
-  Elaborations. 2016-05-30-af-augustine, the prayer's effect named as lawful,
+  Elaborations. 2016-01-04-af-confucius, the cost of waking up, since the
+  opened eyes see the world's darkness as it is, "a double-edged sword," with
+  God waiting until the soul is "able and strong enough to cope with these
+  disturbing perceptions" and the Love as the "fortress which will hold back
+  these dark conditions. Though you will perceive them, you will not be
+  influenced by them";
+  2016-05-30-af-augustine, the prayer's effect named as lawful,
   "a law is enacted by these prayers, when you earnestly long for the Father's
   Love and so you bring the angels close", with the gathered circle as a
   constructed respite, so the defence is collective as well as individual;

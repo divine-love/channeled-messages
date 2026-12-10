@@ -78,6 +78,9 @@
   holding opposite conditions at the same time. The same asymmetry from
   opposite ends; they belong adjacent at build.
   Toward integration, which leads into the Chrysalis section.
+  2016-01-04-af-confucius, the soul let into the mind until "there may be
+  nothing between your mind and your soul," a merging that comes in "glimpses,
+  flickerings" and that "The power of God's Love will clear the way" for;
   2017-03-27-af-james, the confusion of the transition read as the
   integration under way, "a sense of disconnection, of worry for your own
   future, a confusion regarding your priorities... This is all part of the

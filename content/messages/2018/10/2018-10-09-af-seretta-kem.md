@@ -42,6 +42,7 @@ questions:
   - "How does the fusion of soul and mind bring an end to inner confusion?"
   - "What gifts and capacities open as the soul and mind merge?"
 related_messages:
+  - 2016-01-04-af-confucius
   - 2017-08-20-af-seretta-kem
   - 2017-09-15-af-aekarius
   - 2017-09-25-af-matthew
@@ -55,12 +56,13 @@ notes: ""
 essential_teachings: ["Core Teaching"]
 language: en
 excerpt: >
-  The soul stirs and awakens, emanating a deep desire for more of this sustenance,
-  these living waters, to refresh the parched soul, to enliven all that is the soul.
+  Yet even with this beginning touch, the soul stirs and awakens. Emanating from
+  the soul is a deep desire for more of this sustenance, these living waters, to
+  refresh the parched soul, to enliven all that is the soul.
 door: >
   As the soul and mind embrace in joyful recognition, they begin to merge until there is no sense of separation, only the singular consciousness of the soul mind and material mind as one.
 collections: ["Mind & Soul"]
-last_edited: 2026-12-08
+last_edited: 2026-12-09
 ---
 
 The transformation of the soul does not end with changes within the structure of the soul. This transformation begins in the soul with the power of God's Essence opening the soul, awakening the soul in so many ways, enlivening all the chambers and facets of the soul, bringing the faculties of the soul into alignment with your consciousness as it awakens and becomes active. Your capacity to see the world, to love the world, increases exponentially with this gift of Love. The power of this light placed within your soul expands and touches you on every level, every part of you. Every aspect of your existence is changed by this gift. As it grows in power, so the influence increases, touching every cell in your body, every system of your spirit body, every part of your physical mind and the mind of your consciousness is infused with the consciousness of the soul.

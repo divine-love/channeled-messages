@@ -51,6 +51,10 @@
   Foundation; 2015-12-21-af-peter, distance no bar, "just because you reside
   in one part of your planet does not mean that through your collective
   efforts you may not influence the conditions in anyplace in this world";
+  2016-01-04-af-confucius, the circle's task to bring names and places before
+  God, with thoughts as the route, "to keep within your minds those thoughts
+  which will act as conduits and more directly influence and bless those
+  individuals and situations";
   2016-04-14-af-john-the-beloved, the darkness pushed back by prayer, "The
   intention to bring change to this world by pushing back the darkness,
   beloveds, pushing back the darkness. This is done through your prayers";

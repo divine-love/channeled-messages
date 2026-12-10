@@ -68,6 +68,8 @@
   may feel at times tedious or slow, but you grow with each step... and that
   awakening, my beloveds, is swift in terms of the measure of eternity," and
   stands in the Foundation section;
+  2016-01-04-af-confucius, "you will not fully step into this awareness
+  immediately";
   2016-04-02-af-jesus, "This comes gradually";
   2016-04-14-af-john-the-beloved, "Yes, indeed it is a process";
   2016-10-26-af-augustine states it plainly, "It does not come all at once, my

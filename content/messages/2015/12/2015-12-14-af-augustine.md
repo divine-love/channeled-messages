@@ -43,6 +43,7 @@ related_messages:
   - 2015-08-03-af-augustine
   - 2015-09-27-af-augustine
   - 2015-12-07-af-augustine
+  - 2016-01-04-af-confucius
   - 2016-12-12-af-augustine
   - 2017-04-10-af-james
   - 2017-04-20-af-augustine
