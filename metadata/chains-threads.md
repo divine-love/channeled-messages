@@ -415,7 +415,8 @@ only stating it.
   your progress and to assist you when I can"; 2017-09-30-af-augustine, "ever by
   your side as you continue to serve God in this way"; 2017-09-30-af-joshua,
   the seekers "escorted by angels"; 2017-10-01-af-seretta-kem, "We continue to
-  walk with you on this journey";
+  walk with you on this journey"; 2017-10-02-af-tahlia, "So I stand by your
+  side to help you to be a channel of Love in the world";
   2017-12-14-af-jesus, "you shall be accompanied by the angels with every
   step"; 2017-12-18-af-martin-luther, "We will be with you, beloved souls, in
   all your efforts";

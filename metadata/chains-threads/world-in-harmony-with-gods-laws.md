@@ -19,7 +19,12 @@
   brought down "to make way for something that is in alignment with God's
   Laws of Creation"; 2017-09-25-af-matthew joins the change in one person to
   the change in the world, the merging of soul and mind "that will give rise
-  to a new world, a new reality, one that is in harmony with God's Laws."
+  to a new world, a new reality, one that is in harmony with God's Laws";
+  2017-10-02-af-tahlia says why the old ways lasted and why they now end, God
+  "bringing this world back to harmony, correcting the imbalances," and the
+  old ways, "allowed to flourish because God gives the gift of free will,"
+  now falling away "so that the world may once again be innocent, open to the
+  Will of God and seeking Love above all else."
   Objection removed, that God is to blame for the world's suffering, anchor:
   2018-10-23-af-andrew sets the belief aside, "So many in your world blame God
   for all injustice, the pain, the suffering of humanity." Everything God made

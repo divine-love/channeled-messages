@@ -57,7 +57,10 @@
   2017-09-26-af-alec-gaunt shows the change as it is happening in the
   seekers, "the remaking of your being from mortal to angelic," which "starts
   with your soul and infills and influences every part of you," without
-  comparing the two roads.
+  comparing the two roads. 2017-10-02-af-tahlia gives the seekers words for
+  the change as it happens in them, "I am becoming a Divine angel," with
+  "even the very cells of my body, the very nature of my personality and the
+  gifts of my soul" answering the Love.
   Testimony, anchor: 2016-05-29-af-aman, the whole architecture walked by a
   single soul: the refusal, the fall, the climb up the natural path to "our
   previous exalted state within the sixth sphere or natural heavens," and

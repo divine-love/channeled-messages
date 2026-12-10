@@ -127,6 +127,9 @@
   seek to be ever closer to God so these gifts may manifest through you";
   2017-09-24-af-seretta-kem, the gift waiting on lives that match the Truth,
   "if you are to be an ambassador of this Truth, you must live accordingly";
+  2017-10-02-af-tahlia, the gifts coming as the circle grows in harmony with
+  God, "There will be many manifestations when you are in alignment with God's
+  Will";
   2017-10-25-af-yogananda, the Truth carried "whether you are endowed with the
   gift of Direct Voice or not";
   2018-06-24-af-luke, "But first you must be the epitome of this Love."

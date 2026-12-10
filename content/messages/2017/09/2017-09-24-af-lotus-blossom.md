@@ -47,6 +47,7 @@ questions:
 related_messages:
   - 2015-11-09-af-francis-of-assisi
   - 2017-09-10-af-paul-of-tarsus
+  - 2017-10-02-af-tahlia
   - 2018-10-23-af-andrew
   - 2018-11-29-af-augustine
 audio_url: ""
@@ -61,7 +62,7 @@ door: >
   Salvation is not for mankind alone. The oceans, the air, the land and every
   creature are waiting for it too.
 collections: ["Awakening Humanity"]
-last_edited: 2026-12-09
+last_edited: 2026-12-10
 ---
 God bless you, my beloved children. I am Lotus Blossom. When you speak of the salvation of mankind, you must also include the salvation of your world, for it is not only mankind that suffers, it is every creature in this world that suffers from the imbalance and from the conditions that mankind has brought to this planet as many choices are made in this world that are contrary to the Laws of Creation, and bring suffering.
 

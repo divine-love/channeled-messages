@@ -127,7 +127,8 @@
   God"; 2017-09-27-af-mary, "one step at a time, one effort, one choice, one
   prayer and all falls into place slowly but surely"; 2017-10-01-af-seretta-kem,
   "With each day, you shed a little more of those conditions that inhibit the
-  flow of love";
+  flow of love"; 2017-10-02-af-tahlia, "There is a shift here and a shift
+  there";
   2017-12-18-af-martin-luther, momentum built through successes and failures,
   "In this effort and in these successes a momentum will build and the
   transition will come"; 2018-06-24-af-luke, the back and forth, "At times you

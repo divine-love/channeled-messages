@@ -104,7 +104,9 @@
   a lack of Love," with the change beginning in the seeker's "own inner world
   and thus the world around you"; 2017-09-10-af-seretta-kem, the world falling
   apart to make room for the new, "allowing this new Light, this new harmony,
-  this new Love to blossom and heal this world";
+  this new Love to blossom and heal this world"; 2017-10-02-af-tahlia, the
+  world pushing back, "Mankind through its efforts to subvert this planet to
+  his wishes will be awakening the giant";
   2018-01-21-af-professor-salyards, the changes as warnings meant to wake
   people, "Certain changes and influences and occurrences are about to happen
   that will bring their warnings and their message to awaken."

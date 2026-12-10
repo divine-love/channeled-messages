@@ -158,7 +158,9 @@
   this tide are brave and blessed warriors who are moving in Light given by
   God to assist you in your efforts to bring change"; 2016-12-21-af-alec-gaunt,
   "It is dependent upon you and the few others that God will use to bring
-  this light and truth and change to the world."
+  this light and truth and change to the world"; 2017-10-02-af-tahlia, "you
+  are amongst the few who are being prepared, who walk with that great torch
+  of Truth."
   Witnesses, the regathering. 2016-08-26-af-jesus has God, who "continues to use
   you and bring you together in groupings for specific purposes in the
   world... in ways and means that may seem impossible to you at this time."

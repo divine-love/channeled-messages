@@ -87,7 +87,10 @@
   the great and deep biases of any individual"; 2017-09-17-af-helen-padgett,
   the rapport between a spirit and her husband growing as she grew in the
   Love, "As I grew in the Divine Love our rapport and understanding of this
-  Truth grew as well."
+  Truth grew as well";
+  2017-10-02-af-tahlia, the Love in the soul as what lets the angels come
+  close, "We become closer because the Light in your soul makes this rapport
+  possible."
   Structural note: the Foundation section's anchor is an open choice.
   2016-03-27-af-seretta-kem holds it as a developed statement of the
   mechanism, with 2016-12-06-af-seretta-kem the fuller laws-and-conditions

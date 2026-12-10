@@ -148,6 +148,9 @@
   2017-09-27-af-joseph, the circle made ready and a steadiness for those who
   seek, "You will be ready. You will be prepared," with a place that brings
   "a steadiness and a surety to those who are seeking the truth";
+  2017-10-02-af-tahlia, the changes inside the seekers making them strong,
+  "This will provide you with the strength and ability to withstand the
+  upheavals";
   2018-01-21-af-professor-salyards, "You are being well prepared, my friends,
   to bring this message of Truth in conjunction with the earth changes that
   are coming";
