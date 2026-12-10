@@ -521,6 +521,38 @@ only stating it.
   than to choose the power of Love," which names Love rather than God's Will,
   so it is not the minting case either. Mint when another message states the
   choice in these terms.
+- `god-uses-you-unseen`, God uses a person who has chosen to serve Him in ways
+  the person cannot see, so a seeker who feels nothing is happening may be
+  doing a great deal. The work is real but not material, so the conscious mind
+  does not notice it. The seeker is to keep faith and not judge themselves,
+  and more of it comes into view as they grow. Seen:
+  2016-04-14-af-john-the-beloved, through the circle's intentions, "God can
+  manifest many things that you are not consciously aware of but can be done
+  through your intention and desire to be His channel in the world";
+  2017-08-10-af-lotus-blossom, to one member who fears she has no calling,
+  "you are working on many different levels in this world";
+  2017-08-20-af-augustine, to another who wants a sign that she is gifted,
+  "more often you move through your life unaware"; 2017-09-15-af-yogananda,
+  of the medium himself, who "does not see a clear perspective or purpose to
+  this journey" and goes on faith while God guides; 2017-09-17-af-seretta-kem,
+  of the whole circle's journeys, made "to merely be a channel of Love"
+  without knowing "the exact purpose of your effort"; and
+  2017-09-26-af-alec-gaunt, which develops it. When the seekers feel nothing
+  is happening, "God uses you on many different levels," with works "that
+  your conscious material mind is unaware of." He says why they cannot see
+  it, "It is real, but it is not material in the way that you see the
+  material," what to do meanwhile, "So do not judge yourself harshly," and
+  that it comes into view in time, "more and more will become a conscious
+  effort and less will be a mystery." Fenced from `soul-purpose-emergence`,
+  which is a soul's own purpose coming to light as it awakens: here the
+  person does not need to know the purpose for God to be using them.
+  2017-08-10-af-lotus-blossom is an Objection removed there and a sighting
+  here. Fenced from `bell-toll-instrumentality`, which is the Love in a person
+  reaching others without words: here the point is that the person cannot see
+  what God does through them. 2017-08-20-af-augustine is a Reframe there and a
+  sighting here. Fenced from `divine-love-without-knowing`, which is receiving
+  the Love without knowing it; this is being used by God without knowing it.
+  Mint when a message other than 2017-09-26-af-alec-gaunt develops it.
 - `in-the-world-not-of-it`, the soul on the Divine Love path is to live among
   people and not withdraw from them, yet not belong to the conditions of the
   world, stepping away from what is not of Love a little at a time as it prays.
@@ -913,29 +945,6 @@ Recurring observations recorded but not penned as candidate threads.
   outward direction as well, which bears on the same fence. A decision is
   wanted at build time on whether the lattice becomes a thread or stays a
   layer.
-
-- **God using a person in ways they cannot see.** 2017-08-10-af-lotus-blossom
-  tells one member who fears she has no calling that "you are working on many
-  different levels in this world," and 2017-08-20-af-augustine tells another
-  who wants a sign that she is gifted that "more often you move through your
-  life unaware". 2017-09-15-af-yogananda tells it of the medium himself, who
-  "does not see a clear perspective or purpose to this journey" and goes on
-  faith while God guides. 2017-09-17-af-seretta-kem says it of the whole
-  circle's journeys, made "to merely be a channel of Love" without knowing
-  "the exact purpose of your effort." 2016-04-14-af-john-the-beloved says it of
-  the circle's intentions, "God can manifest many things that you are not
-  consciously aware of but can be done through your intention and desire to be
-  His channel in the world." 2017-09-26-af-alec-gaunt says it at more length:
-  when the seekers feel nothing is happening, "God uses you on many different
-  levels," with works "that your conscious material mind is unaware of." He
-  says why they cannot see it, "It is real, but it is not material in the way
-  that you see the material," and that more will come into view as they go,
-  "more and more will become a conscious effort and less will be a mystery."
-  In each, God is using the person as an instrument
-  where they cannot see it. It touches `soul-purpose-emergence`, where the Lotus Blossom
-  message is an Objection removed, and `bell-toll-instrumentality`, where the
-  Augustine message is a Reframe, without belonging to either. If a message
-  develops it, the two threads will need a fence between them.
 
 ---
 

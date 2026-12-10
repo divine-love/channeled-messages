@@ -343,17 +343,4 @@ Message notes don't appear on website
 - 2019-04-03-af-augustine | Personal for Jeanne followed by an Encouraging Message for All
 - 2019-04-03-af-jesus | Birthday Prayer for Jeanne and Encouragement to All
 
-
-
-
-**Main category subjects: done (2026-12-09).** All 46 files that used a main category name as a subject (44 messages, prayer-2016-09-04-af-john-the-beloved and the talk 2015-02-01-af-lifes-choices) now use subcategories only. The census in validate_messages.py shows 0 of 21. The stray asterisk on 2016-04-04-af-augustine's title was already gone.
-
-
-
-
-**Threads missing roster witnesses: done (2026-12-09).** Every witness in the log is now in its thread's roster: 128 lines across 31 rosters, each placed in its witness group at its date, with every quote checked against the message. The list had 127; one more (2017-08-13-af-augustine, `the-gift-and-the-channel`) had been logged since. 2016-09-11-af-francis-of-assisi was already in `opposition-to-the-light-worker`, but its id was split across two lines ("francis-of-" / "assisi"), so it could not be found; the line is rewrapped.
-
-
-
-
 Need a book file for Living with the Divine Love by Helge Mercker
