@@ -33,7 +33,7 @@ questions:
   - "Why is it important to pray together before a spiritual gathering?"
   - "How do I use precious time with spiritual brothers and sisters well?"
   - "Can God really work changes at a physical level through prayer?"
-related_messages: []
+related_messages: ["2017-09-30-af-augustine"]
 audio_url: ""
 canonical_url: ""
 notes: >
@@ -47,7 +47,7 @@ door: >
   God's preparation goes deeper than you know, right down to the cellular
   level; the work ahead has already begun within you.
 collections: ["The Saints & Apostles Speak"]
-last_edited: 2026-12-09
+last_edited: 2026-12-10
 ---
 
 It is Augustine here.

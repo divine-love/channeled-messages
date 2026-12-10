@@ -39,7 +39,12 @@
   medium and asking permission; 2019-04-06-af-yogananda gives the development
   protocol, the steps, the tools, and the invitation principle, "There is no
   pressure to begin. There is merely an invitation."
-  Objections removed. 2018-11-26-af-jesus clears the belief that messages in
+  Objections removed. 2017-09-30-af-augustine clears the medium's worry about
+  a spirit he does not know: names are hard to bring through because the
+  brain must be clear for them, but "his guides and gatekeepers will continue
+  to ensure that those who come through him are of the highest," so "he is
+  not to worry or be concerned as to what is coming through."
+  2018-11-26-af-jesus clears the belief that messages in
   Jesus' name are from Jesus, naming widespread impersonation in the spirit
   world and well-meaning mediums influenced unawares.
   2019-01-30-af-seretta-kem clears the belief that Jesus can be summoned on
