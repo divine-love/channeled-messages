@@ -153,11 +153,14 @@
   God to assist you in your efforts to bring change"; 2016-12-21-af-alec-gaunt,
   "It is dependent upon you and the few others that God will use to bring
   this light and truth and change to the world."
-  Witness, the regathering. 2016-08-26-af-jesus has God, who "continues to use
+  Witnesses, the regathering. 2016-08-26-af-jesus has God, who "continues to use
   you and bring you together in groupings for specific purposes in the
   world... in ways and means that may seem impossible to you at this time."
   Held at witness because it rests on one forward-looking sentence in a
   message whose spine is the salvation plan; it could be promoted at build.
+  2017-09-27-af-samuel, others led to join the circle with gifts of their own,
+  "you will be led to many other souls who will join with you with their
+  special gifts," for "This also is God's Plan."
   Sightings, kept for the boundary they mark. 2016-09-03-af-james has the
   doors-opening claim in general form, "God will use you in ways yet
   unanticipated, opportunities will come your way so that you may be a change

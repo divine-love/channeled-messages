@@ -37,7 +37,12 @@
   to do," but the service grows with the soul, "the service that you perform
   for God may change and evolve, become more refined, more powerful," so it
   cannot be fixed ahead, and its timing "is reliant upon your will, your
-  efforts";
+  efforts"; 2017-09-27-af-samuel sets two purposes side by side, the soul born
+  "to establish identity to that soul," and a second purpose given on top of
+  it, "a purpose that involves service, of expressing a particular gift in
+  this world," always "for the benefit of others"; with the Love "the
+  awakening of this purpose is inevitable," and once it comes out, living it
+  is "something that comes as second nature to you";
   2019-02-03-af-andrew restates the Foundation's claim as its
   companion, true self and true purpose coming not as a sudden revelation "but
   comes with the slow awakening and expression of your soul within your lives

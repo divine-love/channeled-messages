@@ -407,7 +407,8 @@ only stating it.
   will continue to be with you for I love you so";
   2017-09-26-af-alec-gaunt, "I have been with you, very often, observing your
   efforts"; 2017-09-26-af-augustine, "I continue to walk with you and shall
-  continue for all eternity";
+  continue for all eternity"; 2017-09-27-af-samuel, "I continue to monitor
+  your progress and to assist you when I can";
   2017-12-14-af-jesus, "you shall be accompanied by the angels with every
   step"; 2017-12-18-af-martin-luther, "We will be with you, beloved souls, in
   all your efforts";
@@ -519,7 +520,10 @@ only stating it.
   it, "It is real, but it is not material in the way that you see the
   material," what to do meanwhile, "So do not judge yourself harshly," and
   that it comes into view in time, "more and more will become a conscious
-  effort and less will be a mystery." Fenced from `soul-purpose-emergence`,
+  effort and less will be a mystery." 2017-09-27-af-samuel has a soul's
+  purpose plain to some and out of sight for others, "expressed in ways that
+  you may often not be aware," yet "still a natural function of your unique
+  soul." Fenced from `soul-purpose-emergence`,
   which is a soul's own purpose coming to light as it awakens: here the
   person does not need to know the purpose for God to be using them.
   2017-08-10-af-lotus-blossom is an Objection removed there and a sighting
@@ -622,7 +626,10 @@ only stating it.
   soul rather than the mind. 2017-08-09-af-confucius puts the questions of
   "why they are here living in this world, where they are going" in the soul
   as well, "answered deep within your souls as God brings truth and wisdom
-  with His Love." Mint
+  with His Love." 2017-09-27-af-samuel gives why a soul is born, "to
+  establish identity to that soul, an individuality that comes with
+  experience of the material world," without building an argument from it.
+  Mint
   when a message develops the argument rather than asserting it. Its
   search-level home meanwhile is the subject "Divine Purpose" ("Purpose &
   Meaning of Life" is not a subject in subjects.yml).
@@ -816,7 +823,11 @@ only stating it.
   openness, being sure of God, "you are beginning to accept and to be open to
   those of different faiths, different understandings. Why is this? Because
   you are secure with God in His Love," also without saying the differences
-  make the Truth fuller.
+  make the Truth fuller. 2017-09-27-af-samuel says it of the gifts within one
+  circle, "to acknowledge that each one is unique. This is beautiful," with
+  the gifts joined "in a beautiful circle of Light, a beautiful expression
+  that makes the circle whole," rather than of souls from different
+  traditions.
   Fenced from `divine-love-without-knowing`, which is reception without the
   mind's understanding; from `judgment-to-love`, which is what to do with the
   impulse to judge; and from `religious-error`, which is the error a tradition

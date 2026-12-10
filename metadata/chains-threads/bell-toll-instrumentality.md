@@ -93,7 +93,7 @@
   2017-05-22-af-andrew, 2017-07-16-af-seretta-kem, 2017-07-30-af-seretta-kem,
   2017-08-01-af-augustine, 2017-09-10-af-paul-of-tarsus,
   2017-09-15-af-yogananda, 2017-09-24-af-jesus, 2017-09-24-af-lotus-blossom,
-  2017-09-25-af-augustine, 2019-01-21-af-augustine.
+  2017-09-25-af-augustine, 2017-09-27-af-samuel, 2019-01-21-af-augustine.
   Structural note: the thread holds a deliberate tension and both sides
   stand. The Capstone has the signal going out even in idle silence, while
   2016-08-02-af-augustine grounds the toll in active expression, "It matters

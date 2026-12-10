@@ -115,7 +115,10 @@
   for the work, "You will be instrumental in bringing the surety and clarity
   that is required in order to fulfill this mission";
   2017-09-24-af-seretta-kem, each one's gift needed by the whole, "each one
-  of you carries a power and a gift that complements the whole."
+  of you carries a power and a gift that complements the whole";
+  2017-09-27-af-samuel, the gifts serving one another, "what you have to give
+  benefits your brothers and sisters and what they have to give benefits
+  yourself."
   Sighting, kept for the limit it marks. 2017-09-22-af-augustine has the Love
   still come to one who stays apart, "those who isolate themselves and yet
   pray for this Love shall still receive it." Being with others is not what
