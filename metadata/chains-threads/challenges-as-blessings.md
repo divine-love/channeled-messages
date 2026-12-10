@@ -47,7 +47,8 @@
   prayer, each struggle, each triumph"; 2017-09-21-af-seretta-kem, "Is this
   not a part of your growing soul's experience? So you grow stronger each time
   you realize that you have created a condition for yourselves which is not in
-  harmony";
+  harmony"; 2017-10-01-af-seretta-kem, "Even the challenges will feel like a
+  wondrous blessing";
   2018-07-14-af-seretta-kem names what the hard tests did, "these things have
   carried you forward, strengthened you, built wisdom within you."
   Fences. Against `soul-growth-through-challenges` as a subject rather than a

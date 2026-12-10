@@ -8,11 +8,13 @@
   your souls and your being?", the feeling is named, "a response of joy,
   excitement, and peace all at the same time," and the reason is given, "For
   the soul recognizes its Creator," with no need of the mind's explanations.
-  Elaboration. 2016-04-12-af-andrew, a talk on joy, says what the feeling
+  Elaborations. 2016-04-12-af-andrew, a talk on joy, says what the feeling
   tells the soul, in the thread's own word, "joy is a marker. It tells you
   that all is right within you, that you are in harmony," with the joy coming
   with God's Touch, "for with His Touch of Love comes that deep feeling within
-  your soul of joy."
+  your soul of joy." 2017-10-01-af-seretta-kem asks the seekers to learn the
+  feeling so they will know it again, the joy as "the indicators of your
+  souls’ awakening," and "the touchstone for your life."
   Witnesses. 2016-09-02-af-andrew, peace as God's own mark, "when you feel
   this great and deep peace you know that God has touched you... for His mark
   is the peace that passes all understanding"; 2017-07-16-af-goldie, the

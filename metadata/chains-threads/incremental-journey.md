@@ -125,7 +125,9 @@
   gently but powerfully"; 2017-09-26-af-alec-gaunt, a little closer each day,
   "with each day you inch yourselves ever forward to become in alignment with
   God"; 2017-09-27-af-mary, "one step at a time, one effort, one choice, one
-  prayer and all falls into place slowly but surely";
+  prayer and all falls into place slowly but surely"; 2017-10-01-af-seretta-kem,
+  "With each day, you shed a little more of those conditions that inhibit the
+  flow of love";
   2017-12-18-af-martin-luther, momentum built through successes and failures,
   "In this effort and in these successes a momentum will build and the
   transition will come"; 2018-06-24-af-luke, the back and forth, "At times you

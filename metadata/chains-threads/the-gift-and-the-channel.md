@@ -15,7 +15,12 @@
   Elaborations, what the gift is for. 2017-09-10-af-seretta-kem has the gift
   carry the Truth to the world without passing through a medium's mind, so
   that no one can say it is "subject to the great and deep biases of any
-  individual," and the Truth reaches people "not distorted".
+  individual," and the Truth reaches people "not distorted";
+  2017-10-01-af-seretta-kem has the gift as "merely the prelude to the truths
+  that you will speak," of "little purpose if it does not point towards the
+  higher truths," and asks for strength and humility once it comes, "you must
+  give God credit and not see this as a manifestation of your own personal
+  power."
   Elaborations, the work does not wait on the gift.
   2018-01-21-af-professor-salyards holds the gift worth seeking for the
   attention it draws to the Truth, "this gift will bring great interest and

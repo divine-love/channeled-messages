@@ -31,7 +31,10 @@
   wants, "these benefits come with your choice, your desires," and "It starts
   with a choice and a desire"; 2017-09-25-af-augustine, the blessing measured
   by the desire, "you will be mightily blessed in accordance to your efforts
-  and desires, your longings and your prayers."
+  and desires, your longings and your prayers"; 2017-10-01-af-seretta-kem,
+  being true to what the soul wants as what sets the work going, "when you
+  are true to your soul’s desires and your commitments in this regard, so you
+  create the impetus that is required to ignite the machinery to life."
   Fences. Against `mind-vs-soul`: that thread is which part of a person knows
   the truth and receives the Love; this one is how what a person wants shapes
   what their life becomes. 2017-09-20-af-augustine is an Elaboration there,

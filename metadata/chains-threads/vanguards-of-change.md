@@ -56,6 +56,10 @@
   2017-09-15-af-yogananda clears the fear that living among another people's
   beliefs will pull the seekers off their own path, "If this is your fear, my
   beloveds, it is unfounded," and says it without giving a reason.
+  Reframe, presumptive anchor: 2017-10-01-af-seretta-kem turns what looks like
+  a sacrifice into a gift, "Although you may see the efforts to come as a
+  sacrifice, in reality it is all a gift, a wondrous gift," on the road "that
+  God has cleared for you, each one."
   Capstone, presumptive anchor: 2017-08-06-af-jesus-2 confirms the name, "your
   name of the vanguards is correct for you are vanguards; you enter forth
   into new territory," and carries the argument to its end. God's Will

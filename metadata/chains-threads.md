@@ -414,7 +414,8 @@ only stating it.
   accompany you"; 2017-09-27-af-samuel, "I continue to monitor
   your progress and to assist you when I can"; 2017-09-30-af-augustine, "ever by
   your side as you continue to serve God in this way"; 2017-09-30-af-joshua,
-  the seekers "escorted by angels";
+  the seekers "escorted by angels"; 2017-10-01-af-seretta-kem, "We continue to
+  walk with you on this journey";
   2017-12-14-af-jesus, "you shall be accompanied by the angels with every
   step"; 2017-12-18-af-martin-luther, "We will be with you, beloved souls, in
   all your efforts";
