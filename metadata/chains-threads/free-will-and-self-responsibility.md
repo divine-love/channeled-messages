@@ -118,6 +118,10 @@
   the released seeker does instead, "it is your responsibility to lead your
   own soul into the light and in so doing you become an example for other
   souls and it then becomes their choice to open their eyes and to see."
+  2017-09-26-af-augustine gives the same release as the Law, "You cannot do
+  for another," for "it is reliant upon the desire and choice of each
+  individual and your efforts are to teach and exemplify these Truths in your
+  own life."
   2017-12-12-af-seretta-kem applies the release to sharing the Truth, "It is
   not your responsibility to ensure that they follow one route or another,
   merely that you give them the Truth of the Father's Love and demonstrate to

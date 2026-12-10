@@ -79,6 +79,10 @@
   must move in the world," with the failure mode named, "the one who sits and
   waits is lost." It converts the permission in 2016-05-12-af-augustine into a condition: God's
   Will does not manifest without the seeker's movement.
+  2017-09-26-af-augustine clears the belief that God decides when a soul comes
+  into the world, "Many believe that a soul incarnates because of God's Will.
+  No, my beloveds, a soul chooses to incarnate," the first of "millions upon
+  millions of choices a soul makes in its life."
   Reframe, anchor: 2017-09-19-af-samuel turns around the wish to know God's
   Plan. It is not somewhere else to be found out, "God's Plan for the
   salvation of mankind resides within each one of you as a channel of His
@@ -97,6 +101,13 @@
   work through him, "It was because I was willing." He also states God's side
   of the terms: invitations, never demands, that cease only "if every
   invitation is rejected".
+  Capstone, presumptive anchor: 2017-09-26-af-augustine ends where the
+  registry ends. As the soul awakens, its choosing comes to hold God's Will
+  too, "a blending of the desire of the soul and the Will of God brings
+  harmony. Thus free will is intact but is also influenced by the Will of
+  God," and it does not feel like a loss, "This does not feel like the choice
+  of the individual is subverted. No, there is a sense of creating together,
+  the soul of the individual with the great Soul of God."
   Witnesses. 2016-04-12-af-moses, the plan needing people who need not
   understand it; 2016-09-05-af-andrew, the willing soul as the means;
   2016-10-15-af-confucius, "though within your minds you do not see the

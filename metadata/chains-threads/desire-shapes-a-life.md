@@ -1,0 +1,50 @@
+### desire-shapes-a-life
+
+- `desire-shapes-a-life`: running from where desire comes from to how the
+  soul's desire, made a choice, remakes a life.
+  Foundation, presumptive anchor: 2017-09-20-af-augustine names the Law and
+  sets out the premise, "how important this is in the unfolding of each soul's
+  life in this world and in the next." Desire has two sources, "There is soul
+  desire and there is the desire of the material mind," and when the mind
+  leads, "the desire of the mind becomes the motivating force of life." What a
+  person wants decides what comes, "the desires of the individual inform very
+  much the outcomes of their lives," with the blessings "only restricted by
+  your own desire and effort," and the soul that asks to serve is used as it
+  asks, "This is your desire, the desire of your soul and so God will use you
+  in this way."
+  Elaboration. 2017-09-26-af-augustine shows how the soul's desire becomes a
+  life. The desire inspires the choice, "a choice that is inspired by a soul
+  desire"; the desire draws help, "You desire a life that is in harmony with
+  Love. Thus you draw to you the angels, you draw to you God's Touch"; and a
+  change begins that remakes the person, "you begin a process that changes
+  everything within you where your choices become easier and clearer," so
+  that "What began with desire expressed with your choice brings great Light
+  and harmony." It also shows the other side, the mind carrying the soul
+  "into many experiences and conditions that are not necessarily in harmony
+  with the desire of the soul."
+  Witnesses. 2016-04-14-af-john-the-beloved, the desire put as intention,
+  seeking the highest as "a powerful intention" that "draws the angels to
+  you," with the intentions of the soul and of the mind not yet "in harmony";
+  2017-09-20-af-keea-atta-kem, what holds back God's Touch, "What restricts
+  His Touch is the limitations of your mind and the desires of your soul";
+  2017-09-21-af-seretta-kem, the good that comes following what a person
+  wants, "these benefits come with your choice, your desires," and "It starts
+  with a choice and a desire"; 2017-09-25-af-augustine, the blessing measured
+  by the desire, "you will be mightily blessed in accordance to your efforts
+  and desires, your longings and your prayers."
+  Fences. Against `mind-vs-soul`: that thread is which part of a person knows
+  the truth and receives the Love; this one is how what a person wants shapes
+  what their life becomes. 2017-09-20-af-augustine is an Elaboration there,
+  for the two kinds of desire, and the Foundation here. Against
+  `free-will-and-self-responsibility`: that thread is the person's own will
+  as the gate for their healing, and why no one may override it; this one is
+  what the wanting does to the whole course of a life. Against
+  `prayer-soul-longing`: that thread is the longing that makes prayer real,
+  which the Law of Activation answers; this one is desire at work in every
+  part of a life, not only in prayer. The Law of Desire is set apart from the
+  Law of Attraction and the Law of Activation in (metadata/subjects.yml).
+  What is awaited. A message that develops how the desires of humanity as a
+  whole shape the world. 2017-09-20-af-augustine raises it, "the collective
+  awareness of humanity has a great influence upon the reality that you all
+  see in this world," and 2017-09-24-af-lotus-blossom and
+  2018-10-23-af-andrew touch it as sightings.

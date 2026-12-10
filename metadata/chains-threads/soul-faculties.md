@@ -107,6 +107,8 @@
   2017-09-18-af-augustine, "the Divine Love opens those faculties and
   capacities of your soul"; 2017-09-23-af-faith-nyquist, faith as one of
   them, "a capacity of the soul that builds with time and experience";
+  2017-09-26-af-augustine, "the faculties that begin to be ignited by the
+  Love";
   2017-11-03-af-nikola-tesla, knowing that comes as the soul draws near God,
   "revelations, deep understandings will come forth in your consciousness as
   you come closer to God";

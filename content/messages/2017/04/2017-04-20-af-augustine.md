@@ -44,6 +44,7 @@ related_messages:
   - 2015-12-14-af-augustine
   - 2016-12-10-af-james
   - 2017-09-19-af-samuel
+  - 2017-09-26-af-augustine
 audio_url: ""
 canonical_url: ""
 notes: ""
@@ -55,7 +56,7 @@ excerpt: >
 door: >
   Free will was never the power to steer your own life wisely. It is the power to say yes to God.
 collections: ["The Saints & Apostles Speak", "Service & Mission"]
-last_edited: 2026-11-02
+last_edited: 2026-12-09
 ---
 
 You are each about to take some large steps in your life, steps that will lead to service and the flow of God’s Love. Each of you has been prepared, educated, and has been praying for the Divine Love for a number of years. You have prayed to be used as God’s instruments in this world. You have been tested, you have learned, you have grown within your souls. You are beginning to discover your true selves and you have forged an unbreakable relationship with your Creator.

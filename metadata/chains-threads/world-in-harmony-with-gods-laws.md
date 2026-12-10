@@ -33,6 +33,11 @@
   harmony while people choose against it. `earth-changes` clears a like belief
   about the Earth's changes, at 2017-06-06-af-seretta-kem; this one is about
   the suffering and injustice among people.
+  Witness. 2017-09-26-af-augustine, the world out of harmony because people
+  choose it, and God letting them choose, "Yet God continues to allow humanity
+  to choose their fate, to choose the conditions of their lives," for "He
+  does not insist, but He does invite and attempt to inspire every soul to
+  seek Light."
   Fences. Against `earth-changes`: that thread is the Earth's own changes and
   what they are for; this one is who the world answers to. Against
   `two-currents-cosmology` (holding pen): that candidate is the contest

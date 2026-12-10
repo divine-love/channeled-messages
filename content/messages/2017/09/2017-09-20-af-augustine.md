@@ -46,6 +46,7 @@ questions:
 related_messages:
   - 2016-01-24-af-augustine
   - 2017-07-31-af-andrew
+  - 2017-09-26-af-augustine
 audio_url: ""
 canonical_url: ""
 notes: >
@@ -62,7 +63,7 @@ door: >
   and your mind often want different things, and the soul's longing for God
   is the one to follow.
 collections: ["Mind & Soul", "The Saints & Apostles Speak"]
-last_edited: 2026-12-07
+last_edited: 2026-12-09
 ---
 God bless you, my beloveds, I am Augustine. I wish to speak upon the Law of Desire, how important this is in the unfolding of each soul's life in this world and in the next. What that individual yearns for, seeks, reaches out into the world to bring close to themselves, inspires and informs many things that will happen in one's life.
 

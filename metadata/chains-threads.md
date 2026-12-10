@@ -189,6 +189,7 @@ message_ids already carry the dates.
 | `conditions-of-a-people` | A place and its people carry a collective condition laid down by their own history | A people's shared history of injury lays down a condition that outlasts the events that caused it → the condition attaches to the place and to everyone in it rather than to individuals separately → it passes down the generations and spreads by projection onto whoever is met → it has a signature, a particular fear that marks that people → so it is met by declining to take it on and declining to armour against it, since self-protection is what admits it | Earthly Challenges & Human Condition; Darkness vs Light |
 | `conduit-not-scripture` | The recorded message as living conduit, never sacred object | Guidance reaches the soul by rapport → channelled messages are one form of that guidance → the rapport does not end at delivery but attends every later reader, so the written record is itself an instrument, not a transcript → and the words are never sacred, the rapport is, which keeps the message useful while stripping it of authority | Discernment & Truth-Seeking; Religious Error & Reformation |
 | `death-transition` | Death is not an ending but a seamless transition to an eternal journey | Fear of death arises from the mind's reliance on the senses → death is merely transition → the soul continues through the spheres → Divine Love expands every faculty without limit toward at-onement | Soul Spheres & Progression; The Hells & Dark Spheres |
+| `desire-shapes-a-life` | What a person truly desires shapes the course of their life, in this world and the next | Desire comes from the soul or from the material mind, and whichever leads becomes the motivating force of a life → when the mind leads, the soul is carried into conditions out of harmony with what it longs for → the soul's desire, made a choice, draws the angels, God's Touch and His blessings, held back only by the person's own desire and effort → a change begins that remakes the person, with choices growing easier and clearer → so what a person wants shapes their life here and in spirit | Law of Desire; Mind vs Soul Conflict |
 | `divine-love-healing` | Divine Love as the greatest healing energy | Divine Love is the one healing that cannot be given from one to another and must come from God through longing and prayer → it stands among the other healing energies without demoting them, enhancing all other gifts → its primacy rests on eternality, for nothing else in creation is eternal | Divine Healing; Healing Path |
 | `divine-love-mediumship` | How spirit communication works and what makes it clear and trustworthy | The basic laws of communication are the same for all → but clarity, quality, and safety of reception depend on the soul's development in Divine Love, not the ambitions or gifts of the mind → a true instrument is prepared over years into a finely tuned, clear channel → messages centred on ego, or not on God's Love and the flowering of the soul, are not from Celestial angels (discernment) → and this capacity is not confined to designated mediums: every soul accompanied by angels has some avenue of communication that grows as it stays open and awakens in love | Mediumship & Developing as an Instrument; Discernment & Truth-Seeking; Spirit Guides & Angels |
 | `divine-love-without-knowing` | Divine Love can be received without conscious knowledge of it | Conscious understanding is not required → the soul can long for God on its own → souls of all beliefs already receive it, often faintly → the seed may open more fully later, even in spirit | Receiving the Divine Love through Prayer; Interfaith & Universal Truth |
@@ -275,32 +276,6 @@ only stating it.
   True Currency of Life") and 2015-07-25-af-john-the-beloved. An image more
   than a developed argument. Mint when a message builds an argument from it
   rather than invoking it.
-- `desire-shapes-a-life`, what a person truly desires shapes the course of their
-  life and what comes to them. Desire rises from the soul or from the material
-  mind, and whichever leads becomes what drives the life; what the soul desires
-  draws the help that answers it, and the blessings are held back only by how
-  much the person wants them and works for them. It is the Law of Desire as the
-  messages teach it, apart from the Law of Attraction and the Law of Activation.
-  Seen: 2016-04-14-af-john-the-beloved, the teaching put as intention, seeking
-  the highest "is a powerful intention" that "draws the angels to you";
-  2017-09-20-af-augustine, which names the law and develops it, "the desires of
-  the individual inform very much the outcomes of their lives," with the
-  blessings "only restricted by your own desire and effort";
-  2017-09-20-af-keea-atta-kem, "What restricts His Touch is the limitations of
-  your mind and the desires of your soul"; 2017-09-21-af-seretta-kem, healing
-  that "starts with a choice and a desire"; 2017-09-24-af-lotus-blossom,
-  mankind's desires and what they bring on the world, "if man does not moderate
-  his desires"; 2017-09-25-af-augustine, "you will be mightily blessed in
-  accordance to your efforts and desires"; 2017-09-26-af-alec-gaunt, God
-  working through the seekers because of what they want, "You continue to
-  desire to bring this Love forth in the world as His channels and God
-  continues to utilize your gifts"; 2018-10-23-af-andrew, mankind's
-  growing desires "for power and control, for wealth, for all things material"
-  as what loses it the harmony. Fenced from `mind-vs-soul`, which holds
-  2017-09-20-af-augustine as an Elaboration for the two kinds of desire; here
-  the claim is that what a person wants shapes what their life becomes. Mint
-  when a message other than 2017-09-20-af-augustine develops how desire shapes a
-  life.
 - `disturbance-in-the-circle`, what a praying circle should do when one of its
   own members is the disturbance, as distinct from what it does about the
   world outside it. Seen: 2016-09-03-af-mary, which prescribes a whole
@@ -431,7 +406,8 @@ only stating it.
   continue to be with you as you journey forth"; 2017-09-25-af-matthew, "I
   will continue to be with you for I love you so";
   2017-09-26-af-alec-gaunt, "I have been with you, very often, observing your
-  efforts";
+  efforts"; 2017-09-26-af-augustine, "I continue to walk with you and shall
+  continue for all eternity";
   2017-12-14-af-jesus, "you shall be accompanied by the angels with every
   step"; 2017-12-18-af-martin-luther, "We will be with you, beloved souls, in
   all your efforts";
@@ -724,7 +700,11 @@ only stating it.
   dominance, the desires of the mind and the desires of the flesh are all
   that is attended to. Often the condition of that soul, in that being, is in
   a place that is not of Light," and says how the soul's longing gets buried,
-  but not that the soul is starved of the Love. Fenced from
+  but not that the soul is starved of the Love. 2017-09-26-af-augustine has
+  the soul's own knowing buried while the mind leads, "For this consciousness
+  is buried deep within the soul," with the mind carrying the soul "into many
+  experiences and conditions that are not necessarily in harmony with the
+  desire of the soul," also without saying the soul is starved. Fenced from
   `comfort-dulls-longing`, where the soul is bright and turns the gift away
   because its life seems complete; here the soul is not content but starved.
   Fenced from `earth-conditions-and-prayer`, where the darkness of the world

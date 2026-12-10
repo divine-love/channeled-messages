@@ -197,6 +197,9 @@
   sets a restriction that seeks to have the power and control";
   2017-09-18-af-seretta-kem, the soul clearing what blocks a healing, "it is
   the soul that can through its power clear away these conditions";
+  2017-09-26-af-augustine, the mind leading the soul where it does not want to
+  go, "The mind carries the soul forward into many experiences and conditions
+  that are not necessarily in harmony with the desire of the soul";
   2017-12-18-af-martin-luther, the choice made at each moment, "that you may
   consciously choose to express yourselves more fully within your soul rather
   than your mind"; 2018-06-24-af-luke, "continue to be dominated by the soul
