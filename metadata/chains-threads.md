@@ -418,7 +418,8 @@ only stating it.
   walk with you on this journey"; 2017-10-02-af-tahlia, "So I stand by your
   side to help you to be a channel of Love in the world"; 2017-10-04-af-matthew,
   "We will, as always, stand by you"; 2017-10-08-af-seretta-kem, Jesus, "I
-  will continue to be with you and I will never leave";
+  will continue to be with you and I will never leave"; 2017-10-14-af-augustine,
+  "I’ve been working with each one of you";
   2017-12-14-af-jesus, "you shall be accompanied by the angels with every
   step"; 2017-12-18-af-martin-luther, "We will be with you, beloved souls, in
   all your efforts";
@@ -534,7 +535,10 @@ only stating it.
   purpose plain to some and out of sight for others, "expressed in ways that
   you may often not be aware," yet "still a natural function of your unique
   soul." 2017-09-30-af-joshua, "You will touch many others, often without
-  even knowing." Fenced from `soul-purpose-emergence`,
+  even knowing." 2017-10-14-af-augustine has the spirits at work in the
+  seekers unseen, "Though you may not have been aware, your souls certainly
+  have been attuned and blessed in many ways," which is work done in them
+  rather than God using them as instruments. Fenced from `soul-purpose-emergence`,
   which is a soul's own purpose coming to light as it awakens: here the
   person does not need to know the purpose for God to be using them.
   2017-08-10-af-lotus-blossom is an Objection removed there and a sighting

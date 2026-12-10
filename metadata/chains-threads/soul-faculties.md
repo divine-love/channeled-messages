@@ -109,7 +109,8 @@
   them, "a capacity of the soul that builds with time and experience";
   2017-09-26-af-augustine, "the faculties that begin to be ignited by the
   Love"; 2017-10-08-af-seretta-kem, "an unfolding of your soul perceptions,
-  your soul faculties";
+  your soul faculties"; 2017-10-14-af-augustine, "perceptions with many
+  faculties and gifts of your souls";
   2017-11-03-af-nikola-tesla, knowing that comes as the soul draws near God,
   "revelations, deep understandings will come forth in your consciousness as
   you come closer to God";

@@ -136,6 +136,8 @@
   aligned with this plan, both in spirit and in the material world";
   2017-09-24-af-lotus-blossom, the end set and the road chosen, "one way or
   another a harmony will be obtained in this world";
+  2017-10-14-af-augustine, the plan that never overrides a person's choice,
+  "God will never ask you to do something you do not wish to do";
   2018-10-23-af-andrew, the free will that keeps the world from the harmony
   God made it for, "each soul is given the gift of free will, there is a lack
   of harmony";

@@ -41,7 +41,7 @@ questions:
   - "Can I make someone else believe in God's Love?"
   - "What does the Bible teach about free will?"
   - "How do I know if a choice is in harmony with God?"
-related_messages: ["2015-03-24-af-augustine", "2017-04-20-af-augustine", "2017-09-20-af-augustine"]
+related_messages: ["2015-03-24-af-augustine", "2017-04-20-af-augustine", "2017-09-20-af-augustine", "2017-10-14-af-augustine"]
 audio_url: ""
 canonical_url: ""
 notes: ""
@@ -54,7 +54,7 @@ door: >
   Following God's Will does not cost you your free will. It is your soul and
   God, choosing together.
 collections: ["The Saints & Apostles Speak", "Awakening Humanity"]
-last_edited: 2026-12-09
+last_edited: 2026-12-10
 ---
 God bless you, beloved souls. I am your teacher Augustine and I wish to approach a subject of which I have spoken many times and that is the power of free will.
 

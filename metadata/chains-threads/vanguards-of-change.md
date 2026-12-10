@@ -173,7 +173,9 @@
   are coming whom you do not know at this time, but will continue to make
   themselves known to you." 2017-10-04-af-matthew, "many of you will be
   banded together with a singleness of purpose and effort that must be
-  reckoned with."
+  reckoned with." 2017-10-14-af-augustine, the spirits bringing together
+  those who will serve, "we work diligently to bring the souls together that
+  may work together in harmony."
   Sightings, kept for the boundary they mark. 2016-09-03-af-james has the
   doors-opening claim in general form, "God will use you in ways yet
   unanticipated, opportunities will come your way so that you may be a change
