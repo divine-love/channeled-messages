@@ -291,7 +291,10 @@ only stating it.
   that "starts with a choice and a desire"; 2017-09-24-af-lotus-blossom,
   mankind's desires and what they bring on the world, "if man does not moderate
   his desires"; 2017-09-25-af-augustine, "you will be mightily blessed in
-  accordance to your efforts and desires"; 2018-10-23-af-andrew, mankind's
+  accordance to your efforts and desires"; 2017-09-26-af-alec-gaunt, God
+  working through the seekers because of what they want, "You continue to
+  desire to bring this Love forth in the world as His channels and God
+  continues to utilize your gifts"; 2018-10-23-af-andrew, mankind's
   growing desires "for power and control, for wealth, for all things material"
   as what loses it the harmony. Fenced from `mind-vs-soul`, which holds
   2017-09-20-af-augustine as an Elaboration for the two kinds of desire; here
@@ -427,6 +430,8 @@ only stating it.
   and you will be protected and guided"; 2017-09-25-af-augustine, "I shall
   continue to be with you as you journey forth"; 2017-09-25-af-matthew, "I
   will continue to be with you for I love you so";
+  2017-09-26-af-alec-gaunt, "I have been with you, very often, observing your
+  efforts";
   2017-12-14-af-jesus, "you shall be accompanied by the angels with every
   step"; 2017-12-18-af-martin-luther, "We will be with you, beloved souls, in
   all your efforts";
@@ -532,7 +537,12 @@ only stating it.
   of this world," with the stepping away made gradual, "as you continue to pray
   for God's Love, you incrementally step away from these conditions that are not
   of love and not of God"; 2017-09-10-af-paul-of-tarsus, the not-withdrawing
-  half, "This is not a time to hide away from humanity". Fenced from
+  half, "This is not a time to hide away from humanity";
+  2017-09-26-af-alec-gaunt, a reason for the not-of-it half, the seekers
+  belonging to something else, "For you are of something else that grows
+  within you, the remaking of your being from mortal to angelic," with the
+  doubts, self-recriminations and feelings of unworthiness to be put aside.
+  Fenced from
   `vanguards-of-change`, where the phrase serves a commission to go wherever God
   guides; here it is how any seeker lives among others. Mint when a message
   develops how a soul lives in the world without being of it.
@@ -626,7 +636,10 @@ only stating it.
   and aspects of your being, creating the healing and the harmony that is so
   desired." It says what this means for healing, but in two sentences.
   2017-09-21-af-seretta-kem, "the source of healing that you so desire is
-  within your soul." Fenced from
+  within your soul." 2017-09-26-af-alec-gaunt, the change the Love makes
+  starting in the soul and spreading, "starts with your soul and infills and
+  influences every part of you," said of the remaking rather than of what the
+  soul is to the body. Fenced from
   `soul-faculties`, which is what the awakened soul can see and know, and from
   `knowing-your-own-soul`, which is the soul as something to come to know;
   this candidate is what the soul is to the body. Fenced from
@@ -857,6 +870,8 @@ only stating it.
   anxiety"; and 2017-09-24-af-seretta-kem, which calls the feeling false, "If
   you feel unworthy, this is illusion for you truly are worthy," and a place
   to hide, without saying it limits what God can give.
+  2017-09-26-af-alec-gaunt names "your feelings of unworthiness" among what is
+  to be put aside, also without saying they limit what God can give.
   `fear-of-full-immersion` and
   `self-love-foundation` each touch it without holding it:
   `fear-of-full-immersion` rules unworthiness out of the obstacle it names,
@@ -910,7 +925,13 @@ Recurring observations recorded but not penned as candidate threads.
   "the exact purpose of your effort." 2016-04-14-af-john-the-beloved says it of
   the circle's intentions, "God can manifest many things that you are not
   consciously aware of but can be done through your intention and desire to be
-  His channel in the world." In each, God is using the person as an instrument
+  His channel in the world." 2017-09-26-af-alec-gaunt says it at more length:
+  when the seekers feel nothing is happening, "God uses you on many different
+  levels," with works "that your conscious material mind is unaware of." He
+  says why they cannot see it, "It is real, but it is not material in the way
+  that you see the material," and that more will come into view as they go,
+  "more and more will become a conscious effort and less will be a mystery."
+  In each, God is using the person as an instrument
   where they cannot see it. It touches `soul-purpose-emergence`, where the Lotus Blossom
   message is an Objection removed, and `bell-toll-instrumentality`, where the
   Augustine message is a Reframe, without belonging to either. If a message

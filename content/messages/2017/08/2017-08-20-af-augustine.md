@@ -44,6 +44,7 @@ questions:
 related_messages:
   - 2017-08-10-af-lotus-blossom
   - 2017-08-20-af-seretta-kem
+  - 2017-09-26-af-alec-gaunt
   - 2019-04-03-af-augustine
 audio_url: ""
 canonical_url: ""
@@ -57,7 +58,7 @@ door: >
   You want a sign that you are gifted. More often God is using you where you
   cannot see it.
 collections: ["The Saints & Apostles Speak", "Prism of the Soul", "Service & Mission"]
-last_edited: 2026-11-29
+last_edited: 2026-12-09
 ---
 I am Augustine, your teacher, here to help you as you travel the journey upon the path Divine to at-onement with God. I have come in response to your conversation, beloveds, and the query of the beautiful soul, this daughter, who seeks confirmation and guidance regarding the opening of her gifts. It is a process that each soul must go through as gifts open and new insights and awarenesses come. There is an initial excitement and enthusiasm. One often gets carried away by these different experiences. One must remember that when this door opens just a crack, the light seems a bit overwhelming. It is easy to become consumed with this experience and yet this is only a crack. As this door continues to open and wider insights and deeper capacities of your gifts emerge, you will become familiar with this experience and you will understand how to utilise this gift and be disciplined in this utilisation. So, I would urge you, my daughter, to be patient.
 

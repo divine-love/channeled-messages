@@ -43,6 +43,7 @@ related_messages:
   - 2016-11-29-af-care
   - 2017-08-20-af-augustine
   - 2017-09-15-af-lotus-blossom
+  - 2017-09-26-af-alec-gaunt
   - 2019-02-03-af-andrew
 audio_url: ""
 canonical_url: ""
@@ -58,7 +59,7 @@ door: >
   You may feel you have no calling. You may already be living it, in ways you
   cannot yet see.
 collections: []
-last_edited: 2026-11-29
+last_edited: 2026-12-09
 ---
 God bless you. I am Lotus Blossom and I am happy to be able to speak through this instrument. I've been with you often, my daughter; I've heard your queries and your questions. I've seen you use the Truths that you know to bring greater knowledge, health, vibrancy and joy to you and to others.
 

@@ -122,7 +122,9 @@
   incrementally"; 2017-09-21-af-seretta-kem, the steady pace that is still
   uneven, "it is often hit and miss, erratic as you struggle to find your way
   to God"; 2017-09-25-af-matthew, "it will come in increments slowly,
-  gently but powerfully";
+  gently but powerfully"; 2017-09-26-af-alec-gaunt, a little closer each day,
+  "with each day you inch yourselves ever forward to become in alignment with
+  God";
   2017-12-18-af-martin-luther, momentum built through successes and failures,
   "In this effort and in these successes a momentum will build and the
   transition will come"; 2018-06-24-af-luke, the back and forth, "At times you

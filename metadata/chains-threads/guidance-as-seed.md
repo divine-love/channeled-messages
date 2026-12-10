@@ -20,6 +20,10 @@
   do something," and "for others, you may have detailed visions, powerful
   understandings, strong impressions," with the honour step and its reason,
   "Be aware that God is trying to get through to your conscious self."
+  2017-09-26-af-alec-gaunt makes the listening a daily practice that grows
+  into a habit: the seeker often ignores "this inner voice" and keeps coming
+  back to listen, until "hearing and expressing the Will of God will become
+  second nature and all will flow as it should."
   Witnesses. 2016-09-02-af-confucius carries the instruction to act, "Listen
   to the desire of your soul. Listen to that truth that beats within you, each
   one of you, and be compelled to act upon that which is within you," in a
@@ -59,7 +63,8 @@
   witnesses restate; none develops. 2016-12-12-af-augustine has growth on
   the receiving side instead, the soul clearing until the Will is plain, and
   2016-12-28-af-alec-gaunt has the faculties that receive it strengthened by
-  use; both are a different claim.
+  use, and 2017-09-26-af-alec-gaunt has the listening become second nature;
+  each is a different claim.
   Structural note: the Foundation had no log entry; one is added at
   2016-02-02-af-jesus so the log and the roster agree. Separately, the
   Foundation has God's Will arrive as a seed of a thought, and
