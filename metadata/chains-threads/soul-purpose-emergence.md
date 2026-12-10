@@ -115,6 +115,8 @@
   gift, a calling and you are beginning to awaken to this";
   2017-09-17-af-james-padgett, "To each their gifts and then comes their
   service for God," with "Allow this to unfold in your life";
+  2017-10-14-af-jesus, the sense of "what you are meant to do in this world,"
+  which "will come more powerfully as you progress upon your path";
   2019-04-07-af-augustine has the gifts hidden within
   and blocked from awareness by the mind, which "will become self-evident and
   will grow and grow" as the soul awakens, the registry's own word for the

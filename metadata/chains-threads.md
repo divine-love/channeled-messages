@@ -419,7 +419,8 @@ only stating it.
   side to help you to be a channel of Love in the world"; 2017-10-04-af-matthew,
   "We will, as always, stand by you"; 2017-10-08-af-seretta-kem, Jesus, "I
   will continue to be with you and I will never leave"; 2017-10-14-af-augustine,
-  "I’ve been working with each one of you";
+  "I’ve been working with each one of you"; 2017-10-14-af-jesus, "This we
+  promise you, that we will walk by your side at all times";
   2017-12-14-af-jesus, "you shall be accompanied by the angels with every
   step"; 2017-12-18-af-martin-luther, "We will be with you, beloved souls, in
   all your efforts";

@@ -138,6 +138,9 @@
   another a harmony will be obtained in this world";
   2017-10-14-af-augustine, the plan that never overrides a person's choice,
   "God will never ask you to do something you do not wish to do";
+  2017-10-14-af-jesus, the seeker's plans giving way to God's by choice,
+  "Rather than your own plans, you come to know God’s plans and come to
+  accept joyfully the Will of God";
   2018-10-23-af-andrew, the free will that keeps the world from the harmony
   God made it for, "each soul is given the gift of free will, there is a lack
   of harmony";

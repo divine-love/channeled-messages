@@ -24,6 +24,10 @@
   into a habit: the seeker often ignores "this inner voice" and keeps coming
   back to listen, until "hearing and expressing the Will of God will become
   second nature and all will flow as it should."
+  2017-10-14-af-jesus says what the quiet Will asks of the one who would hear
+  it, "One must listen and yearn to know. It does not shout, it is not
+  insistent, but it is pure," so the seeker must "make time," "to be with
+  God, to perk up your ears," and it "comes more readily" as they grow.
   Witnesses. 2016-09-02-af-confucius carries the instruction to act, "Listen
   to the desire of your soul. Listen to that truth that beats within you, each
   one of you, and be compelled to act upon that which is within you," in a

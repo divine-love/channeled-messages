@@ -128,6 +128,8 @@
   2017-08-21-af-matthew names prayer as the means of experiencing rather than
   of asking, "This, my beloveds, is why you continue to pray and long for this
   Love, to experience it on all these different levels of awareness";
+  2017-10-14-af-jesus, "Without this, nothing can be truly known, blessings
+  cannot flow, purpose cannot be fulfilled";
   2018-06-18-af-matthew applies the Law of Attraction to the communication
   itself, "Where there is that longing, that desire, we are able to come and
   be with you."
