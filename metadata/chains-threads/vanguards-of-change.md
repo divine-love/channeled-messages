@@ -160,7 +160,10 @@
   message whose spine is the salvation plan; it could be promoted at build.
   2017-09-27-af-samuel, others led to join the circle with gifts of their own,
   "you will be led to many other souls who will join with you with their
-  special gifts," for "This also is God's Plan."
+  special gifts," for "This also is God's Plan." 2017-09-27-af-joseph, those
+  still unknown who will come and be drawn in to pray, "There are many who
+  are coming whom you do not know at this time, but will continue to make
+  themselves known to you."
   Sightings, kept for the boundary they mark. 2016-09-03-af-james has the
   doors-opening claim in general form, "God will use you in ways yet
   unanticipated, opportunities will come your way so that you may be a change
