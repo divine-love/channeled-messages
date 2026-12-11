@@ -618,6 +618,11 @@ only stating it.
   of it is kept. 2017-09-22-af-augustine names it, "blessings that come
   through the soul in service and blessings that are retained within that
   soul," as "the beauty of God's economy," but does not say how it is kept.
+  2017-10-20-af-confucius has the servant filled rather than used up, "you
+  will not be depleted but you will be replenished and uplifted," and gives
+  the reason as a law, "when you serve in love you receive in love," again
+  without saying how the love is kept. The law these messages state is the
+  Law of Give and Receive, a subject in (metadata/subjects.yml).
   Fenced from
   `bell-toll-instrumentality` (what radiates outward) and `healing-channel`
   (what makes the channel clear): this is what stays behind in the channel.

@@ -36,6 +36,8 @@
   true self."
   Witnesses. 2015-06-15-af-joseph-smith, the calling without institutional
   standing, "this does not require labels or positions within any church";
+  2015-03-29-af-mary, the world's need of those "in the flow of God's Love to
+  bring healing and comfort";
   2016-01-08-af-jesus, "a great channel of service for mankind," in a
   commissioning message; 2016-09-03-af-mary, channels of "love, acceptance,
   humility and prayer" raising the conditions of a gathering;

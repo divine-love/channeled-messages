@@ -6,9 +6,8 @@ Message notes don't appear on website
 
 # Messages with no chains log entry
 
-## 2015 (153)
+## 2015 (152)
 
-- 2015-03-29-af-mary | Walk in the Grace of God's Love
 - 2015-05-04-af-andrew | The Healing of This World Begins
 - 2015-05-04-af-augustine | Be Aware of Each Step You Take
 - 2015-05-04-af-seretta-kem | Reaching for Greater Light and Service
