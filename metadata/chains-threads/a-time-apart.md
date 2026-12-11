@@ -25,7 +25,10 @@
   that you be a hermit"; 2017-10-15-af-seretta-kem, the world made "a minimal
   part of your life at this time"; 2017-10-21-af-seretta-kem, the thoughts
   kept on the work though not every hour together, "but that their focus and
-  thoughts and intentions play primarily with the task at hand."
+  thoughts and intentions play primarily with the task at hand";
+  2017-10-23-af-augustine, the season as a time of more Light for the inner
+  work, "this is the time to take full advantage of what is available to
+  you."
   Fences. Against `in-the-world-not-of-it` (holding pen): that is how any
   seeker lives among people all the time; this thread is a season held apart
   for one work. Against `vanguards-of-change`: its release of burdens is for

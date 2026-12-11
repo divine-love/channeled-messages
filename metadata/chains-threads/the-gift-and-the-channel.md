@@ -160,7 +160,9 @@
   receiving"; 2017-10-21-af-seretta-kem, the whole circle needed, "None is
   more important or special than the other"; 2017-10-22-af-jesus, the gift
   that "many will see and be inspired to seek God and to know His Love
-  within";
+  within"; 2017-10-23-af-augustine, the gift waiting on the inner work, "When
+  this is done we may truly focus our efforts and energies upon the
+  development of the Direct Voice";
   2017-10-25-af-yogananda, the Truth carried "whether you are endowed with the
   gift of Direct Voice or not";
   2018-06-24-af-luke, "But first you must be the epitome of this Love."

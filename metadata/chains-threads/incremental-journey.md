@@ -130,7 +130,8 @@
   flow of love"; 2017-10-02-af-tahlia, "There is a shift here and a shift
   there"; 2017-10-08-af-seretta-kem, "That darkened path brightens with each
   moment"; 2017-10-15-af-seretta-kem, "It is an effort, an incremental process
-  of development";
+  of development"; 2017-10-23-af-augustine, "It is a gradual thing as the Love
+  within your soul wears away bit by bit the error of your mind";
   2017-12-18-af-martin-luther, momentum built through successes and failures,
   "In this effort and in these successes a momentum will build and the
   transition will come"; 2018-06-24-af-luke, the back and forth, "At times you

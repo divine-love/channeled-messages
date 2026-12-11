@@ -47,6 +47,12 @@
   something vital," and the mind is what it fears to lose, answered with change
   rather than loss, "This does not mean that you will lose your mind, your
   material thoughts. No, my beloveds. But they will change."
+  2017-10-23-af-augustine names what the mind fears to lose, control, "it is
+  difficult for mortals to release the sense of control and power in their
+  lives and to give way to God," and puts the fear in the mind alone, "Your
+  souls do not feel reticence or fear or a desire for control," with the
+  letting go as freedom, "it is the most freeing thing to let go of this
+  sense of control."
   Witnesses. 2015-03-27-af-andrew takes the same subject from the other side,
   asking for the thing directly rather than accounting for the obstacle, "Will
   you open yourselves to this in a complete and vulnerable way? Be with God,
