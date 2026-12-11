@@ -449,6 +449,7 @@ only stating it.
   guide you in this great venture"; 2017-10-15-af-seretta-kem, "I am Seretta
   Kem and I am with you"; 2017-10-18-af-goldie, "I’ll be with you";
   2017-10-20-af-confucius, "I am Confucius and I continue to stand by you";
+  2017-10-20-af-goldie, "I will be with you as you pray for this gift";
   2017-12-14-af-jesus, "you shall be accompanied by the angels with every
   step"; 2017-12-18-af-martin-luther, "We will be with you, beloved souls, in
   all your efforts";
@@ -954,6 +955,8 @@ only stating it.
   to hide, without saying it limits what God can give.
   2017-09-26-af-alec-gaunt names "your feelings of unworthiness" among what is
   to be put aside, also without saying they limit what God can give.
+  2017-10-20-af-goldie calls the doubt wrong, "Sometimes you think you are
+  not, but you are," again without the gate.
   `fear-of-full-immersion` and
   `self-love-foundation` each touch it without holding it:
   `fear-of-full-immersion` rules unworthiness out of the obstacle it names,

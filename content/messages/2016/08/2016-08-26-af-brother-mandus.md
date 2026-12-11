@@ -25,7 +25,7 @@ secondary_subjects:
   - "Teaching & Sharing the Message"
   - "Releasing Judgment"
   - "Self-Love & Acceptance"
-  - "Unique Soul Gifts"
+  - "Law of Give and Receive"
   - "Portals of Light"
 people: []
 spirits: ["jesus"]

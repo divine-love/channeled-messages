@@ -24,7 +24,7 @@ primary_subjects: "God's Protection & Care"
 secondary_subjects:
   - "Protection from Negative Influences"
   - "Discipleship"
-  - "Law of Giving and Receiving"
+  - "Law of Give and Receive"
   - "Circle of Light & Prayer Circles"
   - "Direct Voice Communication"
 people: ["Helge Mercker"]
