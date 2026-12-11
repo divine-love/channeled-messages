@@ -342,6 +342,7 @@ only stating it.
   2015-01-05-af-mary, "we will guide you and take you on a wondrous journey";
   2015-03-23-af-goldie, "we will walk with you and sing with you as you
   work"; 2015-03-27-af-confucius, "I will be with you in your time together";
+  2015-03-27-af-peter, "we will be with you as you pray, as you converse";
   2016-01-04-af-confucius, "aware that you are surrounded by the angels";
   2016-11-29-af-andrew, "we who love you and serve God
   and serve you in love will continue to support and carry you through the

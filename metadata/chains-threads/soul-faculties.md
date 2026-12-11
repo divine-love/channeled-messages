@@ -71,6 +71,8 @@
   snowflake, and the whole a kaleidoscope whose progression "is infinite."
   Witnesses. 2015-10-12-af-augustine, the expansion without end, "This
   awareness, this consciousness goes on for all eternity";
+  2015-03-27-af-peter, knowing God that can only be lived, "these things
+  cannot be described, but experienced from that deep place from within you";
   2016-01-04-af-confucius, the faculties waiting to rise into awareness, "the
   mind of your soul, the vision of your soul, the wisdom of your soul and all
   the faculties which lay within bursting to come forth into your
