@@ -142,7 +142,9 @@
   "if you are to be an ambassador of this Truth, you must live accordingly";
   2017-10-02-af-tahlia, the gifts coming as the circle grows in harmony with
   God, "There will be many manifestations when you are in alignment with God's
-  Will";
+  Will"; 2017-10-18-af-goldie, the goals reached through joy, "With the joy in
+  your heart and your souls glowing in Love and faith, you will accomplish
+  your goals";
   2017-10-25-af-yogananda, the Truth carried "whether you are endowed with the
   gift of Direct Voice or not";
   2018-06-24-af-luke, "But first you must be the epitome of this Love."

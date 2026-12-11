@@ -285,7 +285,10 @@ only stating it.
   love, acceptance, humility and prayer you will assist us in keeping the
   conditions at a higher level"; pray for the person by name and for
   protection around her; and the summary claim, "Judgement does not bring
-  resolution, love always does." Distinct from `judgment-to-love` (where that
+  resolution, love always does." 2017-10-18-af-goldie touches differing
+  opinions inside the circle, "There is no need to differ in your opinions
+  for within your souls you are all in harmony and in agreement," without
+  saying what to do when trouble comes from within. Distinct from `judgment-to-love` (where that
   message is already an Elaboration, on why love works where judgment does
   not), because this candidate is not about judgment but about the pastoral
   handling of a circle's internal trouble; and distinct from
@@ -424,7 +427,7 @@ only stating it.
   2017-10-14-af-keea-atta-kem, to one woman of the circle, "I often come when
   you are praying"; 2017-10-14-af-seretta-kem, "I will continue to support and
   guide you in this great venture"; 2017-10-15-af-seretta-kem, "I am Seretta
-  Kem and I am with you";
+  Kem and I am with you"; 2017-10-18-af-goldie, "I’ll be with you";
   2017-12-14-af-jesus, "you shall be accompanied by the angels with every
   step"; 2017-12-18-af-martin-luther, "We will be with you, beloved souls, in
   all your efforts";
