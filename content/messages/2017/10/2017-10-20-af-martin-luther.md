@@ -37,6 +37,7 @@ questions:
   - "Will my spirit guide stay with me all my life?"
 related_messages:
   - 2017-10-22-af-jesus
+  - 2017-10-22-af-martin-luther
   - 2018-01-21-af-professor-salyards
 audio_url: ""
 canonical_url: ""

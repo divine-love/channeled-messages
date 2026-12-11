@@ -96,7 +96,9 @@
   Truth grew as well";
   2017-10-02-af-tahlia, the Love in the soul as what lets the angels come
   close, "We become closer because the Light in your soul makes this rapport
-  possible."
+  possible"; 2017-10-22-af-martin-luther, a spirit set to guard the circle,
+  "My role is to maintain the condition of Light around you and around us. I
+  act as a sort of gatekeeper."
   Structural note: the Foundation section's anchor is an open choice.
   2016-03-27-af-seretta-kem holds it as a developed statement of the
   mechanism, with 2016-12-06-af-seretta-kem the fuller laws-and-conditions
