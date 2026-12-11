@@ -1,7 +1,7 @@
 ---
 title: "Browse All Messages"
 description: "Augustine teaches that hidden within each channeled message is a great door to growing your souls and making yourselves a clearer channel of Love in the world. This index collects those doors - one per message - as an invitation to enter."
-last_updated: 2026-12-10
+last_updated: 2026-12-11
 ---
 
 # Browse All Messages
@@ -535,6 +535,7 @@ last_updated: 2026-12-10
 | [Direct Voice Instruction](messages/2017/10/2017-10-08-af-seretta-kem.md) | [Seretta Kem](../spirits/seretta-kem.yml) | [Al Fike](../mediums/al-fike.yml) | 2017‑10‑08 | Peace is how you know you are in tune. Unease is how you know you have wandered, and a prayer is how you come back. |
 | [Your Souls Certainly Have Been Attuned and Blessed](messages/2017/10/2017-10-14-af-augustine.md) | [Augustine](../spirits/augustine.yml) | [Al Fike](../mediums/al-fike.yml) | 2017‑10‑14 | You were not brought together by accident. Your souls knew it before you did. |
 | [God Is Whispering Within You](messages/2017/10/2017-10-14-af-jesus.md) | [Jesus](../spirits/jesus.yml) | [Al Fike](../mediums/al-fike.yml) | 2017‑10‑14 | God's Will does not shout. You have to be quiet enough, and want it enough, to hear it. |
+| [How Truth Emerges in the Soul](messages/2017/10/2017-10-14-af-keea-atta-kem.md) | [Keea Atta Kem](../spirits/keea-atta-kem.yml) | [Al Fike](../mediums/al-fike.yml) | 2017‑10‑14 | The soul does not work Truth out the way the mind does. It breathes it in, a little each day, and when it comes there is no confusion. |
 | [Choice and Accepting the Will of God](messages/2017/10/2017-10-25-af-yogananda.md) | [Yogananda](../spirits/yogananda.yml) | [Al Fike](../mediums/al-fike.yml) | 2017‑10‑25 | God never demands. He invites, and invites again, and waits until you are ready. |
 | [Tesla Talks About the Power of Love](messages/2017/11/2017-11-03-af-nikola-tesla.md) | [Nikola Tesla](../spirits/nikola-tesla.yml) | [Al Fike](../mediums/al-fike.yml) | 2017‑11‑03 | Those who bring the simple truth of God's Love are the greatest scientists of all. |
 | [On Soul Expiation](messages/2017/12/2017-12-12-af-seretta-kem.md) | [Seretta Kem](../spirits/seretta-kem.yml) | [Al Fike](../mediums/al-fike.yml) | 2017‑12‑12 | There is always a crack in the armor. God always finds a way through. |
