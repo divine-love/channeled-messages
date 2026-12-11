@@ -43,9 +43,9 @@ notes: >
 essential_teachings: []
 language: en
 excerpt: >
-  Put aside your judgments and fears. Be as little children, bathing in these
-  beautiful waters of God's Love, enjoying the warmth of the Son, smiling and
-  expressing the purity of life.
+  Allow yourselves the opportunity to be open to this, to put aside your
+  judgments and fears, to be as little children, bathing in these beautiful
+  waters of God's Love
 collections: []
 door: >
   Set down your judgments and fears for a while. Come to God's Love as simply

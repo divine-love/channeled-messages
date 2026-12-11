@@ -78,7 +78,10 @@
   2015-03-27-af-confucius, a gathering blessed through what its people share,
   "Share with one another your longings and your thoughts, your prayers and
   your love and in this you will all receive blessings of healing and comfort
-  and love";
+  and love"; 2015-03-29-af-confucius, the bond made by seeking God together,
+  "you will create a bond amongst yourselves that will be powerful and will
+  support one another to greater heights of love and fellowship and
+  understanding";
   2016-01-04-af-confucius, the circle's wish to grow kept under its purpose,
   "do not neglect the very foundation of why you are there, my beloveds. You
   are not here to please others, you are here to please God";
