@@ -39,7 +39,7 @@ questions:
   - "What is a portal of light?"
   - "What should I do if I stray from my spiritual practice?"
   - "What did Jesus mean when he said we become as one body?"
-related_messages: ["2017-06-23-af-seretta-kem", "2017-10-01-af-seretta-kem"]
+related_messages: ["2017-06-23-af-seretta-kem", "2017-10-01-af-seretta-kem", "2017-10-15-af-seretta-kem"]
 audio_url: ""
 canonical_url: ""
 notes: >

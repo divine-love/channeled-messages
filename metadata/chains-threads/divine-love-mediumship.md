@@ -20,6 +20,12 @@
   side; 2016-12-06-af-seretta-kem gives the conditions and laws, the circle's
   prime objective being the Divine Love rather than a message, harmonious
   conditions drawing the angels close, and a form of the discernment test;
+  2017-10-15-af-seretta-kem gives the physical
+  gifts their own helpers, the rapport being hard from the Celestial side,
+  "it is often difficult for we in the Celestial Heavens to make the necessary
+  rapport in order to develop these gifts in a physical way," so spirits
+  "many of whom are in the fifth sphere" are brought in, "think of circles
+  within circles";
   2018-08-29-af-seretta-kem is the pivot, that the basic laws are the same on
   both paths but Divine Love transforms the quality of what comes through,
   with the universality claim the thread relies on, that every mortal "has

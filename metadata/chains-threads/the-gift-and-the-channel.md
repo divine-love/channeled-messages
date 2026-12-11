@@ -69,6 +69,11 @@
   the next," with a step back from the world for a time, "This is a time to
   withdraw from those obligations of this material world and be more
   spiritually attuned";
+  2017-10-15-af-seretta-kem says what holds the gift back and how it is
+  built: the world's demands weigh the circle down "like bags of sand upon a
+  balloon," the conditions rise a step at a time, "you cannot flick a switch,"
+  and the first signs will be simple, "We must start simply and with
+  rudimentary efforts," and are not to be judged by what the circle expects;
   2018-07-22-af-seretta-kem puts the example before the gift, "For you cannot
   bring forth a gift, however remarkable it is, without truly being an
   example of the truth," with the old patterns in the way, "these old issues
@@ -153,3 +158,10 @@
   the Love has made of it beside the natural phenomenon.
   Structural note: the circle prays for the gift at its Direct Voice sittings,
   so every Direct Voice message is read for this thread.
+  Structural note: the messages differ on the aids for the sittings.
+  2017-06-23-af-seretta-kem hopes a cabinet and trumpets will not be needed,
+  "this is a lower vibrational mechanism which we hope will not be needed in
+  your efforts," while 2017-10-15-af-seretta-kem suggests "a rudimentary
+  trumpet to begin with" and a glass container, "again as a rudimentary
+  starting point." They fit as a start and an aim: simple aids at first,
+  left behind as the conditions rise. Read them together at build.
