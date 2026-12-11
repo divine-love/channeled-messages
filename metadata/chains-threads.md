@@ -257,7 +257,10 @@ only stating it.
   must be strong, loving at all times, but put a line around yourselves," with
   what lies outside handed to God, "trusting that God will attend to those
   matters that are of this world while you attend to matters that are of
-  God," and the servant "replenished and uplifted" for it. Fenced from
+  God," and the servant "replenished and uplifted" for it.
+  2017-10-21-af-seretta-kem asks the circle to keep their thoughts on the
+  work, though not to be together every hour, "but that their focus and
+  thoughts and intentions play primarily with the task at hand." Fenced from
   `in-the-world-not-of-it`, which is how any seeker lives among people all
   the time; this is a season held apart for one work. Fenced from
   `vanguards-of-change`, whose release of burdens is for going wherever God
@@ -452,7 +455,8 @@ only stating it.
   2017-10-20-af-goldie, "I will be with you as you pray for this gift";
   2017-10-20-af-martin-luther, to the woman he guides, "Know that I stand by
   your side and I will guide and protect"; 2017-10-21-af-mary, "Know that you
-  are never alone, always loved";
+  are never alone, always loved"; 2017-10-21-af-seretta-kem, "I will continue
+  to speak to you and to assist you as we take this journey together";
   2017-12-14-af-jesus, "you shall be accompanied by the angels with every
   step"; 2017-12-18-af-martin-luther, "We will be with you, beloved souls, in
   all your efforts";

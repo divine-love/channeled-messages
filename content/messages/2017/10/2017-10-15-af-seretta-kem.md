@@ -42,6 +42,7 @@ questions:
 related_messages:
   - 2017-06-23-af-seretta-kem
   - 2017-10-08-af-seretta-kem
+  - 2017-10-21-af-seretta-kem
 audio_url: ""
 canonical_url: ""
 notes: ""
@@ -54,7 +55,7 @@ door: >
   You cannot flick a switch and be ready for God's gifts. The weight of the
   world comes off a little at a time, through prayer, and then you rise.
 collections: ["Service & Mission"]
-last_edited: 2026-12-10
+last_edited: 2026-12-11
 ---
 I am Seretta Kem, coming to speak of your Direct Voice ventures. So I will lay out some fundamental requests to begin these prayers and preparations in the development of the Direct Voice.
 

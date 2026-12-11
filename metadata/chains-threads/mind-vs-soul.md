@@ -275,6 +275,12 @@
   and the mind's not yet one, with harmony promised as the Love grows, "in
   time as you grow in the Love, there will be a harmonious, purposeful,
   coordinated expression of your soul's intentions through your mind";
+  2017-10-20-af-martin-luther, the mind fed first as the way in to the soul,
+  "you must first feed their minds so that they are comfortable to nourish
+  their souls";
+  2017-10-21-af-seretta-kem, the mind's hunger met along with the soul's,
+  "your minds are as thirsty as your souls and we understand," with revelation
+  "succoring the mind and the soul";
   2018-09-30-af-augustine, the joined state promised rather than described,
   "merging mind and soul into one harmonious and powerful being."
   The rest are sightings, search-level adjacencies, and the anti-double-count
