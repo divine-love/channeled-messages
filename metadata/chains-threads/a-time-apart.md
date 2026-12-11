@@ -1,0 +1,37 @@
+### a-time-apart
+
+- `a-time-apart`: running from why a work of God asks for a season apart to
+  how it is kept and what it leaves behind.
+  Foundation, presumptive anchor: 2017-10-22-af-augustine says why the work
+  asks for a time apart. The world's concerns are kept out of the circle,
+  "For we do not want these conditions crowding in upon your circle and upon
+  our efforts," so that it can rise, "what is of the utmost importance is
+  that you are elevated to a higher condition." The time is given by God,
+  "In this special time that God has created for each one of you," and lived
+  as the angels live, "you will feel that you are indeed living on a
+  different plane." It is kept by putting each worry aside as it comes,
+  "when the very hint of a negative thought or a worry or a feeling of hurt
+  comes to your mind, put it aside," and what is let go need not come back,
+  "Have a deep sense of joy releasing these conditions forevermore."
+  Elaboration. 2017-10-20-af-confucius gives the way to do it, a line drawn
+  in love, "You must be strong, loving at all times, but put a line around
+  yourselves," with what lies outside handed to God, "trusting that God will
+  attend to those matters that are of this world while you attend to matters
+  that are of God," and the one who serves filled rather than used up, "you
+  will not be depleted but you will be replenished and uplifted."
+  Witnesses. 2017-10-08-af-seretta-kem, a step back from the world but not
+  out of it, "This is a time to withdraw from those obligations of this
+  material world and be more spiritually attuned," and "I am not suggesting
+  that you be a hermit"; 2017-10-15-af-seretta-kem, the world made "a minimal
+  part of your life at this time"; 2017-10-21-af-seretta-kem, the thoughts
+  kept on the work though not every hour together, "but that their focus and
+  thoughts and intentions play primarily with the task at hand."
+  Fences. Against `in-the-world-not-of-it` (holding pen): that is how any
+  seeker lives among people all the time; this thread is a season held apart
+  for one work. Against `vanguards-of-change`: its release of burdens is for
+  going wherever God sends; here the servant holds the world off for a
+  while. Against `the-gift-and-the-channel`: that thread is what the gift
+  waits on; the time apart is one way the circle meets it, and this thread is
+  about the season itself.
+  What is awaited. A message that says how such a season ends, or that
+  carries it beyond the Direct Voice work to another work of God.

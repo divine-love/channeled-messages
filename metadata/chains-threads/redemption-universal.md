@@ -52,7 +52,8 @@
   every soul arriving in the end, "All souls will come to God in time, in
   their own way," and forgiveness whatever was done;
   2017-09-10-af-seretta-kem, "No soul is completely in the darkness. For there
-  is always hope"; 2017-12-12-af-seretta-kem, no soul out of reach, "for there
+  is always hope"; 2017-10-22-af-augustine, the angels unworried, "all will
+  come to God in time"; 2017-12-12-af-seretta-kem, no soul out of reach, "for there
   is always a way for God to place His Love within their souls, provided that
   longing exists."
   Structural note: the thread states its claim once and then proves it by

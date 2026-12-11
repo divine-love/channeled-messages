@@ -40,7 +40,8 @@
   within you"; 2017-10-14-af-keea-atta-kem, the mind's desire at work in the
   whole world, "within the mind is the desire to act out of will," so that
   the world "suffers from the millions upon millions of willful acts of
-  humanity."
+  humanity"; 2017-10-22-af-augustine, God waiting on the desire, "God waits
+  for you to receive and be receptive, to desire and accept."
   Fences. Against `mind-vs-soul`: that thread is which part of a person knows
   the truth and receives the Love; this one is how what a person wants shapes
   what their life becomes. 2017-09-20-af-augustine is an Elaboration there,

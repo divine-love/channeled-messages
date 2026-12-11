@@ -8,7 +8,7 @@ description: >
   file per thread. Companion to chains-log.md, which holds the rules for the
   chronological per-message evidence. This layer is NOT generated and NOT a
   schema. Nothing here is final.
-last_updated: 2026-12-09
+last_updated: 2026-12-11
 status: working notes only, do not generate from this file
 companion: chains-log.md
 ---
@@ -181,6 +181,7 @@ message_ids already carry the dates.
 
 | Slug | Theme | Argument it traces | Related subject / collection |
 |---|---|---|---|
+| `a-time-apart` | A work of God may ask those doing it to set the world aside for a season | A work of God may ask those doing it to set the world's concerns aside for a while → so they can rise to a condition the world's concerns would hold down, and the angels can do their part → it is done by staying loving to all, handing to God what lies outside the work, and putting each worry aside as it comes → the time apart is a taste of how the angels live, and what is let go in it can be let go for good | Sanctuary & Sacred Space; Surrender & Trust in God |
 | `affect-as-soul-marker` | A feeling the Love brings is a sign by which a soul can know God has touched it | When God touches a soul, a feeling rises in it, joy, peace, excitement → the feeling is a marker that tells the soul where it stands: that God has touched it and all is right within → it can be trusted because the soul recognizes its Creator, and the peace is God's own mark → so the seeker can look to what they feel, rather than wait on the mind's explanations | Joyful Living; Knowing God |
 | `armour-of-the-world` | The soul moves through the world in clothing that is not its own, and it must be exchanged | A person navigates a wounding world in armour: a shield against betrayal, a cloak of accumulated pain, mental assumptions worn as protection → the armour is worn deliberately and for good reason, since the world it answers is real → but it is the same thing that keeps God out, so it cannot be reinforced, only set down → and it is not simply removed and gone, it is exchanged, the cloak of error shed for a cloak of Light | Surrender & Trust in God; Overcoming Fear & Doubt |
 | `bell-toll-instrumentality` | The awakened soul is itself the instrument that awakens others | A soul carrying Divine Love radiates a signal like a tolling bell → this reaches other souls wordlessly and ignites their longing for God → the stronger the Love within, the further it resonates → this silent instrumentality is the greatest gift and the true agent that changes the world | Service, Ministry & Being a Channel of Love; Service & Mission; Awakening Humanity |
@@ -244,29 +245,6 @@ roster files are read in at this point.
 Candidate threads: arguments seen in the messages but not yet built into a
 chain. A candidate is minted when a message develops its argument rather than
 only stating it.
-- `a-time-apart`, a season set apart for a work of God, in which those doing
-  it hold the world's demands off for a while, staying loving to all but
-  handing to God what lies outside the work, so that they can pray, be filled
-  and receive. Seen: 2017-10-08-af-seretta-kem asks the circle to step back
-  from the world for the weeks before the gathering, "This is a time to
-  withdraw from those obligations of this material world and be more
-  spiritually attuned," but "I am not suggesting that you be a hermit."
-  2017-10-15-af-seretta-kem asks the same for the time of the sittings, the
-  world made "a minimal part of your life at this time."
-  2017-10-20-af-confucius gives a way to do it, a line drawn in love, "You
-  must be strong, loving at all times, but put a line around yourselves," with
-  what lies outside handed to God, "trusting that God will attend to those
-  matters that are of this world while you attend to matters that are of
-  God," and the servant "replenished and uplifted" for it.
-  2017-10-21-af-seretta-kem asks the circle to keep their thoughts on the
-  work, though not to be together every hour, "but that their focus and
-  thoughts and intentions play primarily with the task at hand." Fenced from
-  `in-the-world-not-of-it`, which is how any seeker lives among people all
-  the time; this is a season held apart for one work. Fenced from
-  `vanguards-of-change`, whose release of burdens is for going wherever God
-  sends; here the servant holds the world off for a while. Mint when a
-  message develops why a work of God asks for a time apart, and how that time
-  ends.
 - `channel-of-love-in-the-material`, being a channel of Love is not limited to
   overtly spiritual acts: ordinary material work (cleaning, fixing, preparing
   a place) done in love carries out God's Will just as fully and becomes a
@@ -457,6 +435,8 @@ only stating it.
   your side and I will guide and protect"; 2017-10-21-af-mary, "Know that you
   are never alone, always loved"; 2017-10-21-af-seretta-kem, "I will continue
   to speak to you and to assist you as we take this journey together";
+  2017-10-22-af-augustine, "I will be with you as you continue in your
+  prayers and your efforts here";
   2017-12-14-af-jesus, "you shall be accompanied by the angels with every
   step"; 2017-12-18-af-martin-luther, "We will be with you, beloved souls, in
   all your efforts";

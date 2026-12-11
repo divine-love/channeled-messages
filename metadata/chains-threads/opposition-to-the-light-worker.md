@@ -73,7 +73,10 @@
   for how one sees oneself, "It matters not the opinions of others. What
   matters is the opinion you have of yourself"; 2017-09-17-af-helen-padgett,
   "do not feel their blows, for these things cannot really hurt you unless you
-  provide within your mind a place for them to reside".
+  provide within your mind a place for them to reside";
+  2017-10-22-af-augustine, anger at the loving that "only reflects their own
+  inner pain," met with the example, "Yet with your example comes an
+  invitation to each and every soul to join you in Love."
   Fences. Against `sensitive-souls-redemptive`, whose claim is that the
   indwelling Love is passive protection and sensitivity a strength: this thread
   is about what opposes and how it is met, not about who the sensitive soul is.

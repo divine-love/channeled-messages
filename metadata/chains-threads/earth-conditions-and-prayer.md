@@ -72,6 +72,9 @@
   hold you down to the earthly condition"; 2017-10-20-af-confucius, the
   world's demands with dark forces behind them, "This is partly due to the
   intrusion of negative forces trying to draw you away from your purpose";
+  2017-10-22-af-augustine, the world's conditions made by its own thinking,
+  "is not real except that the thought conditions that prevail within this
+  world make it real";
   2018-06-18-af-matthew.
   Structural note: the remedy wording is under pressure from three
   directions, none of them a prayer practice. The registry line says daily
