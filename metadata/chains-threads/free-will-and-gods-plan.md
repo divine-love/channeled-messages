@@ -142,7 +142,9 @@
   "Rather than your own plans, you come to know God’s plans and come to
   accept joyfully the Will of God";
   2017-10-14-af-keea-atta-kem, following God taking nothing away, "Nothing is
-  lost and very much is gained";
+  lost and very much is gained"; 2017-10-14-af-seretta-kem, the spirits
+  unable to foresee everything, "We cannot anticipate every move and every
+  possibility to come";
   2018-10-23-af-andrew, the free will that keeps the world from the harmony
   God made it for, "each soul is given the gift of free will, there is a lack
   of harmony";

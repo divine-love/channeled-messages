@@ -75,6 +75,8 @@
   2017-09-24-af-seretta-kem, "God will provide the power and the blessings
   needed for your success," while the servants clear away "all those
   obstacles that may inhibit the flow of these gifts and blessings from God";
+  2017-10-14-af-seretta-kem, "When God calls you to service, all is in
+  harmony and will flow beautifully";
   2018-01-21-af-professor-salyards, "those who are willing and eager to do
   this work will be given all means necessary to accomplish these tasks and
   bring forth these Truths."

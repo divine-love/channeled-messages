@@ -422,7 +422,8 @@ only stating it.
   "I’ve been working with each one of you"; 2017-10-14-af-jesus, "This we
   promise you, that we will walk by your side at all times";
   2017-10-14-af-keea-atta-kem, to one woman of the circle, "I often come when
-  you are praying";
+  you are praying"; 2017-10-14-af-seretta-kem, "I will continue to support and
+  guide you in this great venture";
   2017-12-14-af-jesus, "you shall be accompanied by the angels with every
   step"; 2017-12-18-af-martin-luther, "We will be with you, beloved souls, in
   all your efforts";

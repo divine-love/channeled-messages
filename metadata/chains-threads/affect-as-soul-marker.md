@@ -23,7 +23,9 @@
   this great and deep peace you know that God has touched you... for His mark
   is the peace that passes all understanding"; 2017-07-16-af-goldie, the
   feeling as a knowing that the seeker is on the right way, "a vibrancy, a
-  joy, a knowing that you are indeed on the right path".
+  joy, a knowing that you are indeed on the right path";
+  2017-10-14-af-seretta-kem, excitement as the sign that a call is from God,
+  "this is always an indication that it is Divinely guided".
   Fences. The thread is defined by its argument, not by the image of joy (the
   argument-not-image ruling). Joy the Love gives or promises does not belong,
   only a feeling offered as something to read: 2016-11-27-af-confucius and

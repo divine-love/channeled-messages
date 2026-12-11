@@ -36,6 +36,12 @@
   through them to those who are upon a mission," and the purpose often not
   known ahead, "you will not know the exact purpose of your effort other than
   to merely be a channel of Love and be guided with each day."
+  2017-10-14-af-seretta-kem says who else the going needs: people to support
+  the instruments, "in their efforts and in their travels," some going with
+  them at times, others still to be brought in, and all of them organized so
+  that "Each will contribute something to this plan, so that nothing is
+  missed and all is taken care of." For one who supports, the call is added
+  to a life rather than taking it over, "it will be an added component."
   2017-10-25-af-yogananda meets the commission as one concrete invitation, a
   journey to India, and names the weariness that holds back the going, "Some
   of you are feeling taxed by the commitment you have made already," with the
@@ -212,3 +218,10 @@
   land of great need, which sits with the safety step.
   Structural note: 2016-01-08-af-jesus also carries a `healing-channel`
   witness for its "great channel of service."
+  Structural note: the messages differ on how much the call changes a life.
+  The circle is told "your life is about to change" (2017-09-24-af-seretta-kem)
+  and "Your lives will change" (2017-10-01-af-seretta-kem), while one who will
+  support the instruments is told "your life will change dramatically, for it
+  will not" (2017-10-14-af-seretta-kem). They fit if the full release is asked
+  of those who go and a lighter part of those who support them; read them
+  together at build.
