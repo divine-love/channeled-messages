@@ -57,6 +57,8 @@
   2017-10-14-af-augustine has God's Will easy to know for the one who listens
   inside, "it’s not difficult to know if you are attuned to the feelings of
   your heart and the knowings of your soul."
+  2017-10-22-af-jesus-2 prays that God's Will become the circle's own, "that
+  Your Will may be expressed and become truly a part of their will."
   Fences. Against `divine-love-mediumship`: that thread concerns how a message
   crosses from spirit into a mortal mind; this concerns how God's own guidance
   surfaces inside a soul. 2016-07-04-af-jesus was checked against this thread
