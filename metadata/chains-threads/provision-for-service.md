@@ -27,7 +27,12 @@
   mightily blessed, they will not sacrifice but gain much, for God blesses
   those who act on his behalf," answering the belief that serving will cost
   you, with the law applied to a negotiation with trustees and an explicit
-  consideration of the material.
+  consideration of the material; 2017-10-20-af-confucius carries the
+  provision past the work to the people the servant leaves at home, "God will
+  care for them," and to the servant, "you will not be depleted but you will
+  be replenished and uplifted," giving the reason as a law, "when you serve in
+  love you receive in love, and the more you are willing to give the more
+  that is given."
   Witnesses. 2014-07-26-af-augustine states provision plainly and twice, "You
   have all that you require to set forth upon your path," and "you will be
   given all that you require. Do not doubt this but rejoice in this," though

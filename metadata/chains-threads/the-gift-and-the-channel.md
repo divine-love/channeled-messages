@@ -144,7 +144,10 @@
   God, "There will be many manifestations when you are in alignment with God's
   Will"; 2017-10-18-af-goldie, the goals reached through joy, "With the joy in
   your heart and your souls glowing in Love and faith, you will accomplish
-  your goals";
+  your goals"; 2017-10-20-af-confucius, a condition apart from the world's,
+  "you must remove yourselves from the conditions of this world to a place
+  that is in higher vibrations and light, so that you are capable of
+  receiving";
   2017-10-25-af-yogananda, the Truth carried "whether you are endowed with the
   gift of Direct Voice or not";
   2018-06-24-af-luke, "But first you must be the epitome of this Love."

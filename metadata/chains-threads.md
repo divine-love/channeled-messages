@@ -244,6 +244,26 @@ roster files are read in at this point.
 Candidate threads: arguments seen in the messages but not yet built into a
 chain. A candidate is minted when a message develops its argument rather than
 only stating it.
+- `a-time-apart`, a season set apart for a work of God, in which those doing
+  it hold the world's demands off for a while, staying loving to all but
+  handing to God what lies outside the work, so that they can pray, be filled
+  and receive. Seen: 2017-10-08-af-seretta-kem asks the circle to step back
+  from the world for the weeks before the gathering, "This is a time to
+  withdraw from those obligations of this material world and be more
+  spiritually attuned," but "I am not suggesting that you be a hermit."
+  2017-10-15-af-seretta-kem asks the same for the time of the sittings, the
+  world made "a minimal part of your life at this time."
+  2017-10-20-af-confucius gives a way to do it, a line drawn in love, "You
+  must be strong, loving at all times, but put a line around yourselves," with
+  what lies outside handed to God, "trusting that God will attend to those
+  matters that are of this world while you attend to matters that are of
+  God," and the servant "replenished and uplifted" for it. Fenced from
+  `in-the-world-not-of-it`, which is how any seeker lives among people all
+  the time; this is a season held apart for one work. Fenced from
+  `vanguards-of-change`, whose release of burdens is for going wherever God
+  sends; here the servant holds the world off for a while. Mint when a
+  message develops why a work of God asks for a time apart, and how that time
+  ends.
 - `channel-of-love-in-the-material`, being a channel of Love is not limited to
   overtly spiritual acts: ordinary material work (cleaning, fixing, preparing
   a place) done in love carries out God's Will just as fully and becomes a
@@ -428,6 +448,7 @@ only stating it.
   you are praying"; 2017-10-14-af-seretta-kem, "I will continue to support and
   guide you in this great venture"; 2017-10-15-af-seretta-kem, "I am Seretta
   Kem and I am with you"; 2017-10-18-af-goldie, "I’ll be with you";
+  2017-10-20-af-confucius, "I am Confucius and I continue to stand by you";
   2017-12-14-af-jesus, "you shall be accompanied by the angels with every
   step"; 2017-12-18-af-martin-luther, "We will be with you, beloved souls, in
   all your efforts";
@@ -577,19 +598,14 @@ only stating it.
   belonging to something else, "For you are of something else that grows
   within you, the remaking of your being from mortal to angelic," with the
   doubts, self-recriminations and feelings of unworthiness to be put aside.
-  2017-10-08-af-seretta-kem asks the circle to step back from the world for a
-  time, "This is a time to withdraw from those obligations of this material
-  world," but "I am not suggesting that you be a hermit": advice for the
-  weeks before the gathering, not a teaching on living among people.
   2017-10-14-af-keea-atta-kem gives the phrase with God lifting the soul out
   of the world's condition, "Allow God to lift you from that condition of
   humanity, to the Light of God," without saying how a soul lives among
-  people. 2017-10-15-af-seretta-kem asks the same for the time of the
-  sittings, the world made "a minimal part of your life at this time," again
-  advice for the work rather than a teaching on living among people.
+  people.
   Fenced from
   `vanguards-of-change`, where the phrase serves a commission to go wherever God
-  guides; here it is how any seeker lives among others. Mint when a message
+  guides, and from `a-time-apart`, a season held apart for one work; here it
+  is how any seeker lives among others all the time. Mint when a message
   develops how a soul lives in the world without being of it.
 - `love-retained-in-the-channel`, a portion of the love that passes through a
   serving channel is retained and accumulates, so serving others is also how

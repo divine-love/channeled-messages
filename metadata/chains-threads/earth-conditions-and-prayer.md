@@ -69,7 +69,10 @@
   2017-09-21-af-seretta-kem, "So it is a constant push and pull, having to
   navigate the conditions of this world"; 2017-10-15-af-seretta-kem, the
   world's demands as weights, "it is difficult to release these weights that
-  hold you down to the earthly condition"; 2018-06-18-af-matthew.
+  hold you down to the earthly condition"; 2017-10-20-af-confucius, the
+  world's demands with dark forces behind them, "This is partly due to the
+  intrusion of negative forces trying to draw you away from your purpose";
+  2018-06-18-af-matthew.
   Structural note: the remedy wording is under pressure from three
   directions, none of them a prayer practice. The registry line says daily
   prayer neutralizes the conditions, but 2016-08-27-af-brother-mandus widens
