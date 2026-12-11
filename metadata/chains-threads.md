@@ -437,7 +437,8 @@ only stating it.
   to speak to you and to assist you as we take this journey together";
   2017-10-22-af-augustine, "I will be with you as you continue in your
   prayers and your efforts here"; 2017-10-22-af-goldie, "I will be whispering
-  in your ears and tickling you";
+  in your ears and tickling you"; 2017-10-22-af-jesus, "I am with you in your
+  efforts";
   2017-12-14-af-jesus, "you shall be accompanied by the angels with every
   step"; 2017-12-18-af-martin-luther, "We will be with you, beloved souls, in
   all your efforts";
