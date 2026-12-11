@@ -6,9 +6,8 @@ Message notes don't appear on website
 
 # Messages with no chains log entry
 
-## 2015 (157)
+## 2015 (156)
 
-- 2015-03-27-af-confucius | You Are All Members of a Family
 - 2015-03-27-af-peter | The Door Opens to the Path of Love
 - 2015-03-28-af-jesus | I Come to Bless This Place
 - 2015-03-29-af-confucius | Answering the Call to Gather in Love

@@ -341,7 +341,7 @@ only stating it.
   you supporting what is in every way the rebirth of the soul";
   2015-01-05-af-mary, "we will guide you and take you on a wondrous journey";
   2015-03-23-af-goldie, "we will walk with you and sing with you as you
-  work";
+  work"; 2015-03-27-af-confucius, "I will be with you in your time together";
   2016-01-04-af-confucius, "aware that you are surrounded by the angels";
   2016-11-29-af-andrew, "we who love you and serve God
   and serve you in love will continue to support and carry you through the
@@ -854,7 +854,10 @@ only stating it.
 - `unique-in-harmony`, souls of every tradition who come to the Love keep
   their distinctness, and the differences joined in harmony make the Truth
   fuller rather than divide it, so every seeker is to be accepted. Seen:
-  2017-05-13-af-yogananda, the differences as God's design, "This is how God
+  2015-03-27-af-confucius calls a gathering of "many different types of
+  diversities and perspectives" one family and asks it to find what it shares,
+  "it is for you to discover your commonalities of understanding," without
+  saying the differences make the Truth fuller. 2017-05-13-af-yogananda, the differences as God's design, "This is how God
   created us all, is it not, with these differences? When we bring them
   together, we create Truth, beautiful Truth." 2017-08-16-af-confucius calls
   the differences "superficial" and still asks that they be loved,

@@ -75,6 +75,10 @@
   Witnesses. 2015-01-05-af-mary, the circle drawn together by the light in
   each soul, "you are drawn together because of the beautiful light within
   you and the desire to acknowledge and to love one another";
+  2015-03-27-af-confucius, a gathering blessed through what its people share,
+  "Share with one another your longings and your thoughts, your prayers and
+  your love and in this you will all receive blessings of healing and comfort
+  and love";
   2016-01-04-af-confucius, the circle's wish to grow kept under its purpose,
   "do not neglect the very foundation of why you are there, my beloveds. You
   are not here to please others, you are here to please God";

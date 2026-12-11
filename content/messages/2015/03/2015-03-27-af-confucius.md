@@ -48,8 +48,9 @@ excerpt: >
   expressing the purity of life.
 collections: []
 door: >
-  Put aside your judgments and fears. Be as little children, bathing in these beautiful waters of God's Love
-last_edited: 2026-10-29
+  Set down your judgments and fears for a while. Come to God's Love as simply
+  as a child comes to warm water.
+last_edited: 2026-12-11
 ---
 
 God bless you my beloved souls. I am Confucius.
