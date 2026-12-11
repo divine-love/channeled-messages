@@ -154,7 +154,9 @@
   explode forth in all its beauty and perfection."
   2017-10-14-af-seretta-kem, each place made to fit the one who fills it,
   "your place within it is perfectly suited to what you are and what you have
-  to give."
+  to give." 2017-10-22-af-seretta-kem, the purpose one the soul agreed to long
+  before, "what it is that your souls have acknowledged and agreed to in Love
+  for your Heavenly Father."
   2019-01-30-af-seretta-kem, the
   purpose as a commitment made before birth that the soul still knows, "your
   commitment in this regard was made before you came to Earth... and that your

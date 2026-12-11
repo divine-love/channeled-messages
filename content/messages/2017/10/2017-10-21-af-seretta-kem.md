@@ -37,6 +37,7 @@ questions:
   - "Is there any higher calling than serving God in love?"
 related_messages:
   - 2017-10-15-af-seretta-kem
+  - 2017-10-22-af-seretta-kem
 audio_url: ""
 canonical_url: ""
 notes: ""

@@ -440,7 +440,8 @@ only stating it.
   in your ears and tickling you"; 2017-10-22-af-jesus, "I am with you in your
   efforts"; 2017-10-22-af-jesus-2, "I am with you, never to leave, always with
   you"; 2017-10-22-af-martin-luther, "I will be with you for the entire time
-  that you are together";
+  that you are together"; 2017-10-22-af-seretta-kem, "So we will walk
+  together";
   2017-12-14-af-jesus, "you shall be accompanied by the angels with every
   step"; 2017-12-18-af-martin-luther, "We will be with you, beloved souls, in
   all your efforts";

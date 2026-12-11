@@ -23,7 +23,12 @@
   power"; 2017-10-04-af-matthew has the gift carry guidance "to leaders of
   this world and to those who have a great deal of influence and power in
   this world," with "such compelling truth and evidence" that few can turn
-  away, and the circle's credibility "the light within your souls."
+  away, and the circle's credibility "the light within your souls";
+  2017-10-22-af-seretta-kem has the gift as the angels' own voices given to
+  every soul who will listen, "that Jesus and the angels may be allowed to
+  speak in their own voice to the world," steadily and as never before, "in a
+  consistent and powerful way available to every soul who wishes to see and
+  to listen."
   Elaborations, the work does not wait on the gift.
   2017-10-20-af-martin-luther has teaching readied for the people the gift
   will draw, whose minds often need feeding first, "you must first feed their
