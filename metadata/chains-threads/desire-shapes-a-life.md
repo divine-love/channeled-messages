@@ -37,7 +37,10 @@
   create the impetus that is required to ignite the machinery to life";
   2017-10-02-af-tahlia, what the seekers want as what the angels work with,
   "As you continue to desire change, so we work with you to effect change
-  within you."
+  within you"; 2017-10-14-af-keea-atta-kem, the mind's desire at work in the
+  whole world, "within the mind is the desire to act out of will," so that
+  the world "suffers from the millions upon millions of willful acts of
+  humanity."
   Fences. Against `mind-vs-soul`: that thread is which part of a person knows
   the truth and receives the Love; this one is how what a person wants shapes
   what their life becomes. 2017-09-20-af-augustine is an Elaboration there,
@@ -53,4 +56,6 @@
   whole shape the world. 2017-09-20-af-augustine raises it, "the collective
   awareness of humanity has a great influence upon the reality that you all
   see in this world," and 2017-09-24-af-lotus-blossom and
-  2018-10-23-af-andrew touch it as sightings.
+  2018-10-23-af-andrew touch it as sightings. 2017-10-14-af-keea-atta-kem
+  states it in two sentences, the world suffering from humanity's willful
+  acts, without developing it.

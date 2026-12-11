@@ -95,7 +95,10 @@
   2017-08-02-hm-augustine, the group told "over and over again to dive into
   your souls"; 2017-09-11-af-leytergus, the soul that "is often neglected in
   this material world"; 2017-09-20-af-augustine, "to come to know the true
-  desires of your soul"; 2017-11-03-af-nikola-tesla, knowing oneself with God
+  desires of your soul"; 2017-10-14-af-keea-atta-kem, the world's way of
+  knowing set aside, "This will not answer the questions of the soul," for
+  "What is required is for you to truly know your soul";
+  2017-11-03-af-nikola-tesla, knowing oneself with God
   set before every scientific aim, "You must understand that this must come
   first. Not to kowtow to some religion, but to truly come to know your own
   selves in relationship with God."

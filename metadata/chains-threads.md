@@ -421,6 +421,8 @@ only stating it.
   will continue to be with you and I will never leave"; 2017-10-14-af-augustine,
   "I’ve been working with each one of you"; 2017-10-14-af-jesus, "This we
   promise you, that we will walk by your side at all times";
+  2017-10-14-af-keea-atta-kem, to one woman of the circle, "I often come when
+  you are praying";
   2017-12-14-af-jesus, "you shall be accompanied by the angels with every
   step"; 2017-12-18-af-martin-luther, "We will be with you, beloved souls, in
   all your efforts";
@@ -574,6 +576,10 @@ only stating it.
   time, "This is a time to withdraw from those obligations of this material
   world," but "I am not suggesting that you be a hermit": advice for the
   weeks before the gathering, not a teaching on living among people.
+  2017-10-14-af-keea-atta-kem gives the phrase with God lifting the soul out
+  of the world's condition, "Allow God to lift you from that condition of
+  humanity, to the Light of God," without saying how a soul lives among
+  people.
   Fenced from
   `vanguards-of-change`, where the phrase serves a commission to go wherever God
   guides; here it is how any seeker lives among others. Mint when a message
@@ -701,7 +707,10 @@ only stating it.
   Truth from another. You seek the Truth from God"; 2017-09-23-af-faith-nyquist
   gives why the test must be the soul's own, since a spiritual truth cannot be
   checked by others' agreement, "an experience with God is intimate and
-  personal"; 2018-08-06-af-solomon, "must test the truth in their own way";
+  personal"; 2017-10-14-af-keea-atta-kem, the spirits only pointing the way,
+  "We can only point the way and suggest what is beneficial and at times what
+  is true," with the test left to the seeker, "To test the Truth, to seek the
+  Truth, to know the Truth"; 2018-08-06-af-solomon, "must test the truth in their own way";
   2018-10-23-af-andrew, "So you must discern for yourselves, beloved souls,
   what is of God and what is not," with the soul's own growth as the means,
   though not set against what others say;

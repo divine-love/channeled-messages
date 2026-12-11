@@ -111,6 +111,9 @@
   Love"; 2017-10-08-af-seretta-kem, "an unfolding of your soul perceptions,
   your soul faculties"; 2017-10-14-af-augustine, "perceptions with many
   faculties and gifts of your souls";
+  2017-10-14-af-keea-atta-kem, truth known only with the faculty to know it,
+  "One must have the faculties within, the perceptions to know and recognize
+  the Truth when it is given";
   2017-11-03-af-nikola-tesla, knowing that comes as the soul draws near God,
   "revelations, deep understandings will come forth in your consciousness as
   you come closer to God";

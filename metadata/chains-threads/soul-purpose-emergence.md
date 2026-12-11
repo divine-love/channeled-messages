@@ -54,7 +54,7 @@
   receives the Love, "it is opening up many possibilities and faculties of
   your souls," and fulfilled by daily listening and acting on guidance rather
   than by grasping it whole.
-  Objection removed. 2017-08-10-af-lotus-blossom answers the fear of having
+  Objections removed. 2017-08-10-af-lotus-blossom answers the fear of having
   no calling, "when you feel you lack a vocation, please remember that you
   are working on many different levels in this world," and the worry of not
   doing what others expect, "This is a fallacy and is untrue for the
@@ -62,7 +62,12 @@
   seeker finds she is already on her way, "you are indeed upon the path that
   you are meant to walk," with the purpose still to come into view, "Pieces
   of the puzzle will begin to come together so that you will see this bigger
-  picture and you will see your purpose."
+  picture and you will see your purpose." 2017-10-14-af-keea-atta-kem clears
+  the hope of being told the purpose in detail, "please do not expect that you
+  will be told in detail what you are meant to do and what is meant to
+  happen, for this will not be so," because "We do not violate the gift of
+  free will," so the seeker discovers it step by step, "it must come in
+  droplets of awareness and knowledge."
   Witnesses, knowing arriving through growth. 2015-09-21-af-mary has each soul
   carry a unique purpose and Light, the gifts awaiting the transformation of
   consciousness into soul awareness, with God's Love flushing away whatever

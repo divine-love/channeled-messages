@@ -33,6 +33,7 @@ questions:
   - "How does God guide us toward truth through His Love?"
 related_messages:
   - 2015-11-23-af-professor-salyards
+  - 2017-10-14-af-keea-atta-kem
 audio_url: ""
 canonical_url: ""
 notes: ""
@@ -43,7 +44,7 @@ excerpt: >
 door: >
   The wisest man who ever lived has come to tell you his wisdom was wrong.
 collections: ["The Saints & Apostles Speak"]
-last_edited: 2026-06-26
+last_edited: 2026-12-10
 ---
 
 I was known as Solomon the wise and I have come to speak to you about wisdom.

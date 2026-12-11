@@ -51,6 +51,11 @@
   and the opening of awareness of the soul, there comes a Truth that is
   unshakeable within oneself," with "no seeking of corroboration from
   another";
+  2017-10-14-af-keea-atta-kem, the soul taking a truth in whole rather than
+  working it out, "For the soul gathers knowledge differently from the mind.
+  The soul breathes in knowledge," with no confusion once it knows, "All
+  becomes real," and arriving as the soul fills rather than in order, "unlike
+  your mind, it does not come in a linear way";
   2018-03-02-af-andrew, impressions coloured by the receiver's own condition;
   2018-11-28-af-augustine, the soul absorbing truth where the mind constructs
   it, with resonance in the soul as the test for what others say;
