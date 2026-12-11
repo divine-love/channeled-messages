@@ -81,7 +81,9 @@
   needed for your success," while the servants clear away "all those
   obstacles that may inhibit the flow of these gifts and blessings from God";
   2017-10-14-af-seretta-kem, "When God calls you to service, all is in
-  harmony and will flow beautifully";
+  harmony and will flow beautifully"; 2017-10-21-af-mary, the work at home
+  kept while the servant is away, "God has sent His angels to watch over all
+  that you are responsible for";
   2018-01-21-af-professor-salyards, "those who are willing and eager to do
   this work will be given all means necessary to accomplish these tasks and
   bring forth these Truths."
