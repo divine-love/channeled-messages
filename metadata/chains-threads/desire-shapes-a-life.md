@@ -1,7 +1,7 @@
 ### desire-shapes-a-life
 
-- `desire-shapes-a-life`: running from where desire comes from to how the
-  soul's desire, made a choice, remakes a life.
+- `desire-shapes-a-life`: running from where desire comes from to how
+  choosing the soul's desire changes a life.
   Foundation, presumptive anchor: 2017-09-20-af-augustine names the Law and
   sets out the premise, "how important this is in the unfolding of each soul's
   life in this world and in the next." Desire has two sources, "There is soul
