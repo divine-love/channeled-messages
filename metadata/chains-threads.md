@@ -442,7 +442,8 @@ only stating it.
   you"; 2017-10-22-af-martin-luther, "I will be with you for the entire time
   that you are together"; 2017-10-22-af-seretta-kem, "So we will walk
   together"; 2017-10-23-af-augustine, "I continue to accompany you upon your
-  journey";
+  journey"; 2017-10-24-af-seretta-kem, "We continue to be with you, with each
+  moment, day and night, we are with you";
   2017-12-14-af-jesus, "you shall be accompanied by the angels with every
   step"; 2017-12-18-af-martin-luther, "We will be with you, beloved souls, in
   all your efforts";

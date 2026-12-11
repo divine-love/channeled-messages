@@ -209,7 +209,8 @@
   of your soul continues to guide you forward and the reluctance of your mind
   diminishes with each day"; 2017-10-14-af-jesus, "may your minds accept what
   your souls know"; 2017-10-23-af-augustine, "you must allow the predominance
-  of your soul";
+  of your soul"; 2017-10-24-af-seretta-kem, "Your souls have already made this
+  choice and your minds begin to follow";
   2017-12-18-af-martin-luther, the choice made at each moment, "that you may
   consciously choose to express yourselves more fully within your soul rather
   than your mind"; 2018-06-24-af-luke, "continue to be dominated by the soul

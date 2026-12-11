@@ -185,7 +185,8 @@
   banded together with a singleness of purpose and effort that must be
   reckoned with." 2017-10-14-af-augustine, the spirits bringing together
   those who will serve, "we work diligently to bring the souls together that
-  may work together in harmony."
+  may work together in harmony." 2017-10-24-af-seretta-kem, "You will not be
+  alone. Others will join in this work."
   Sightings, kept for the boundary they mark. 2016-09-03-af-james has the
   doors-opening claim in general form, "God will use you in ways yet
   unanticipated, opportunities will come your way so that you may be a change

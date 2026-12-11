@@ -51,13 +51,19 @@
   itself changing to force mankind awake, which moves the thread from what the
   changes are to what they are for. The two purposes differ in whose they are,
   the planet's own era against our awakening.
-  Elaboration, what the changes do to people. 2016-09-06-af-mary names the
+  Elaborations, what the changes do to people. 2016-09-06-af-mary names the
   effect as the reason prepared souls are wanted, "Mankind is on the verge of
   great change as this world is transformed, as God places His Hand upon this
   planet to bring change and healing and balance. And he desires that his
   emissaries of Love will help ease the fears and the confusion that will
   ensue from these changes." Explicit that the Hand is God's and the intended
-  end is balance, as the Foundation also has it.
+  end is balance, as the Foundation also has it. 2017-10-24-af-seretta-kem
+  names the misreading that will come, "a misinterpretation that somehow God
+  has become mankind’s enemy," the anger of those losing their power, "for
+  they can no longer rely upon their sense of power and the exertion of their
+  will," and why instruments are needed, "And what will be placed in its
+  stead, my beloveds, if there are not the instruments in this world to bring
+  the Truth?"
   Objection removed. 2017-06-06-af-seretta-kem clears the belief that the
   suffering the changes bring is sent by God, "God is not cruel, my beloveds.
   God does not bring suffering to others or to you. It is humanity that

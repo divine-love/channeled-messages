@@ -45,7 +45,9 @@
   seek Light"; 2017-10-04-af-matthew, the choice before humanity, "Will they
   build a world of light through their relationship with the Source of All
   Light, the Heavenly Father, or will they continue to be insistent upon their
-  own power".
+  own power"; 2017-10-24-af-seretta-kem, a glimpse of the world once harmony
+  comes, "There will be symmetry in the world," with "a life of peace and
+  prosperity" for "those generations to come".
   Fences. Against `earth-changes`: that thread is the Earth's own changes and
   what they are for; this one is who the world answers to. Against
   `two-currents-cosmology` (holding pen): that candidate is the contest
@@ -55,7 +57,9 @@
   Against `redemption-universal`: that thread is each soul's return to God,
   not the order of the world.
   What is awaited: a message that shows what the world governed by God is
-  like once it has come.
+  like once it has come. 2017-10-24-af-seretta-kem gives a few lines toward
+  it, less illness and want and the natural cycles in balance, without
+  developing it.
   Structural note: God does not govern in the human sense of the word. He
   forces no one, and free will decides how long the road takes. His Laws of
   Harmony and Love ensure that harmony will be reached in time, and when the
