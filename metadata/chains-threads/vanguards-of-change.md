@@ -126,6 +126,8 @@
   "Thus, you forge the path for others," and "Many will follow";
   2017-09-30-af-joshua, sent to souls unlike themselves, "God sends you forth
   into the world so that you may be used to touch many souls";
+  2017-10-20-af-martin-luther, "You will meet many souls in this world, some
+  who are leaders in this world and known well in this world";
   2018-06-18-af-matthew carries the vanguard title as its door, "You are the
   vanguards seeking to move forward... into a new dawn of Love and Truth that
   God intends for this world," with the circle cast as explorers rather than

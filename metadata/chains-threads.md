@@ -450,6 +450,8 @@ only stating it.
   Kem and I am with you"; 2017-10-18-af-goldie, "I’ll be with you";
   2017-10-20-af-confucius, "I am Confucius and I continue to stand by you";
   2017-10-20-af-goldie, "I will be with you as you pray for this gift";
+  2017-10-20-af-martin-luther, to the woman he guides, "Know that I stand by
+  your side and I will guide and protect";
   2017-12-14-af-jesus, "you shall be accompanied by the angels with every
   step"; 2017-12-18-af-martin-luther, "We will be with you, beloved souls, in
   all your efforts";

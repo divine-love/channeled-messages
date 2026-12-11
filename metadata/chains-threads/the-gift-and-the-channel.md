@@ -25,6 +25,11 @@
   this world," with "such compelling truth and evidence" that few can turn
   away, and the circle's credibility "the light within your souls."
   Elaborations, the work does not wait on the gift.
+  2017-10-20-af-martin-luther has teaching readied for the people the gift
+  will draw, whose minds often need feeding first, "you must first feed their
+  minds so that they are comfortable to nourish their souls," and the people
+  changed by reaching for it either way, "Even if this gift of Direct Voice is
+  not accomplished, you will go forth in the world as truer servants of God";
   2018-01-21-af-professor-salyards holds the gift worth seeking for the
   attention it draws to the Truth, "this gift will bring great interest and
   awareness and is very much worth pursuing," while the Truth goes out either
