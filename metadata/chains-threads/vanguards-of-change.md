@@ -188,7 +188,9 @@
   reckoned with." 2017-10-14-af-augustine, the spirits bringing together
   those who will serve, "we work diligently to bring the souls together that
   may work together in harmony." 2017-10-24-af-seretta-kem, "You will not be
-  alone. Others will join in this work."
+  alone. Others will join in this work." 2017-10-29-af-james, others readied
+  around the world for the same work, "You will connect with many of these
+  individuals as time goes on and there will be a great collaboration."
   Sightings, kept for the boundary they mark. 2016-09-03-af-james has the
   doors-opening claim in general form, "God will use you in ways yet
   unanticipated, opportunities will come your way so that you may be a change
@@ -216,6 +218,10 @@
   security," which leans toward one idea restated. 2017-10-25-af-yogananda
   names the mind's weighing of feasibility, "burden yourselves with assessment
   of the possibilities of success," which sits with the plans step.
+  2017-10-29-af-james restates the plans step, "not make too many plans for
+  the future, for the future will be making plans for you," with the safety
+  of the old life beside it, "seek the comfort and stability of your old
+  lives," which leans toward one idea restated.
   2017-09-10-af-seretta-kem asks for "those things within you that hamper your
   progress and are not of Love," the conditions inside the person rather than
   anything outside; whether that carries the series a step closer to the self

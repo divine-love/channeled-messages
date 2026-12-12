@@ -124,7 +124,9 @@
   which "will come more powerfully as you progress upon your path";
   2017-10-26-af-matthew, the gifts coming out as the hurt places heal, "that
   the tender shoots may spring forth and bloom," for "in these places of
-  extreme vulnerability lie your deepest gifts";
+  extreme vulnerability lie your deepest gifts"; 2017-10-29-af-james, each
+  one's part becoming plain as the soul opens, "so these understandings will
+  become evident and easily accessed";
   2019-04-07-af-augustine has the gifts hidden within
   and blocked from awareness by the mind, which "will become self-evident and
   will grow and grow" as the soul awakens, the registry's own word for the

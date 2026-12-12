@@ -64,6 +64,11 @@
   profound wisdom and harmony with creation," with self-mastery named as the
   illusion and the plan already laid "within your soul" to be revealed "in
   bits and drips, day by day";
+  2017-10-29-af-james says there is one thing free will cannot do, since God
+  will not let human choices destroy the world, "Though He has gifted
+  humanity with free will, He will not allow that human will to destroy this
+  world," with God acting to keep it, "Because He has intervened by bringing
+  these changes to the world";
   2019-01-29-af-augustine restates the premise in the register of personal
   calling, the invitation "deep and well-embedded" but "this does not mean
   that the soul will listen."

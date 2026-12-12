@@ -39,6 +39,7 @@ questions:
   - "What part can I play as the world changes?"
 related_messages:
   - 2017-09-24-af-lotus-blossom
+  - 2017-10-29-af-james
 audio_url: ""
 canonical_url: ""
 notes: ""
@@ -53,7 +54,7 @@ door: >
   what it takes to bring the world back into harmony, and it needs people who
   can say so.
 collections: ["Awakening Humanity", "Service & Mission"]
-last_edited: 2026-12-11
+last_edited: 2026-12-12
 ---
 I am Seretta Kem. God bless you, beloveds. Yes, we did indeed have a successful session this morning, did we not? Many of you felt the differences in the conditions in that room. And this was accomplished in only one day. This is a very good sign, my beloveds, a very good sign. And you did take to heart what I had to say the day before [The message of 23rd October was not recorded successfully.] and brought this into your prayers and into your time of restfulness. And you are coming closer to those conditions deep within you that cause you trouble. Yes, this first week is a week of adjustment, of experimentation from our part and of what you may call housekeeping, in terms of harmonizing conditions, both within you, and in your singleness of purpose, as you work together.
 

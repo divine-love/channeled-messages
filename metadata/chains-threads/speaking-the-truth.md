@@ -101,6 +101,8 @@
   come with the truth"; 2017-10-27-af-martin-luther, the Truth told from
   one's own life to those afraid of the Love, "Talk of your own experience,
   talk of your own progression in the flow of God's Love";
+  2017-10-29-af-james, the prepared to teach others as the changes come, "You
+  must in turn educate others as these changes become more extreme";
   2017-12-12-af-seretta-kem, the Truth spoken as one's own witness, "it is
   your testimony, your acknowledgement of the power of this Love that you must
   bring forth to your brothers and sisters in this world";

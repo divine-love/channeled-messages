@@ -452,6 +452,8 @@ only stating it.
   2017-10-27-af-martin-luther, "May the angels continue to walk with you";
   2017-10-28-af-thomas-aquinas, "we will continue in our efforts to help you
   build the conditions that are required to open this gift of direct voice";
+  2017-10-29-af-james, "So much effort is being made to help you to find your
+  way";
   2017-12-14-af-jesus, "you shall be accompanied by the angels with every
   step"; 2017-12-18-af-martin-luther, "We will be with you, beloved souls, in
   all your efforts";

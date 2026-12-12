@@ -218,6 +218,9 @@
   of your soul"; 2017-10-24-af-seretta-kem, "Your souls have already made this
   choice and your minds begin to follow"; 2017-10-26-af-matthew, "Your
   minds are acquiescing, they do not hold sway upon you";
+  2017-10-29-af-james, the soul sure while the mind wavers, "your souls, my
+  beloved friends, are none of these. Your souls know and are sure of God's
+  plan";
   2017-12-18-af-martin-luther, the choice made at each moment, "that you may
   consciously choose to express yourselves more fully within your soul rather
   than your mind"; 2018-06-24-af-luke, "continue to be dominated by the soul

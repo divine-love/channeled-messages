@@ -49,7 +49,10 @@
   comes, "There will be symmetry in the world," with "a life of peace and
   prosperity" for "those generations to come"; 2017-10-27-af-martin-luther,
   the world changed through the change in each soul, "For the reformation of
-  the soul will change this world and change everyone upon it."
+  the soul will change this world and change everyone upon it";
+  2017-10-29-af-james, what people built replaced "with God's Laws of
+  Creation," as "a second chance for humanity, to try to bring peace and
+  harmony amongst themselves and in this world."
   Fences. Against `earth-changes`: that thread is the Earth's own changes and
   what they are for; this one is who the world answers to. Against
   `two-currents-cosmology` (holding pen): that candidate is the contest

@@ -13,12 +13,17 @@
   "when the very hint of a negative thought or a worry or a feeling of hurt
   comes to your mind, put it aside," and what is let go need not come back,
   "Have a deep sense of joy releasing these conditions forevermore."
-  Elaboration. 2017-10-20-af-confucius gives the way to do it, a line drawn
+  Elaborations. 2017-10-20-af-confucius gives the way to do it, a line drawn
   in love, "You must be strong, loving at all times, but put a line around
   yourselves," with what lies outside handed to God, "trusting that God will
   attend to those matters that are of this world while you attend to matters
   that are of God," and the one who serves filled rather than used up, "you
   will not be depleted but you will be replenished and uplifted."
+  2017-10-29-af-james makes the season practice for what comes after it, "Is
+  this not a proving ground for what you must be like in the times to come?"
+  with what they feel together now what they will feel then, "What you feel
+  together when you are in this time of preparation and development will be
+  more what you will feel in the times to come."
   Witnesses. 2017-10-08-af-seretta-kem, a step back from the world but not
   out of it, "This is a time to withdraw from those obligations of this
   material world and be more spiritually attuned," and "I am not suggesting
@@ -43,3 +48,5 @@
   about the season itself.
   What is awaited. A message that says how such a season ends, or that
   carries it beyond the Direct Voice work to another work of God.
+  2017-10-29-af-james looks past the season to the times it prepares the
+  circle for, without saying how it ends.

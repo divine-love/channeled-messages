@@ -151,7 +151,10 @@
   2017-10-02-af-tahlia, the changes inside the seekers making them strong,
   "This will provide you with the strength and ability to withstand the
   upheavals"; 2017-10-04-af-matthew, "a light that will carry you through all
-  that will come";
+  that will come"; 2017-10-29-af-james, the prepared kept steady in the
+  chaos, "you will not be touched by this and you will go out into the world
+  with a clear vision," with the season together "a proving ground for what
+  you must be like in the times to come";
   2018-01-21-af-professor-salyards, "You are being well prepared, my friends,
   to bring this message of Truth in conjunction with the earth changes that
   are coming";

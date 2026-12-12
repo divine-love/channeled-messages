@@ -31,6 +31,11 @@
   with creation," and fear and greed take it away, so the harmony comes back
   only "when mankind desires to love themselves, to love their brothers and
   sisters, to love all in this world";
+  2017-10-29-af-james puts most of the change down to God rather than to
+  people, "the vast majority of these changes are coming because there is an
+  energetic shift in the planet and the planet is being bombarded by energies
+  that God has focused upon this Earth," to move the world "into a new era
+  and level of vibration";
   2018-08-13-af-seretta-kem gives the intensifying
   imbalance and humanity's blindness to its causes, with the claim that true
   solutions will not come from more inventions or structures but from each
@@ -64,14 +69,17 @@
   will," and why instruments are needed, "And what will be placed in its
   stead, my beloveds, if there are not the instruments in this world to bring
   the Truth?"
-  Objection removed. 2017-06-06-af-seretta-kem clears the belief that the
+  Objections removed. 2017-06-06-af-seretta-kem clears the belief that the
   suffering the changes bring is sent by God, "God is not cruel, my beloveds.
   God does not bring suffering to others or to you. It is humanity that
   brings suffering upon itself by not following the Laws of Creation." The
   changes are the Laws answering what people have done, "reactions and
   consequences brought about by the Laws of Creation," which gives the law
   reading that the structural note weighs for 2016-12-21-af-alec-gaunt and
-  2017-01-15-af-peter.
+  2017-01-15-af-peter. 2017-10-29-af-james clears the belief that the changes
+  are God's anger, "It is not the wrath of God. No, my beloveds, it is the
+  blessings of God coming to save humanity from their willful, blinded,
+  selfish motivations that are killing this world."
   Reframe, presumptive anchor: 2017-09-24-af-lotus-blossom turns the idea of
   salvation around, so that the Earth is part of what is saved. "When you
   speak of the salvation of mankind, you must also include the salvation of
@@ -134,4 +142,11 @@
   the consequence reading. 2017-09-13-af-keea-atta-kem says it outright: the
   hard response is the law at work, not a punishment, "No, this is not the
   case. But when humanity ignores the Laws of Creation, there is a response."
+  2017-10-29-af-james gives most of the change to energies "that God has
+  focused upon this Earth" and has God take away what people have built, "as
+  God wipes from this planet so much of what man has created replacing it
+  with God's Laws of Creation." It fits the law reading if those energies are
+  how the Laws bring the world back into balance; weigh it with
+  2016-09-06-af-mary and 2017-10-04-af-matthew, where God's Hand is placed on
+  the planet and God must intervene.
   Read together at build.
