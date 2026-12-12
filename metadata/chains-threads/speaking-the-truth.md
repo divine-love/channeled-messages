@@ -98,7 +98,9 @@
   what is happening to those who are afraid, "where they must go to find the
   answers. They must go to God"; 2017-10-04-af-matthew, the time to speak,
   "When the children begin to see, begin to ask questions," then "you must
-  come with the truth";
+  come with the truth"; 2017-10-27-af-martin-luther, the Truth told from
+  one's own life to those afraid of the Love, "Talk of your own experience,
+  talk of your own progression in the flow of God's Love";
   2017-12-12-af-seretta-kem, the Truth spoken as one's own witness, "it is
   your testimony, your acknowledgement of the power of this Love that you must
   bring forth to your brothers and sisters in this world";

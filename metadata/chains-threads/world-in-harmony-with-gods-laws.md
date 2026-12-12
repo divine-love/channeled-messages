@@ -47,7 +47,9 @@
   Light, the Heavenly Father, or will they continue to be insistent upon their
   own power"; 2017-10-24-af-seretta-kem, a glimpse of the world once harmony
   comes, "There will be symmetry in the world," with "a life of peace and
-  prosperity" for "those generations to come".
+  prosperity" for "those generations to come"; 2017-10-27-af-martin-luther,
+  the world changed through the change in each soul, "For the reformation of
+  the soul will change this world and change everyone upon it."
   Fences. Against `earth-changes`: that thread is the Earth's own changes and
   what they are for; this one is who the world answers to. Against
   `two-currents-cosmology` (holding pen): that candidate is the contest

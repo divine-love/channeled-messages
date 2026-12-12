@@ -274,6 +274,8 @@
   is not your souls, for your souls, each one, burns bright in Love. No, my
   beloveds, it is your material mind"; 2017-07-06-af-seretta-kem, "You are in
   the Light and your minds do not recognise this often";
+  2017-10-27-af-martin-luther, "your souls continue to shine with this Love
+  while your minds stubbornly persist in having control";
   2018-05-12-af-luke, a candidate for promotion, which
   runs the counterfeit the other way, the soul healed while the mind still
   remembers; and 2018-06-26-af-matthew, the same asymmetry, "because of the

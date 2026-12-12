@@ -42,6 +42,7 @@ related_messages:
   - 2017-06-14-af-augustine
   - 2017-07-09-af-matthew
   - 2017-10-25-af-seretta-kem
+  - 2017-10-27-af-martin-luther
 audio_url: ""
 canonical_url: ""
 notes: ""

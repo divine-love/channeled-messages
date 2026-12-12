@@ -80,6 +80,8 @@
   2017-10-25-af-seretta-kem, joy in place of shame on seeing what needs
   healing, "rather than feel shame, be joyful that you have seen something
   that needs to be healed and put right within you";
+  2017-10-27-af-martin-luther, "Rather than feel shame or judgement or
+  condemnation of yourself, feel joy";
   2018-06-24-af-luke,
   "you must have compassion for yourselves, beloveds"; 2018-06-26-af-matthew,
   "Stop judging yourselves. Stop condemning yourselves and condemning others";

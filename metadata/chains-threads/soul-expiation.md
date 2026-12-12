@@ -47,6 +47,10 @@
   held on to sticks between soul and mind, "often within your body,
   somatized," and one pushed back down keeps returning, "coming forward to
   consciousness and then being repressed once more";
+  2017-10-27-af-martin-luther has the Love reach every part of the soul, the
+  hidden places too, "It cannot abide in some places and not others," with
+  the seeing as the way the change comes, "within the seeing, the
+  acknowledging and the prayer they become beautiful";
   2017-12-12-af-seretta-kem gives the mechanism whole, the encrustations never
   sealing the soul completely, "There are always cracks and fissures upon the
   surface of the soul," expiation defined as "simply the release of these

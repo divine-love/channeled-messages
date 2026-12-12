@@ -131,7 +131,11 @@
   the power of this love, the harmony of your relationship together that will
   fuel much of this work"; 2017-10-26-af-matthew, the circle as the place
   where the tender soul can come out, "to find a sense of belonging and
-  comfort, acceptance and love amongst you all for one another."
+  comfort, acceptance and love amongst you all for one another";
+  2017-10-27-af-martin-luther, the circle as the place to let old conditions
+  go, "Here, as you pledge your love for one another, your acceptance and
+  your support - is this not where you may release these conditions and be
+  free of them?"
   Sighting, kept for the limit it marks. 2017-09-22-af-augustine has the Love
   still come to one who stays apart, "those who isolate themselves and yet
   pray for this Love shall still receive it." Being with others is not what

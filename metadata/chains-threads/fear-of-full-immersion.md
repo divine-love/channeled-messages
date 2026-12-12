@@ -53,6 +53,13 @@
   souls do not feel reticence or fear or a desire for control," with the
   letting go as freedom, "it is the most freeing thing to let go of this
   sense of control."
+  Objection removed. 2017-10-27-af-martin-luther clears the fear that the
+  Love will wipe a person out, "Many fear that they will be annihilated, lose
+  some vital part of themselves in this process, but nothing is further from
+  the truth," for "Nothing is lost and everything is gained." It gives this
+  fear as the reason many will turn from Direct Voice even when they believe
+  it, and asks the circle to answer it from their own lives, "Talk of your
+  own experience."
   Witnesses. 2015-03-27-af-andrew takes the same subject from the other side,
   asking for the thing directly rather than accounting for the obstacle, "Will
   you open yourselves to this in a complete and vulnerable way? Be with God,

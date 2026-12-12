@@ -88,7 +88,10 @@
   "One comes from the other, but first there must be an awakening of your
   soul," and the circle believed only if they are healed, "If you come forth
   deeply flawed, consumed with old emotions and untruths, you will not have
-  the credibility you require";
+  the credibility you require"; 2017-10-27-af-martin-luther calls the gift
+  "the byproduct of your own soul's progression," one "that awaits these
+  times of healing and transformation," and without the Love "you may achieve
+  a measure of success but in the end you cannot sustain it without Love";
   2018-07-22-af-seretta-kem puts the example before the gift, "For you cannot
   bring forth a gift, however remarkable it is, without truly being an
   example of the truth," with the old patterns in the way, "these old issues

@@ -44,6 +44,7 @@ related_messages:
   - 2017-09-24-af-seretta-kem
   - 2017-10-23-af-augustine
   - 2017-10-26-af-matthew
+  - 2017-10-27-af-martin-luther
   - 2017-12-12-af-seretta-kem
   - 2018-06-26-af-matthew
 audio_url: ""

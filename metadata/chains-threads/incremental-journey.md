@@ -133,6 +133,7 @@
   of development"; 2017-10-23-af-augustine, "It is a gradual thing as the Love
   within your soul wears away bit by bit the error of your mind";
   2017-10-26-af-matthew, "in increments, stepping up closer to the light";
+  2017-10-27-af-martin-luther, "Bit by bit you are transformed";
   2017-12-18-af-martin-luther, momentum built through successes and failures,
   "In this effort and in these successes a momentum will build and the
   transition will come"; 2018-06-24-af-luke, the back and forth, "At times you
