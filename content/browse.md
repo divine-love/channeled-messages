@@ -1,7 +1,7 @@
 ---
 title: "Browse All Messages"
 description: "Augustine teaches that hidden within each channeled message is a great door to growing your souls and making yourselves a clearer channel of Love in the world. This index collects those doors - one per message - as an invitation to enter."
-last_updated: 2026-12-11
+last_updated: 2026-12-12
 ---
 
 # Browse All Messages
@@ -552,6 +552,7 @@ last_updated: 2026-12-11
 | [The Beginning](messages/2017/10/2017-10-22-af-seretta-kem.md) | [Seretta Kem](../spirits/seretta-kem.yml) | [Al Fike](../mediums/al-fike.yml) | 2017‑10‑22 | What a few people are willing to do together, in love and faith, can open a door for the whole world. |
 | [Releasing the Control of the Mind](messages/2017/10/2017-10-23-af-augustine.md) | [Augustine](../spirits/augustine.yml) | [Al Fike](../mediums/al-fike.yml) | 2017‑10‑23 | Your soul isn't afraid of God's Will. It's the mind that wants control, and letting go of it is the most freeing thing you can do. |
 | [You Work to Bring Greater Harmony into the World](messages/2017/10/2017-10-24-af-seretta-kem.md) | [Seretta Kem](../spirits/seretta-kem.yml) | [Al Fike](../mediums/al-fike.yml) | 2017‑10‑24 | The changes coming to the world are not God turning against us. They are what it takes to bring the world back into harmony, and it needs people who can say so. |
+| [Creating a Foundational Condition for Direct Voice](messages/2017/10/2017-10-25-af-seretta-kem.md) | [Seretta Kem](../spirits/seretta-kem.yml) | [Al Fike](../mediums/al-fike.yml) | 2017‑10‑25 | The hurt you keep going back to may already be gone from your soul. What is left is only the mind's habit of visiting it. |
 | [Choice and Accepting the Will of God](messages/2017/10/2017-10-25-af-yogananda.md) | [Yogananda](../spirits/yogananda.yml) | [Al Fike](../mediums/al-fike.yml) | 2017‑10‑25 | God never demands. He invites, and invites again, and waits until you are ready. |
 | [Tesla Talks About the Power of Love](messages/2017/11/2017-11-03-af-nikola-tesla.md) | [Nikola Tesla](../spirits/nikola-tesla.yml) | [Al Fike](../mediums/al-fike.yml) | 2017‑11‑03 | Those who bring the simple truth of God's Love are the greatest scientists of all. |
 | [On Soul Expiation](messages/2017/12/2017-12-12-af-seretta-kem.md) | [Seretta Kem](../spirits/seretta-kem.yml) | [Al Fike](../mediums/al-fike.yml) | 2017‑12‑12 | There is always a crack in the armor. God always finds a way through. |
@@ -586,7 +587,7 @@ last_updated: 2026-12-11
 | [The Soul Longs for the Touch of God](messages/2018/06/2018-06-09-af-matthew.md) | [Matthew](../spirits/matthew.yml) | [Al Fike](../mediums/al-fike.yml) | 2018‑06‑09 | The soul seeks until it finds. It quietly goes about its business, seeking the Source of all. And it has brought you here |
 | [The Reality of the Soul Can Be Merged with the Mind](messages/2018/06/2018-06-18-af-matthew.md) | [Matthew](../spirits/matthew.yml) | [Al Fike](../mediums/al-fike.yml) | 2018‑06‑18 | You are scientists of the soul, discovering its mysteries. The vanguards of a new dawn of Love and Truth that God intends for this world |
 | [Seek Humility and Compassion for Self and Others](messages/2018/06/2018-06-24-af-luke.md) | [Luke](../spirits/luke.yml) | [Al Fike](../mediums/al-fike.yml) | 2018‑06‑24 | The one whose behaviour stirs you most has handed you a gift: a look at your own condition. |
-| [Release Judgment, Embrace Love](messages/2018/06/2018-06-26-af-matthew.md) | [Matthew](../spirits/matthew.yml) | [Al Fike](../mediums/al-fike.yml) | 2018‑06‑26 | You will know when you have passed the test. When you gaze upon one who has challenged you and find love, compassion, and forgiveness - you have become stronger in Light |
+| [Release Judgment, Embrace Love](messages/2018/06/2018-06-26-af-matthew.md) | [Matthew](../spirits/matthew.yml) | [Al Fike](../mediums/al-fike.yml) | 2018‑06‑26 | The day you meet the one who always stirs the old feelings and find only love there, you have passed the test. |
 | [A Blessing from Mary](messages/2018/07/2018-07-02-af-mary.md) | [Mary](../spirits/mary.yml) | [Al Fike](../mediums/al-fike.yml) | 2018‑07‑02 | So much can be given with a simple, humble, clear longing from your soul. Merely ask |
 | [Angels Accompany All Who Seek God's Love](messages/2018/07/2018-07-07-af-aaron.md) | [Aaron](../spirits/aaron.yml) | [Al Fike](../mediums/al-fike.yml) | 2018‑07‑07 | For those who seek this truth of love, you shall always be accompanied by an angel who will protect and guide, teach and inspire |
 | [Choose to Awaken Your Soul Through Prayer for Divine Love](messages/2018/07/2018-07-08-af-andrew.md) | [Andrew](../spirits/andrew.yml) | [Al Fike](../mediums/al-fike.yml) | 2018‑07‑08 | This Love is all around you. It only needs an opening - a desire, a prayer - to come within you |
