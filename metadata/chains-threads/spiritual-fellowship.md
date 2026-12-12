@@ -72,6 +72,12 @@
   together." Where Joseph Smith has belonging bought at the cost of truth,
   Moses has belonging that never forms, and the cost is named for the work
   rather than for the individual.
+  2017-10-28-af-thomas-aquinas names what keeps a circle from becoming one,
+  each person's hold on the self, "You have a great attachment to your
+  individuality," and the fear of being hurt, "If I am open with you, you may
+  hurt me," with the love of the soul as what sweeps it aside and the
+  Celestial Kingdom as the pattern, "We often feel as one, even though we are
+  an individual."
   Witnesses. 2015-01-05-af-mary, the circle drawn together by the light in
   each soul, "you are drawn together because of the beautiful light within
   you and the desire to acknowledge and to love one another";

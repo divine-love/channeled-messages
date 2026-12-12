@@ -450,6 +450,8 @@ only stating it.
   will help you to see more clearly"; 2017-10-26-af-matthew, "We who are in
   charge of your little circle work tirelessly for your benefit";
   2017-10-27-af-martin-luther, "May the angels continue to walk with you";
+  2017-10-28-af-thomas-aquinas, "we will continue in our efforts to help you
+  build the conditions that are required to open this gift of direct voice";
   2017-12-14-af-jesus, "you shall be accompanied by the angels with every
   step"; 2017-12-18-af-martin-luther, "We will be with you, beloved souls, in
   all your efforts";
@@ -866,9 +868,10 @@ only stating it.
   coming together to salvage and reclaim humanity".
   Mint when a message develops the two-currents framing rather than restating
   it.
-- `unique-in-harmony`, souls of every tradition who come to the Love keep
-  their distinctness, and the differences joined in harmony make the Truth
-  fuller rather than divide it, so every seeker is to be accepted. Seen:
+- `unique-in-harmony`, souls keep their distinctness when they come to the
+  Love, whether they differ in tradition or in person, and the differences
+  joined in harmony make the Truth fuller rather than divide it, so every
+  seeker is to be accepted. Seen:
   2015-03-27-af-confucius calls a gathering of "many different types of
   diversities and perspectives" one family and asks it to find what it shares,
   "it is for you to discover your commonalities of understanding," without
@@ -891,14 +894,19 @@ only stating it.
   make the Truth fuller. 2017-09-27-af-samuel says it of the gifts within one
   circle, "to acknowledge that each one is unique. This is beautiful," with
   the gifts joined "in a beautiful circle of Light, a beautiful expression
-  that makes the circle whole," rather than of souls from different
-  traditions. 2017-09-30-af-joshua has the variety of humanity as God's
+  that makes the circle whole," without saying that the differences make the
+  Truth fuller. 2017-09-30-af-joshua has the variety of humanity as God's
   beauty, "in this diversity is such beauty, such an overwhelming amount of
   creative expression," and calls the differences "superficial" beside the
-  soul, speaking of cultures rather than traditions. 2017-10-04-af-matthew
+  soul, without saying that the differences make the Truth fuller.
+  2017-10-04-af-matthew
   has those who see differently still add to the whole, "they bring a light,
   they bring a piece of the puzzle," without saying why the differences make
-  the Truth fuller.
+  the Truth fuller. 2017-10-28-af-thomas-aquinas has the angels keep their
+  own views in harmony, "We do not disagree with one another although we may
+  present different perspectives which all may readily perceive," their
+  unique qualities making "the wonderful texture of Heaven," without quite
+  saying that the differences themselves make the Truth fuller.
   Fenced from `divine-love-without-knowing`, which is reception without the
   mind's understanding; from `judgment-to-love`, which is what to do with the
   impulse to judge; and from `religious-error`, which is the error a tradition

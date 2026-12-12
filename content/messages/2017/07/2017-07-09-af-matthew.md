@@ -28,8 +28,8 @@ secondary_subjects:
   - "Mind vs Soul Conflict"
   - "Global Spiritual Work"
 people: []
-spirits: ["seretta-kem", "keea-atta-kem", "martin-luther"]
-keywords: ["council of angels", "guides", "Martha", "Thomas Aquinas", "rapport", "curiosity", "trust", "honesty", "commitment", "judgments", "compassion", "global perspective", "beacon of light", "free will", "choice", "God's Will", "ambition", "soul consciousness"]
+spirits: ["seretta-kem", "keea-atta-kem", "martin-luther", "thomas-aquinas"]
+keywords: ["council of angels", "guides", "Martha", "rapport", "curiosity", "trust", "honesty", "commitment", "judgments", "compassion", "global perspective", "beacon of light", "free will", "choice", "God's Will", "ambition", "soul consciousness"]
 questions:
   - "Do I have a spirit guide?"
   - "How do I call on my angels when I pray?"
@@ -49,6 +49,7 @@ related_messages:
   - 2017-07-06-af-seretta-kem
   - 2017-07-16-af-goldie
   - 2017-10-26-af-matthew
+  - 2017-10-28-af-thomas-aquinas
   - 2019-01-30-af-seretta-kem
 audio_url: ""
 canonical_url: ""

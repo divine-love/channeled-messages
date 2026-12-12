@@ -56,6 +56,10 @@
   teaches, "So you build your fortresses, you encapsulate yourself in fear and
   judgment," worn because the world is hard, "we recognize the conditions of
   this world."
+  2017-10-28-af-thomas-aquinas has the armour as the shield put up against
+  other people, "you put up your shields to protect yourselves," and taken
+  off in front of them, "Let down your cloak and be open and awake with one
+  another."
   2017-12-12-af-seretta-kem has the armour as what seals the soul off from
   God, with God still finding a way in, "these encrustations are like an armor
   protecting the soul and sealing off the soul from God. Yet God may find a

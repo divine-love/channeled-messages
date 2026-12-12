@@ -43,6 +43,7 @@ related_messages:
   - 2017-07-09-af-matthew
   - 2017-10-25-af-seretta-kem
   - 2017-10-27-af-martin-luther
+  - 2017-10-28-af-thomas-aquinas
 audio_url: ""
 canonical_url: ""
 notes: ""
