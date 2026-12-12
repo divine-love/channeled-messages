@@ -41,7 +41,11 @@
   whole world, "within the mind is the desire to act out of will," so that
   the world "suffers from the millions upon millions of willful acts of
   humanity"; 2017-10-22-af-augustine, God waiting on the desire, "God waits
-  for you to receive and be receptive, to desire and accept."
+  for you to receive and be receptive, to desire and accept";
+  2017-10-25-af-seretta-kem, the letting go of old hurts resting on the
+  desire, "But it is determined by your desire, your willingness to let go,"
+  with what the mind says it wants not the true wanting, "Often your mind may
+  say that it does indeed want to know, but it is an illusion."
   Fences. Against `mind-vs-soul`: that thread is which part of a person knows
   the truth and receives the Love; this one is how what a person wants shapes
   what their life becomes. 2017-09-20-af-augustine is an Elaboration there,

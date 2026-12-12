@@ -8,7 +8,7 @@ description: >
   file per thread. Companion to chains-log.md, which holds the rules for the
   chronological per-message evidence. This layer is NOT generated and NOT a
   schema. Nothing here is final.
-last_updated: 2026-12-11
+last_updated: 2026-12-12
 status: working notes only, do not generate from this file
 companion: chains-log.md
 ---
@@ -446,7 +446,8 @@ only stating it.
   that you are together"; 2017-10-22-af-seretta-kem, "So we will walk
   together"; 2017-10-23-af-augustine, "I continue to accompany you upon your
   journey"; 2017-10-24-af-seretta-kem, "We continue to be with you, with each
-  moment, day and night, we are with you";
+  moment, day and night, we are with you"; 2017-10-25-af-seretta-kem, "We
+  will help you to see more clearly";
   2017-12-14-af-jesus, "you shall be accompanied by the angels with every
   step"; 2017-12-18-af-martin-luther, "We will be with you, beloved souls, in
   all your efforts";
@@ -766,7 +767,11 @@ only stating it.
   the soul's own knowing buried while the mind leads, "For this consciousness
   is buried deep within the soul," with the mind carrying the soul "into many
   experiences and conditions that are not necessarily in harmony with the
-  desire of the soul," also without saying the soul is starved. Fenced from
+  desire of the soul," also without saying the soul is starved.
+  2017-10-25-af-seretta-kem has the mind keep the Love out of the soul, "the
+  mind can easily block these spiritual energies and conditions and also
+  God’s Love from entering into your soul," again without saying the soul is
+  starved. Fenced from
   `comfort-dulls-longing`, where the soul is bright and turns the gift away
   because its life seems complete; here the soul is not content but starved.
   Fenced from `earth-conditions-and-prayer`, where the darkness of the world

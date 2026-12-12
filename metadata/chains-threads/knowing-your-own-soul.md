@@ -98,6 +98,9 @@
   desires of your soul"; 2017-10-14-af-keea-atta-kem, the world's way of
   knowing set aside, "This will not answer the questions of the soul," for
   "What is required is for you to truly know your soul";
+  2017-10-25-af-seretta-kem, the soul known before the gift, "first there
+  must be an awakening of your soul, that it may establish precedents within
+  your being, and that you may come to truly understand your soul";
   2017-11-03-af-nikola-tesla, knowing oneself with God
   set before every scientific aim, "You must understand that this must come
   first. Not to kowtow to some religion, but to truly come to know your own

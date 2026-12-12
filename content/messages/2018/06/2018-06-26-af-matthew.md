@@ -9,7 +9,7 @@ location:
   city: Gibsons
   region: BC
   country: Canada
-gathering:
+gathering: ""
 message_type: ["Teaching"]
 description: >
   Matthew continues the theme of Luke's previous message, teaching that beneath
@@ -45,6 +45,7 @@ related_messages:
   - 2014-12-15-af-mary
   - 2016-11-07-af-andrew
   - 2017-06-15-af-augustine
+  - 2017-10-25-af-seretta-kem
   - 2018-05-28-af-matthew
   - 2018-06-24-af-luke
   - 2018-07-22-af-seretta-kem
@@ -56,14 +57,13 @@ notes: >
 essential_teachings: ["Core Teaching"]
 language: en
 excerpt: >
-  You will know when you have passed the test. For when you gaze upon one who
-  has challenged you, and rather than the old pattern there is love, compassion,
-  and forgiveness - you have overcome a barrier to love and become stronger in
-  Light.
+  And so each day is a gift, each day a test, each day an opportunity to
+  change, to choose, to grow in love.
 collections: ["Mind & Soul", "Healing Path", "The Saints & Apostles Speak"]
 door: >
-  You will know when you have passed the test. When you gaze upon one who has challenged you and find love, compassion, and forgiveness - you have become stronger in Light
-last_edited: 2026-11-20
+  The day you meet the one who always stirs the old feelings and find only
+  love there, you have passed the test.
+last_edited: 2026-12-12
 ---
 
 Every day presents its challenges, does it not, my beloveds? Each and every day God encourages you to step further up the ladder of Light, to be more pure in your thoughts, more loving in your actions, more aligned with God in all ways. You have had a discussion regarding your behaviours, your judgments, your desires, your perceptions of others, and yourself. These awarenesses help you to realize the choices that you must make in order to indeed progress in Light. You cannot walk this path of Love without understanding the steps that you must take in order to love more fully not only yourselves, but others.

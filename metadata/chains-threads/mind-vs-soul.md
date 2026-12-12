@@ -81,7 +81,13 @@
   soul resolution, the mind settled while the soul is not, and
   2016-09-14-af-augustine, the divergence read as cost, the two faculties
   holding opposite conditions at the same time. The same asymmetry from
-  opposite ends; they belong adjacent at build.
+  opposite ends; they belong adjacent at build. 2017-10-25-af-seretta-kem
+  shows the gap from the other side, a hurt gone from the soul while the mind
+  keeps going back to it, "even though in truth they have been expiated from
+  the soul. But the mind continues in its habits and patterns," with telling
+  the two apart "certainly halfway to healing these conditions," and letting
+  go of what lives only in the mind a choice, "merely a decision that you
+  will not continue to harbor these feelings anymore."
   Toward integration, which leads into the Chrysalis section.
   2016-01-04-af-confucius, the soul let into the mind until "there may be
   nothing between your mind and your soul," a merging that comes in "glimpses,
@@ -271,8 +277,9 @@
   runs the counterfeit the other way, the soul healed while the mind still
   remembers; and 2018-06-26-af-matthew, the same asymmetry, "because of the
   well-worn patterns of the mind, these conditions continue to be active."
-  These with 2016-05-02-af-andrew give the full asymmetry, and if a message
-  builds it they would make a strong section read together.
+  These with 2016-05-02-af-andrew give the full asymmetry, and
+  2017-10-25-af-seretta-kem shows step by step the side these witnesses
+  state, so read together they would make a strong section.
   Toward integration: 2016-04-14-af-john-the-beloved, the soul's intentions
   and the mind's not yet one, with harmony promised as the Love grows, "in
   time as you grow in the Love, there will be a harmonious, purposeful,

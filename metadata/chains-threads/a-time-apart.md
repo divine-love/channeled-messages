@@ -28,7 +28,9 @@
   thoughts and intentions play primarily with the task at hand";
   2017-10-23-af-augustine, the season as a time of more Light for the inner
   work, "this is the time to take full advantage of what is available to
-  you."
+  you"; 2017-10-25-af-seretta-kem, the season as a shelter that also shows
+  the circle what holds it back, "a sort of womb, as you call it, a condition
+  of Love, that we may protect you from these outside conditions."
   Fences. Against `in-the-world-not-of-it` (holding pen): that is how any
   seeker lives among people all the time; this thread is a season held apart
   for one work. Against `vanguards-of-change`: its release of burdens is for

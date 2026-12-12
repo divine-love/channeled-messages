@@ -77,7 +77,12 @@
   of looking within myself. I do not wish to change any further," and so
   creates "a schism, continuing to pray for the Love but not being willing to
   look at that which holds them back from being love," answered with "do not
-  close your eyes but open wide." 2017-12-12-af-seretta-kem clears the purify-first
+  close your eyes but open wide." 2017-10-25-af-seretta-kem clears the belief
+  that healing needs a great outpouring of feeling, "I would suggest that you
+  do not have the expectation of having a catharsis or an emotional outbreak
+  in prayer," since "this is not the goal and it is not necessary," with the
+  release made simple, "a flicker of recognition and a prayer for God to take
+  them from you." 2017-12-12-af-seretta-kem clears the purify-first
   barrier and gives the route the Love takes in, "The error which teaches that
   every encrustation must be released in order to receive this gift, is not
   true," with seeing one's own patterns helpful but "not mandatory, for these

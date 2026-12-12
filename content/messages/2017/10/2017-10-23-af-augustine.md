@@ -40,6 +40,7 @@ questions:
   - "How does loving myself help me heal?"
 related_messages:
   - 2017-10-22-af-augustine
+  - 2017-10-25-af-seretta-kem
 audio_url: ""
 canonical_url: ""
 notes: >
@@ -54,7 +55,7 @@ door: >
   Your soul isn't afraid of God's Will. It's the mind that wants control, and
   letting go of it is the most freeing thing you can do.
 collections: ["The Saints & Apostles Speak", "Mind & Soul"]
-last_edited: 2026-12-11
+last_edited: 2026-12-12
 ---
 God bless you, my beloveds. I see that our friend Seretta Kem has been rather firm with you, my friends. This is usually my responsibility, to take you to task.
 

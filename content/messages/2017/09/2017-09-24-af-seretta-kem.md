@@ -47,6 +47,7 @@ questions:
 related_messages:
   - 2017-08-06-af-seretta-kem
   - 2017-09-17-af-seretta-kem
+  - 2017-10-25-af-seretta-kem
 audio_url: ""
 canonical_url: ""
 notes: ""
@@ -59,7 +60,7 @@ door: >
   The old habits are not you anymore. They are leftovers from a life your soul
   has already outgrown.
 collections: ["Service & Mission"]
-last_edited: 2026-12-08
+last_edited: 2026-12-12
 ---
 We continue to prepare you, each one, even those who are travelling. We continue to work with you and encourage you to bring your soul conditions to a higher place, to a higher level. As you continue to pray for the Father's Love, the Father pours His love within you and assists you in your efforts to clear away those obstacles and conditions that may impinge upon your efforts for Direct Voice.
 

@@ -77,6 +77,9 @@
   feel you are straying beyond these instructions, merely say a prayer";
   2017-10-23-af-augustine, "Ask God to help you to truly love yourselves,"
   "for Love and the lack of Love cannot abide together";
+  2017-10-25-af-seretta-kem, joy in place of shame on seeing what needs
+  healing, "rather than feel shame, be joyful that you have seen something
+  that needs to be healed and put right within you";
   2018-06-24-af-luke,
   "you must have compassion for yourselves, beloveds"; 2018-06-26-af-matthew,
   "Stop judging yourselves. Stop condemning yourselves and condemning others";
