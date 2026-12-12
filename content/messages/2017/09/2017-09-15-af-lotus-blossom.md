@@ -48,6 +48,7 @@ related_messages:
   - 2016-01-04-af-seretta-kem
   - 2016-02-10-af-confucius
   - 2017-08-10-af-lotus-blossom
+  - 2017-10-29-af-lotus-blossom
   - 2019-01-26-af-sri-yarisupta
 audio_url: ""
 canonical_url: ""
@@ -62,7 +63,7 @@ door: >
   it before daring to heal. God asks only for a soul that knows Him, and
   pours His Healing through it.
 collections: ["Healing Path", "Prism of the Soul"]
-last_edited: 2026-12-05
+last_edited: 2026-12-12
 ---
 God bless you, beloveds. I am Lotus Blossom. My charge has many, many questions. It seems a very long string of questions about the nature of healing and the composition of the physical and spirit bodies. It would be difficult to answer all of these questions for this instrument does not have the knowledge required. But I will say a few things for they are important.
 

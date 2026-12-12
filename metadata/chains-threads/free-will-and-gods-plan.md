@@ -151,7 +151,9 @@
   unable to foresee everything, "We cannot anticipate every move and every
   possibility to come"; 2017-10-23-af-augustine, the choice the angels cannot
   make for the seeker, "We cannot do it for you. It is your choice as your
-  desire and your will";
+  desire and your will"; 2017-10-30-af-gandhi, the plan needing those who
+  choose it, "for you to fit into His plan you must be clear within yourself
+  that you desire this," for "God requires those who are willing";
   2018-10-23-af-andrew, the free will that keeps the world from the harmony
   God made it for, "each soul is given the gift of free will, there is a lack
   of harmony";

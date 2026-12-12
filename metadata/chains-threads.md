@@ -453,7 +453,9 @@ only stating it.
   2017-10-28-af-thomas-aquinas, "we will continue in our efforts to help you
   build the conditions that are required to open this gift of direct voice";
   2017-10-29-af-james, "So much effort is being made to help you to find your
-  way";
+  way"; 2017-10-29-af-lotus-blossom, "I receive such joy observing and
+  assisting you, beloved souls"; 2017-10-30-af-gandhi, "I will continue to
+  support you in whatever way I can and many, many others are also with you";
   2017-12-14-af-jesus, "you shall be accompanied by the angels with every
   step"; 2017-12-18-af-martin-luther, "We will be with you, beloved souls, in
   all your efforts";
@@ -713,7 +715,11 @@ only stating it.
   within your soul." 2017-09-26-af-alec-gaunt, the change the Love makes
   starting in the soul and spreading, "starts with your soul and infills and
   influences every part of you," said of the remaking rather than of what the
-  soul is to the body. Fenced from
+  soul is to the body. 2017-10-29-af-lotus-blossom has the awakened soul pour
+  light into every organ, "A soul that is alive and activated by the Father's
+  Love has a very profound effect upon all organs within the body and your
+  mind," as one source of light among several, beside thought and movement.
+  Fenced from
   `soul-faculties`, which is what the awakened soul can see and know, and from
   `knowing-your-own-soul`, which is the soul as something to come to know;
   this candidate is what the soul is to the body. Fenced from

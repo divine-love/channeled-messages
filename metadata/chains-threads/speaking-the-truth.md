@@ -37,6 +37,13 @@
   out what they truly hold, "not that you recite the truth of others," because
   seekers first look for the Truth in a person, and "it is this surety, this
   expression of Love and knowledge that will draw many souls";
+  2017-10-30-af-gandhi says what all will understand even where the Love is
+  not taken in, "all will understand your message of Truth and Light
+  regarding the behavior of mortals in this world," and how it must be
+  brought, "with such forcefulness and yet Love, such humility and yet
+  strength, such clarity and yet simplicity so that all will understand,"
+  with his own life as the pattern, "I continued upon my journey undeterred
+  by those who would try to thwart my efforts";
   2018-11-05-af-john-wesley makes the claim about how change happens at all,
   "It is that individuals stand up and speak the truth no matter the
   consequences or reactions from those around them," gives the manner in

@@ -24,7 +24,10 @@
   influenced by the power of the Love residing within your soul," with
   "immunity and protections from these conditions"; 2017-09-12-af-martin-luther,
   the Law of Divine Love above all the other laws, "There is one Law that
-  supersedes all others and that is the Law of Divine Love."
+  supersedes all others and that is the Law of Divine Love";
+  2017-10-29-af-lotus-blossom, the many influences on the body, thought, the
+  soul, movement and other people, with Love above them, "Love is the
+  greatest catalyst for any spiritual work."
   Fences. Against `earth-conditions-and-prayer`: that thread is the world's
   darkness-field and how prayer meets it; this one is which influence shapes
   a life. 2017-09-16-af-martin-luther stands in both, with the heavy days

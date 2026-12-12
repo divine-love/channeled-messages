@@ -76,7 +76,11 @@
   provide within your mind a place for them to reside";
   2017-10-22-af-augustine, anger at the loving that "only reflects their own
   inner pain," met with the example, "Yet with your example comes an
-  invitation to each and every soul to join you in Love."
+  invitation to each and every soul to join you in Love";
+  2017-10-30-af-gandhi, the jeers of a crowd met with compassion, "all that
+  anger and darkness cannot touch you and you will see with great compassion
+  that these blind people need your words," from people who want power, "For
+  they desire power, control and you will challenge this."
   Fences. Against `sensitive-souls-redemptive`, whose claim is that the
   indwelling Love is passive protection and sensitivity a strength: this thread
   is about what opposes and how it is met, not about who the sensitive soul is.

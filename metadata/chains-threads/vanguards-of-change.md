@@ -62,6 +62,11 @@
   2017-09-15-af-yogananda clears the fear that living among another people's
   beliefs will pull the seekers off their own path, "If this is your fear, my
   beloveds, it is unfounded," and says it without giving a reason.
+  2017-10-30-af-gandhi clears again the fear that the call will hurt the
+  people around the seeker, "So you need not fear that what you do will
+  affect others in unpleasant and negative ways. No, my friends, they will
+  understand and they will join you," and says what follows when a few stand
+  against it, "those who will thwart your efforts will force you to choose."
   Reframe, presumptive anchor: 2017-10-01-af-seretta-kem turns what looks like
   a sacrifice into a gift, "Although you may see the efforts to come as a
   sacrifice, in reality it is all a gift, a wondrous gift," on the road "that
@@ -221,7 +226,10 @@
   2017-10-29-af-james restates the plans step, "not make too many plans for
   the future, for the future will be making plans for you," with the safety
   of the old life beside it, "seek the comfort and stability of your old
-  lives," which leans toward one idea restated.
+  lives," which leans toward one idea restated. 2017-10-30-af-gandhi names
+  the needs step, "those who put aside their needs for the needs of the
+  many," beside the plans step, "You wonder should you make plans, or not
+  make plans."
   2017-09-10-af-seretta-kem asks for "those things within you that hamper your
   progress and are not of Love," the conditions inside the person rather than
   anything outside; whether that carries the series a step closer to the self

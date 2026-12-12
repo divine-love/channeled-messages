@@ -83,7 +83,8 @@
   2017-10-14-af-seretta-kem, "When God calls you to service, all is in
   harmony and will flow beautifully"; 2017-10-21-af-mary, the work at home
   kept while the servant is away, "God has sent His angels to watch over all
-  that you are responsible for";
+  that you are responsible for"; 2017-10-30-af-gandhi, "your needs will be
+  provided for," with blessings given "because you are needed";
   2018-01-21-af-professor-salyards, "those who are willing and eager to do
   this work will be given all means necessary to accomplish these tasks and
   bring forth these Truths."

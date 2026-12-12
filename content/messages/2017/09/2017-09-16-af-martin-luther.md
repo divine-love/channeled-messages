@@ -46,6 +46,7 @@ related_messages:
   - 2016-02-29-af-luke
   - 2017-03-09-af-aekarius
   - 2017-09-12-af-martin-luther
+  - 2017-10-29-af-lotus-blossom
 audio_url: ""
 canonical_url: ""
 notes: >
@@ -60,7 +61,7 @@ door: >
   prayers among them. Divine Love is the one power that lifts a soul above
   the tide.
 collections: ["Two Paths", "Awakening Humanity"]
-last_edited: 2026-12-06
+last_edited: 2026-12-12
 ---
 I am Martin Luther and I have returned to continue with my conversation about what brings harmony to the world.
 

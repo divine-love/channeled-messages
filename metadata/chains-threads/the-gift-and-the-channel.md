@@ -96,6 +96,10 @@
   hardest step, "the last third is the hardest," each bringing "your special
   piece of this perfect circle," with the work to begin only then, "when this
   is so, then we will begin upon our journey of developing direct voice";
+  2017-10-29-af-lotus-blossom adds the body, since physical mediumship needs
+  "these energetic and physical aspects of yourselves," and with body, mind
+  or soul out of order "there is no possibility to have this gift come to the
+  fore";
   2018-07-22-af-seretta-kem puts the example before the gift, "For you cannot
   bring forth a gift, however remarkable it is, without truly being an
   example of the truth," with the old patterns in the way, "these old issues
@@ -182,7 +186,12 @@
   bringing understanding of the changes, "With this gift you bring greater
   understanding of this";
   2017-10-25-af-yogananda, the Truth carried "whether you are endowed with the
-  gift of Direct Voice or not";
+  gift of Direct Voice or not"; 2017-10-30-af-gandhi, Celestial spirits
+  wishing to speak to their own peoples, "there are many in the Celestial
+  Kingdom within the high spiritual realms that wish to speak to their
+  people," with the gift no guarantee of a hearing, "even if you have this
+  beautiful gift of Direct Voice, this will not ensure that everyone will
+  smile and congratulate you and listen";
   2018-06-24-af-luke, "But first you must be the epitome of this Love."
   Fences. Against `divine-love-mediumship`: that thread is how a medium
   becomes a clear channel and why every message comes through a person; this

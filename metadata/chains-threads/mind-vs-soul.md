@@ -295,7 +295,10 @@
   their souls";
   2017-10-21-af-seretta-kem, the mind's hunger met along with the soul's,
   "your minds are as thirsty as your souls and we understand," with revelation
-  "succoring the mind and the soul";
+  "succoring the mind and the soul"; 2017-10-30-af-gandhi, parts of the self
+  still out of step, "do not assume that all the parts of your mind and your
+  soul are in alignment with this. For there are still parts within you that
+  are not";
   2018-09-30-af-augustine, the joined state promised rather than described,
   "merging mind and soul into one harmonious and powerful being."
   The rest are sightings, search-level adjacencies, and the anti-double-count

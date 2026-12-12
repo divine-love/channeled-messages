@@ -154,7 +154,10 @@
   that will come"; 2017-10-29-af-james, the prepared kept steady in the
   chaos, "you will not be touched by this and you will go out into the world
   with a clear vision," with the season together "a proving ground for what
-  you must be like in the times to come";
+  you must be like in the times to come"; 2017-10-30-af-gandhi, steadiness
+  for those who come seeking, "when you stand up to your brothers and sisters
+  who are crying out for Truth and comfort, that you do not weaken in your
+  stance";
   2018-01-21-af-professor-salyards, "You are being well prepared, my friends,
   to bring this message of Truth in conjunction with the earth changes that
   are coming";
