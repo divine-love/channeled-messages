@@ -115,7 +115,11 @@
   one among "many beautiful manifestations," for "you focus on one thing but
   God focuses on many things," and the venture itself comes second to the
   Love, "Even this venture is subordinate to our efforts to receive the
-  Divine Love."
+  Divine Love." 2017-10-26-af-matthew turns the circle's wish to understand
+  how the gift works into a call to open their souls, "this is not so much
+  of a technical exercise, as it is a soulful awakening," since the angels of
+  Heaven, not the lower spirits the circle is already near, need "a very
+  elevated condition amongst you."
   Testimony. 2017-06-12-af-alec-gaunt tells of his own earth-life attempt at
   Direct Voice and why it failed, "We were not able to bring those gifts
   through because as a group we lacked the soul development to allow this

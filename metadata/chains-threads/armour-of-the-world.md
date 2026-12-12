@@ -8,7 +8,7 @@
   `fear-of-full-immersion` as well and is the hinge between the two threads,
   that role resting on the fear of full immersion and this one on the clothing
   itself.
-  Elaborations, the three things the clothing is said to be.
+  Elaborations, what the clothing is said to be.
   2016-09-09-af-andrew has it as defence against a people that cannot trust,
   with the instruction to set it down, "put away your shield and your armour,
   to trust in God who will protect you... You will not be hurt. Only when you
@@ -22,7 +22,11 @@
   their anger, and their mistrust," and in the prayer, "this is my cloak of
   pain, this is the armor which I don in order to navigate this life and I
   wish that you would take it all." In the Jerome instance the clothing is
-  surrendered to God rather than simply removed.
+  surrendered to God rather than simply removed. 2017-10-26-af-matthew has it
+  as the guard over the soul's tender places, hurt by the world and protected
+  "for a long time," set down before God and before the circle, with the
+  deepest gifts beneath it, "in these places of extreme vulnerability lie
+  your deepest gifts."
   Capstone: 2016-10-24-af-confucius completes the argument by making it an
   exchange rather than a removal, "As you shed your cloaks of error and don
   your cloak of Light you become a clear and effective channel." Elsewhere the

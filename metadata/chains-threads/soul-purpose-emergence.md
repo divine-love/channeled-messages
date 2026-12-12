@@ -122,6 +122,9 @@
   service for God," with "Allow this to unfold in your life";
   2017-10-14-af-jesus, the sense of "what you are meant to do in this world,"
   which "will come more powerfully as you progress upon your path";
+  2017-10-26-af-matthew, the gifts coming out as the hurt places heal, "that
+  the tender shoots may spring forth and bloom," for "in these places of
+  extreme vulnerability lie your deepest gifts";
   2019-04-07-af-augustine has the gifts hidden within
   and blocked from awareness by the mind, which "will become self-evident and
   will grow and grow" as the soul awakens, the registry's own word for the

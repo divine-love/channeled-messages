@@ -98,7 +98,11 @@
   close, "We become closer because the Light in your soul makes this rapport
   possible"; 2017-10-22-af-martin-luther, a spirit set to guard the circle,
   "My role is to maintain the condition of Light around you and around us. I
-  act as a sort of gatekeeper."
+  act as a sort of gatekeeper"; 2017-10-26-af-matthew, the open, joyful
+  condition that lets the angels come close, "when the doors and windows are
+  open to light and all is welcoming and joyful, it is not difficult to
+  navigate, to be close to each one of you, and to work with you in close
+  rapport."
   Structural note: the Foundation section's anchor is an open choice.
   2016-03-27-af-seretta-kem holds it as a developed statement of the
   mechanism, with 2016-12-06-af-seretta-kem the fuller laws-and-conditions

@@ -447,7 +447,8 @@ only stating it.
   together"; 2017-10-23-af-augustine, "I continue to accompany you upon your
   journey"; 2017-10-24-af-seretta-kem, "We continue to be with you, with each
   moment, day and night, we are with you"; 2017-10-25-af-seretta-kem, "We
-  will help you to see more clearly";
+  will help you to see more clearly"; 2017-10-26-af-matthew, "We who are in
+  charge of your little circle work tirelessly for your benefit";
   2017-12-14-af-jesus, "you shall be accompanied by the angels with every
   step"; 2017-12-18-af-martin-luther, "We will be with you, beloved souls, in
   all your efforts";

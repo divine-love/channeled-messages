@@ -129,7 +129,9 @@
   gift to give, that you may work together in singleness of purpose";
   2017-10-21-af-mary, the bond among a few as the power for the work, "it is
   the power of this love, the harmony of your relationship together that will
-  fuel much of this work."
+  fuel much of this work"; 2017-10-26-af-matthew, the circle as the place
+  where the tender soul can come out, "to find a sense of belonging and
+  comfort, acceptance and love amongst you all for one another."
   Sighting, kept for the limit it marks. 2017-09-22-af-augustine has the Love
   still come to one who stays apart, "those who isolate themselves and yet
   pray for this Love shall still receive it." Being with others is not what
