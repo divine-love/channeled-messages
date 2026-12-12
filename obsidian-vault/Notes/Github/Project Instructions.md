@@ -2,7 +2,7 @@
 
 # For use as project knowledge in Claude conversations
 
-# Last updated: 2026-12-09
+# Last updated: 2026-12-12
 
 # THE REPOSITORY IS CANONICAL. These instructions carry only what the repo
 
@@ -62,7 +62,7 @@ For published messages: the curator sends the URL; fetch and verify against the 
 
 - Order of work: messages are not added in date order. The curator chooses each message, so any year may have gaps, and messages arrive at both ends of the archive and in the middle. Never describe the work as a "catch-up" or say where it "resumes". Before cataloguing, check the index for a collision rather than assuming a message is new because of its date
 - Chains reading: every message in the archive should end up with a log entry. The messages still to be read for chains are exactly those with no entry in `metadata/chains-log/`; compare the log headings with `content/messages/` to list them
-- Chains layer: 48 minted threads, each with its own roster file; 22 candidates in the holding pen; 2 patterns recorded and not penned. All validator debt counters are at 0, so a newly minted thread needs its registry row, its roster file and its `CHAIN_GROUPS` entry in `generate_vault.py` in the same commit
+- Chains layer: 50 minted threads, each with its own roster file; 22 candidates in the holding pen; 1 pattern recorded and not penned. All validator debt counters are at 0, so a newly minted thread needs its registry row, its roster file and its `CHAIN_GROUPS` entry in `generate_vault.py` in the same commit
 - Chains layout (split 2026-11-14): `chains-log.md` and `chains-threads.md` hold the rules, registry, holding pen, patterns and open questions; entries are in `metadata/chains-log/` by year, rosters in `metadata/chains-threads/` by slug. `chains_io.py` reads them together for `validate_chains.py` and `generate_vault.py`. `last_updated` is carried by the two front-door files only
 - Context notes are retired (2026-11-20): the log holds only what develops threads. Older context notes stay until the context-note audit moves them (see Deferred); the validator still accepts the kind until then
 - Quotes in context: every record on the thread pages, the published Threads and the unpublished Threads (working) alike, has a fold-out showing the paragraph its quoted words come from. On the published pages it is closed until opened and ends with "Read the whole message →"; the pages still never link to a passage (curator's decision, 2026-12-06). `generate_vault.py` reports how many quoted passages it could not locate; that number is 0 and should stay 0
@@ -84,11 +84,15 @@ For published messages: the curator sends the URL; fetch and verify against the 
 - Unnamed Laws (2026-11-23): when a message shows a spiritual Law at work without naming it, add the Law as a subject if it deserves a place among the message's subjects; otherwise add its name as a keyword
 - Message notes (2026-11-24): a message's `notes` hold only what brings a reader deeper understanding of the message. Everything else is recorded in another place (the fields, spirit and medium files, GitHub's history, `schema.md`) or it goes. A church where a message was received goes in notes, with `gathering: ""`. The review of older notes is recorded in the project doc `claude/message-notes-review.md`
 - "Be in this world but not of it" is now the pen candidate `in-the-world-not-of-it`; raise any message that develops it (curator's request)
-- Subject vocabulary: 97 subjects under 21 main categories; CI validates every subject and prints a usage census on every push
+- Subject vocabulary: 98 subjects under 21 main categories; CI validates every subject and prints a usage census on every push
 - The curator's paste is the original transcript: when it differs from a published copy, work from the paste with only the fixes she approves. For a message already in the archive she decides case by case
 - comfort-dulls-longing is the bright, contented soul that sees nothing of value in the Divine Love path; the soul that a leading mind has starved of the Love is the pen candidate `the-starved-soul`
 - Aekarius also gives his name as Icarious and Icarius; both are aliases in his spirit file, and his messages carry his id
-- Every spiritual Law is to be listed as a subject (2026-12-07). The Law of Desire is now one, set apart from the Law of Attraction and the Law of Activation; raise every message that names it or teaches that desire shapes a life. Its pen candidate is `desire-shapes-a-life` (opened 2026-12-09); raise any message that develops it
+- Every spiritual Law is to be listed as a subject (2026-12-07). The Law of Desire is now one, set apart from the Law of Attraction and the Law of Activation; raise every message that names it or teaches that desire shapes a life. Its thread is `desire-shapes-a-life` (minted 2026-12-10, wording made plainer 2026-12-11)
+- The Law of Give and Receive is a subject (2026-12-11; the curator's name for it, not "Giving and Receiving"): the more a soul gives in love, the more it receives. Raise every message that teaches it
+- Excerpts (2026-12-11): an excerpt in the spirit's words must be exactly the message's words, so that what was spoken is never changed. The plan and list are in the project doc `claude/excerpt-review.md`; until `schema.md` is changed, apply the rule to every message touched
+- Descriptions are about the message; details of the spirit's earth life go in the spirit file
+- `god-uses-you-unseen` (penned 2026-12-09 from Patterns): God uses a person who has chosen to serve Him in ways the person cannot see; raise any message that develops it
 - `testing-truth-with-god` (penned 2026-12-07 from Patterns): a truth is tested in the soul with God, not settled by other people; raise any message that develops it
 - Prayer for one person belongs in `prayer-changes-world-conditions` (ruling 2026-12-06): prayer sets the same laws working whether it is for one person or for many
 - Samuel is Samuel of the Bible (curator's word); his spirit file and both biblical lists in `metadata/collections.yml` carry him
@@ -108,6 +112,7 @@ For published messages: the curator sends the URL; fetch and verify against the 
 - The who-jesus-was Foundation anchor is a three-way build-time choice (1963-12-26-ds-mary, 2018-11-26-af-jesus, 2019-01-27-af-jesus)
 - The `two-paths` Capstone is a two-way build-time choice (2016-05-02-af-andrew, which holds the role, and 2018-05-12-af-luke, which names the at-onement gate)
 - The `earth-conditions-and-prayer` remedy wording (daily prayer, widened by messages to love in ordinary contact, joy, and the standing alliance with Heaven) is settled once at build, per that roster's structural note
-- Site speed: a re-timing of thewayofdivinelove.com was scheduled for 2026-12-09; if it could not run, do it with the curator at the start of the next session (the handoff says how), check whether the server still preloads "Home.md.md", and let her decide on trimming the 5.2 MB site index
+- Excerpt review: the schema ruling, a validator check, then the fixes in approved batches (303 messages on 2026-12-12; see `claude/excerpt-review.md`)
+- Site speed: a re-timing of thewayofdivinelove.com was scheduled for 2026-12-09 and put off; do it with the curator at the start of a session (the handoff says how), check whether the server still preloads "Home.md.md", and let her decide on trimming the 5.2 MB site index
 - Doors written before the door standard as quoted lines from the message are now visible on the essential-teaching pages; a review pass when the curator wants one
 - Obsidian vault: regenerate with `python .github/scripts/generate_vault.py` after commits; vault is derived and disposable; .obsidian/ and Notes/ are preserved; obsidian-vault/* is gitignored except Notes/

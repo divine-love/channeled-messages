@@ -4,6 +4,10 @@ Message notes don't appear on website
 
 - 2016-04-04-af-augustine | God Provides for Those Who Serve: review its subjects. In the main category sweep (2026-12-09), "Service, Ministry & Being a Channel of Love" was replaced with Discipleship. Check whether that fits, or whether another subject says it better.
 
+# Excerpts in the spirit's words
+
+- Make every excerpt in the spirit's words an exact quote of the message (decided 2026-12-11). Plan and full list: the project doc `claude/excerpt-review.md`. First the `schema.md` ruling (and whether an excerpt in my own voice stays allowed), then a validator check, then the fixes in batches.
+
 # Messages with no chains log entry
 
 ## 2015 (152)
