@@ -26,7 +26,10 @@
   proportional rather than energetic, the flaws outweighed rather than the
   soul shielded, "you are not perfect... Yet these aspects of yourself, which
   are changing and evolving, are minor compared to the power of the Love that
-  flows through you."
+  flows through you." 2017-10-31-af-augustine has sensitivity and the soul's
+  strength grow together, "As you continue to love and grow in your love the
+  sensitivity increases and yet another strength comes into play," so that
+  hurt turns into compassion.
   Witnesses, sensitivity and sorrow. 2016-07-13-af-seretta-kem states the
   sensitivity-and-absorption claim in passing, the thread's territory without
   its argument; 2017-01-11-af-luke, the sensitivity given by the Love's touch

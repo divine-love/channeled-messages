@@ -109,7 +109,8 @@
   spirits' help going to the one who wants it, "Those who are willing, who
   have within them a strong desire to know God have the benefit of the angels
   and of the bright spirits," with the blessings "only restricted by your own
-  desire and effort." 2017-12-18-af-martin-luther, help that waits on a
+  desire and effort." 2017-10-31-af-augustine, the angels' help matched by
+  the seekers' own effort, "you must work as hard as we to maintain this." 2017-12-18-af-martin-luther, help that waits on a
   conscious asking, "You will receive all the assistance that you require if
   asked. You must consciously ask."
   Witnesses, the release from other people's choices. 2015-11-02-af-augustine

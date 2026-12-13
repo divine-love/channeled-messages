@@ -8,7 +8,7 @@ description: >
   file per thread. Companion to chains-log.md, which holds the rules for the
   chronological per-message evidence. This layer is NOT generated and NOT a
   schema. Nothing here is final.
-last_updated: 2026-12-12
+last_updated: 2026-12-13
 status: working notes only, do not generate from this file
 companion: chains-log.md
 ---
@@ -456,6 +456,7 @@ only stating it.
   way"; 2017-10-29-af-lotus-blossom, "I receive such joy observing and
   assisting you, beloved souls"; 2017-10-30-af-gandhi, "I will continue to
   support you in whatever way I can and many, many others are also with you";
+  2017-10-31-af-augustine, "We can indeed accompany you wherever you go";
   2017-12-14-af-jesus, "you shall be accompanied by the angels with every
   step"; 2017-12-18-af-martin-luther, "We will be with you, beloved souls, in
   all your efforts";
@@ -608,11 +609,18 @@ only stating it.
   2017-10-14-af-keea-atta-kem gives the phrase with God lifting the soul out
   of the world's condition, "Allow God to lift you from that condition of
   humanity, to the Light of God," without saying how a soul lives among
-  people.
+  people. 2017-10-31-af-augustine says how the circle keeps its Light when it
+  goes out among the world's conditions, by awareness, prayer and watching
+  every thought, "you must also be consciously aware of the conditions that
+  you move amongst as you come from this sanctuary to the outside world,"
+  which is the not-of-it half alone, the ground of
+  `earth-conditions-and-prayer`, with nothing on living among people.
   Fenced from
   `vanguards-of-change`, where the phrase serves a commission to go wherever God
-  guides, and from `a-time-apart`, a season held apart for one work; here it
-  is how any seeker lives among others all the time. Mint when a message
+  guides, from `a-time-apart`, a season held apart for one work, and from
+  `earth-conditions-and-prayer`, how a soul meets the darkness of the world's
+  conditions; here it is the two held together, living among people and not
+  belonging to their conditions, as any seeker lives all the time. Mint when a message
   develops how a soul lives in the world without being of it.
 - `love-retained-in-the-channel`, a portion of the love that passes through a
   serving channel is retained and accumulates, so serving others is also how

@@ -26,6 +26,10 @@
   the heavy days put down to the world's cycles of energy, some made by people
   and some by "the natural rhythms of this planet," and met by growing in the
   Love, so that "these conditions will affect you less and less";
+  2017-10-31-af-augustine, why those who reach higher must work harder, the
+  world "becoming darker" and the higher condition "easily dispersed by the
+  conditions of this world, if you allow this," let in "by your mere
+  thoughts";
   2019-02-10-af-augustine, all
   humanity carrying a measure of darkness because the conditions impinge;
   2019-03-08-af-andrew, resilience, the grounded soul not toppled by the winds

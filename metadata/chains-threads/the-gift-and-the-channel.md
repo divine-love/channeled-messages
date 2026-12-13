@@ -191,7 +191,10 @@
   Kingdom within the high spiritual realms that wish to speak to their
   people," with the gift no guarantee of a hearing, "even if you have this
   beautiful gift of Direct Voice, this will not ensure that everyone will
-  smile and congratulate you and listen";
+  smile and congratulate you and listen"; 2017-10-31-af-augustine, more than
+  a prayer and a steady condition, "it cannot happen by the mere saying of a
+  prayer," and "It makes it very difficult when these conditions fluctuate
+  wildly within you and around you";
   2018-06-24-af-luke, "But first you must be the epitome of this Love."
   Fences. Against `divine-love-mediumship`: that thread is how a medium
   becomes a clear channel and why every message comes through a person; this

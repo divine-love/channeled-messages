@@ -117,7 +117,9 @@
   "One must have the faculties within, the perceptions to know and recognize
   the Truth when it is given";
   2017-10-21-af-seretta-kem, "His Love may spark these gifts and potentials to
-  life";
+  life"; 2017-10-31-af-augustine, the soul always speaking, "So much is
+  broadcast from your soul and yet so often you miss the cues, the
+  subtleties, and the softness of these influences";
   2017-11-03-af-nikola-tesla, knowing that comes as the soul draws near God,
   "revelations, deep understandings will come forth in your consciousness as
   you come closer to God";

@@ -41,6 +41,7 @@ questions:
 related_messages:
   - 2015-09-21-af-andrew
   - 2017-10-23-af-augustine
+  - 2017-10-31-af-augustine
 audio_url: ""
 canonical_url: ""
 notes: ""
@@ -53,7 +54,7 @@ door: >
   Worry doesn't solve anything; it usually makes more trouble. Take each
   concern to God, and let it go.
 collections: ["The Saints & Apostles Speak", "Mind & Soul", "Service & Mission"]
-last_edited: 2026-12-11
+last_edited: 2026-12-13
 ---
 God bless you, I am your teacher Augustine. Yes, for one who is often very serious I would agree that laughter is the best medicine. Your discussions were regarding letting go of those conditions, thought patterns, fears, and judgments – in fact anything that is not in harmony with Love needs to be released. These burdens do not benefit you, beloved souls. Your worries do not solve problems. More often they create problems. Where do you go with your concerns and those dilemmas in your life? You must go to God. Then entreat God to help you with every situation that you recognize as having this potential or is problematic in your life, for God will indeed help and will bring harmony.
 

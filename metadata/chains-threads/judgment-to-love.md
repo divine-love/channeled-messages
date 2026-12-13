@@ -112,7 +112,9 @@
   2017-09-12-af-leytergus, not judging those who seek truth another way, since
   there are "many routes to take to God";
   2017-09-24-af-seretta-kem, Love chosen in place of the old judging, "It is
-  time to choose Love always";
+  time to choose Love always"; 2017-10-31-af-augustine, the suffering and
+  error of others met with love, not judgment, "you must always confront this
+  with compassion and wisdom";
   2018-03-02-af-andrew, non-judgment given as
   his own example, "I could judge my brother for what he did... but where
   would that thought originate? Not of the soul."

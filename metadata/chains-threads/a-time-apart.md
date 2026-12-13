@@ -24,6 +24,12 @@
   with what they feel together now what they will feel then, "What you feel
   together when you are in this time of preparation and development will be
   more what you will feel in the times to come."
+  2017-10-31-af-augustine says how the condition made apart is kept: most of
+  their thought given to the spiritual, "in order to maintain the conditions
+  around you," readiness on going out "from this sanctuary to the outside
+  world," and no day left out, "even those days which you are not sitting for
+  direct voice," since the angels wait for "that moment when this condition
+  stabilizes amongst you."
   Witnesses. 2017-10-08-af-seretta-kem, a step back from the world but not
   out of it, "This is a time to withdraw from those obligations of this
   material world and be more spiritually attuned," and "I am not suggesting

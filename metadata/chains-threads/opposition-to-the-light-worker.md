@@ -63,7 +63,10 @@
   biases" that "open the door for negative forces to work through you and
   cause disharmony"; 2017-08-13-af-augustine, "each of you have doors open
   within you that allow these conditions that are not altogether in harmony
-  to affect you".
+  to affect you"; 2017-10-31-af-augustine, the seekers made a target as the
+  gift comes near, "you will be a target of negativity. The darkness always
+  desires to put out the light," with the way in their own thoughts, "for you
+  have invited it in, often unawares".
   Witnesses, human hostility not taken in.
   2016-12-10-af-james, people who do not understand met with no reaction,
   "Some will be puzzled by your motivations and actions but pay them no heed";

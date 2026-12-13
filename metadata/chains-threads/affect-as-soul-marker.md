@@ -25,7 +25,10 @@
   feeling as a knowing that the seeker is on the right way, "a vibrancy, a
   joy, a knowing that you are indeed on the right path";
   2017-10-14-af-seretta-kem, excitement as the sign that a call is from God,
-  "this is always an indication that it is Divinely guided".
+  "this is always an indication that it is Divinely guided";
+  2017-10-31-af-augustine, compassion felt deep within as a sign of the soul
+  at work, "when you can feel this from deep within you, this is an
+  indication of how in touch you are with your soul".
   Fences. The thread is defined by its argument, not by the image of joy (the
   argument-not-image ruling). Joy the Love gives or promises does not belong,
   only a feeling offered as something to read: 2016-11-27-af-confucius and

@@ -176,7 +176,9 @@
   "filtered through your minds and the biases of your minds";
   2017-09-19-af-samuel, the mind "not capable of totally understanding the
   experience of this connection with God," while "the soul recognizes and
-  flourishes in this flow of Love."
+  flourishes in this flow of Love"; 2017-10-31-af-augustine, compassion that
+  comes from the soul rather than from what the mind works out, "it comes
+  from your soul, it comes from the light and love from within your soul."
   Governance:
   2015-01-05-af-andrew, the soul allowing the cleansing while the mind
   "resists and wishes to have control over these stray emotions and confusing

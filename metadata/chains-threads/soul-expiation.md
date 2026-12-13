@@ -152,7 +152,9 @@
   2017-09-17-af-seretta-kem, the old conditions healed and "the inflowing of
   Love that replaces those conditions"; 2017-10-23-af-augustine, wounds taken
   early and layered over, "These first onslaughts from the world make the
-  deepest wounds," taken to God "for God to take them."
+  deepest wounds," taken to God "for God to take them";
+  2017-10-31-af-augustine, the last old conditions let go quickly, "do so
+  quickly, do not linger upon these conditions."
   Structural note: the members mostly describe the process and its pain.
   2016-05-16-af-keea-atta-kem describes the completion, "all that is not in
   harmony with God's Love will fall away from you and your souls are redeemed
