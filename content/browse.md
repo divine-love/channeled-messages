@@ -1,7 +1,7 @@
 ---
 title: "Browse All Messages"
 description: "Augustine teaches that hidden within each channeled message is a great door to growing your souls and making yourselves a clearer channel of Love in the world. This index collects those doors - one per message - as an invitation to enter."
-last_updated: 2026-12-12
+last_updated: 2026-12-13
 ---
 
 # Browse All Messages
@@ -560,6 +560,7 @@ last_updated: 2026-12-12
 | [Earth Changes and Your Role](messages/2017/10/2017-10-29-af-james.md) | [James](../spirits/james.yml) | [Al Fike](../mediums/al-fike.yml) | 2017‑10‑29 | The changes coming to the Earth are not God's anger. They are God refusing to let the world be destroyed. |
 | [The Diamond Lights of Your Being](messages/2017/10/2017-10-29-af-lotus-blossom.md) | [Lotus Blossom](../spirits/lotus-blossom.yml) | [Al Fike](../mediums/al-fike.yml) | 2017‑10‑29 | Your thoughts, your body, your soul and the people around you all pour light into one another. Caring for one of them helps all of them. |
 | [This Is Your Job](messages/2017/10/2017-10-30-af-gandhi.md) | [Mahatma Gandhi](../spirits/gandhi.yml) | [Al Fike](../mediums/al-fike.yml) | 2017‑10‑30 | Wanting to serve God is not enough. You have to know why you want it, and want it more than the comfort of your own plans. |
+| [Be Aware of the Conditions which Surround You](messages/2017/10/2017-10-31-af-augustine.md) | [Augustine](../spirits/augustine.yml) | [Al Fike](../mediums/al-fike.yml) | 2017‑10‑31 | The light you build in prayer is easy to lose in a careless hour. Keeping it is a matter of watching your own thoughts. |
 | [Tesla Talks About the Power of Love](messages/2017/11/2017-11-03-af-nikola-tesla.md) | [Nikola Tesla](../spirits/nikola-tesla.yml) | [Al Fike](../mediums/al-fike.yml) | 2017‑11‑03 | Those who bring the simple truth of God's Love are the greatest scientists of all. |
 | [On Soul Expiation](messages/2017/12/2017-12-12-af-seretta-kem.md) | [Seretta Kem](../spirits/seretta-kem.yml) | [Al Fike](../mediums/al-fike.yml) | 2017‑12‑12 | There is always a crack in the armor. God always finds a way through. |
 | [A Blessing](messages/2017/12/2017-12-14-af-jesus.md) | [Jesus of Nazareth](../spirits/jesus.yml) | [Al Fike](../mediums/al-fike.yml) | 2017‑12‑14 | You are no longer lost. Now it is time to carry this Truth to the world. |
