@@ -44,7 +44,10 @@
   of Love, that we may protect you from these outside conditions";
   2017-10-26-af-matthew, what the time apart has given, "you have detached
   yourselves from this world as much as you can and this has brought you
-  many blessings, a great boon to your soul."
+  many blessings, a great boon to your soul"; 2017-11-01-af-seretta-kem, joy
+  kept free of the world, "This is the optimal condition, beloved souls, to
+  be in this state of joy," and "to not allow the material conditions or any
+  worries or concerns" to break into it.
   Fences. Against `in-the-world-not-of-it` (holding pen): that is how any
   seeker lives among people all the time; this thread is a season held apart
   for one work. Against `vanguards-of-change`: its release of burdens is for

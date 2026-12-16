@@ -45,6 +45,7 @@ related_messages:
   - 2017-09-16-af-martin-luther
   - 2017-10-15-af-seretta-kem
   - 2017-10-31-af-augustine
+  - 2017-11-01-af-seretta-kem
 audio_url: ""
 canonical_url: ""
 notes: ""
@@ -57,7 +58,7 @@ door: >
   Your thoughts, your body, your soul and the people around you all pour
   light into one another. Caring for one of them helps all of them.
 collections: ["Service & Mission", "Healing Path"]
-last_edited: 2026-12-13
+last_edited: 2026-12-16
 ---
 God bless you, I am Lotus Blossom. I wish to speak of your physical and spirit bodies and how there is such an interplay between the two caused by many different factors both internal and external. The body reacts to your thoughts in many different ways. When you have positive thoughts, light emanates from your mind and your physical brain and travels down the meridians of your body from the top of your head down into your body right to your toes. This stimulates the cells in your body. This light has an effect on every cell. When your body is out of harmony, your respiratory system is not functioning harmoniously or your digestive system is sluggish, it inhibits the flow of this energy through your body.
 

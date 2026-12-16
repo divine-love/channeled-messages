@@ -178,7 +178,9 @@
   experience of this connection with God," while "the soul recognizes and
   flourishes in this flow of Love"; 2017-10-31-af-augustine, compassion that
   comes from the soul rather than from what the mind works out, "it comes
-  from your soul, it comes from the light and love from within your soul."
+  from your soul, it comes from the light and love from within your soul";
+  2017-11-01-af-seretta-kem, "Do not allow your minds to interfere with what
+  your soul already knows and is expressing in the world."
   Governance:
   2015-01-05-af-andrew, the soul allowing the cleansing while the mind
   "resists and wishes to have control over these stray emotions and confusing

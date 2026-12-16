@@ -195,6 +195,10 @@
   a prayer and a steady condition, "it cannot happen by the mere saying of a
   prayer," and "It makes it very difficult when these conditions fluctuate
   wildly within you and around you";
+  2017-11-01-af-seretta-kem, the body made ready from both sides, "We
+  continue to make various adjustments within your bodies," with the circle
+  eating with care, "This is needed as it is a requirement for you to be
+  successful in this venture";
   2018-06-24-af-luke, "But first you must be the epitome of this Love."
   Fences. Against `divine-love-mediumship`: that thread is how a medium
   becomes a clear channel and why every message comes through a person; this

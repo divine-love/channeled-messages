@@ -39,7 +39,7 @@ questions:
   - "What is a portal of light?"
   - "What should I do if I stray from my spiritual practice?"
   - "What did Jesus mean when he said we become as one body?"
-related_messages: ["2017-06-23-af-seretta-kem", "2017-10-01-af-seretta-kem", "2017-10-15-af-seretta-kem"]
+related_messages: ["2017-06-23-af-seretta-kem", "2017-10-01-af-seretta-kem", "2017-10-15-af-seretta-kem", "2017-11-01-af-seretta-kem"]
 audio_url: ""
 canonical_url: ""
 notes: >
@@ -54,7 +54,7 @@ door: >
   Peace is how you know you are in tune. Unease is how you know you have
   wandered, and a prayer is how you come back.
 collections: ["Jesus Speaks", "Service & Mission"]
-last_edited: 2026-12-10
+last_edited: 2026-12-16
 ---
 I am Seretta Kem. We begin a new phase of your preparation for direct voice. These last few weeks we will be with you more intensely and we ask that you pray more fervently for our presence and for the presence of God’s Love within your souls. For now we forge this link of commitment and rapport and bring to you a condition of love that will uplift and help you in your daily routines, that you may feel more connected to God.
 

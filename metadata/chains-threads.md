@@ -8,7 +8,7 @@ description: >
   file per thread. Companion to chains-log.md, which holds the rules for the
   chronological per-message evidence. This layer is NOT generated and NOT a
   schema. Nothing here is final.
-last_updated: 2026-12-13
+last_updated: 2026-12-16
 status: working notes only, do not generate from this file
 companion: chains-log.md
 ---
@@ -457,6 +457,8 @@ only stating it.
   assisting you, beloved souls"; 2017-10-30-af-gandhi, "I will continue to
   support you in whatever way I can and many, many others are also with you";
   2017-10-31-af-augustine, "We can indeed accompany you wherever you go";
+  2017-11-01-af-seretta-kem, "We are working every minute of every hour of
+  every day on your behalf";
   2017-12-14-af-jesus, "you shall be accompanied by the angels with every
   step"; 2017-12-18-af-martin-luther, "We will be with you, beloved souls, in
   all your efforts";
@@ -1034,6 +1036,27 @@ Recurring observations recorded but not penned as candidate threads.
   outward direction as well, which bears on the same fence. A decision is
   wanted at build time on whether the lattice becomes a thread or stays a
   layer.
+
+- **The body made ready for Direct Voice.** In the Direct Voice messages the
+  spirits work on the circle's bodies and ask the circle to care for them,
+  and they give a reason: the work needs ectoplasm, and "The element of
+  ectoplasm is contained within every cell of the human body"
+  (2017-06-23-af-seretta-kem). Their advice on food and health is for that
+  and for strength, "One is to enhance the availability of ectoplasm within
+  each cell of your body and the other is to create within you a stamina and
+  strength so that you may travel this world bringing these truths to
+  mankind" (2017-07-06-af-seretta-kem). The spirits do their part as the
+  circle prays, "We are able to blend your chemicals as you sit as you do at
+  this time in prayer together" (2017-10-01-af-seretta-kem), and name what
+  to take, "phosphorus, calcium and chlorophyll" (2017-10-08-af-seretta-kem).
+  2017-11-01-af-seretta-kem has them making "various adjustments within your
+  bodies," with a sitting held "within the dark room in your sleep state."
+  This is the body and the gift of Direct Voice, not the body and the Love
+  (curator's reading, 2026-12-16), so it stays apart from the 2015 pattern
+  note at 2015-03-29-af-seretta-kem, the body as a partner in soul work.
+  `the-gift-and-the-channel` holds only that the gift waits on the body,
+  among other things. Pen it if a message argues something about the body
+  and the gift, rather than giving instructions.
 
 ---
 

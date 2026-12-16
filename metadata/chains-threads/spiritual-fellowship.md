@@ -49,6 +49,12 @@
   things its own way, so the truth is settled by what the circle receives in
   prayer together, "It is the experience of receiving this blessing together
   that affirms the Truth."
+  2017-11-01-af-seretta-kem adds what one seeker gives another by saying the
+  beauty they see in them, "This is so important that you express what you
+  see, the beauty within one another," since the words can heal, "the power
+  to heal and to comfort, to uplift and to encourage," and help each one see
+  themselves as the others do, "to see yourselves in this light, this
+  beautiful loving light."
   Elaborations, what it costs and what prevents it. 2015-06-15-af-joseph-smith
   defines what a church actually is, which the Foundation does not attempt,
   not a building, an institution or a label but "a true church, a church of
