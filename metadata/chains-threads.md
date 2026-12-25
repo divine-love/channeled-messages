@@ -458,7 +458,8 @@ only stating it.
   support you in whatever way I can and many, many others are also with you";
   2017-10-31-af-augustine, "We can indeed accompany you wherever you go";
   2017-11-01-af-seretta-kem, "We are working every minute of every hour of
-  every day on your behalf";
+  every day on your behalf"; 2017-11-02-af-goldie, "I will hold your hand
+  because I love you so";
   2017-12-14-af-jesus, "you shall be accompanied by the angels with every
   step"; 2017-12-18-af-martin-luther, "We will be with you, beloved souls, in
   all your efforts";
@@ -1055,8 +1056,15 @@ Recurring observations recorded but not penned as candidate threads.
   (curator's reading, 2026-12-16), so it stays apart from the 2015 pattern
   note at 2015-03-29-af-seretta-kem, the body as a partner in soul work.
   `the-gift-and-the-channel` holds only that the gift waits on the body,
-  among other things. Pen it if a message argues something about the body
-  and the gift, rather than giving instructions.
+  among other things. Curator's ruling, 2026-12-16: the body messages for
+  Direct Voice are to have a thread of their own, since
+  `the-gift-and-the-channel` is about any gift God gives a soul and Direct
+  Voice is one special gift a circle has prayed for over many years. Read
+  them all together once the 2017 messages are done, when cataloguing reaches
+  2018 (the curator expects more at the retreat), and look again then
+  at the body records in `the-gift-and-the-channel` (2017-05-25-af-seretta-kem
+  in part, 2017-10-29-af-lotus-blossom, 2017-11-01-af-seretta-kem). Some
+  messages may bear on both this and the body as a partner in soul work.
 
 ---
 
