@@ -26,7 +26,7 @@ Please open my soul to an inflowing of Your Love. I am here to be with You and k
 
 ## About This Prayer
 
-This prayer was received by James Padgett (1914–1922) and is referenced throughout the Divine Love messages as a powerful and recommended starting point for those new to the path. It is not a ritual or a formula but an expression of the soul's longing for God's Love.
+This prayer is not a ritual or a formula but an expression of the soul's longing for God's Love.
 
 ---
 

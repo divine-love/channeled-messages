@@ -68,8 +68,9 @@ What it builds:
       messages by date, with a description from GATHERING_DESCRIPTIONS
   Find Your Way/Spirits Index.md, Mediums Index.md, Gatherings Index.md
       one alphabetical list each, linking every spirit, medium and gathering
-  Find Your Way/Prayers.md          every spirit-given prayer in
-      content/practices, by date, linked to its own page
+  Find Your Way/Prayers.md          the Prayer for Divine Love pages, then
+      every spirit-given prayer in content/practices, by date, each linked
+      to its own page
   Subjects/<Name>.md, Spirits/<Display Name>.md, Collections/<Name>.md
       category hub pages, FILENAMED BY DISPLAY NAME so the explorer,
       graph, and quick switcher read in human language (no plugin needed
@@ -2139,9 +2140,24 @@ def main():
                         f"- [[Practices/{pf.stem}|{pfm.get('title', pf.stem)}]], "
                         f"from [[Spirits/{sname}|{sdisp}]], "
                         f"{pfm.get('date_received', '')}"))
-    lines = ["# Prayers", "",
-             "Prayers the spirits have given in the messages, each on its own "
-             "page with a link to the message it came from.", ""]
+    lines = ["# Prayers", ""]
+    # The Prayer for Divine Love pages carry no front matter, so they are
+    # named here, the modern version first.
+    pdl = [(stem, label) for stem, label in (
+        ("prayer-for-divine-love-dlsf", "The Prayer for Divine Love"),
+        ("prayer-for-divine-love-padgett-contemporary",
+         "Padgett's Prayer in Contemporary Language"),
+        ("prayer-for-divine-love-original", "The Original Version, 1916"),
+    ) if (CONTENT_DIR / "practices" / f"{stem}.md").exists()]
+    if pdl:
+        lines += ["## The Prayer for Divine Love", "",
+                  "The prayer at the heart of this path, asking God for His "
+                  "Love.", ""]
+        lines += [f"- [[Practices/{stem}|{label}]]" for stem, label in pdl]
+        lines += [""]
+    lines += ["## Prayers from the Messages", "",
+              "Prayers the spirits have given in the messages, each on its own "
+              "page with a link to the message it came from.", ""]
     lines += [e for _d, e in sorted(prayers)] + [""]
     (VAULT / FIND_DIR / "Prayers.md").write_text("\n".join(lines), encoding="utf-8")
 

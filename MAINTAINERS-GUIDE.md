@@ -279,7 +279,7 @@ The same holds for an essential-teaching category, with `metadata/essential-teac
 | `@spirit[Augustine]`, `@medium[Al Fike]`, `@collection[Two Paths]` | A link to that spirit's, medium's or collection's page |
 | `{messages}`, `{subjects}` | The current number of messages or subjects |
 
-To change which messages Begin Here offers, change the message ids in `begin-here.md`. Their titles and doors follow by themselves.
+To change which messages Begin Here offers, change the message ids in `begin-here.md`. Their titles and doors follow by themselves. The prayers and quotations in the sections above them are copied word for word from the messages, so if a message's text is corrected, correct them there too.
 
 ---
 

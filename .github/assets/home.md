@@ -27,6 +27,9 @@ which way to turn, [[Begin Here]]. It is a short page of a few
 messages, chosen so that a first visit may be spent reading rather than
 searching.
 
+If you would like to pray now,
+[[Begin Here#How to Pray for Divine Love|here is how]].
+
 When you are ready to go further, here are three paths.
 
 If you would rather feel your way through the archive than study your way
@@ -94,4 +97,4 @@ Souls gather in prayer, asking for the inflowing of God's Love. The circles are 
 be prepared beforehand except the longing itself, which you almost certainly
 carry already, or you would not have read this far.
 
-Come and pray with us: [divinelovesanctuary.com](https://divinelovesanctuary.com/).
+Come and pray with us: [divinelovesanctuary.ca](https://divinelovesanctuary.ca/).
