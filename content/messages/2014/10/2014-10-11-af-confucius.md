@@ -37,6 +37,7 @@ questions:
   - "How does Divine Love lead to at-onement with God?"
 related_messages:
   - 2014-10-11-af-judas
+  - 2019-04-16-af-matthew
 audio_url: ""
 canonical_url: "https://divinelovesanctuary.com/you-will-never-feel-the-pain-of-being-alone-when-you-possess-gods-love/"
 notes: ""
@@ -48,7 +49,7 @@ excerpt: >
 door: >
   The loneliness you feel is a signpost pointing toward the Love that ends it.
 collections: ["Two Paths"]
-last_edited: 2026-11-20
+last_edited: 2026-12-25
 ---
 
 God bless you, beloved souls, Confucius has come to see you and pray with you this day. Yes, my daughter (B), I did indeed call you to this group, for your soul longed to be a part of this beloved circle and to come to know more fully the Father's Love within you and to receive ever more of this blessing. Welcome all of you travelers who have come some distance to be together in love. Dear and beloved group, welcome. Indeed your souls long to be together in this way in light, in this beloved light of God's touch.

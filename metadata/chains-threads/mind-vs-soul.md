@@ -306,7 +306,10 @@
   soul are in alignment with this. For there are still parts within you that
   are not";
   2018-09-30-af-augustine, the joined state promised rather than described,
-  "merging mind and soul into one harmonious and powerful being."
+  "merging mind and soul into one harmonious and powerful being";
+  2019-04-16-af-matthew, the soul working to turn the mind toward love, "how
+  your souls wish to influence the biases and thoughts of your mind and turn it
+  to love."
   The rest are sightings, search-level adjacencies, and the anti-double-count
   records that sit with their own member lines.
   Structural note: the thread carries two pictures of the mind and should keep

@@ -91,7 +91,9 @@
   the one thing in the way, "the only thing that stands in the way of this
   healing, this journey towards harmony, are your insistence upon holding on
   to error and darkness"; 2018-07-22-af-seretta-kem, "God and His angels will
-  respond accordingly for your choice is all powerful."
+  respond accordingly for your choice is all powerful";
+  2019-04-16-af-matthew, "God does not force anything upon you. God waits for
+  your choice and your desire to manifest in alignment with His Will."
   Witnesses, the assistance gate. 2015-03-23-af-goldie, help given on the
   asking, "Ask for help, and I know that you do, help will be given";
   2016-09-14-af-augustine, help gated on the

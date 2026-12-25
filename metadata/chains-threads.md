@@ -468,7 +468,8 @@ only stating it.
   shall always be accompanied by an angel"; 2019-02-18-af-augustine, "We will
   be with you clearly and powerfully in your life"; 2019-02-27-af-andrew,
   "every soul who desires to be guided is blessed and accompanied by an angel
-  or many angels." And Jesus assigns Celestial spirits as guides to mortals
+  or many angels"; 2019-04-16-af-matthew, "He sends His Angels amongst you so
+  that you are never alone." And Jesus assigns Celestial spirits as guides to mortals
   who walk the path of Love: 2017-05-19-af-laila, given to a group as its
   protector, "He has asked me to be your protector"; 2017-07-09-af-matthew, a
   council of angels appointed to a circle and a guide named for each member,
@@ -629,6 +630,23 @@ only stating it.
   conditions; here it is the two held together, living among people and not
   belonging to their conditions, as any seeker lives all the time. Mint when a message
   develops how a soul lives in the world without being of it.
+- `love-ends-loneliness`, the Divine Love itself ends a soul's loneliness. A
+  soul without the Love feels alone, and in its longing it can turn to God →
+  the Love comes in and the soul begins to know that God is present → once it
+  knows this, it cannot feel alone, whatever company it has → and it can carry
+  the Love to others who feel alone. Seen: 2014-10-11-af-confucius, on where
+  the loneliness comes from and how it ends, "For without it, the souls of
+  mankind feel alone," until the soul will "reach out to the Creator and find
+  what it needs to truly know it is not alone"; and 2019-04-16-af-matthew, on
+  why it ends, "when this Love increases and grows within your soul, you cannot
+  feel alone," with the seeker then sent to those who are lonely, "because so
+  many feel isolated, so many feel unloved." Fenced from
+  `divine-accompaniment`, the angels who come to be with the seeker; from
+  `spiritual-fellowship`, what the company of other seekers gives; and from
+  `prayer-soul-longing`, the longing that rises from the loneliness. Here it is
+  the Love within the soul that ends it. Mint when a message develops how the
+  Love ends loneliness, or when a soul tells of its own loneliness ending this
+  way.
 - `love-retained-in-the-channel`, a portion of the love that passes through a
   serving channel is retained and accumulates, so serving others is also how
   the servant grows. Seen: 2015-03-29-af-mary, in a general form ("As you give
@@ -645,7 +663,9 @@ only stating it.
   2017-10-20-af-confucius has the servant filled rather than used up, "you
   will not be depleted but you will be replenished and uplifted," and gives
   the reason as a law, "when you serve in love you receive in love," again
-  without saying how the love is kept. The law these messages state is the
+  without saying how the love is kept. 2019-04-16-af-matthew has giving bring
+  more, "The more love that you give," "the greater will be the blessing upon
+  you," again without saying how. The law these messages state is the
   Law of Give and Receive, a subject in (metadata/subjects.yml).
   Fenced from
   `bell-toll-instrumentality` (what radiates outward) and `healing-channel`
@@ -1042,7 +1062,10 @@ Recurring observations recorded but not penned as candidate threads.
   sitting together and by praying for the other "wherever they be in the
   world," energized by God, and joined into "a lattice that will encompass the
   world," which "will change the conditions of this world." That is the
-  outward direction as well, which bears on the same fence. A decision is
+  outward direction as well, which bears on the same fence. 2019-04-16-af-matthew
+  has it made stronger by ordinary contact as well as by prayer, "As you reach
+  out and connect with others, you increase the weave and complexity of this
+  lattice." A decision is
   wanted at build time on whether the lattice becomes a thread or stays a
   layer.
 

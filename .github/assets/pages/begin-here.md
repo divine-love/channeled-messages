@@ -11,7 +11,7 @@ receive His Divine Love, at any time. You can do it right now.
 1. Find a quiet place where you will not be interrupted.
 2. Set your worries aside.
 3. Reach out to God with your feelings. With the sincere and earnest desire of your heart, ask for His Love, the way you would wish for something you desperately want. Ask as though you were standing before Him, with His loving gaze upon you. His Love can heal every wound, every hurt, and every bit of pain within your soul.
-4. Let your longing do the asking. You don't need words; your heartsong is enough. As @spirit[Keea Atta Kem] says in @message[2018-07-30-af-keea-atta-kem], "It is not so much the words of a prayer that are important, but the feelings and longings that come with it as this truly reaches God." If you would like words, use your own, or these from @spirit[Augustine]:
+4. Let your longing do the asking. You don't need words; your heartsong is enough. As @spirit[Keea Atta Kem] says in her message about @message[2018-07-30-af-keea-atta-kem], "It is not so much the words of a prayer that are important, but the feelings and longings that come with it as this truly reaches God." If you would like words, use your own, or these from @spirit[Augustine]:
 
    *"Dear God, I wish to be close to you; to know you; to receive this great Love, and to be healed by it; awakened by it."*
 
@@ -86,7 +86,7 @@ world and the challenges that you may face."
 Bring God your pain just as it is. If feelings rise, let them come, and give
 them to Him. In @message[2015-08-18-af-augustine], Augustine also says, "when
 you feel burdened and worried, cry out to your Heavenly Father and ask Him to
-help you through these difficulties."
+help you through these difficulties." This is the path towards healing.
 
 Come and pray with us. People gather online several times a week to pray for
 God's Love, and you are welcome just as you are. You can join a circle or pray

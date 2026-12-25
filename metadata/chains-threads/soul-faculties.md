@@ -131,7 +131,9 @@
   souls grow, you will know immediately what is in harmony with God's
   creation";
   2018-12-17-af-mary, "The soul has its own faculties and abilities to
-  perceive and reason and know truth."
+  perceive and reason and know truth"; 2019-04-16-af-matthew, the awakened
+  soul able to know that God is present, "For the understanding and acceptance
+  and knowing of God’s Presence comes as your souls are awakened in Love."
   Fences. Against `mind-vs-soul`: that thread argues that the two
   consciousnesses differ in kind and only one can know God; this one argues
   what the awakened soul can do. Against `knowing-your-own-soul`: that thread
