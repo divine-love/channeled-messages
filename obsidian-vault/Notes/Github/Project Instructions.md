@@ -2,7 +2,7 @@
 
 # For use as project knowledge in Claude conversations
 
-# Last updated: 2026-12-12
+# Last updated: 2026-12-25
 
 # THE REPOSITORY IS CANONICAL. These instructions carry only what the repo
 
@@ -62,7 +62,7 @@ For published messages: the curator sends the URL; fetch and verify against the 
 
 - Order of work: messages are not added in date order. The curator chooses each message, so any year may have gaps, and messages arrive at both ends of the archive and in the middle. Never describe the work as a "catch-up" or say where it "resumes". Before cataloguing, check the index for a collision rather than assuming a message is new because of its date
 - Chains reading: every message in the archive should end up with a log entry. The messages still to be read for chains are exactly those with no entry in `metadata/chains-log/`; compare the log headings with `content/messages/` to list them
-- Chains layer: 50 minted threads, each with its own roster file; 22 candidates in the holding pen; 1 pattern recorded and not penned. All validator debt counters are at 0, so a newly minted thread needs its registry row, its roster file and its `CHAIN_GROUPS` entry in `generate_vault.py` in the same commit
+- Chains layer: 50 minted threads, each with its own roster file; 22 candidates in the holding pen; 2 patterns recorded and not penned. All validator debt counters are at 0, so a newly minted thread needs its registry row, its roster file and its `CHAIN_GROUPS` entry in `generate_vault.py` in the same commit
 - Chains layout (split 2026-11-14): `chains-log.md` and `chains-threads.md` hold the rules, registry, holding pen, patterns and open questions; entries are in `metadata/chains-log/` by year, rosters in `metadata/chains-threads/` by slug. `chains_io.py` reads them together for `validate_chains.py` and `generate_vault.py`. `last_updated` is carried by the two front-door files only
 - Context notes are retired (2026-11-20): the log holds only what develops threads. Older context notes stay until the context-note audit moves them (see Deferred); the validator still accepts the kind until then
 - Quotes in context: every record on the thread pages, the published Threads and the unpublished Threads (working) alike, has a fold-out showing the paragraph its quoted words come from. On the published pages it is closed until opened and ends with "Read the whole message →"; the pages still never link to a passage (curator's decision, 2026-12-06). `generate_vault.py` reports how many quoted passages it could not locate; that number is 0 and should stay 0
@@ -92,6 +92,13 @@ For published messages: the curator sends the URL; fetch and verify against the 
 - The Law of Give and Receive is a subject (2026-12-11; the curator's name for it, not "Giving and Receiving"): the more a soul gives in love, the more it receives. Raise every message that teaches it
 - Excerpts (2026-12-11): an excerpt in the spirit's words must be exactly the message's words, so that what was spoken is never changed. The plan and list are in the project doc `claude/excerpt-review.md`; until `schema.md` is changed, apply the rule to every message touched
 - Descriptions are about the message; details of the spirit's earth life go in the spirit file
+- Keywords (2026-12-13): keep the number of keywords, but each one short, three words or fewer, and not a long phrase already in the message text
+- `the-gift-and-the-channel` is about any gift God gives a soul (curator's word, 2026-12-16); Direct Voice is one special gift a circle has prayed for over many years
+- The body made ready for Direct Voice is a recorded pattern (2026-12-16) and is to become its own thread. Add each new body message to its Patterns entry and tell the curator. When cataloguing reaches the 2018 messages, remind her and read the body messages together (the handoff, Next, says how)
+- `in-the-world-not-of-it` holds the two halves together, living among people and not belonging to their conditions; it is fenced from `earth-conditions-and-prayer` too (2026-12-13). A message giving one half alone is a sighting
+- `unique-in-harmony` covers differences of person as well as of tradition (2026-12-13)
+- A Direct Voice sitting whose source title has no "(DV)" may still be one: ask the curator. If she does not know, leave `gathering` blank (2017-11-02-af-jesus)
+- Thomas Aquinas has a spirit file (2026-12-13)
 - `god-uses-you-unseen` (penned 2026-12-09 from Patterns): God uses a person who has chosen to serve Him in ways the person cannot see; raise any message that develops it
 - `testing-truth-with-god` (penned 2026-12-07 from Patterns): a truth is tested in the soul with God, not settled by other people; raise any message that develops it
 - Prayer for one person belongs in `prayer-changes-world-conditions` (ruling 2026-12-06): prayer sets the same laws working whether it is for one person or for many
@@ -113,6 +120,6 @@ For published messages: the curator sends the URL; fetch and verify against the 
 - The `two-paths` Capstone is a two-way build-time choice (2016-05-02-af-andrew, which holds the role, and 2018-05-12-af-luke, which names the at-onement gate)
 - The `earth-conditions-and-prayer` remedy wording (daily prayer, widened by messages to love in ordinary contact, joy, and the standing alliance with Heaven) is settled once at build, per that roster's structural note
 - Excerpt review: the schema ruling, a validator check, then the fixes in approved batches (303 messages on 2026-12-12; see `claude/excerpt-review.md`)
-- Site speed: a re-timing of thewayofdivinelove.com was scheduled for 2026-12-09 and put off; do it with the curator at the start of a session (the handoff says how), check whether the server still preloads "Home.md.md", and let her decide on trimming the 5.2 MB site index
+- Site speed: timed 2026-12-13 (the home-page preload is fixed and the index loads quickly; see the handoff). The curator left the trimming of the 5.2 MB site index for later
 - Doors written before the door standard as quoted lines from the message are now visible on the essential-teaching pages; a review pass when the curator wants one
 - Obsidian vault: regenerate with `python .github/scripts/generate_vault.py` after commits; vault is derived and disposable; .obsidian/ and Notes/ are preserved; obsidian-vault/* is gitignored except Notes/
