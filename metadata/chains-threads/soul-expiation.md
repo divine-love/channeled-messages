@@ -157,7 +157,10 @@
   quickly, do not linger upon these conditions"; 2017-11-01-af-seretta-kem,
   the old conditions going as the new soul comes, "You continue to strip away
   those old conditions which do you no good," looking toward "the reborn soul
-  that is coming within you."
+  that is coming within you"; 2017-11-02-af-seretta-kem, the spirits helping
+  the cleansing, "we are working with you day and night that you may slough
+  off those conditions that are not conducive to the opening of this Light
+  and gift."
   Structural note: the members mostly describe the process and its pain.
   2016-05-16-af-keea-atta-kem describes the completion, "all that is not in
   harmony with God's Love will fall away from you and your souls are redeemed

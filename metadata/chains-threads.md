@@ -460,6 +460,7 @@ only stating it.
   2017-11-01-af-seretta-kem, "We are working every minute of every hour of
   every day on your behalf"; 2017-11-02-af-goldie, "I will hold your hand
   because I love you so"; 2017-11-02-af-jesus, "I am with you always";
+  2017-11-02-af-seretta-kem, "Seretta Kem is by your side";
   2017-12-14-af-jesus, "you shall be accompanied by the angels with every
   step"; 2017-12-18-af-martin-luther, "We will be with you, beloved souls, in
   all your efforts";
@@ -929,6 +930,10 @@ only stating it.
   present different perspectives which all may readily perceive," their
   unique qualities making "the wonderful texture of Heaven," without quite
   saying that the differences themselves make the Truth fuller.
+  2017-11-02-af-seretta-kem has each member on a different path to one
+  place, "a slightly different trajectory and path to come to that one place
+  of unity," and "Each of you is unique," without saying the differences make
+  the Truth fuller.
   Fenced from `divine-love-without-knowing`, which is reception without the
   mind's understanding; from `judgment-to-love`, which is what to do with the
   impulse to judge; and from `religious-error`, which is the error a tradition
@@ -1055,6 +1060,9 @@ Recurring observations recorded but not penned as candidate threads.
   to take, "phosphorus, calcium and chlorophyll" (2017-10-08-af-seretta-kem).
   2017-11-01-af-seretta-kem has them making "various adjustments within your
   bodies," with a sitting held "within the dark room in your sleep state."
+  2017-11-02-af-seretta-kem, "we are blending chemicals amongst you," with
+  "many energies and elements involved in preparing you for the development
+  of this gift."
   This is the body and the gift of Direct Voice, not the body and the Love
   (curator's reading, 2026-12-16), so it stays apart from the 2015 pattern
   note at 2015-03-29-af-seretta-kem, the body as a partner in soul work.

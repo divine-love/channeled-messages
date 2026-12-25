@@ -105,6 +105,11 @@
   it, all growing as the circle gives itself to God's Will, "As you continue
   to commit deeply with the Will of God, so these Truths, these gifts and His
   Love shall be expressed in ever deeper measure with each one of you";
+  2017-11-02-af-seretta-kem has the gift wait on a bond with the spirits who
+  will speak through it, "it is important that you establish these bonds
+  with those beautiful spirits and angels who wish to speak," since the gift
+  comes out of that bond, "For in this connection of Love and response and
+  trust that is building, will come powerful manifestations and this gift";
   2018-07-22-af-seretta-kem puts the example before the gift, "For you cannot
   bring forth a gift, however remarkable it is, without truly being an
   example of the truth," with the old patterns in the way, "these old issues

@@ -48,7 +48,8 @@
   say that it does indeed want to know, but it is an illusion";
   2017-11-02-af-jesus, "your desires and your prayers have touched God," with
   what the soul wants being to serve, "This is what you truly desire within
-  your souls."
+  your souls"; 2017-11-02-af-seretta-kem, soul and mind wanting the same
+  thing, "May your souls yearn for this, may your minds come to desire this."
   Fences. Against `mind-vs-soul`: that thread is which part of a person knows
   the truth and receives the Love; this one is how what a person wants shapes
   what their life becomes. 2017-09-20-af-augustine is an Elaboration there,

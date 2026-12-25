@@ -60,6 +60,8 @@
   other people, "you put up your shields to protect yourselves," and taken
   off in front of them, "Let down your cloak and be open and awake with one
   another."
+  2017-11-02-af-seretta-kem, "You continue to shed those old cloaks of
+  understanding and feeling."
   2017-12-12-af-seretta-kem has the armour as what seals the soul off from
   God, with God still finding a way in, "these encrustations are like an armor
   protecting the soul and sealing off the soul from God. Yet God may find a

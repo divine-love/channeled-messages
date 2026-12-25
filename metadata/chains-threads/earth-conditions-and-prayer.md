@@ -78,7 +78,11 @@
   intrusion of negative forces trying to draw you away from your purpose";
   2017-10-22-af-augustine, the world's conditions made by its own thinking,
   "is not real except that the thought conditions that prevail within this
-  world make it real";
+  world make it real"; 2017-11-02-af-seretta-kem, the world working against
+  the seeker, "very little here encourages what it is that you seek to do,"
+  met by staying near the angels, "You must be close to the angels, to the
+  higher spirits who will carry you and protect you and enshroud you in
+  Light";
   2018-06-18-af-matthew.
   Structural note: the remedy wording is under pressure from three
   directions, none of them a prayer practice. The registry line says daily

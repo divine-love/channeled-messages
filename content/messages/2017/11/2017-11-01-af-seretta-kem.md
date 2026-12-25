@@ -44,6 +44,7 @@ related_messages:
   - 2017-10-01-af-seretta-kem
   - 2017-10-08-af-seretta-kem
   - 2017-10-29-af-lotus-blossom
+  - 2017-11-02-af-seretta-kem
 audio_url: ""
 canonical_url: ""
 notes: ""
@@ -55,7 +56,7 @@ door: >
   When you tell another person the beauty you see in them, you do more than
   encourage them. You help them heal and see themselves in a loving light.
 collections: ["Service & Mission"]
-last_edited: 2026-12-16
+last_edited: 2026-12-25
 ---
 We continue to make various adjustments within your bodies, bringing different chemicals into your physical bodies and spirit body preparing for the direct voice. Some of you have felt physical changes within you. This is our doing, our efforts to bring a harmony within your bodies that may be utilised to create the conditions necessary for direct voice. You have also felt the uplifting conditions which are placed in this beautiful sanctuary and this shall continue to be. We will continue to uphold you and to support you. We are working every minute of every hour of every day on your behalf. When you are in your sleep state we continue to work. In fact, there is one more session within the dark room in your sleep state and this is helping to facilitate the advancement of the direct voice conditions.
 

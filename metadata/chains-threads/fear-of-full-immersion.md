@@ -77,7 +77,9 @@
   real requirement, promotable if a message develops that difference;
   2017-11-02-af-jesus, the fears put aside, "you have indeed put aside your
   fears," and the self given over, "release yourselves to this powerful
-  blessing";
+  blessing"; 2017-11-02-af-seretta-kem, the flood met without fear, "It is
+  for you to stand in front fearless as the barriers break and the Love pours
+  upon you";
   2018-07-22-af-seretta-kem, the feared loss reaching existence itself, "there
   is such fear that without this you will not continue to exist," with the
   call to live this Love "not in half measure, not in three quarters measure
