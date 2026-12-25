@@ -47,7 +47,10 @@
   many blessings, a great boon to your soul"; 2017-11-01-af-seretta-kem, joy
   kept free of the world, "This is the optimal condition, beloved souls, to
   be in this state of joy," and "to not allow the material conditions or any
-  worries or concerns" to break into it.
+  worries or concerns" to break into it; 2017-11-02-af-jesus, the season as a
+  time for the gifts, "you, my beloved souls, have put aside your earthly
+  cares and duties to be a part of this beautiful time of awakening and
+  development of your gifts."
   Fences. Against `in-the-world-not-of-it` (holding pen): that is how any
   seeker lives among people all the time; this thread is a season held apart
   for one work. Against `vanguards-of-change`: its release of burdens is for

@@ -40,7 +40,7 @@ questions:
   - "Is serving God a sacrifice?"
   - "How do I know my soul is awakening?"
   - "What does the Bible say about pride in spiritual gifts?"
-related_messages: ["2017-05-25-af-seretta-kem", "2017-06-14-af-augustine", "2017-10-08-af-seretta-kem", "2017-11-01-af-seretta-kem"]
+related_messages: ["2017-05-25-af-seretta-kem", "2017-06-14-af-augustine", "2017-10-08-af-seretta-kem", "2017-11-01-af-seretta-kem", "2017-11-02-af-jesus"]
 audio_url: ""
 canonical_url: ""
 notes: ""
@@ -53,7 +53,7 @@ door: >
   The voice from spirit is not the message. It is the knock at the door, so
   that the Truth can be heard.
 collections: ["Service & Mission"]
-last_edited: 2026-12-16
+last_edited: 2026-12-25
 ---
 Yes, we have gathered you all together this night as you continue to make this appointment together to receive guidance regarding the preparations for direct voice. You are coming close to that time when you are together. Now is the time to be diligent, to make the utmost efforts to prepare yourselves for this time of prayer and development for it is coming quickly. It is important that you continue your daily prayers, to place foremost in your thoughts this effort that you are about to make, to be focused, to acknowledge your inner commitment to God, to this inner light of divine love, to all the blessings that are coming and all the possibilities that you have accepted in your life. With each day, you shed a little more of those conditions that inhibit the flow of love and obstruct the energies that are required to develop the direct voice. Each day you allow a certain portion of these conditions to fall away and accept joyfully God’s call to receive His blessing of Love.
 

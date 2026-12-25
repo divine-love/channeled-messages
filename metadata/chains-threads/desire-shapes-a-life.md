@@ -45,7 +45,10 @@
   2017-10-25-af-seretta-kem, the letting go of old hurts resting on the
   desire, "But it is determined by your desire, your willingness to let go,"
   with what the mind says it wants not the true wanting, "Often your mind may
-  say that it does indeed want to know, but it is an illusion."
+  say that it does indeed want to know, but it is an illusion";
+  2017-11-02-af-jesus, "your desires and your prayers have touched God," with
+  what the soul wants being to serve, "This is what you truly desire within
+  your souls."
   Fences. Against `mind-vs-soul`: that thread is which part of a person knows
   the truth and receives the Love; this one is how what a person wants shapes
   what their life becomes. 2017-09-20-af-augustine is an Elaboration there,

@@ -28,7 +28,10 @@
   "this is always an indication that it is Divinely guided";
   2017-10-31-af-augustine, compassion felt deep within as a sign of the soul
   at work, "when you can feel this from deep within you, this is an
-  indication of how in touch you are with your soul".
+  indication of how in touch you are with your soul";
+  2017-11-02-af-jesus, joy as the sign of coming near to what God wants, "when
+  you come close to this you feel the joy welling up within you, knowing that
+  you are getting close."
   Fences. The thread is defined by its argument, not by the image of joy (the
   argument-not-image ruling). Joy the Love gives or promises does not belong,
   only a feeling offered as something to read: 2016-11-27-af-confucius and

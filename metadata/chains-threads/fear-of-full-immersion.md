@@ -75,6 +75,9 @@
   conditions within your souls that are not in harmony with God," where the
   Foundation treats vulnerability as an imagined loss and Jesus treats it as a
   real requirement, promotable if a message develops that difference;
+  2017-11-02-af-jesus, the fears put aside, "you have indeed put aside your
+  fears," and the self given over, "release yourselves to this powerful
+  blessing";
   2018-07-22-af-seretta-kem, the feared loss reaching existence itself, "there
   is such fear that without this you will not continue to exist," with the
   call to live this Love "not in half measure, not in three quarters measure

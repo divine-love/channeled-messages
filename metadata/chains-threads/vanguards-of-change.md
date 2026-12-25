@@ -137,6 +137,9 @@
   who are leaders in this world and known well in this world";
   2017-10-21-af-mary, the going done humbly, "God will ensure that you are in
   the places you are meant to be with the souls who await you";
+  2017-11-02-af-jesus, the circle used "in many ways upon many journeys in
+  this world," as "a purveyor of His Plan for the salvation of mankind," once
+  they "unburden yourselves, so you may fly freely";
   2018-06-18-af-matthew carries the vanguard title as its door, "You are the
   vanguards seeking to move forward... into a new dawn of Love and Truth that
   God intends for this world," with the circle cast as explorers rather than

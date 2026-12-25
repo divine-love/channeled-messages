@@ -119,6 +119,9 @@
   "You can pray for each individual soul however and pray that they may
   recognize that desire within them and turn that desire in prayer to receive
   this gift of Love."
+  2017-11-02-af-jesus, Jesus and the angels praying for the circle, "there
+  are many thousands of angels who do the same," with the peace the circle
+  feels "the benefit of the prayers that are given on your behalf."
   Fences. Against `earth-conditions-and-prayer`: that thread is defensive, the
   darkness-field met by prayer for respite and protection; this one looks
   outward, prayer sent out to change conditions and souls elsewhere. Sightings

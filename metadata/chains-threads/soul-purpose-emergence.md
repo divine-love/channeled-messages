@@ -129,6 +129,9 @@
   become evident and easily accessed"; 2017-10-29-af-lotus-blossom, the
   gifts coming out as the soul makes room for them, "As you create the
   environment within you, so these gifts begin to emerge";
+  2017-11-02-af-jesus, the purpose known by being clear and earnest, "Be
+  clear on what it is you wish to do in this world and in this earnestness,
+  you will know your purpose";
   2019-04-07-af-augustine has the gifts hidden within
   and blocked from awareness by the mind, which "will become self-evident and
   will grow and grow" as the soul awakens, the registry's own word for the

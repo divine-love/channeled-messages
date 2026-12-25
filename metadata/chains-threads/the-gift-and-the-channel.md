@@ -100,6 +100,11 @@
   "these energetic and physical aspects of yourselves," and with body, mind
   or soul out of order "there is no possibility to have this gift come to the
   fore";
+  2017-11-02-af-jesus makes the gift one of many, "but one blessing amongst
+  many," with speaking, healing and hearing "the Voice of God in you" beside
+  it, all growing as the circle gives itself to God's Will, "As you continue
+  to commit deeply with the Will of God, so these Truths, these gifts and His
+  Love shall be expressed in ever deeper measure with each one of you";
   2018-07-22-af-seretta-kem puts the example before the gift, "For you cannot
   bring forth a gift, however remarkable it is, without truly being an
   example of the truth," with the old patterns in the way, "these old issues

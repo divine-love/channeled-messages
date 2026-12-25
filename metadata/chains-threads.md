@@ -8,7 +8,7 @@ description: >
   file per thread. Companion to chains-log.md, which holds the rules for the
   chronological per-message evidence. This layer is NOT generated and NOT a
   schema. Nothing here is final.
-last_updated: 2026-12-16
+last_updated: 2026-12-25
 status: working notes only, do not generate from this file
 companion: chains-log.md
 ---
@@ -459,7 +459,7 @@ only stating it.
   2017-10-31-af-augustine, "We can indeed accompany you wherever you go";
   2017-11-01-af-seretta-kem, "We are working every minute of every hour of
   every day on your behalf"; 2017-11-02-af-goldie, "I will hold your hand
-  because I love you so";
+  because I love you so"; 2017-11-02-af-jesus, "I am with you always";
   2017-12-14-af-jesus, "you shall be accompanied by the angels with every
   step"; 2017-12-18-af-martin-luther, "We will be with you, beloved souls, in
   all your efforts";
@@ -618,6 +618,9 @@ only stating it.
   you move amongst as you come from this sanctuary to the outside world,"
   which is the not-of-it half alone, the ground of
   `earth-conditions-and-prayer`, with nothing on living among people.
+  2017-11-02-af-jesus gives the other half alone, "As you walk amongst your
+  brethren in this world," as lights among them, with nothing on not
+  belonging to the world's conditions.
   Fenced from
   `vanguards-of-change`, where the phrase serves a commission to go wherever God
   guides, from `a-time-apart`, a season held apart for one work, and from

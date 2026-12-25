@@ -180,7 +180,9 @@
   comes from the soul rather than from what the mind works out, "it comes
   from your soul, it comes from the light and love from within your soul";
   2017-11-01-af-seretta-kem, "Do not allow your minds to interfere with what
-  your soul already knows and is expressing in the world."
+  your soul already knows and is expressing in the world";
+  2017-11-02-af-jesus, "your mental biases and come to that place of true
+  understanding of soul."
   Governance:
   2015-01-05-af-andrew, the soul allowing the cleansing while the mind
   "resists and wishes to have control over these stray emotions and confusing

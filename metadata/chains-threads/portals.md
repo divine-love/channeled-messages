@@ -56,6 +56,9 @@
   for Direct Voice, "this portal to bring about the communication that we so
   desire to bring to this world," to be weighed beside the Objection-removed,
   which says communication needs no portal.
+  2017-11-02-af-jesus has the circle as the ones who opened them, "You have
+  opened the lines of communication and the portals of light," and resolves
+  as 2017-02-23-af-andrew does.
   Witnesses, the doctrine's clauses instanced. 2016-07-25-af-seretta-kem, a
   temporary portal per the Foundation's clause; 2016-08-26-af-brother-mandus,
   maintenance; 2016-08-26-af-jesus, replication and the precondition;
