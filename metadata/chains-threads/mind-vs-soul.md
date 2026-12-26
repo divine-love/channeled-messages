@@ -270,7 +270,8 @@
   gives a different perspective, one that is not so complex, but simple and
   pure";
   2017-09-18-af-augustine, the Love received by going "beyond the condition of
-  mind to a place of soul communion with God".
+  mind to a place of soul communion with God"; 2020-01-24-jw-eileen-caddy,
+  "you cannot connect with God’s Soul through your mind."
   The two held at once:
   2016-09-09-af-andrew, the material mind as where the vestiges persist after
   the soul has changed; 2017-01-23-af-alec-gaunt, the soul "already at that

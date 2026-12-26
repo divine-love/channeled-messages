@@ -160,7 +160,9 @@
   that is coming within you"; 2017-11-02-af-seretta-kem, the spirits helping
   the cleansing, "we are working with you day and night that you may slough
   off those conditions that are not conducive to the opening of this Light
-  and gift."
+  and gift"; 2020-01-24-jw-eileen-caddy, tears as a release, "an expiation of
+  sorts that happens when one allows their feelings to overwhelm them," the
+  feelings allowed when they come, not expected or forced.
   Structural note: the members mostly describe the process and its pain.
   2016-05-16-af-keea-atta-kem describes the completion, "all that is not in
   harmony with God's Love will fall away from you and your souls are redeemed

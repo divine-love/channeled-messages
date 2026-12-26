@@ -637,10 +637,12 @@ only stating it.
   the Love to others who feel alone. Seen: 2014-10-11-af-confucius, on where
   the loneliness comes from and how it ends, "For without it, the souls of
   mankind feel alone," until the soul will "reach out to the Creator and find
-  what it needs to truly know it is not alone"; and 2019-04-16-af-matthew, on
+  what it needs to truly know it is not alone"; 2019-04-16-af-matthew, on
   why it ends, "when this Love increases and grows within your soul, you cannot
   feel alone," with the seeker then sent to those who are lonely, "because so
-  many feel isolated, so many feel unloved." Fenced from
+  many feel isolated, so many feel unloved"; and 2020-01-24-jw-eileen-caddy,
+  on loneliness opening a person to Love, "to break open the heart and open to
+  love." Fenced from
   `divine-accompaniment`, the angels who come to be with the seeker; from
   `spiritual-fellowship`, what the company of other seekers gives; and from
   `prayer-soul-longing`, the longing that rises from the loneliness. Here it is

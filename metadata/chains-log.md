@@ -7,7 +7,7 @@ description: >
   per year of message. Companion to chains-threads.md, which holds the thread
   registry, holding pen, and open questions. The log is NOT generated and NOT
   a schema. Nothing here is final.
-last_updated: 2026-11-23
+last_updated: 2026-12-25
 status: working notes only, do not generate from this file
 companion: chains-threads.md
 ---

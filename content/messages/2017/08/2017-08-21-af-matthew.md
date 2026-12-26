@@ -43,6 +43,7 @@ related_messages:
   - 2016-07-10-af-augustine
   - 2017-04-10-af-james
   - 2019-02-15-af-matthew
+  - 2020-01-24-jw-eileen-caddy
 audio_url: ""
 canonical_url: "https://divinelovesanctuary.com/soul-can-know-gods-love/"
 notes: ""
@@ -54,7 +55,7 @@ collections: ["The Saints & Apostles Speak", "Mind & Soul"]
 door: >
   There is no right way to feel God's Love. There is only the way your own soul
   feels it.
-last_edited: 2026-11-29
+last_edited: 2026-12-25
 ---
 
 May the Grace of God, which is His Love, envelop and bless you within your souls, beloveds. I am Matthew. I have come to extrapolate upon the reading that you have been speaking of. I have come to speak about the feelings of the soul. For the minds of men find it difficult to speak of feelings, suggesting that a mind cannot feel, rather it perceives a Truth as thoughts. This is untrue when it comes to the understandings of the soul, for a soul can feel its understanding, its comprehension of a Truth. For when a soul understands a Truth, all aspects of that soul are engaged. Thus comes a feeling, with a perception, an awareness, an openness to a Truth from God.

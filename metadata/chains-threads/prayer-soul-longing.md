@@ -55,7 +55,13 @@
   receive," names what the prayer must be allowed to contain, "To cry out not
   in joy, but in fear. To cry out in confusion, to cry out tinged with error,"
   and prescribes escalation, the intensity "doubled and redoubled until you
-  come to that point where the Pentecost is assured."
+  come to that point where the Pentecost is assured";
+  2020-01-24-jw-eileen-caddy shows how to find the longing, through feelings
+  the seeker already has, the hurt, sadness or loneliness that a sad song can
+  bring up, "Once the feelings are there, when you allow the longings of the
+  soul to connect with God, the inflowing of His Love occurs," with the seeker
+  who is still thinking about it told to "allow your longings to supersede
+  your thought."
   Objection removed, that sitting and waiting is enough, anchor:
   2017-07-31-af-andrew names the belief and clears it, "So do not come to
   these circles or come to God when you take this time in prayer and sit and

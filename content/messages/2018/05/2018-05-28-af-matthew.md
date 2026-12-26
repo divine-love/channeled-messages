@@ -9,7 +9,7 @@ location:
   city: Gibsons
   region: BC
   country: Canada
-gathering:
+gathering: ""
 message_type: ["Teaching"]
 description: >
   Matthew traces the soul's journey from the natural awareness of childhood,
@@ -41,23 +41,23 @@ questions:
   - "What does it mean that God is the great Over Soul of the universe?"
   - "How does the soul communicate with God differently from the mind?"
 related_messages:
-  - 2017-08-21-af-matthew
-  - 2018-05-17-af-augustine
   - 2016-07-10-af-augustine
   - 2017-04-10-af-james
+  - 2017-08-21-af-matthew
+  - 2018-05-17-af-augustine
+  - 2020-01-24-jw-eileen-caddy
 audio_url: ""
 canonical_url: "https://divinelovesanctuary.com/receiving-the-love-of-god-brings-both-pain-and-joy/"
 notes: ""
 essential_teachings: ["Core Teaching"]
 language: en
 excerpt: >
-  The innocent child knows its own soul. It is part of its consciousness, a
-  natural flow of understanding. Then the world buries it. Your whole spiritual
-  journey is simply learning to find it again.
+  The child intuitively knows its own soul. It is part of its consciousness. It
+  is a natural flow of understanding, of being.
 collections: ["Mind & Soul", "The Saints & Apostles Speak"]
 door: >
-  The innocent child knows its own soul naturally. Then the world buries it. Your whole spiritual journey is simply learning to find it again
-last_edited: 2026-04-23
+  The innocent child knows its own soul naturally. Then the world buries it. Your whole spiritual journey is simply learning to find it again.
+last_edited: 2026-12-25
 ---
 
 I am Matthew. I wish to speak of the difference between your minds, the material mind and the soul, since this subject has been brought up in your discussions and it is a difficult challenge for each of you to delineate between mind and soul, to know the difference between the knowings of your soul and the thoughts of your mind. Yet to truly be connected to the Creator, who is entirely of Soul, one must come to know the capacities, the depth and the breadth of each soul, of your own soul.
