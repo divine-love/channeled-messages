@@ -42,6 +42,7 @@ questions:
   - "How can I help others rise above mediocrity?"
 related_messages:
   - 2017-08-06-af-seretta-kem
+  - 2018-06-04-af-augustine
   - 2018-06-24-af-luke
 audio_url: ""
 canonical_url: ""
@@ -55,7 +56,7 @@ door: >
   You can keep praying for the Love and still refuse to look at yourself. Keep
   your eyes open.
 collections: ["The Saints & Apostles Speak", "Healing Path", "Service & Mission"]
-last_edited: 2026-11-29
+last_edited: 2026-12-25
 ---
 I see you continue to make progress and you continue to be disciplined in your thinking and your diets. I commend you for your efforts, though I have seen that some of you make exceptions to the routines that you have established at various times. Indeed, the intransigence of the conditions in this world tend to lead you astray, does it not? Yet, some are very disciplined, indeed.
 

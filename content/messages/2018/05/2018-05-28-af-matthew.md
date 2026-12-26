@@ -46,6 +46,7 @@ related_messages:
   - 2017-04-10-af-james
   - 2017-08-21-af-matthew
   - 2018-05-17-af-augustine
+  - 2018-06-04-af-augustine
   - 2020-01-24-jw-eileen-caddy
 audio_url: ""
 canonical_url: "https://divinelovesanctuary.com/receiving-the-love-of-god-brings-both-pain-and-joy/"

@@ -51,7 +51,7 @@
   time for the gifts, "you, my beloved souls, have put aside your earthly
   cares and duties to be a part of this beautiful time of awakening and
   development of your gifts."
-  Fences. Against `in-the-world-not-of-it` (holding pen): that is how any
+  Fences. Against `in-the-world-not-of-it`: that is how any
   seeker lives among people all the time; this thread is a season held apart
   for one work. Against `vanguards-of-change`: its release of burdens is for
   going wherever God sends; here the servant holds the world off for a

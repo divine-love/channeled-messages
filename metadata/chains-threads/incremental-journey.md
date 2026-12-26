@@ -136,7 +136,10 @@
   2017-10-27-af-martin-luther, "Bit by bit you are transformed";
   2017-12-18-af-martin-luther, momentum built through successes and failures,
   "In this effort and in these successes a momentum will build and the
-  transition will come"; 2018-06-24-af-luke, the back and forth, "At times you
+  transition will come"; 2018-06-04-af-augustine, the road forward and back,
+  "sometimes regressing to old ways and thoughts, but often you move
+  forward";
+  2018-06-24-af-luke, the back and forth, "At times you
   allow these conditions to get the better of you and at other times you are
   able to overcome";
   2018-07-14-af-seretta-kem, "this is a slow process, incremental in nature.

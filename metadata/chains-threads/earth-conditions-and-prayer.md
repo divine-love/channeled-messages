@@ -82,7 +82,9 @@
   the seeker, "very little here encourages what it is that you seek to do,"
   met by staying near the angels, "You must be close to the angels, to the
   higher spirits who will carry you and protect you and enshroud you in
-  Light";
+  Light"; 2018-06-04-af-augustine, a waking soul feeling the world more, "a
+  greater sensitivity and awareness of these conditions in the world and how
+  they press upon you";
   2018-06-18-af-matthew; 2020-01-07-jw-yogananda, prayer as what lifts the
   seekers above the world's conditions, "this raft of prayer in an ocean of
   madness."

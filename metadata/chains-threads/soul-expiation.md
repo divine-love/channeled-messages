@@ -164,7 +164,9 @@
   off those conditions that are not conducive to the opening of this Light
   and gift"; 2018-05-28-af-matthew, old pain coming up as the soul opens, "all
   your emotions flood forth and this at times can be overwhelming," and God
-  taking the burdens; 2020-01-24-jw-eileen-caddy, tears as a release, "an expiation of
+  taking the burdens; 2018-06-04-af-augustine, the troubles inside seen and
+  let go, "need to be recognized and released";
+  2020-01-24-jw-eileen-caddy, tears as a release, "an expiation of
   sorts that happens when one allows their feelings to overwhelm them," the
   feelings allowed when they come, not expected or forced.
   Structural note: the members mostly describe the process and its pain.

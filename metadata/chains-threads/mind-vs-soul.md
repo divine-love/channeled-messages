@@ -107,7 +107,11 @@
   with the soul, a guide that "will intensify as you continue upon this
   journey," with the mind asked to take in what the soul knows "without
   distortion and with acceptance and love," which "is contrary to the human
-  condition";
+  condition"; 2018-06-04-af-augustine, where the confusion comes from, "it
+  is the mind's interpretation of the soul's longings that may cause
+  confusion," since "The language of the soul is quite different from the
+  language of the mind," with a question to ask when love is hard to give,
+  "what part of me feels this way";
   2018-07-22-af-seretta-kem, the hurdle placed in the mind's patterns rather
   than the soul, "your souls have received a good measure of Divine Love and
   are bright," with the soul's condition to "inhabit your minds, to infuse

@@ -45,6 +45,7 @@ related_messages:
   - 2017-08-21-af-matthew
   - 2017-09-15-af-aekarius
   - 2018-05-28-af-matthew
+  - 2018-06-04-af-augustine
 audio_url: ""
 canonical_url: "https://divinelovesanctuary.com/60-40-soul-mind-guidance/"
 notes: >

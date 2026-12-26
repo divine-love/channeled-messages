@@ -160,7 +160,9 @@
   stance";
   2018-01-21-af-professor-salyards, "You are being well prepared, my friends,
   to bring this message of Truth in conjunction with the earth changes that
-  are coming";
+  are coming"; 2018-06-04-af-augustine, the change inside making ready for
+  the change outside, "preparing you for the great change that is coming to
+  the world";
   2019-02-21-af-elijah, the prepared souls as anchors that hold one
   another, "As you hold on to one another as the winds blow, so you will
   support and save many from the coming changes," with the bonds forged now

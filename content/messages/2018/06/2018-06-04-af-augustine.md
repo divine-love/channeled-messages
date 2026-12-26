@@ -9,24 +9,25 @@ location:
   city: Gibsons
   region: BC
   country: Canada
-gathering:
+gathering: ""
 message_type: ["Teaching"]
 description: >
-  Augustine responds to a question by explaining the confusion and discomfort
-  of the transition from mind-dominated to soul-dominated awareness. He teaches
-  that within each person are two minds - one of the soul and one of the
-  material mind - and that as the soul grows stronger, conflict arises in the
-  in-between place where they collide. He urges those gathered to recognize
-  this conflict as a sign of readiness, not failure, and to take the leap of
-  faith toward soul dominance that God is inviting them to make.
+  Augustine answers a question about the confusion that comes as a person
+  moves from being led by the mind to being led by the soul. There are two
+  minds within each person, he says, one of the soul and one of the material
+  mind, and the mind misreads what the soul is longing for. He speaks of the
+  pull between quiet time with God and the people who need them, and tells
+  the circle that God asks them to be in the world but not of it because
+  they are ready.
 primary_subjects: "Mind vs Soul Conflict"
 secondary_subjects:
   - "Soul Awakening"
   - "Walking the Divine Path"
-  - "Cleansing & Expiation"
+  - "Being a Channel of Love"
+  - "Readiness & Spiritual Maturity"
 people: []
 spirits: []
-keywords: ["two minds", "transition", "soul mind", "material mind", "conflict", "in-between", "soul language", "confusion", "discomfort", "integration", "leap of faith", "soul dominance", "retreat", "prayer", "world but not of the world"]
+keywords: ["two minds", "transition", "soul mind", "material mind", "conflict", "in-between", "soul language", "confusion", "discomfort", "integration", "leap of faith", "soul dominance", "retreat", "prayer", "two realities"]
 questions:
   - "Why do I feel so confused and uncomfortable in my spiritual growth?"
   - "Why does spiritual progress sometimes make me feel worse before I feel better?"
@@ -40,28 +41,29 @@ questions:
   - "How do I take the leap of faith toward living from my soul?"
 related_messages:
   - 2016-07-10-af-augustine
-  - 2017-04-10-af-james
+  - 2017-03-27-af-james
+  - 2017-08-13-af-augustine
   - 2018-05-17-af-augustine
   - 2018-05-28-af-matthew
+  - 2018-06-18-af-matthew
+  - 2018-08-06-af-solomon
   - 2019-04-04-af-matthew
 audio_url: ""
 canonical_url: "https://divinelovesanctuary.com/transitioning-from-mind-to-soul/"
-notes: >
-  Augustine opens by responding to a specific question from someone in the
-  circle about confusion and conflicting inner states during spiritual growth.
+notes: ""
 essential_teachings: ["Core Teaching"]
 language: en
 excerpt: >
-  Within you there are two minds - one of the soul and one of the material
-  mind. As you transition between them there is conflict. This is not failure.
-  It is a sign you are ready to take the leap of faith toward soul dominance.
+  The soul is stronger. The soul knows and needs to forge ahead, to realize
+  its purpose in life, this life, and to serve God in Love.
 collections: ["Mind & Soul", "The Saints & Apostles Speak"]
 door: >
-  The soul is stronger. The soul knows. And the soul needs to forge ahead - to realize its purpose in this life, and to serve God in Love
-last_edited: 2026-10-29
+  Feeling torn does not mean you are lost. Your soul has begun to speak, in
+  a language your mind is still learning.
+last_edited: 2026-12-25
 ---
 
-A question has been asked and I am happy to respond with the intention of bringing clarity. The world is a very complicated and layered place filled with many thoughts, feelings, ideas, intentions, desires and emotions of all sorts. When you come to soul awakening, there is a greater sensitivity and awareness of these conditions in the world and how they press upon you when you are vulnerable and confused. You may feel many emotions swirling about within you and you ask, "where do these feelings come from, where does this confusion come from?" In many regards it is the mind's interpretation of the soul's longings that may cause confusion. The misinterpretation of the longing soul that seeks to be with God, affects the mind in many ways. The mind interprets, transforms those feelings of the soul, the thoughts of the soul, and formulates it into ideas and feelings that conform with the condition of the material mind. Thus the material mind tries to make sense of the world and of your inner world in ways that are not necessarily in harmony or truthful to the conditions of the soul, the understandings of the soul. Thus conflict arises along with discomfort and confusion, because as you transition from the ways of the mind, the material mind, towards the ways of the soul, this in-between place is a place where these two conditions collide and cause a measure of chaos.
+A question has been asked and I am happy to respond with the intention of bringing clarity. The world is a very complicated and layered place filled with many thoughts, feelings, ideas, intentions, desires and emotions of all sorts. When you come to soul awakening, there is a greater sensitivity and awareness of these conditions in the world and how they press upon you when you are vulnerable and confused. You may feel many emotions swirling about within you and you ask, "where do these feelings come from, where does this confusion come from?" In many regards it is the mind's interpretation of the soul's longings that may cause confusion. The misinterpretation of the longing soul that seeks to be with God affects the mind in many ways. The mind interprets, transforms those feelings of the soul, the thoughts of the soul, and formulates it into ideas and feelings that conform with the condition of the material mind. Thus the material mind tries to make sense of the world and of your inner world in ways that are not necessarily in harmony or truthful to the conditions of the soul, the understandings of the soul. Thus conflict arises along with discomfort and confusion, because as you transition from the ways of the mind, the material mind, towards the ways of the soul, this in-between place is a place where these two conditions collide and cause a measure of chaos.
 
 You have not teased out the Truth that comes with the knowings of the soul from the error which is the result of the workings of the mind and its patterns long established in your life. This discomfort will continue as long as you entertain these conditions and allow the mindful perceptions to invade the Truth that comes within the soul. It is understandable that you will feel confusion and that you will feel discomfort within this transition, this change within you of perception, of motivation and feelings and thoughts that continue to originate from the soul. Yet, as you try to integrate these things from the soul, you find it difficult to put it together in a way that is sensible and understandable. This is an object lesson in the differences between the soul and the mind.
 
@@ -71,7 +73,7 @@ So you go back and forth. You pray to be with God, you feel His Love pouring int
 
 When we ask you to be God's Channels of Love, His Instruments, to be a shining example of the Truth, this cannot be fully realized without such transition and change within you. This change is taking place and you are feeling its effects. Yes, at times this is very uncomfortable, confusing, even aggravating as you try to match up these two realities in a way that brings a semblance of harmony within you. These are your tests my beloved children, to walk in the world but not be of the world, to be a channel of Love rather than joining humanity in this great venture that humanity has created, this human reality. It is difficult and requires strength, clarity, faith, Love.
 
-You must focus upon your souls, my beloveds. Indeed, there are times when you wish to withdraw in silence and prayer. Even the Master Jesus withdrew often to be with God, to seek guidance and strength in His Love. So your souls feel compelled to be with God, to take that time to be quiet, to be in prayer and communion with God. Yet life continues to beckon you forward, draw you away from that place of deep comfort and peace. It will ever be thus, for the world is in great need. The world feels the comfort that you give, and that you are a Light. Many are drawn to this. Can you refuse those who are drawn? Can you refuse those that God has placed before you? The soul never will refuse Love if the soul is infused with God's Love. So when you feel ambivalent about the opportunities that God places before you, to be a channel of His Love, to bring peace and comfort to others, ask yourself, "what part of me feels this way and what part of me is in a state of conflict? In most cases, it is your mind.
+You must focus upon your souls, my beloveds. Indeed, there are times when you wish to withdraw in silence and prayer. Even the Master Jesus withdrew often to be with God, to seek guidance and strength in His Love. So your souls feel compelled to be with God, to take that time to be quiet, to be in prayer and communion with God. Yet life continues to beckon you forward, draw you away from that place of deep comfort and peace. It will ever be thus, for the world is in great need. The world feels the comfort that you give, and that you are a Light. Many are drawn to this. Can you refuse those who are drawn? Can you refuse those that God has placed before you? The soul never will refuse Love if the soul is infused with God's Love. So when you feel ambivalent about the opportunities that God places before you, to be a channel of His Love, to bring peace and comfort to others, ask yourself, "what part of me feels this way and what part of me is in a state of conflict?" In most cases, it is your mind.
 
 Indeed, it is difficult to dampen down the conditions of the mind and accentuate the Light of the soul, and yet this is your challenge at this time. This is the challenge and the opportunity for growth that God has given you, to walk in the world but not of the world. Think of this, beloved souls, for you have come to a place where God is asking you to be in the world, but not of the world. So you are continually challenged by this invitation, and yet God does not ask you to be so because He wishes for you to be in conflict. No my beloveds, He asks you because you are ready to be in that place of soul awareness, the dominance of the soul. The question is: "are you willing to take that leap of faith, to follow this guidance given, this invitation proffered to you because you are ready to step forward in this way?" It is not as difficult as you might think. Yes, there are things to be released, attitudes and ideas that are outmoded and not necessary. Instead you must take on this new way of being and thinking and doing. Each day offers you the opportunity to choose. Yes, it is wise to retreat to God, to be with God, to pray and ask for His Love and strength, to be tutored by God in the ways of Love and Light. This comes as your souls open, your sensitivities increase, your awareness of God's Presence becomes strong and a vital part of your reality.
 

@@ -201,6 +201,7 @@ message_ids already carry the dates.
 | `free-will-and-self-responsibility` | Your healing waits on your own will | God honours free will absolutely and will not override it even to relieve self-created pain → prayers for relief go unanswered while the mind keeps feeding the very condition prayed about → real change must come as a deep desire from the soul, not a correction from the mind → and the same law releases you from responsibility for the choices of others, for each soul answers for what it chooses | Law of Free Will |
 | `guidance-as-seed` | Guidance arrives as a seed of a thought, not a dramatic sign | God's Will does not announce itself → it arrives as a seed of a thought, a small inkling easily mistaken for one's own → it grows as Love nurtures it → so the soul's task is to honour the quiet prompting and act on it rather than wait for a sign | God's Guidance; Alignment with Divine Flow |
 | `healing-channel` | How a person becomes a channel for God's healing in the world | Healing flows from God, not the healer → the impulse to heal must begin in the soul, not the mind → mental constructs and divided purpose lower resonance and draw lesser influences (Law of Attraction) → singleness of purpose and surrender make one a clear channel → even a few such souls change the world | Service, Ministry & Being a Channel of Love; Service & Mission; Healing Path |
+| `in-the-world-not-of-it` | Living among people without belonging to the world's ways | The soul on the Divine Love path is to live in the flow of God's Love, and not in the ways the world has made → it is still to live among people, because the world is in need and God reaches people through the souls who live among them → this is hard, because the soul is pulled both ways → so it goes back to God in prayer, chooses love each time, and steps away from what is not of Love a little at a time → God asks this because the soul is ready, and the soul that lives this way becomes a channel of Love | Being a Channel of Love; Walking the Divine Path |
 | `incremental-journey` | Growth in Divine Love is inherently incremental | The soul's growth advances in leaps, then trickles, impeded by world and self yet lifted by God → the oscillation (two steps forward, one back) comes from the mind's fear-driven retreat to the familiar → yet each forward effort reinforces truth → and each step of the gradual awakening is swift in the measure of eternity | Personal Transformation Journey; Perseverance & Steadfastness |
 | `judgment-to-love` | Judgment is incompatible with Love; the soul learns to choose Love instead | Judgment of others reveals our own soul state → beneath judgment lies hidden hurt → the antidote is conscious choice, not suppression → as the soul grows in Love, compassion and forgiveness come reflexively | Compassion & Empathy; Self-Love & Acceptance |
 | `knowing-your-own-soul` | The soul is the part of yourself you know least, and coming to know it is the route to God | Mankind reveres and nurtures the mind and neglects the soul → so the soul lies cloistered, and the mind's own account of who you are is distorted → the path you forge to your own soul is the same path you forge to God → and this self-knowledge is prior to prayer, service and any effort to change the world → so knowing your soul and knowing God are one movement, not two | Soul's True Nature; Knowing God |
@@ -486,7 +487,8 @@ only stating it.
   2017-11-02-af-seretta-kem, "Seretta Kem is by your side";
   2017-12-14-af-jesus, "you shall be accompanied by the angels with every
   step"; 2017-12-18-af-martin-luther, "We will be with you, beloved souls, in
-  all your efforts";
+  all your efforts"; 2018-06-04-af-augustine, "The angels will be by your
+  side, always";
   2018-07-07-af-aaron, "For those of you who seek this truth of love, you
   shall always be accompanied by an angel"; 2019-02-18-af-augustine, "We will
   be with you clearly and powerfully in your life"; 2019-02-27-af-andrew,
@@ -621,46 +623,6 @@ only stating it.
   sighting here. Fenced from `divine-love-without-knowing`, which is receiving
   the Love without knowing it; this is being used by God without knowing it.
   Mint when a message other than 2017-09-26-af-alec-gaunt develops it.
-- `in-the-world-not-of-it`, the soul on the Divine Love path is to live among
-  people and not withdraw from them, yet not belong to the conditions of the
-  world, stepping away from what is not of Love a little at a time as it prays.
-  Seen: 2016-01-04-af-confucius, the darkness seen and not taken in, "Though you
-  will perceive them, you will not be influenced by them," with no word yet on
-  living among people; 2016-03-06-af-jesus, the phrase as part of the
-  commission, "you will be in this world but not of this world, a great and
-  mighty channel of Love"; 2016-04-14-af-john-the-beloved, the phrase used of
-  the seeker's intentions, "to be *in* this world but not *of* the conditions
-  that are so dark, but to be in Light"; 2017-08-13-af-augustine, which says it
-  outright and begins to develop it: not a retreat, "you are not required to
-  enter a cave within the mountaintop and to be just with God," but "It is
-  necessary for you to be in this world and as we have said many times, but not
-  of this world," with the stepping away made gradual, "as you continue to pray
-  for God's Love, you incrementally step away from these conditions that are not
-  of love and not of God"; 2017-09-10-af-paul-of-tarsus, the not-withdrawing
-  half, "This is not a time to hide away from humanity";
-  2017-09-26-af-alec-gaunt, a reason for the not-of-it half, the seekers
-  belonging to something else, "For you are of something else that grows
-  within you, the remaking of your being from mortal to angelic," with the
-  doubts, self-recriminations and feelings of unworthiness to be put aside.
-  2017-10-14-af-keea-atta-kem gives the phrase with God lifting the soul out
-  of the world's condition, "Allow God to lift you from that condition of
-  humanity, to the Light of God," without saying how a soul lives among
-  people. 2017-10-31-af-augustine says how the circle keeps its Light when it
-  goes out among the world's conditions, by awareness, prayer and watching
-  every thought, "you must also be consciously aware of the conditions that
-  you move amongst as you come from this sanctuary to the outside world,"
-  which is the not-of-it half alone, the ground of
-  `earth-conditions-and-prayer`, with nothing on living among people.
-  2017-11-02-af-jesus gives the other half alone, "As you walk amongst your
-  brethren in this world," as lights among them, with nothing on not
-  belonging to the world's conditions.
-  Fenced from
-  `vanguards-of-change`, where the phrase serves a commission to go wherever God
-  guides, from `a-time-apart`, a season held apart for one work, and from
-  `earth-conditions-and-prayer`, how a soul meets the darkness of the world's
-  conditions; here it is the two held together, living among people and not
-  belonging to their conditions, as any seeker lives all the time. Mint when a message
-  develops how a soul lives in the world without being of it.
 - `love-ends-loneliness`, the Divine Love itself ends a soul's loneliness. A
   soul without the Love feels alone, and in its longing it can turn to God →
   the Love comes in and the soul begins to know that God is present → once it

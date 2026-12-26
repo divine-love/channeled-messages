@@ -41,8 +41,8 @@ questions:
   - "What does the Bible mean when it says seek first the Kingdom of Heaven?"
 related_messages:
   - 2016-07-10-af-augustine
-  - 2018-07-22-af-seretta-kem
   - 2018-06-04-af-augustine
+  - 2018-07-22-af-seretta-kem
 audio_url: ""
 canonical_url: "https://divinelovesanctuary.com/trust-in-the-wisdom-of-the-soul/"
 notes: >
@@ -54,7 +54,7 @@ excerpt: >
 collections: ["Mind & Soul", "The Saints & Apostles Speak"]
 door: >
   Give yourself up to your faith and trust in God and all things shall be delivered unto you, all answers, all knowings, all seeings, all understanding
-last_edited: 2026-10-29
+last_edited: 2026-12-25
 ---
 
 I am Solomon and I have come to speak to you my son ( R………..), for you are in need of my guidance and indeed, I do guide you in your life.
