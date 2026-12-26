@@ -1,6 +1,6 @@
 # Begin Here
 
-Welcome. You can begin by praying, by reading, or by doing both. There is no
+The journey of 1,000 miles begins with a single step. You can begin by praying, by reading, or by doing both. There is no
 wrong way to start.
 
 ## How to Pray for Divine Love
