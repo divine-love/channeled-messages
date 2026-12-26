@@ -25,7 +25,15 @@
   to be in the Light of God's Presence and reality." It is hard to stay
   there, for the soul is "pulled at, partly by your own will and partly by
   the power of the human condition." The Love gives "the strength to detach
-  from these Earthly conditions."
+  from these Earthly conditions." 2018-08-27-af-augustine: Augustine says
+  what the world is, and why a soul belongs to it without choosing to. From
+  birth a person takes in what people have made and believes it, "the
+  reality that you see all about you is more the creation of man than the
+  creation of God and thus you are ensnared in this reality." So the task
+  has two parts that are hard to do at once, "to separate yourselves from
+  the illusion, yet to continue to be a part of the flow of humanity as a
+  channel of love." Each soul finds its way "through the maze of the human
+  condition to a place of true connection with God."
   Elaborations, why among people and how it is lived.
   2016-08-11-af-alec-gaunt: Alec says what to do when a talk or a person
   could stir up bad feeling, "choose not to engage in this way but to engage

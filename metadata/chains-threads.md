@@ -181,6 +181,7 @@ message_ids already carry the dates.
 
 | Slug | Theme | Argument it traces | Related subject / collection |
 |---|---|---|---|
+| `a-broken-heart-can-open` | Sorrow can be the place where a soul opens to God's Love | A great loss or hurt can break a person's heart → in that hurt the soul can cry out to God with a deep earnestness → God answers that earnestness, and His Love flows in → so powerful hurt can bring powerful healing, and what was closed can bloom → sorrow is not asked for, and it is not the only way, since the longing is what opens the soul, but no one whose heart is broken needs to despair | Grief & Loss; Receiving the Divine Love through Prayer |
 | `a-time-apart` | A work of God may ask those doing it to set the world aside for a season | A work of God may ask those doing it to set the world's concerns aside for a while → so they can rise to a condition the world's concerns would hold down, and the angels can do their part → it is done by staying loving to all, handing to God what lies outside the work, and putting each worry aside as it comes → the time apart is a taste of how the angels live, and what is let go in it can be let go for good | Sanctuary & Sacred Space; Surrender & Trust in God |
 | `affect-as-soul-marker` | A feeling the Love brings is a sign by which a soul can know God has touched it | When God touches a soul, a feeling rises in it, joy, peace, excitement → the feeling is a marker that tells the soul where it stands: that God has touched it and all is right within → it can be trusted because the soul recognizes its Creator, and the peace is God's own mark → so the seeker can look to what they feel, rather than wait on the mind's explanations | Joyful Living; Knowing God |
 | `armour-of-the-world` | The soul moves through the world in clothing that is not its own, and it must be exchanged | A person navigates a wounding world in armour: a shield against betrayal, a cloak of accumulated pain, mental assumptions worn as protection → the armour is worn deliberately and for good reason, since the world it answers is real → but it is the same thing that keeps God out, so it cannot be reinforced, only set down → and it is not simply removed and gone, it is exchanged, the cloak of error shed for a cloak of Light | Surrender & Trust in God; Overcoming Fear & Doubt |
@@ -246,27 +247,6 @@ roster files are read in at this point.
 Candidate threads: arguments seen in the messages but not yet built into a
 chain. A candidate is minted when a message develops its argument rather than
 only stating it.
-- `a-broken-heart-can-open`, sorrow can be the place where a soul opens to
-  God's Love. The world can break a person's heart → a broken heart feels
-  deeply, and it can open → when the soul's longing turns to God there, His
-  Love flows in → so powerful hurt can bring powerful healing, and what was
-  closed can bloom. Seen: 2016-07-10-af-augustine, on sorrow not standing in
-  the way, "A deep longing, even if that includes overwhelming sorrow, will
-  bring you to God," where the longing opens the soul and not the sorrow;
-  2018-05-28-af-matthew, on what the feelings do once
-  they are given to God, "the power of these feelings will indeed reach God
-  and God will bring peace. God will heal the soul"; 2020-01-07-jw-yogananda,
-  on why not to despair, "a broken heart can become opened like a rose in
-  God’s Love. What was once a bud can bloom";
-  and 2020-01-24-jw-eileen-caddy, on how it opens, the "hurt, sadness,
-  heartbreak to break open the heart and open to love," with the Love flowing
-  in "when you allow the longings of the soul to connect with God." Fenced
-  from `soul-expiation`, old pain leaving the soul as the Love comes in; from
-  `challenges-as-blessings`, hardship making the soul stronger; and from
-  `love-ends-loneliness`, what the Love does for one sorrow, once it is there.
-  Here the hurt is what opens the soul to receive. Mint when a message says
-  why a broken heart opens to God, or when a soul tells of its own heart
-  opening this way.
 - `channel-of-love-in-the-material`, being a channel of Love is not limited to
   overtly spiritual acts: ordinary material work (cleaning, fixing, preparing
   a place) done in love carries out God's Will just as fully and becomes a
@@ -490,7 +470,9 @@ only stating it.
   all your efforts"; 2018-06-04-af-augustine, "The angels will be by your
   side, always";
   2018-07-07-af-aaron, "For those of you who seek this truth of love, you
-  shall always be accompanied by an angel"; 2019-02-18-af-augustine, "We will
+  shall always be accompanied by an angel"; 2018-08-27-af-augustine, "we who
+  are your friends will be with you as well";
+  2019-02-18-af-augustine, "We will
   be with you clearly and powerfully in your life"; 2019-02-27-af-andrew,
   "every soul who desires to be guided is blessed and accompanied by an angel
   or many angels"; 2019-04-16-af-matthew, "He sends His Angels amongst you so
@@ -786,7 +768,9 @@ only stating it.
   personal"; 2017-10-14-af-keea-atta-kem, the spirits only pointing the way,
   "We can only point the way and suggest what is beneficial and at times what
   is true," with the test left to the seeker, "To test the Truth, to seek the
-  Truth, to know the Truth"; 2018-08-06-af-solomon, "must test the truth in their own way";
+  Truth, to know the Truth"; 2018-08-06-af-solomon, "must test the truth in
+  their own way"; 2018-08-27-af-augustine, "Be steadfast with that truth
+  that you know from the core of your being";
   2018-10-23-af-andrew, "So you must discern for yourselves, beloved souls,
   what is of God and what is not," with the soul's own growth as the means,
   though not set against what others say;

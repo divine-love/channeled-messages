@@ -42,6 +42,7 @@ related_messages:
   - 2016-03-21-af-augustine
   - 2016-04-27-af-alec-gaunt
   - 2016-12-07-af-andrew
+  - 2018-08-27-af-augustine
 audio_url: ""
 canonical_url: "https://divinelovesanctuary.com/time-accept-new-way/"
 notes: >

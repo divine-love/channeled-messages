@@ -144,6 +144,9 @@
   able to overcome";
   2018-07-14-af-seretta-kem, "this is a slow process, incremental in nature.
   It does not come all at once but in bits and pieces";
+  2018-08-27-af-augustine, truth not coming "in a flash and revelation of
+  truth," so that "the understandings of today will not be your
+  understandings of tomorrow";
   2018-10-09-af-seretta-kem states the beginning as almost imperceptible, "In
   the beginning of this journey, the effects are very subtle indeed," and
   denies the process any shortcut;

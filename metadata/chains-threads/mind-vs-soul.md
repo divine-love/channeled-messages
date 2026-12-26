@@ -158,7 +158,10 @@
   blessing, a beautiful blessing," and the trouble lies only in taking it as
   the one way to Truth; the two are to work together, each in its place, "One
   is not lost over the other if they are both given their positions within
-  your awareness."
+  your awareness." Section member: 2018-08-27-af-augustine turns around the
+  sadness of finding out that one's beliefs were wrong. The loss is real,
+  "it brings a deep sadness," but in it "comes a cry from your soul for God
+  and this cry is powerful. It points the way to Truth."
   Chrysalis, anchor: 2018-10-09-af-seretta-kem, the two minds merging until
   "there will be no sense of separation," with oneness denied the status of an
   ending, "even this is not the end but merely the beginning." Section member:

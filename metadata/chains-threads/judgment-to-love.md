@@ -83,7 +83,11 @@
   2016-09-11-af-francis-of-assisi reaches it through what can be seen, since
   the one judging cannot see what only God can; 2016-11-07-af-andrew reaches
   it from joy, "How can you judge your brothers and sisters if you feel the
-  joy and acknowledgement of how much you are all loved." The others:
+  joy and acknowledgement of how much you are all loved."
+  2018-08-27-af-augustine reaches it from the blind spot everyone has, "you
+  readily perceive of others' falsity but fail to see that you too carry
+  some things that are false."
+  The others:
   2014-07-26-af-augustine, the cost falling on the one who judges, with self
   and others named together; 2014-12-15-af-mary, criticism measured by
   whether it helps the one criticized, "Is your criticism helpful or a

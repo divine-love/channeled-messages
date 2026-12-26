@@ -103,6 +103,8 @@
   open to light and all is welcoming and joyful, it is not difficult to
   navigate, to be close to each one of you, and to work with you in close
   rapport."
+  2018-08-27-af-augustine, gifts coming clear as the soul finds its true
+  connection with God, "Not distorted by the mind."
   Structural note: the Foundation section's anchor is an open choice.
   2016-03-27-af-seretta-kem holds it as a developed statement of the
   mechanism, with 2016-12-06-af-seretta-kem the fuller laws-and-conditions

@@ -87,7 +87,9 @@
   "Stop judging yourselves. Stop condemning yourselves and condemning others";
   2018-07-22-af-seretta-kem, the habit of turning on oneself named, "your
   common response to seeing these patterns enacted in a conscious way is
-  self-deprecation and depreciation of your being."
+  self-deprecation and depreciation of your being";
+  2018-08-27-af-augustine, "Have compassion for yourselves and for each
+  other."
   Witness, the subject on its own. 2016-03-16-af-seretta-kem, a short message
   wholly on it, "I hope that someday you can truly accept this, how beautiful
   you are, and to love yourselves fully with great joy and true knowledge that
