@@ -1,7 +1,7 @@
 ---
 title: "Browse All Messages"
 description: "Augustine teaches that hidden within each channeled message is a great door to growing your souls and making yourselves a clearer channel of Love in the world. This index collects those doors - one per message - as an invitation to enter."
-last_updated: 2026-12-25
+last_updated: 2026-12-26
 ---
 
 # Browse All Messages
@@ -590,7 +590,7 @@ last_updated: 2026-12-25
 | [Awaken to the Greater Love](messages/2018/05/2018-05-21-af-matthew.md) | [Matthew](../spirits/matthew.yml) | [Al Fike](../mediums/al-fike.yml) | 2018‑05‑21 | What has lain dormant in you for years is not lost. It is eager for the light of day. |
 | [Live Each Day in the Flow of God's Will and Love for You](messages/2018/05/2018-05-28-af-andrew.md) | [Andrew](../spirits/andrew.yml) | [Al Fike](../mediums/al-fike.yml) | 2018‑05‑28 | Do not place before you any restrictions as to where God will take you. Live each day in the flow and beauty of His Will |
 | [Be Part of the Plan for the Salvation of Mankind](messages/2018/05/2018-05-28-af-jesus.md) | [Jesus of Nazareth](../spirits/jesus.yml) | [Al Fike](../mediums/al-fike.yml) | 2018‑05‑28 | You just begin this journey. And yet already you are part of a great association of souls of Light coalescing into a movement that will push back the darkness |
-| [Receiving the Love of God Brings Both Pain and Joy](messages/2018/05/2018-05-28-af-matthew.md) | [Matthew](../spirits/matthew.yml) | [Al Fike](../mediums/al-fike.yml) | 2018‑05‑28 | The innocent child knows its own soul naturally. Then the world buries it. Your whole spiritual journey is simply learning to find it again |
+| [Receiving the Love of God Brings Both Pain and Joy](messages/2018/05/2018-05-28-af-matthew.md) | [Matthew](../spirits/matthew.yml) | [Al Fike](../mediums/al-fike.yml) | 2018‑05‑28 | The innocent child knows its own soul naturally. Then the world buries it. Your whole spiritual journey is simply learning to find it again. |
 | [Transitioning from Mind to Soul](messages/2018/06/2018-06-04-af-augustine.md) | [Augustine](../spirits/augustine.yml) | [Al Fike](../mediums/al-fike.yml) | 2018‑06‑04 | The soul is stronger. The soul knows. And the soul needs to forge ahead - to realize its purpose in this life, and to serve God in Love |
 | [The Blessing of a Shield of Light](messages/2018/06/2018-06-06-af-jesus.md) | [Jesus of Nazareth](../spirits/jesus.yml) | [Al Fike](../mediums/al-fike.yml) | 2018‑06‑06 | You have each received a unique blessing - a shield of Light that envelops you. It will never leave you, and it will grow |
 | [Seek to Know God Through Love](messages/2018/06/2018-06-09-af-john-the-beloved.md) | [John the Beloved](../spirits/john-the-beloved.yml) | [Al Fike](../mediums/al-fike.yml) | 2018‑06‑09 | 'God places His Hand upon you and asks: Will you accept my Love? Even when your soul truly knows me, I shall continue to bless you' |
@@ -772,4 +772,5 @@ last_updated: 2026-12-25
 | [Realms of Light](messages/2019/04/2019-04-08-jw-yogananda.md) | [Yogananda](../spirits/yogananda.yml) | [Jimbeau Walsh](../mediums/jimbeau-walsh.yml) | 2019‑04‑08 | The grief is real, but it is yours, not theirs. They have gone toward the light, and they have not gone far. |
 | [A Message from Jeanne's Loving Mother upon Passing into the Spirit World](messages/2019/04/2019-04-08-mc-mary.md) | [Mary, Mother of Jesus](../spirits/mary.yml) | [Maureen Cardoso](../mediums/maureen-cardoso.yml) | 2019‑04‑08 | A mother, three days dead, sends word back: she is full of fire, and she is not gone. |
 | [You Are Never Alone](messages/2019/04/2019-04-16-af-matthew.md) | [Matthew](../spirits/matthew.yml) | [Al Fike](../mediums/al-fike.yml) | 2019‑04‑16 | Loneliness has an answer that never leaves you. Once you know it, you can carry it to someone else who feels alone. |
+| [How Does One Feel the Presence of God?](messages/2020/01/2020-01-24-jw-eileen-caddy.md) | [Eileen Caddy](../spirits/eileen-caddy.yml) | [Jimbeau Walsh](../mediums/jimbeau-walsh.yml) | 2020‑01‑24 | The heartbreak you have been trying to close may be the very place where Love comes in. |
 | [The Impediments of Soul Awakening](messages/2023/02/2023-02-10-af-augustine.md) | [Augustine](../spirits/augustine.yml) | [Al Fike](../mediums/al-fike.yml) | 2023‑02‑10 | You were told you must clean yourself up before God will have you. Augustine says it is exactly the other way around. |
