@@ -15,7 +15,10 @@
   2016-04-02-af-jesus gives the vicarious-atonement correction from the
   source, "nothing could be further from the truth that my death and my blood
   could save humanity," an interpretation that "has wrought much pain and
-  error in the world";
+  error in the world"; 2016-07-10-af-augustine names the cause beneath the
+  errors, religions "based upon this compulsion of the mind to explain
+  reality," when the mind "truly does not have this capacity, for it is the
+  soul that truly knows";
   2016-07-18-af-martin-luther supplies both the reason the written record
   cannot hold and the faculty that succeeds it, the mentally assembled
   paradigm serially superseded, "do not rely upon this chimera of
@@ -86,9 +89,12 @@
   says he has since released much of what he fought for.
   Structural note: the thread has no Foundation, and the reason is that the
   registry spine's first step, that inherited doctrines are human constructs
-  rather than absolute truth, is not argued as such; the members each argue a
-  specific error instead. Neither of the two nearest candidates opens the
-  argument: 2016-04-02-af-jesus sits at the spine's second step and is
+  rather than absolute truth, is not argued at length; most members argue a
+  specific error instead. 2016-07-10-af-augustine states that step and gives
+  the reason for it, that the mind needs to explain what only the soul can
+  know, but in a few sentences; weigh it as the Foundation at build. Neither
+  of two other near candidates opens the argument: 2016-04-02-af-jesus sits
+  at the spine's second step and is
   presumptive anchor material for the atonement section, while
   2019-03-14-af-jesus sits at the fourth and fifth steps and is
   Capstone-shaped, since it lands on the conclusion and then looks forward to

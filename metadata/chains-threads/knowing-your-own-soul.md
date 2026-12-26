@@ -15,7 +15,12 @@
   God's creation and of who you are and why you are and where you are going."
   And the mechanism is named, "Continue, my beloveds, in your prayers for the
   Father's Love... this is the key to opening the door to the soul."
-  Elaborations. 2016-12-05-af-keea-atta-kem sets the soul against the whole
+  Elaborations. 2016-07-10-af-augustine says why people put this off and
+  what helps them go: the soul holds "many places and corners harboring deep
+  pain," and "to confront your true selves, to be in that place of
+  vulnerability is not easy," so the seeker asks God to come too, "Hold my
+  hand through this journey."
+  2016-12-05-af-keea-atta-kem sets the soul against the whole
   accumulated knowledge of the world rather than against one person's mind,
   "There are millions of books, filled with millions of facts... but the soul
   has been pitifully neglected," and makes the knowing a discipline, "you, my
@@ -143,4 +148,6 @@
   Structural note: the Foundation says "it is not easy for you to know your
   souls," and 2017-07-09-af-matthew says the soul is one "you may easily and
   readily connect with," speaking to people who already feel it when they
-  pray. Weigh at build whether the thread says how the two fit.
+  pray. 2016-07-10-af-augustine gives a reason it is hard, the pain the soul
+  holds.
+  Weigh at build whether the thread says how the two fit.

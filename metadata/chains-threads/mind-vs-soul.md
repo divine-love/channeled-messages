@@ -137,7 +137,13 @@
   and the red making an orange. Clear this before the Chrysalis section, which
   does not read correctly without it. From the same spirit,
   2015-05-18-af-augustine asks the human part to "essentially fall away,"
-  which this Reframe refines. Section member: 2017-07-22-af-seretta-kem turns
+  which this Reframe refines. Section member: 2016-07-10-af-augustine turns
+  around where curiosity comes from. It is the soul's longing, felt by a
+  mind that does not know what it is feeling, "a curious mind is but a
+  symptom of the yearning soul," so more answers for the mind do not settle
+  it. 2018-08-06-af-solomon tells one man the same, "Not your mind, my
+  beloved, beautiful son, but your soul seeks truth, motivates you forward."
+  Section member: 2017-07-22-af-seretta-kem turns
   the seekers' lament at standing with a foot in each world into a sign of
   progress, "this, my beloveds, has brought you further than many upon this
   world. To be able to discern between the two is a powerful step in your
@@ -328,6 +334,8 @@
   that you carry," with the mind supplying what the soul cannot yet supply
   itself. That same message still describes the mind's resistance, so the two
   pictures coexist inside one message rather than between messages.
+  2016-07-10-af-augustine holds both as well, the mind "the dictator that
+  would be" and also "a part of you and a gift from God."
   2017-09-15-af-aekarius gives the mind its place as a gift, "The gift of your
   material mind is a powerful gift," while still holding that the mind alone
   cannot reach the higher Truths. Building

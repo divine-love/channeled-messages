@@ -43,7 +43,6 @@ questions:
 related_messages:
   - 2016-04-04-af-keea-atta-kem
   - 2016-04-13-af-seretta-kem
-  - 2016-07-10-af-augustine
   - 2016-09-03-af-mary
   - 2017-03-09-af-aekarius
 audio_url: ""
@@ -57,7 +56,7 @@ excerpt: >
 collections: ["Prism of the Soul"]
 door: >
   Sensitivity is a sign of growth, not vulnerability, and the Love within you is stronger than anything you encounter outside.
-last_edited: 2026-11-02
+last_edited: 2026-12-25
 ---
 
 Thank you for coming, for you were called. And your discussion of the morning was very good indeed, sharing your concerns and your perceptions, your ideas and your aspirations. This is good. It is good to reveal your inner thoughts and ideas, to bring forth what it is that is broiling about within your mind, your souls.

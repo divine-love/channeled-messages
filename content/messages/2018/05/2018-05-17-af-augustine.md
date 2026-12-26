@@ -41,7 +41,6 @@ questions:
   - "What does it mean to see beyond the veil of the material mind?"
 related_messages:
   - 2015-05-18-af-augustine
-  - 2016-07-10-af-augustine
   - 2017-04-10-af-james
   - 2017-08-21-af-matthew
   - 2017-09-15-af-aekarius

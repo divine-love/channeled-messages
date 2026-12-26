@@ -36,6 +36,7 @@ related_messages:
   - 2015-12-27-af-augustine
   - 2016-01-04-af-confucius
   - 2016-07-04-af-francis-of-assisi
+  - 2016-07-10-af-augustine
 audio_url: ""
 canonical_url: "https://divinelovesanctuary.com/the-awakened-soul/"
 notes: >
@@ -49,7 +50,7 @@ excerpt: >
 collections: ["Mind & Soul"]
 door: >
   The awakened soul understands Truth in ways the mind simply cannot.
-last_edited: 2026-12-09
+last_edited: 2026-12-25
 ---
 
 God bless you, precious souls, I am Confucius and I come to bless you as you gather together in your desire to understand this Truth of Love, this redeeming Touch from God. Beloved souls, ask your questions, speak your truth, come to know your true selves, that place within you that is your soul. Plummet deep within this place, for you are drawn to this Light that shall open the doors of Truth, of true understanding and come to a place where you can truly love yourselves and all within your world.

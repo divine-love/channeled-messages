@@ -129,6 +129,8 @@
   exactly the moment they are closest, "it is the time when we observe you
   and we are very close... yet it may be a difficult sensation to feel us."
   Witnesses. 2016-05-16-af-keea-atta-kem, the completion described;
+  2016-07-10-af-augustine, the old hurts let go with God's help, "release
+  these things within," and good things coming "to replace these things";
   2016-10-19-af-augustine, the universality premise in passing;
   2016-11-21-af-confucius, the healing described from the gentle side;
   2016-12-21-af-jesus, the change made permanent, "change you forever and

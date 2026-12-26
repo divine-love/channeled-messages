@@ -249,7 +249,10 @@ only stating it.
   God's Love. The world can break a person's heart → a broken heart feels
   deeply, and it can open → when the soul's longing turns to God there, His
   Love flows in → so powerful hurt can bring powerful healing, and what was
-  closed can bloom. Seen: 2018-05-28-af-matthew, on what the feelings do once
+  closed can bloom. Seen: 2016-07-10-af-augustine, on sorrow not standing in
+  the way, "A deep longing, even if that includes overwhelming sorrow, will
+  bring you to God," where the longing opens the soul and not the sorrow;
+  2018-05-28-af-matthew, on what the feelings do once
   they are given to God, "the power of these feelings will indeed reach God
   and God will bring peace. God will heal the soul"; 2020-01-07-jw-yogananda,
   on why not to despair, "a broken heart can become opened like a rose in
@@ -364,6 +367,8 @@ only stating it.
   2015-03-28-af-jesus, "I am with you, I am with you and I shall never leave
   you";
   2016-01-04-af-confucius, "aware that you are surrounded by the angels";
+  2016-07-10-af-augustine, "we will be with you to help you in your
+  choices";
   2016-11-29-af-andrew, "we who love you and serve God
   and serve you in love will continue to support and carry you through the
   difficult times"; 2016-12-05-af-keea-atta-kem, the support tied to
@@ -547,7 +552,10 @@ only stating it.
   grows out of Love, Love grows out of prayer and prayer grows out of
   desire"; it is not detachment, "Faith has a passion, a joy, a surety and a
   connection with God"; and "A soul cannot enter the Celestial Kingdom without
-  obtaining this component of faith." Fenced from `mind-vs-soul`, which is
+  obtaining this component of faith." 2016-07-10-af-augustine says where
+  faith starts, when God touches the soul and it begins to understand, "This
+  is where faith begins," without saying how it grows.
+  Fenced from `mind-vs-soul`, which is
   which part of a person knows truth; from `soul-faculties`, which is what
   the awakened soul can do; and from `preparation-to-be-a-rock`, which is the
   readying for what is coming: this candidate is what faith is and how it
@@ -558,7 +566,11 @@ only stating it.
   `two-paths`). Seen: 2016-09-08-af-jesus, which puts it as a formal question
   with two named alternatives, "Every soul must face this choice: Shall I be
   with God and come to know His Will and act upon this knowledge or Shall I
-  join the human condition and turn away?" Fenced from `two-paths`, whose pair
+  join the human condition and turn away?" 2016-07-10-af-augustine comes
+  close to these words, "Do they serve God or do they serve the great power
+  that humanity has accumulated," but as one question, and he goes on to two
+  roads that both lead somewhere, so it is not the minting case.
+  Fenced from `two-paths`, whose pair
   is two routes of purification that both lead somewhere, where this pair is
   alignment against turning away. Fenced from `free-will-and-gods-plan`, which
   asks whether the two wills conflict rather than presenting them as a choice
@@ -656,7 +668,10 @@ only stating it.
   the Love to others who feel alone. Seen: 2014-10-11-af-confucius, on where
   the loneliness comes from and how it ends, "For without it, the souls of
   mankind feel alone," until the soul will "reach out to the Creator and find
-  what it needs to truly know it is not alone"; 2018-05-28-af-matthew, on the
+  what it needs to truly know it is not alone"; 2016-07-10-af-augustine, on
+  where the longing comes from, "the yearning soul seeking to not be alone,"
+  without saying that the loneliness ends;
+  2018-05-28-af-matthew, on the
   soul "often isolated within each being in this world" and the joy of "truly
   knowing you are loved"; 2019-04-16-af-matthew, on
   why it ends, "when this Love increases and grows within your soul, you cannot
@@ -789,7 +804,9 @@ only stating it.
   settled by other people. People lean first on someone they trust, and the
   seeker learns to take what they hear to God and to the soul's own knowing,
   because an experience of God is personal and cannot be checked by others'
-  agreement. Seen: 2016-12-28-af-alec-gaunt, "Remember to test the truth. Do
+  agreement. Seen: 2016-07-10-af-augustine, "in the end it must be your
+  perception of truth," without saying how a person tests it;
+  2016-12-28-af-alec-gaunt, "Remember to test the truth. Do
   not be sidetracked with what another may wish to give to you in the way of
   guidance or explanation," with the pull toward borrowed authority named,
   "you are often vulnerable to strong personalities who have great
@@ -822,7 +839,10 @@ only stating it.
   the Love it needs; in darkness and disharmony it grows small and its cries
   for God grow faint. Yet a soul that has suffered deeply often longs for
   God's Love more than others, and once it turns to the Divine Love path it
-  can move quickly. Seen: 2017-05-11-af-jesus, the many who "walk in a land
+  can move quickly. Seen: 2016-07-10-af-augustine, "for most in this world
+  the soul is neglected, misunderstood and little attention is paid to these
+  yearnings to be with God," without saying the soul is starved of the Love;
+  2017-05-11-af-jesus, the many who "walk in a land
   without the waters of life, dry and parched. They don't even know their own
   thirst"; 2017-08-13-af-augustine, the grey conditions of the world, where "a
   soul is not inspired, a soul is lost, a soul is unloved";
@@ -1004,7 +1024,10 @@ only stating it.
   differs in kind: it offers the endlessness as a reward rather than reporting
   it as a fact, and suggests what the argument would sound like. Mint only
   when a message argues the inexhaustibility itself, for instance by drawing
-  the consequence that at-onement has no end point. 2017-02-23-af-andrew,
+  the consequence that at-onement has no end point. 2016-07-10-af-augustine
+  has the soul touched by the Love on "a journey that shall last for all
+  eternity."
+  2017-02-23-af-andrew,
   "Always to become brighter and more beautiful as you progress towards
   at-onement to God," asserts it in the same way. 2017-05-21-af-augustine says
   it as well, "even this is the beginning of the journey that never ends."

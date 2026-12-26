@@ -76,7 +76,9 @@
   2016-01-04-af-confucius, the faculties waiting to rise into awareness, "the
   mind of your soul, the vision of your soul, the wisdom of your soul and all
   the faculties which lay within bursting to come forth into your
-  consciousness";
+  consciousness"; 2016-07-10-af-augustine, "the soul has greater faculties,
+  deeper perceptions and a greater capacity to understand the universal
+  truths of the Creator";
   2016-12-05-af-keea-atta-kem, the faculties used and not only opened, "the
   faculties of your souls have been exercised and utilized";
   2016-12-08-af-augustine, the first thing an awakened soul gains, "a greater

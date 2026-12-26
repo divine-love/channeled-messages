@@ -42,7 +42,6 @@ questions:
   - "How do I accept a new reality when the old one feels so familiar?"
   - "What does it feel like when the soul's consciousness begins to overshadow the mind?"
 related_messages:
-  - 2016-07-10-af-augustine
   - 2018-08-27-af-augustine
   - 2018-10-09-af-seretta-kem
 audio_url: ""
@@ -58,7 +57,7 @@ door: >
   Draw your line, beloved souls, your line against darkness and error, your line
   against self-hatred. I am a child of God and I shall live accordingly.
 collections: ["Mind & Soul", "The Saints & Apostles Speak"]
-last_edited: 2026-12-09
+last_edited: 2026-12-25
 ---
 
 There are deep changes happening within your souls, my beloveds. As the Father's Love continues to be infused into your soul, so there are corresponding shifts, healings and awakenings that bring change to your consciousness, your being. You must accept and embrace these changes, to be curious about them, to desire them not just from your mind but from that aching part of your soul, that part that longs so deeply, so powerfully for redemption and healings from all conditions that are not of love. With every step forward that you take, it is crucial that you do so with a longing heart, a deep desire to move forward and to release all conditions that are not in harmony with the love that continues to grow within you.

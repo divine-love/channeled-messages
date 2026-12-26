@@ -20,7 +20,12 @@
   to know these distinctions"; 2016-04-02-af-jesus sharpens the terminus,
   "Their road ends where your road begins. And your road goes on for all
   eternity, for God's Love is infinite," adding the soul's unlimited capacity
-  and the will as its only limit; 2017-09-12-af-martin-luther names the
+  and the will as its only limit; 2016-07-10-af-augustine shows how a soul
+  comes to be on one road or the other, by coming to God with longing or by
+  saying "I am in no need of something more than myself," and names the two
+  ends, "Only one of these paths will lead to at-onement with God, the other
+  is at-onement with mankind and a pure and perfect world";
+  2017-09-12-af-martin-luther names the
   Divine road's purifying as a Law above the others, "There is one Law that
   supersedes all others and that is the Law of Divine Love," by which the soul
   is "able to sidestep many of these conditions" the natural road must work

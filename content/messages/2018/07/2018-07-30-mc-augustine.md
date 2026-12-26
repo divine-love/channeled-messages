@@ -43,7 +43,6 @@ questions:
 related_messages:
   - 2015-12-27-af-augustine
   - 2016-01-04-af-confucius
-  - 2016-07-10-af-augustine
 audio_url: ""
 canonical_url: "https://divinelovesanctuary.com/the-awakening-soul/"
 notes: ""
@@ -57,7 +56,7 @@ collections: ["Mind & Soul", "The Saints & Apostles Speak"]
 door: >
   You see with the eyes of your soul-love, you speak with the words of your
   soul-love, you touch with the gentleness of your soul in love.
-last_edited: 2026-12-09
+last_edited: 2026-12-25
 ---
 
 My beloved students, I am Augustine. I wish to talk about the awakening soul. By receiving the great gift of Divine Love upon your souls the condition of your soul changes, a cleansing happens. Those conditions that once enveloped and were stuck upon your soul begin to dislodge and lift off. This then, this space in the soul is replaced by the Love of God and remains forever more. As one continues to come to prayer yearning at a soul level, offering a heartfelt invitation for this extraordinary healing gift of God's Love to enter into their souls, an accumulation happens. With this accumulation, drop by drop, the soul begins to awaken.

@@ -86,7 +86,11 @@
   presence"; 2015-01-05-af-mary, "The desires of your souls bring God's
   Love"; 2015-03-27-af-peter, "Send your longings to God and God will respond
   in powerful ways"; 2015-03-29-af-seretta-kem, the gift not imposed, "It is your
-  choice. It is your prayer. It is your longing"; 2016-08-26-af-augustine,
+  choice. It is your prayer. It is your longing"; 2016-07-10-af-augustine,
+  the longing as itself a prayer, "this longing, this wordless prayer to
+  your Heavenly Father," and the yearning soul as "the key that will unlock
+  the door to God";
+  2016-08-26-af-augustine,
   response-follows-longing in a single clause, which the Foundation carries
   developed; 2016-09-01-af-seretta-kem, the proportionality form, "the
   capacity to receive this Love is unlimited, only restricted by your own

@@ -41,7 +41,6 @@ questions:
 related_messages:
   - 2016-03-21-af-augustine
   - 2016-04-27-af-alec-gaunt
-  - 2016-07-10-af-augustine
   - 2016-12-07-af-andrew
 audio_url: ""
 canonical_url: "https://divinelovesanctuary.com/time-accept-new-way/"
@@ -57,7 +56,7 @@ collections: ["Mind & Soul", "The Saints & Apostles Speak"]
 door: >
   The reality you have built in your mind is not the only reality. Letting go of
   it is liberation, not loss.
-last_edited: 2026-12-09
+last_edited: 2026-12-25
 ---
 
 God bless you, and I have come because this instrument read a message of mine within the book, the Judas book. I have come to speak to you about change, for the coming year will reflect many changes for you personally and for this world.

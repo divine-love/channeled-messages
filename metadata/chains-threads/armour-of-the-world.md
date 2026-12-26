@@ -33,7 +33,10 @@
   clothing is taken off so that something can happen; this message says what
   is put on instead, which is what turns a repeated figure into an argument
   with an end.
-  Witnesses. 2016-10-15-af-confucius carries the water half of the cluster
+  Witnesses. 2016-07-10-af-augustine has the longing for God come out where
+  the armour cracks, "an opening, a crack in the armor where the fears fall
+  away."
+  2016-10-15-af-confucius carries the water half of the cluster
   rather than the clothing, "Open your souls. Drink in these living waters.
   Allow yourselves to be fully immersed in this great Love."
   2016-12-02-af-white-cloud carries the clothing as pain and error, shed

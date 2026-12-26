@@ -24,7 +24,10 @@
   with the desire of the soul."
   Witnesses. 2016-04-14-af-john-the-beloved, the desire put as intention,
   seeking the highest as "a powerful intention" that "draws the angels to
-  you," with the intentions of the soul and of the mind not yet "in harmony";
+  you," with the intentions of the soul and of the mind not yet "in
+  harmony"; 2016-07-10-af-augustine, what a person wants deciding what
+  comes, "more questions to be answered" for those who want to feed the mind
+  and "many blessings" for "those willing to be with God";
   2017-09-20-af-keea-atta-kem, what holds back God's Touch, "What restricts
   His Touch is the limitations of your mind and the desires of your soul";
   2017-09-21-af-seretta-kem, the good that comes following what a person
