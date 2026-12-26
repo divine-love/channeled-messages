@@ -42,6 +42,7 @@ questions:
 related_messages:
   - 2017-08-21-af-matthew
   - 2018-05-28-af-matthew
+  - 2020-01-07-jw-yogananda
 audio_url: ""
 canonical_url: "https://divinelovesanctuary.com/how-does-one-feel-the-presence-of-god/"
 notes: ""

@@ -245,6 +245,21 @@ roster files are read in at this point.
 Candidate threads: arguments seen in the messages but not yet built into a
 chain. A candidate is minted when a message develops its argument rather than
 only stating it.
+- `a-broken-heart-can-open`, sorrow can be the place where a soul opens to
+  God's Love. The world can break a person's heart → a broken heart feels
+  deeply, and it can open → when the soul's longing turns to God there, His
+  Love flows in → so powerful hurt can bring powerful healing, and what was
+  closed can bloom. Seen: 2020-01-07-jw-yogananda, on why not to despair, "a broken heart
+  can become opened like a rose in God’s Love. What was once a bud can bloom";
+  and 2020-01-24-jw-eileen-caddy, on how it opens, the "hurt, sadness,
+  heartbreak to break open the heart and open to love," with the Love flowing
+  in "when you allow the longings of the soul to connect with God." Fenced
+  from `soul-expiation`, old pain leaving the soul as the Love comes in; from
+  `challenges-as-blessings`, hardship making the soul stronger; and from
+  `love-ends-loneliness`, what the Love does for one sorrow, once it is there.
+  Here the hurt is what opens the soul to receive. Mint when a message says
+  why a broken heart opens to God, or when a soul tells of its own heart
+  opening this way.
 - `channel-of-love-in-the-material`, being a channel of Love is not limited to
   overtly spiritual acts: ordinary material work (cleaning, fixing, preparing
   a place) done in love carries out God's Will just as fully and becomes a
@@ -469,7 +484,8 @@ only stating it.
   be with you clearly and powerfully in your life"; 2019-02-27-af-andrew,
   "every soul who desires to be guided is blessed and accompanied by an angel
   or many angels"; 2019-04-16-af-matthew, "He sends His Angels amongst you so
-  that you are never alone." And Jesus assigns Celestial spirits as guides to mortals
+  that you are never alone"; 2020-01-07-jw-yogananda, "we shall be there with
+  you." And Jesus assigns Celestial spirits as guides to mortals
   who walk the path of Love: 2017-05-19-af-laila, given to a group as its
   protector, "He has asked me to be your protector"; 2017-07-09-af-matthew, a
   council of angels appointed to a circle and a guide named for each member,

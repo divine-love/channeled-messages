@@ -124,7 +124,10 @@
   more," with the confusion a stage that passes, "this too will pass."
   2018-12-17-af-mary, the counterfeit, the mind's inner awareness mistaken for
   the soul's knowing, which reads as guarding a distinction the Foundation
-  already draws rather than as free-standing.
+  already draws rather than as free-standing. 2020-01-07-jw-yogananda clears
+  the belief that a person can study their way to enlightenment, since if they
+  could, "you would be enlightened already," with the way found instead in
+  asking, "asking for the Love of God to be in your soul is the path."
   Reframe. 2018-05-17-af-augustine corrects the misreading that the soul is to
   replace the mind: soul predominance in harmonious intermingling, the yellow
   and the red making an orange. Clear this before the Chrysalis section, which

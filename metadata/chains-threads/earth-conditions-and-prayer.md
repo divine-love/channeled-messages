@@ -83,7 +83,9 @@
   met by staying near the angels, "You must be close to the angels, to the
   higher spirits who will carry you and protect you and enshroud you in
   Light";
-  2018-06-18-af-matthew.
+  2018-06-18-af-matthew; 2020-01-07-jw-yogananda, prayer as what lifts the
+  seekers above the world's conditions, "this raft of prayer in an ocean of
+  madness."
   Structural note: the remedy wording is under pressure from three
   directions, none of them a prayer practice. The registry line says daily
   prayer neutralizes the conditions, but 2016-08-27-af-brother-mandus widens
