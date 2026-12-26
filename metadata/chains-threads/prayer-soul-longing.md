@@ -117,6 +117,8 @@
   needs no words, "an uttered prayer that may be wordless, a longing of the
   soul expressed powerfully to God"; 2017-09-27-af-jesus, "so much pours
   forth to those who yearn and are open to this Touch";
+  2018-05-28-af-matthew, the longing turned to God and answered, "you will
+  receive a response that is both powerful and healing";
   2020-01-07-jw-yogananda, prayer from the soul rather than the mind, "Pray
   beyond your mind, from the very depths of your souls, with all your heart."
   Witnesses, the floor corroborated. 2016-09-10-af-andrew states the

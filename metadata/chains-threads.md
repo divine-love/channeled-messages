@@ -249,8 +249,11 @@ only stating it.
   God's Love. The world can break a person's heart → a broken heart feels
   deeply, and it can open → when the soul's longing turns to God there, His
   Love flows in → so powerful hurt can bring powerful healing, and what was
-  closed can bloom. Seen: 2020-01-07-jw-yogananda, on why not to despair, "a broken heart
-  can become opened like a rose in God’s Love. What was once a bud can bloom";
+  closed can bloom. Seen: 2018-05-28-af-matthew, on what the feelings do once
+  they are given to God, "the power of these feelings will indeed reach God
+  and God will bring peace. God will heal the soul"; 2020-01-07-jw-yogananda,
+  on why not to despair, "a broken heart can become opened like a rose in
+  God’s Love. What was once a bud can bloom";
   and 2020-01-24-jw-eileen-caddy, on how it opens, the "hurt, sadness,
   heartbreak to break open the heart and open to love," with the Love flowing
   in "when you allow the longings of the soul to connect with God." Fenced
@@ -653,7 +656,9 @@ only stating it.
   the Love to others who feel alone. Seen: 2014-10-11-af-confucius, on where
   the loneliness comes from and how it ends, "For without it, the souls of
   mankind feel alone," until the soul will "reach out to the Creator and find
-  what it needs to truly know it is not alone"; 2019-04-16-af-matthew, on
+  what it needs to truly know it is not alone"; 2018-05-28-af-matthew, on the
+  soul "often isolated within each being in this world" and the joy of "truly
+  knowing you are loved"; 2019-04-16-af-matthew, on
   why it ends, "when this Love increases and grows within your soul, you cannot
   feel alone," with the seeker then sent to those who are lonely, "because so
   many feel isolated, so many feel unloved"; and 2020-01-24-jw-eileen-caddy,
@@ -1015,7 +1020,8 @@ only stating it.
   possibilities of perception and awareness and understanding are unlimited
   for the capacity to receive Divine Love is unlimited." 2017-09-25-af-augustine,
   "a journey that is infinite with no limitations"; 2017-09-27-af-jesus, "the
-  bounty of His Love is endless"; 2018-10-23-af-andrew,
+  bounty of His Love is endless"; 2018-05-28-af-matthew, "His Love for you is
+  infinite and shall never cease"; 2018-10-23-af-andrew,
   "for this journey is for all eternity."
 - `worthiness-as-gate`, what a person believes about being loved sets the
   limit on what they can receive from God. Seen: 2016-10-26-af-augustine, in a

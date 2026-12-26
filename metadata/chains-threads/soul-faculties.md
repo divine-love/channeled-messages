@@ -127,6 +127,8 @@
   natural road's bounded development, souls who "refine their gifts in as far
   as their gifts are possibly recognized and expressed";
   2018-05-17-af-augustine, "You will be able to see others for who they are";
+  2018-05-28-af-matthew, "the faculties that are required to come to know God
+  are inherent within the soul";
   2018-10-23-af-andrew, knowing what is of God growing with the soul, "As your
   souls grow, you will know immediately what is in harmony with God's
   creation";

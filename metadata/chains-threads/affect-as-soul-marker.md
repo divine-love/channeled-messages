@@ -31,7 +31,9 @@
   indication of how in touch you are with your soul";
   2017-11-02-af-jesus, joy as the sign of coming near to what God wants, "when
   you come close to this you feel the joy welling up within you, knowing that
-  you are getting close."
+  you are getting close"; 2018-05-28-af-matthew, peace and healing as what
+  tells the soul it is loved, "you then acknowledge the Truth that you are
+  loved and that God is Love."
   Fences. The thread is defined by its argument, not by the image of joy (the
   argument-not-image ruling). Joy the Love gives or promises does not belong,
   only a feeling offered as something to read: 2016-11-27-af-confucius and

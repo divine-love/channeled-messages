@@ -38,6 +38,12 @@
   complexities of life," and has the other knowing grow out of it, "with a
   foundation of Love and the blossoming of your soul so much is possible in
   perception and understanding."
+  2018-05-28-af-matthew tells how the knowing is lost and how it is found
+  again. "The child intuitively knows its own soul," then the soul is "buried
+  by layers upon layers of thoughts absorbed by the child," so that it becomes
+  "that place within you that was once lost and you now seek to find and know
+  and nourish," and the way back is prayer, "To come to know the soul, one
+  must use prayer to speak to God with heartfelt longings."
   2018-11-29-af-abdullah-latif extends the Foundation in two
   directions it does not reach. He makes the knowing a prerequisite for action
   rather than a route to God only, "you cannot know what it is to pray until

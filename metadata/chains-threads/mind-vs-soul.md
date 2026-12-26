@@ -36,6 +36,10 @@
   "simple perception" buried under what others put into the mind from
   childhood, and the way back being the soul's desires allowed "to well up
   within your consciousness, to invade your minds and find a way to God";
+  2018-05-28-af-matthew, how the mind comes to lead as a child grows, the
+  child who "learns to be afraid" and "grows in a desire to be like others
+  rather than to know its own uniqueness," until the soul is "a tiny voice
+  that is not heard by the mind";
   2019-02-04-af-jesus, the hierarchy stated as something to be
   taught to others.
   How the soul knows. 2016-03-27-af-seretta-kem, the wordless truth filtered
