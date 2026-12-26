@@ -94,11 +94,6 @@ along at [divinelovesanctuary.ca](https://divinelovesanctuary.ca/). As
 @spirit[Mary] says in @message[2018-07-02-af-mary], "Carry one another, my
 beloveds."
 
-*A note from the curator: if you are in danger or thinking of ending your life,
-please don't wait for a circle. Call your local emergency number now, or find
-someone to talk to at [findahelpline.com](https://findahelpline.com/). Then come
-and pray with us. You are precious to God, and we want you here.*
-
 ## Messages to Start With
 
 If you have just arrived, start with these few messages. They are short, and
