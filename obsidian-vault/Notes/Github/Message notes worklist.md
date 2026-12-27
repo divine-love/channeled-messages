@@ -69,7 +69,7 @@ Question: Is "the church in Burnaby" the First United Spiritualist Church? If so
 ### Other things found along the way
 
 - **A text question.** 2015-10-02-af-andrew: "the unfolding of His for the salvation of mankind" seems to be missing a word ("His Will" or "His Plan"). The old note flagged it and left it. Your call.
-- **Empty gathering fields.** 2015-08-15-af-augustine, 2015-08-15-af-jesus, 2015-08-15-af-mary, 2015-08-20-af-andrew and 2015-08-20-af-martin-luther were given during the August 2015 Gibsons Retreat, by their old notes, but their gathering field is empty. The worklist sets it.
+- **Empty gathering fields.** 2015-08-15-af-augustine, 2015-08-15-af-jesus, 2015-08-15-af-mary, 2015-08-20-af-andrew and 2015-08-20-af-martin-luther had an empty gathering field. Settled 2026-12-27: a gathering is never made up from an old note. 2015-08-15-af-jesus is done, with "August 2015 Gibsons Retreat". The other four stay blank.
 - **An empty location.** 2023-02-10-af-augustine has no location at all (see the 2023 question above).
 - **Square brackets.** Several notes only explain that words in square brackets were added by the transcriber. One line on the site's How This Archive Is Organized page would cover them all, so those notes can go. Shall I draft it?
 
@@ -181,7 +181,7 @@ New: Confucius speaks to the men of the circle.
 **2015-08-15-af-mary**, The Chain of Love  
 Old: Message is addressed specifically to the women in the circle, whom Mary describes as being in her special charge.  
 New: Mary speaks to the women of the circle, whom she calls her special charge.  
-Also: Also set gathering: "August 2015 Gibsons Retreat" (the field is empty).
+Also: The gathering stays blank.
 
 **2015-08-16-af-augustine-2**, Application of Your Spiritual Gifts Is Required  
 Old: Second message from Augustine on August 16, 2015 during the August 2015 Gibsons Retreat. Continues directly from the discernment exercise introduced in 2015-08-16-af-augustine.  
@@ -678,10 +678,9 @@ New: Received in the circle after the passing of Kay Dunbar, the mother of a cir
 
 The note goes; what it says is kept here instead.
 
-- **2015-08-15-af-augustine**: Set gathering: "August 2015 Gibsons Retreat" (the field is empty), then cut the note.
-- **2015-08-15-af-jesus**: Set gathering: "August 2015 Gibsons Retreat" (the field is empty), then cut the note.
-- **2015-08-20-af-andrew**: Set gathering: "August 2015 Gibsons Retreat" (the field is empty), then cut the note.
-- **2015-08-20-af-martin-luther**: Set gathering: "August 2015 Gibsons Retreat" (the field is empty), then cut the note; the rest is a summary.
+- **2015-08-15-af-augustine**: The gathering stays blank. Keep only this in the note, since no field records it: Given during an international Divine Love retreat.
+- **2015-08-20-af-andrew**: The gathering stays blank. Keep only this in the note, since no field records it: Given on the final day of an international retreat in August 2015.
+- **2015-08-20-af-martin-luther**: The gathering stays blank. Keep only this in the note, since no field records it: Given on the final day of an international retreat in August 2015. The rest is a summary.
 - **2015-09-27-af-faith-nyquist**: Move to spirits/faith-nyquist.yml, citing this message: she lived God's Love in her Earth life but did not speak the Truth of Divine Love clearly, because of the teachings of her time. Then cut the note.
 - **2017-09-13-af-keea-atta-kem**: Move to mediums/al-fike.yml, citing this message: Keea Atta Kem says he has seen in vision some things that are coming. Then cut the note.
 - **2018-11-21-af-james**: Move to mediums/al-fike.yml, citing this message: James says the medium has seen in vision many portals being set up around the world. Then cut the note.

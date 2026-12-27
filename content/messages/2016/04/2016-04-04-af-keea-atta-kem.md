@@ -3,7 +3,7 @@ message_id: 2016-04-04-af-keea-atta-kem
 title: "The Prism of Our Souls"
 date: 2016-04-04
 spirit_id: keea-atta-kem
-spirit_name: Keea atta Kem
+spirit_name: Keea Atta Kem
 medium: Al Fike
 location:
   city: Gibsons
@@ -12,7 +12,7 @@ location:
 gathering: ""
 message_type: ["Teaching"]
 description: >
-  Keea atta Kem teaches that Divine Love acts as a prism through which the light
+  Keea Atta Kem teaches that Divine Love acts as a prism through which the light
   of the soul is refracted into many unique gifts and colors, and that each soul
   possesses a distinct combination of these gifts (healing, perception, empathy,
   wisdom, communication), which God enlivens and orchestrates in beautiful and
@@ -45,7 +45,7 @@ related_messages:
 audio_url: ""
 canonical_url: "https://divinelovesanctuary.com/the-prism-of-our-souls/"
 notes: >
-  Keea atta Kem opens as 'Keea'; source text had 'Kea', which is a typo,
+  Keea Atta Kem opens as 'Keea'; source text had 'Kea', which is a typo,
   corrected throughout. She addresses three individuals by initial only (J., H.,
   and A., the last being Al Fike, the instrument). Personal messages have been
   retained as received; names withheld per convention.
@@ -58,7 +58,7 @@ collections: ["Prism of the Soul"]
 door: >
   The light within your soul refracts through the prism of God's Love, each
   colour a unique gift.
-last_edited: 2026-12-09
+last_edited: 2026-12-27
 ---
 
 I am Keea and I have come to speak on the subject of the gifts of the soul.

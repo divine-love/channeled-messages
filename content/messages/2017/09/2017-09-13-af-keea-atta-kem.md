@@ -12,7 +12,7 @@ location:
 gathering:
 message_type: ["Teaching"]
 description: >
-  Keea atta Kem delivers a wide-ranging prophetic teaching on the intensifying
+  Keea Atta Kem delivers a wide-ranging prophetic teaching on the intensifying
   changes coming to the world - magnetic pole shifts, disrupted animal behaviour,
   dramatic environmental and social upheaval - teaching that these are the
   consequences of humanity's disregard for God's Laws of Creation, and that those
@@ -60,7 +60,7 @@ related_messages:
 audio_url: ""
 canonical_url: "https://divinelovesanctuary.com/make-love-guiding-truth-earth-changes/"
 notes: >
-  Keea atta Kem mentions that Al Fike has seen some things that are coming in vision.
+  Keea Atta Kem mentions that Al Fike has seen some things that are coming in vision.
 essential_teachings: ["Core Teaching", "Prophecy"]
 language: en
 excerpt: >
@@ -70,7 +70,7 @@ excerpt: >
 collections: ["Awakening Humanity"]
 door: >
   You will be a rock in a world disrupted by change, and the chaos around you will be the very thing that sends people to your door
-last_edited: 2026-12-10
+last_edited: 2026-12-27
 ---
 
 I am Keea Atta Kem. I have come to speak to you of the changes in this world, the changes that have already happened and the changes that are going to happen. At present those changes within the world are not particularly noticed except when they bring some heartache to those people who are directly affected as the weather changes.

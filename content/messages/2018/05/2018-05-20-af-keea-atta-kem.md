@@ -12,7 +12,7 @@ location:
 gathering: ""
 message_type: ["Guidance"]
 description: >
-  Keea atta Kem encourages the circle to make concrete arrangements to come
+  Keea Atta Kem encourages the circle to make concrete arrangements to come
   together physically, teaching that while individual spiritual development
   continues in each soul's daily life, there are gifts and awakenings that can
   only be forged when the group gathers in the flesh - for the spiritual melding
@@ -46,7 +46,7 @@ excerpt: >
 collections: []
 door: >
   When you are together in love and harmony, sitting and praying in the flesh, the possibilities of awakening are far greater than when you are apart
-last_edited: 2026-12-09
+last_edited: 2026-12-27
 ---
 
 I wish to encourage you to continue in your prayers, your routines, your thoughts that support your efforts to continue with the development of your souls and your spiritual selves. It's important at this time to continue to focus and redouble your efforts. You have been talking about coming together again in the flesh in the near future and I wish to encourage you to make these arrangements and to dedicate as much time as you can when you are together for prayer and development.
