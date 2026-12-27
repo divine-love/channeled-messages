@@ -122,6 +122,11 @@
   2017-11-02-af-jesus, Jesus and the angels praying for the circle, "there
   are many thousands of angels who do the same," with the peace the circle
   feels "the benefit of the prayers that are given on your behalf."
+  Witnesses, prayer for those who have died. 2024-01-26-af-jesus says what
+  to ask for, "that they may be receptive and open to the blessings and be
+  freed from the earthly conditions"; 2024-01-26-af-mary, the ones prayed
+  for being helped, "All loved ones whom you pray for are being attended to
+  and helped along the journey of adjustment."
   Fences. Against `earth-conditions-and-prayer`: that thread is defensive, the
   darkness-field met by prayer for respite and protection; this one looks
   outward, prayer sent out to change conditions and souls elsewhere. Sightings

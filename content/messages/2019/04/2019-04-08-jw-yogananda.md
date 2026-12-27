@@ -39,6 +39,7 @@ questions:
   - "Do people who die continue to grow spiritually?"
 related_messages:
   - 2019-04-08-mc-mary
+  - 2024-01-26-af-jesus
 audio_url: ""
 canonical_url: "https://divinelovesanctuary.com/realms-of-light-2/"
 notes: >
@@ -54,7 +55,7 @@ excerpt: >
 door: >
   The grief is real, but it is yours, not theirs. They have gone toward the light, and they have not gone far.
 collections: ["Letters from History"]
-last_edited: 2026-10-29
+last_edited: 2026-12-27
 ---
 
 I am Yogananda. I come with God’s Love for all.

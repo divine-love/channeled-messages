@@ -128,7 +128,9 @@
   each reaching out answered, "At any moment, at any time that you reach
   out, there is a response";
   2020-01-07-jw-yogananda, prayer from the soul rather than the mind, "Pray
-  beyond your mind, from the very depths of your souls, with all your heart."
+  beyond your mind, from the very depths of your souls, with all your heart";
+  2024-01-26-af-jesus, the soul's longing answered, "These things are given
+  because your soul longs for this."
   Witnesses, the floor corroborated. 2016-09-10-af-andrew states the
   minimum-requirement claim of 2016-09-04-af-john-the-beloved through a
   different spirit, "All it requires is some time, some focus, to come to know

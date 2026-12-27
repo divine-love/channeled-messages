@@ -21,7 +21,12 @@
   "will reinforce your own condition, your own level of light";
   2019-04-08-jw-yogananda turns the grief around, "it is we who grieve. It is
   our loss but their gain," with the bond continuing, the departed coming when
-  called and thought of.
+  called and thought of; 2024-01-26-af-mary: Mary says what comes just after
+  a soul crosses. It takes some getting used to, "it is quite an adjustment
+  for each one to go from the earthly plane to the planes of spirit." But
+  help is there. "There are helpers, many, who shall uplift and embrace and
+  teach and comfort," and the loved ones the circle prays for "are being
+  attended to and helped along the journey of adjustment."
   Testimony: 2019-04-08-mc-mary, a soul newly passed sending word back through
   Mary, personality intact, already "in a beautiful place," with the
   continuing bond made concrete, "Only think of me and I am there." Given in
@@ -39,9 +44,15 @@
   and grew up in spirit until she came into the Celestial Kingdom, "I grew up
   in spirit"; 2018-09-29-af-goldie, a memorial at which a passing is
   called a birth, "celebrating the birth of Vicky into the world of spirit."
+  Witness, the care that waits. 2024-01-26-af-jesus, those who have died
+  looked after, "your loved ones are taken care of," with the angels close.
   Fences. Against `reincarnation-progression`: that thread is that the soul
   takes flesh once and does not return; this one is what dying is and what
   follows it. Against `two-paths`: that thread is which road a soul takes;
   this one is the crossing itself, on either road. Against `soul-expiation`:
   what a soul carries across is that thread's subject; here it matters only
   for where the soul begins.
+  Structural note: 2015-10-26-af-aman calls death "merely a transition," and
+  2024-01-26-af-mary calls it "quite an adjustment." The two agree: the soul
+  stays the same, but the place is new. 2019-04-08-mc-mary shows it in one
+  soul, who "will need some time to strengthen and adjust."

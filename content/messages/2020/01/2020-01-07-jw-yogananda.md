@@ -40,6 +40,7 @@ questions:
 related_messages:
   - 2016-06-04-af-confucius
   - 2020-01-24-jw-eileen-caddy
+  - 2024-01-26-af-jesus
 audio_url: ""
 canonical_url: "https://soultruth.ca/contemporary-messages/messages-sorted-year/messages-2020/you-can-indeed-dispel-the-darkness-jw-7-jan-2020"
 notes: ""
@@ -51,7 +52,7 @@ excerpt: >
 door: >
   What the world has broken, God's Love can open.
 collections: ["Letters from History"]
-last_edited: 2026-12-25
+last_edited: 2026-12-27
 ---
 
 I am here, Yogananda.
