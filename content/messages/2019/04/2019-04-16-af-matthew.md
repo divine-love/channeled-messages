@@ -9,7 +9,7 @@ location:
   city: Gibsons
   region: BC
   country: Canada
-gathering: ""
+gathering: "2019 Online Prayer Circles"
 message_type: ["Guidance"]
 description: >
   Matthew assures those who pray far apart from one another, and those who find
@@ -54,8 +54,9 @@ door: >
   Loneliness has an answer that never leaves you. Once you know it, you can
   carry it to someone else who feels alone.
 collections: ["The Saints & Apostles Speak", "Service & Mission"]
-last_edited: 2026-12-25
+last_edited: 2026-12-27
 ---
+
 May Love be upon you, beloved and beautiful souls, brothers and sisters all in the Father’s Love. I am Matthew. I come to tell you, beloved souls, that you are never alone. Though you may feel apart and the distances are great amongst you, you are never alone. God is always with you. As you continue to pray for the Father’s Love, He sends His Angels amongst you so that you are never alone. When you are in need of comfort, when you are in need of healing, of upliftment, of love, all you need do is pray and ask for this blessing. It will come in some way that you recognize and understand and feel as a truth. For you are never alone.
 
 Even though in this human condition that you reside within, that lacks so much in love, that for some, having fellowship is difficult, even friendship, know that you are never alone, that God’s hand is upon you, beloved souls. He embraces you in Love. He carries you in Light. He pours upon you His Blessings. The Holy Spirit touches your soul each time you are open and send this desire forth to God to receive a Holy Benediction of Love. In this way, when this Love increases and grows within your soul, you cannot feel alone. For the understanding and acceptance and knowing of God’s Presence comes as your souls are awakened in Love. So it is not possible for you to feel alone once your souls recognize that God is present and God touches and embraces your soul. At any moment, at any time that you reach out, there is a response and His Love pours forth in compassion, in joy, in God’s desire for each of His children to awaken in the Light and Truth of His Love.

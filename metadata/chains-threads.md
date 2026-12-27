@@ -8,7 +8,7 @@ description: >
   file per thread. Companion to chains-log.md, which holds the rules for the
   chronological per-message evidence. This layer is NOT generated and NOT a
   schema. Nothing here is final.
-last_updated: 2026-12-25
+last_updated: 2026-12-27
 status: working notes only, do not generate from this file
 companion: chains-log.md
 ---
@@ -206,6 +206,7 @@ message_ids already carry the dates.
 | `incremental-journey` | Growth in Divine Love is inherently incremental | The soul's growth advances in leaps, then trickles, impeded by world and self yet lifted by God → the oscillation (two steps forward, one back) comes from the mind's fear-driven retreat to the familiar → yet each forward effort reinforces truth → and each step of the gradual awakening is swift in the measure of eternity | Personal Transformation Journey; Perseverance & Steadfastness |
 | `judgment-to-love` | Judgment is incompatible with Love; the soul learns to choose Love instead | Judgment of others reveals our own soul state → beneath judgment lies hidden hurt → the antidote is conscious choice, not suppression → as the soul grows in Love, compassion and forgiveness come reflexively | Compassion & Empathy; Self-Love & Acceptance |
 | `knowing-your-own-soul` | The soul is the part of yourself you know least, and coming to know it is the route to God | Mankind reveres and nurtures the mind and neglects the soul → so the soul lies cloistered, and the mind's own account of who you are is distorted → the path you forge to your own soul is the same path you forge to God → and this self-knowledge is prior to prayer, service and any effort to change the world → so knowing your soul and knowing God are one movement, not two | Soul's True Nature; Knowing God |
+| `love-ends-loneliness` | God's Love ends a soul's loneliness | A soul without the Love feels alone, and in its longing it can turn to God → the Love comes in and the soul begins to know that God is present → once it knows this, it cannot feel alone, whatever company it has → and it can carry the Love to others who feel alone | Emotional Struggles; Knowing God |
 | `love-the-greatest-influence` | Once received, the Divine Love becomes the greatest influence on a life | Many influences bear on a person: the planets, the Earth, the cycles of creation, other people's thoughts, parents, experience and spirit → once the soul opens to the Divine Love, it becomes the greatest of them, because its power comes above the natural laws and cycles that govern the rest → outside conditions are changed or neutralized by the Light within, and touch the soul less and less as it grows → in the end the soul can be freed from the lower laws altogether, as Jesus was | Laws of Creation; Law of Compensation |
 | `mind-vs-soul` | The soul, not the mind, is the seat of truth and the receiver of Divine Love | The mind and soul are distinct faculties → the mind constructs and can obstruct → the soul knows and receives directly → truth and Divine Love come through the soul, not intellectual effort → the two minds are ultimately integrated into one consciousness | Mind vs Soul Conflict; Mind & Soul |
 | `opposition-to-the-light-worker` | The Light a soul carries provokes opposition, and the response is never counter-attack | A soul growing in Divine Love becomes visible, and what is visible is opposed → the opposition arrives from three directions: organized forces that conspire, energies drawn by the seeker's own reactivity, and human hostility from those not close to God → it scales with the Light rather than diminishing as the soul grows, so hostility is a sign of progress and not of error → and the response differs in each case, a fortress of prayer, discipline of thought, non-reaction in love, but is never counter-attack | Darkness vs Light; Earthly Challenges & Human Condition |
@@ -605,30 +606,6 @@ only stating it.
   sighting here. Fenced from `divine-love-without-knowing`, which is receiving
   the Love without knowing it; this is being used by God without knowing it.
   Mint when a message other than 2017-09-26-af-alec-gaunt develops it.
-- `love-ends-loneliness`, the Divine Love itself ends a soul's loneliness. A
-  soul without the Love feels alone, and in its longing it can turn to God →
-  the Love comes in and the soul begins to know that God is present → once it
-  knows this, it cannot feel alone, whatever company it has → and it can carry
-  the Love to others who feel alone. Seen: 2014-10-11-af-confucius, on where
-  the loneliness comes from and how it ends, "For without it, the souls of
-  mankind feel alone," until the soul will "reach out to the Creator and find
-  what it needs to truly know it is not alone"; 2016-07-10-af-augustine, on
-  where the longing comes from, "the yearning soul seeking to not be alone,"
-  without saying that the loneliness ends;
-  2018-05-28-af-matthew, on the
-  soul "often isolated within each being in this world" and the joy of "truly
-  knowing you are loved"; 2019-04-16-af-matthew, on
-  why it ends, "when this Love increases and grows within your soul, you cannot
-  feel alone," with the seeker then sent to those who are lonely, "because so
-  many feel isolated, so many feel unloved"; and 2020-01-24-jw-eileen-caddy,
-  on loneliness opening a person to Love, "to break open the heart and open to
-  love." Fenced from
-  `divine-accompaniment`, the angels who come to be with the seeker; from
-  `spiritual-fellowship`, what the company of other seekers gives; and from
-  `prayer-soul-longing`, the longing that rises from the loneliness. Here it is
-  the Love within the soul that ends it. Mint when a message develops how the
-  Love ends loneliness, or when a soul tells of its own loneliness ending this
-  way.
 - `love-retained-in-the-channel`, a portion of the love that passes through a
   serving channel is retained and accumulates, so serving others is also how
   the servant grows. Seen: 2015-03-29-af-mary, in a general form ("As you give

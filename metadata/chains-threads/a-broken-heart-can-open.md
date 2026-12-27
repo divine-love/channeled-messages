@@ -49,8 +49,8 @@
   Love comes in; here the hurt is what turns the soul to God. Against
   `challenges-as-blessings`: that thread is hardship making a soul stronger;
   here the soul is not made strong, it is opened. Against
-  `love-ends-loneliness` (holding pen): that is what the Love does for one
-  sorrow once it is there.
+  `love-ends-loneliness`: that thread is what the Love does for one sorrow
+  once it is there.
   What is awaited. A soul telling of its own broken heart opening to God,
   which would be a Testimony.
   Structural note: the thread does not say that sorrow is needed, or that

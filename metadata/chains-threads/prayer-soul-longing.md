@@ -124,7 +124,9 @@
   2018-05-28-af-matthew, the longing turned to God and answered, "you will
   receive a response that is both powerful and healing";
   2018-06-04-af-augustine, the longing known and then prayed, "Recognize the
-  longings of your souls and enact this in prayer";
+  longings of your souls and enact this in prayer"; 2019-04-16-af-matthew,
+  each reaching out answered, "At any moment, at any time that you reach
+  out, there is a response";
   2020-01-07-jw-yogananda, prayer from the soul rather than the mind, "Pray
   beyond your mind, from the very depths of your souls, with all your heart."
   Witnesses, the floor corroborated. 2016-09-10-af-andrew states the
