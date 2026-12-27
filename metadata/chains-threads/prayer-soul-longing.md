@@ -126,7 +126,8 @@
   2018-06-04-af-augustine, the longing known and then prayed, "Recognize the
   longings of your souls and enact this in prayer"; 2019-04-16-af-matthew,
   each reaching out answered, "At any moment, at any time that you reach
-  out, there is a response";
+  out, there is a response"; 2019-09-27-mc-elijah, God "waiting to answer
+  your call of Love";
   2020-01-07-jw-yogananda, prayer from the soul rather than the mind, "Pray
   beyond your mind, from the very depths of your souls, with all your heart";
   2024-01-26-af-jesus, the soul's longing answered, "These things are given

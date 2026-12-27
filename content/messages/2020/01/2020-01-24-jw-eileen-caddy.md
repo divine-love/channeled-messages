@@ -42,6 +42,7 @@ questions:
 related_messages:
   - 2017-08-21-af-matthew
   - 2018-05-28-af-matthew
+  - 2019-09-27-mc-elijah
   - 2020-01-07-jw-yogananda
 audio_url: ""
 canonical_url: "https://divinelovesanctuary.com/how-does-one-feel-the-presence-of-god/"
@@ -55,7 +56,7 @@ door: >
   The heartbreak you have been trying to close may be the very place where Love
   comes in.
 collections: ["Mind & Soul"]
-last_edited: 2026-12-25
+last_edited: 2026-12-27
 ---
 
 This is Eileen Caddy. How does one feel the Presence of God? The key word here being “feel”. You can imagine songs of heartbreak touching your heart, making you cry, or a sad story. There is an expiation of sorts that happens when one allows their feelings to overwhelm them, to cry or to expiate that sadness, when one allows the loneliness or the hurt, sadness, heartbreak to break open the heart and open to love. This is why people tend to love sad stories and sad songs because even in the natural love, it puts them in touch with their feelings. Once the feelings are there, when you allow the longings of the soul to connect with God, the inflowing of His Love occurs.

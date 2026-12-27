@@ -43,6 +43,7 @@ questions:
 related_messages:
   - 2016-01-04-af-confucius
   - 2018-07-14-af-seretta-kem
+  - 2019-09-27-mc-elijah
 audio_url: ""
 canonical_url: "https://divinelovesanctuary.com/seek-the-counsel-of-your-soul/"
 notes: >
@@ -56,7 +57,7 @@ excerpt: >
 door: >
   The pain is not the enemy. It is your soul asking you to look at something you have been unwilling to see.
 collections: []
-last_edited: 2026-10-29
+last_edited: 2026-12-27
 ---
 
 Beloved souls, I am Keea, Keea Atta Kem and I join you in your time of prayer, in your Circle of Light. Beloved son, what a heart-felt and soul-felt prayer you shared to open this circle. God bless you for speaking from your soul.

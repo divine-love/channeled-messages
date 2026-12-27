@@ -23,12 +23,18 @@
   can do this too. A person finds that much of what they believed was not
   true, and "it brings a deep sadness." But in the sadness "comes a cry from
   your soul for God and this cry is powerful. It points the way to Truth."
-  2020-01-24-jw-eileen-caddy: Eileen says how a person can let the hurt open
-  them. They let themselves feel it, so that "the loneliness or the hurt,
-  sadness, heartbreak" can "break open the heart and open to love." Then
-  they turn to God, "when you allow the longings of the soul to connect with
-  God, the inflowing of His Love occurs." The one who asks "will never be
-  denied."
+  2019-09-27-mc-elijah: Elijah says what a person can do with their sorrow.
+  They can bring it to God just as it is, "Express your heart. Be
+  transparent with God, for God knows already what is your sorrow and what
+  are your troubles." Then God answers, "The response of God's Love will
+  wash over you and will bring a crack of Light into your soul and upon the
+  situation." He lifts them up because "God longs for you to be in a state
+  of joy." 2020-01-24-jw-eileen-caddy: Eileen says how a person can let the
+  hurt open them. They let themselves feel it, so that "the loneliness or
+  the hurt, sadness, heartbreak" can "break open the heart and open to
+  love." Then they turn to God, "when you allow the longings of the soul to
+  connect with God, the inflowing of His Love occurs." The one who asks
+  "will never be denied."
   Reframe, presumptive anchor, 2024-01-26-af-jesus: Jesus turns grief
   around. It can feel like weakness, but he tells those who are grieving
   that in that place "you are strongest because your soul yearns for God and

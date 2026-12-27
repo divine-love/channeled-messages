@@ -330,7 +330,8 @@
   "merging mind and soul into one harmonious and powerful being";
   2019-04-16-af-matthew, the soul working to turn the mind toward love, "how
   your souls wish to influence the biases and thoughts of your mind and turn it
-  to love."
+  to love"; 2019-09-27-mc-elijah, the mind's right place, "place your mind
+  upon God and your mind upon the rhythm of your soul."
   The rest are sightings, search-level adjacencies, and the anti-double-count
   records that sit with their own member lines.
   Structural note: the thread carries two pictures of the mind and should keep

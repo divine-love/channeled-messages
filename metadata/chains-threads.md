@@ -596,15 +596,17 @@ only stating it.
   even knowing." 2017-10-14-af-augustine has the spirits at work in the
   seekers unseen, "Though you may not have been aware, your souls certainly
   have been attuned and blessed in many ways," which is work done in them
-  rather than God using them as instruments. Fenced from `soul-purpose-emergence`,
-  which is a soul's own purpose coming to light as it awakens: here the
-  person does not need to know the purpose for God to be using them.
-  2017-08-10-af-lotus-blossom is an Objection removed there and a sighting
-  here. Fenced from `bell-toll-instrumentality`, which is the Love in a person
-  reaching others without words: here the point is that the person cannot see
-  what God does through them. 2017-08-20-af-augustine is a Reframe there and a
-  sighting here. Fenced from `divine-love-without-knowing`, which is receiving
-  the Love without knowing it; this is being used by God without knowing it.
+  rather than God using them as instruments. 2019-09-27-mc-elijah says it in
+  passing, "instruments of Love who will be used in ways known and unknown."
+  Fenced from `soul-purpose-emergence`, which is a soul's own purpose coming
+  to light as it awakens: here the person does not need to know the purpose
+  for God to be using them. 2017-08-10-af-lotus-blossom is an Objection
+  removed there and a sighting here. Fenced from
+  `bell-toll-instrumentality`, which is the Love in a person reaching others
+  without words: here the point is that the person cannot see what God does
+  through them. 2017-08-20-af-augustine is a Reframe there and a sighting
+  here. Fenced from `divine-love-without-knowing`, which is receiving the
+  Love without knowing it; this is being used by God without knowing it.
   Mint when a message other than 2017-09-26-af-alec-gaunt develops it.
 - `love-retained-in-the-channel`, a portion of the love that passes through a
   serving channel is retained and accumulates, so serving others is also how

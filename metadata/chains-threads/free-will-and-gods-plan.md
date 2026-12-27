@@ -157,7 +157,9 @@
   2018-10-23-af-andrew, the free will that keeps the world from the harmony
   God made it for, "each soul is given the gift of free will, there is a lack
   of harmony";
-  2018-11-29-af-abdullah-latif, the limit on intercession.
+  2018-11-29-af-abdullah-latif, the limit on intercession;
+  2019-09-27-mc-elijah, a reason to give God one's will, "God's great design
+  for their lives is far greater and richer than they could design."
   Structural note: the Foundation section holds more than one role from the
   same message, which the revised section structure allows, and
   2015-03-24-af-augustine is the anchor as the message that states the premise
