@@ -41,6 +41,7 @@ questions:
   - "What does it mean to befriend my own soul?"
   - "What does the Bible mean when it says the truth will set you free?"
 related_messages:
+  - 2015-08-20-af-keea-atta-kem
   - 2016-01-04-af-confucius
   - 2018-07-14-af-seretta-kem
   - 2019-09-27-mc-elijah

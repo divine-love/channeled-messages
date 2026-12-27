@@ -28,7 +28,9 @@
   it, "One must listen and yearn to know. It does not shout, it is not
   insistent, but it is pure," so the seeker must "make time," "to be with
   God, to perk up your ears," and it "comes more readily" as they grow.
-  Witnesses. 2016-09-02-af-confucius carries the instruction to act, "Listen
+  Witnesses. 2015-08-20-af-keea-atta-kem names the quiet of it, "His still
+  voice guiding you."
+  2016-09-02-af-confucius carries the instruction to act, "Listen
   to the desire of your soul. Listen to that truth that beats within you, each
   one of you, and be compelled to act upon that which is within you," in a
   different image, a spark and a flame where the Foundation has a seed and a

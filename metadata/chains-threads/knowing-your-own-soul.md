@@ -72,6 +72,15 @@
   that I might know You and in so knowing You, know myself better, that true
   self, my soul." A message that turns the idea around more fully would take
   the role.
+  Capstone, presumptive anchor, 2015-08-20-af-keea-atta-kem: Keea says why
+  knowing your own soul and knowing God are one: the soul is where the two
+  meet. She calls it "the sacred place within you where you and He will meet
+  in loving communion," and says "come to know God in this way." Many people
+  "struggle to reside there, to know this place well." She tells them what
+  they will find, a place where "all questions are answered, all hurts are
+  healed, all fear is resolved, and all wisdom flows." Then she asks them to
+  go there with her, "to that place of deep peace, of stillness and Love
+  where God is with us and we are aware of His presence."
   Witnesses. 2015-01-05-af-andrew has the cleansing lead to both knowings at
   once, "You will know God," and "you will know how very loved you are, how
   very precious and beautiful and glorious is your wondrous soul and being";
@@ -140,11 +149,10 @@
   within that stops short of God "does bring a certain peace and awareness of
   the higher self but it does not complete the picture," so this road is the
   road to the soul with God, not a turning inward that ends there.
-  What is awaited. A Capstone, saying what a soul that has come to know itself
-  then does, or what the knowing feels like once arrived.
-  2016-12-05-af-keea-atta-kem points toward the first, the gathered knowing
-  translated "through your minds to others," but gives it as a promise rather
-  than developing it.
+  What is awaited. A message saying what a soul that has come to know itself
+  then does. 2016-12-05-af-keea-atta-kem points toward this, the gathered
+  knowing translated "through your minds to others," but gives it as a
+  promise rather than developing it.
   Structural note: the Foundation says "it is not easy for you to know your
   souls," and 2017-07-09-af-matthew says the soul is one "you may easily and
   readily connect with," speaking to people who already feel it when they

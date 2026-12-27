@@ -113,7 +113,9 @@
   God," and it does not feel like a loss, "This does not feel like the choice
   of the individual is subverted. No, there is a sense of creating together,
   the soul of the individual with the great Soul of God."
-  Witnesses. 2016-04-12-af-moses, the plan needing people who need not
+  Witnesses. 2015-08-20-af-keea-atta-kem, God's Will known in the soul, "the
+  only way you can know God's Will is to be centered within your soul";
+  2016-04-12-af-moses, the plan needing people who need not
   understand it; 2016-09-05-af-andrew, the willing soul as the means;
   2016-10-15-af-confucius, "though within your minds you do not see the
   plan"; 2016-10-19-af-goldie, the plan asserted at the level of the
@@ -167,6 +169,10 @@
   anchor does not, that the constraint binds the angels too. A possible
   circuitous-route connection, at 2016-03-13-af-faith-nyquist, is recorded in
   Open questions.
+  Structural note: 2015-08-20-af-keea-atta-kem says "your will impedes the
+  Love," while the thread says free will and God's Will are not in conflict.
+  The two agree if what she asks people to put aside is self-will, and not
+  the power to choose. They still choose to go.
   Fences. Against `free-will-and-self-responsibility`: that thread asks what
   a soul owes for its own condition and why no one may override its will;
   this one asks whether free will and God's intended end are in conflict.

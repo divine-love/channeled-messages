@@ -128,7 +128,10 @@
   heal, buried emotion surfaces, and God and the angels feel most absent at
   exactly the moment they are closest, "it is the time when we observe you
   and we are very close... yet it may be a difficult sensation to feel us."
-  Witnesses. 2016-05-16-af-keea-atta-kem, the completion described;
+  Witnesses. 2015-08-20-af-keea-atta-kem, the old things let go as a person
+  goes to the soul with God, "a releasing of all of your wounds, and all
+  that is in error";
+  2016-05-16-af-keea-atta-kem, the completion described;
   2016-07-10-af-augustine, the old hurts let go with God's help, "release
   these things within," and good things coming "to replace these things";
   2016-10-19-af-augustine, the universality premise in passing;

@@ -75,12 +75,21 @@
   2016-03-28-af-joseph, complication against simplicity;
   2017-09-22-af-augustine, service that "gratifies the mind" against service
   that gratifies "not so much the mind, but the soul."
-  Reception. 2016-04-02-af-jesus, the migration doctrine, consciousness
-  moving bit by bit to soul awareness; 2019-01-31-af-augustine, the mind
-  restricting the inflow while the soul receives on its own accord;
-  2019-02-05-af-keea-atta-kem, years of mental living dulling sensitivity to
-  a gift known beyond the mind; 2023-02-10-af-augustine, the surface mind as
-  a barrier of control, and the clearing of the channel between the two.
+  Reception. 2015-08-20-af-keea-atta-kem: Keea says how a person comes to
+  live from the soul and not the mind. They go to the soul in prayer, over
+  and over, "as you go again and again to that sacred and beautiful place
+  within you, you cause, with your efforts and God's Touch, a deep and
+  abiding shift within you." It takes both, the person's going and God's
+  Touch. What falls away is "all that holds you tightly in the confines of
+  your mind and your pain." This is the goal, she says, "to shift your
+  consciousness from that of the human condition and your mind to that place
+  of soul and God." 2016-04-02-af-jesus, the migration doctrine,
+  consciousness moving bit by bit to soul awareness;
+  2019-01-31-af-augustine, the mind restricting the inflow while the soul
+  receives on its own accord; 2019-02-05-af-keea-atta-kem, years of mental
+  living dulling sensitivity to a gift known beyond the mind;
+  2023-02-10-af-augustine, the surface mind as a barrier of control, and the
+  clearing of the channel between the two.
   The two held at once. 2016-05-02-af-andrew, mental resolution counterfeits
   soul resolution, the mind settled while the soul is not, and
   2016-09-14-af-augustine, the divergence read as cost, the two faculties
