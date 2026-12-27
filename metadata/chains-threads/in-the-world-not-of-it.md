@@ -60,6 +60,17 @@
   "This is not to say that you are going to live in this world in a way that
   is so detached that you cannot function here." They will move in it "with
   much greater fluidity and ability on all levels."
+  Capstone, presumptive anchor, 2015-08-15-af-jesus: Jesus says what comes
+  of living this way, and why. He puts the two ways side by side, "if you
+  are in the world and of the world you are very much a part of the
+  conditions of the world, but if you are in the world but not of the world
+  you become God's channels of Love." When the world's conditions no longer
+  trouble a person, "there are no barriers to this flow of Love." They still
+  see those conditions, but they "perceive them in a different way," and the
+  people caught in them "will turn to you and ask how they may too be in
+  that place of Peace and Love." He calls it "the most challenging
+  invitation of all," and he tells them they can do it, "you are all capable
+  of walking in this Light."
   Witnesses. 2015-11-02-af-augustine, what the soul belongs to instead, "to
   be of the Light, the Will of God, to be motivated and informed by the
   wisdom of your souls"; 2016-03-06-af-jesus, "you will be in this world but

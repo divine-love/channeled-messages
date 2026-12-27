@@ -73,7 +73,9 @@
   from it, "Can you walk boldly and say, Dear brothers and sisters, I have
   something that may change your life, a simple Truth so profound that it can
   change everything?"
-  Witnesses. 2016-04-12-af-moses marks where restraint ends, "there are times
+  Witnesses. 2015-08-15-af-jesus, the moment to speak comes when people see
+  your peace and ask, "this will be your opportunity to speak the Truth";
+  2016-04-12-af-moses marks where restraint ends, "there are times
   when a gross error, when those around you speak blatant error and express
   profound negativity, in these times you must confront error. In these times
   you must speak truth"; 2016-09-04-af-augustine gives the restraint side, "Do

@@ -42,7 +42,10 @@
   turned to light and harmony within your lives", and bounds the field to
   mortal life, "When you pass into Spirit, these situations, this impinging
   darkness will not beset you and cause you strife. But until that day, you
-  are mortal"; 2015-03-29-af-seretta-kem; 2016-09-03-af-james, the generating
+  are mortal"; 2015-03-29-af-seretta-kem; 2015-08-15-af-jesus, standing in
+  the Light as what keeps the conditions off, "all the conditions of the
+  world, all that would assail you cannot touch you";
+  2016-09-03-af-james, the generating
   side stated actively, humanity as an ongoing contributor rather than an
   inheritor; 2016-11-07-af-andrew;
   2016-12-05-af-keea-atta-kem, the world's pull as a fact of life, not the

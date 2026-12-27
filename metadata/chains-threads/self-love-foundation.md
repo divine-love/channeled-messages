@@ -11,7 +11,12 @@
   state, "if you suppress those conditions within your soul, which restrict
   the flow of Love, and cover your own soulful longings for Love and to love,
   then you are stuck within this condition."
-  Elaborations. 2016-10-17-af-keea-atta-kem routes the argument through
+  Elaborations. 2015-08-15-af-jesus makes loving oneself the thing a channel
+  of Love needs most, "most of all it requires that you may love yourselves
+  truly and have compassion for yourselves truly," and says where
+  self-condemning comes from, "this indeed reflects the human condition
+  which you all long to be released from";
+  2016-10-17-af-keea-atta-kem routes the argument through
   perception rather than judgment, "As you begin to turn your gaze upon
   yourself and acknowledge how precious you are... in this way you then have
   eyes to see the beauty in others," so what is gained is the capacity to see

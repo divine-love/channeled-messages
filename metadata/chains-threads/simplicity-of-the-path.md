@@ -42,7 +42,8 @@
   beauty, for every soul has the capacity to understand this simple Truth."
   The simple way meets the mind too, "to fulfill the curiosity of your
   minds."
-  Witnesses, the claim asserted.
+  Witnesses, the claim asserted. 2015-08-15-af-jesus, "merely walk in this
+  simple way, this powerful way of Love";
   2015-08-20-af-james-padgett, the Truth to be given simply, "Can you do this,
   to express the Truth so simply, to give so willingly, to walk so boldly?";
   2016-08-17-af-james-padgett, "It is always simple; it is always simple";

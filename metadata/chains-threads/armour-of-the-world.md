@@ -33,7 +33,10 @@
   clothing is taken off so that something can happen; this message says what
   is put on instead, which is what turns a repeated figure into an argument
   with an end.
-  Witnesses. 2016-07-10-af-augustine has the longing for God come out where
+  Witnesses. 2015-08-15-af-jesus has the clothing as pain and fear, laid
+  down to walk in the Light, "Release your cloak of pain, of fear, of
+  reticence and doubt and walk boldly into the Light."
+  2016-07-10-af-augustine has the longing for God come out where
   the armour cracks, "an opening, a crack in the armor where the fears fall
   away."
   2016-10-15-af-confucius carries the water half of the cluster
