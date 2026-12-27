@@ -200,6 +200,7 @@ message_ids already carry the dates.
 | `fear-of-full-immersion` | The fear of full immersion in the Love | The obstacle to full reception is not unworthiness or error but a near-universal fear of being wholly immersed → the feared losses run from vulnerability and possessions down to identity itself → the obstacle is clothing, worn and removable (mental assumptions, fears, the mind's judgments), not a condition of the soul → the half-measure, sipping from the bank, is named and surpassed → nothing in harmony is lost; all is enhanced | Overcoming Fear & Doubt; Surrender & Trust in God |
 | `free-will-and-gods-plan` | Free will and God's Will are not in conflict; the willing soul is how God's plan manifests | God has an intended end but free will means no straight path → the laws of free will and cause-and-effect must be obeyed, so outcomes are unpredictable in order and timing → God orchestrates through circuitous routes across generations → the willing soul ignited by Divine Love is the treasure through which His Will manifests → the soul's free choice to surrender willfulness is itself the fulfilment of God's plan, not its loss | Free Will & Human Error; Surrender to God's Will; Divine Will, Guidance & Orchestration |
 | `free-will-and-self-responsibility` | Your healing waits on your own will | God honours free will absolutely and will not override it even to relieve self-created pain → prayers for relief go unanswered while the mind keeps feeding the very condition prayed about → real change must come as a deep desire from the soul, not a correction from the mind → and the same law releases you from responsibility for the choices of others, for each soul answers for what it chooses | Law of Free Will |
+| `god-uses-you-unseen` | God uses a willing soul in ways that soul cannot see | A person who has chosen to serve God may feel that they do nothing → but God is using them, often to touch other souls, in ways their mind does not notice → they do not need to know how, only to be willing, keep faith and not judge themselves → and more of it comes into view as they grow | Being a Channel of Love; Overcoming Inadequacy & Doubt |
 | `guidance-as-seed` | Guidance arrives as a seed of a thought, not a dramatic sign | God's Will does not announce itself → it arrives as a seed of a thought, a small inkling easily mistaken for one's own → it grows as Love nurtures it → so the soul's task is to honour the quiet prompting and act on it rather than wait for a sign | God's Guidance; Alignment with Divine Flow |
 | `healing-channel` | How a person becomes a channel for God's healing in the world | Healing flows from God, not the healer → the impulse to heal must begin in the soul, not the mind → mental constructs and divided purpose lower resonance and draw lesser influences (Law of Attraction) → singleness of purpose and surrender make one a clear channel → even a few such souls change the world | Service, Ministry & Being a Channel of Love; Service & Mission; Healing Path |
 | `in-the-world-not-of-it` | Living among people without belonging to the world's ways | The soul on the Divine Love path is to live in the flow of God's Love, and not in the ways the world has made → it is still to live among people, because the world is in need and God reaches people through the souls who live among them → this is hard, because the soul is pulled both ways → so it goes back to God in prayer, chooses love each time, and steps away from what is not of Love a little at a time → God asks this because the soul is ready, and the soul that lives this way becomes a channel of Love | Being a Channel of Love; Walking the Divine Path |
@@ -567,47 +568,6 @@ only stating it.
   than to choose the power of Love," which names Love rather than God's Will,
   so it is not the minting case either. Mint when another message states the
   choice in these terms.
-- `god-uses-you-unseen`, God uses a person who has chosen to serve Him in ways
-  the person cannot see, so a seeker who feels nothing is happening may be
-  doing a great deal. The work is real but not material, so the conscious mind
-  does not notice it. The seeker is to keep faith and not judge themselves,
-  and more of it comes into view as they grow. Seen:
-  2016-04-14-af-john-the-beloved, through the circle's intentions, "God can
-  manifest many things that you are not consciously aware of but can be done
-  through your intention and desire to be His channel in the world";
-  2017-08-10-af-lotus-blossom, to one member who fears she has no calling,
-  "you are working on many different levels in this world";
-  2017-08-20-af-augustine, to another who wants a sign that she is gifted,
-  "more often you move through your life unaware"; 2017-09-15-af-yogananda,
-  of the medium himself, who "does not see a clear perspective or purpose to
-  this journey" and goes on faith while God guides; 2017-09-17-af-seretta-kem,
-  of the whole circle's journeys, made "to merely be a channel of Love"
-  without knowing "the exact purpose of your effort"; and
-  2017-09-26-af-alec-gaunt, which develops it. When the seekers feel nothing
-  is happening, "God uses you on many different levels," with works "that
-  your conscious material mind is unaware of." He says why they cannot see
-  it, "It is real, but it is not material in the way that you see the
-  material," what to do meanwhile, "So do not judge yourself harshly," and
-  that it comes into view in time, "more and more will become a conscious
-  effort and less will be a mystery." 2017-09-27-af-samuel has a soul's
-  purpose plain to some and out of sight for others, "expressed in ways that
-  you may often not be aware," yet "still a natural function of your unique
-  soul." 2017-09-30-af-joshua, "You will touch many others, often without
-  even knowing." 2017-10-14-af-augustine has the spirits at work in the
-  seekers unseen, "Though you may not have been aware, your souls certainly
-  have been attuned and blessed in many ways," which is work done in them
-  rather than God using them as instruments. 2019-09-27-mc-elijah says it in
-  passing, "instruments of Love who will be used in ways known and unknown."
-  Fenced from `soul-purpose-emergence`, which is a soul's own purpose coming
-  to light as it awakens: here the person does not need to know the purpose
-  for God to be using them. 2017-08-10-af-lotus-blossom is an Objection
-  removed there and a sighting here. Fenced from
-  `bell-toll-instrumentality`, which is the Love in a person reaching others
-  without words: here the point is that the person cannot see what God does
-  through them. 2017-08-20-af-augustine is a Reframe there and a sighting
-  here. Fenced from `divine-love-without-knowing`, which is receiving the
-  Love without knowing it; this is being used by God without knowing it.
-  Mint when a message other than 2017-09-26-af-alec-gaunt develops it.
 - `love-retained-in-the-channel`, a portion of the love that passes through a
   serving channel is retained and accumulates, so serving others is also how
   the servant grows. Seen: 2015-03-29-af-mary, in a general form ("As you give

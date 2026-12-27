@@ -90,6 +90,8 @@
   they press upon you";
   2018-06-18-af-matthew; 2018-08-27-af-augustine, the world "infused with
   many thoughts, many spirits and many energetic conditions";
+  2018-11-05-af-andrew, a circle at prayer "uplifted from the conditions of
+  this earth";
   2020-01-07-jw-yogananda, prayer as what lifts the
   seekers above the world's conditions, "this raft of prayer in an ocean of
   madness."

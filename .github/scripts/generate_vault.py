@@ -351,7 +351,7 @@ CHAIN_GROUPS = [
         "divine-love-mediumship", "the-gift-and-the-channel",
         "opposition-to-the-light-worker",
         "spiritual-fellowship", "portals", "a-time-apart",
-        "in-the-world-not-of-it"]),
+        "in-the-world-not-of-it", "god-uses-you-unseen"]),
     ("Truth, tradition and the world's future", [
         "who-jesus-was", "religious-error", "conduit-not-scripture",
         "conditions-of-a-people", "earth-changes", "world-in-harmony-with-gods-laws"]),

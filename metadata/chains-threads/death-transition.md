@@ -44,6 +44,9 @@
   and grew up in spirit until she came into the Celestial Kingdom, "I grew up
   in spirit"; 2018-09-29-af-goldie, a memorial at which a passing is
   called a birth, "celebrating the birth of Vicky into the world of spirit."
+  Witness, the bond that goes on. 2018-11-05-af-andrew, "the two states of
+  being in the flesh and in the spirit are not so distant, they are close,"
+  with those who have died wishing to "assure you of their well-being."
   Witness, the care that waits. 2024-01-26-af-jesus, those who have died
   looked after, "your loved ones are taken care of," with the angels close.
   Fences. Against `reincarnation-progression`: that thread is that the soul

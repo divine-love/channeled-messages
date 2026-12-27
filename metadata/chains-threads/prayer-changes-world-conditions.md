@@ -38,6 +38,14 @@
   into the eyes of those in the world and you will see it." Given at the same
   gathering as 2016-09-01-af-seretta-kem: that one conditions the sending,
   this one names and grounds the target.
+  Elaboration, prayer for those who have died. 2018-11-05-af-andrew: Andrew
+  says what prayer does for those who have died, and how it reaches them. It
+  adds light to their road, "you add light to their progress and their
+  journey and adjustments to life in this world of spirit." It travels along
+  the love between them, "the bond of love that you have for your departed
+  loved ones is a powerful bond." It draws them near, "In your prayers they
+  can come close and join with you in this light that you draw to yourselves
+  from God." And it goes both ways, since "they may too pray for you."
   Witnesses, the outward claim asserted. 2015-03-27-af-andrew makes the
   condition harmony rather than numbers in a single clause about a small
   gathering, "it does not require great numbers to bring love and light to
