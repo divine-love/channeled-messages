@@ -75,7 +75,8 @@
   with God at the time," with the death called "premature" and the mission
   "successful," held at witness for the same reason.
   2019-04-01-jw-yogananda names him "the highest soul in God's kingdom" in
-  passing.
+  passing; 2025-12-22-jw-care, what he brought, "the second birth and
+  eternal life to the world."
   Fences. Against `religious-error`: that thread is what the church taught
   wrongly across all doctrine, this one is the record of one person. The
   distinction matters because 2015-03-28-af-augustine and

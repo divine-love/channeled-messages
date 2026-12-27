@@ -46,3 +46,7 @@
   gives the reason the feeling can be trusted, in a few sentences inside a
   message on the two paths; 2016-04-12-af-andrew makes the marker its whole
   subject but gives the reason only as the joy coming with the Touch.
+  Structural note: the thread must not be read backward. A feeling can be a
+  sign that God has touched the soul, but feeling nothing does not mean that
+  God is far away. 2025-12-22-jw-care says a person can "feel separated"
+  while "God is ever-present."

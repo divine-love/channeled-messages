@@ -95,7 +95,8 @@
   2019-04-16-af-matthew, "God does not force anything upon you. God waits for
   your choice and your desire to manifest in alignment with His Will";
   2019-09-27-mc-elijah, "Our beloved Creator is ever patient and awaiting
-  that you come humbly."
+  that you come humbly"; 2025-12-22-jw-care, the will still free when a
+  person feels helpless, "utilize your will."
   Witnesses, the assistance gate. 2015-03-23-af-goldie, help given on the
   asking, "Ask for help, and I know that you do, help will be given";
   2016-09-14-af-augustine, help gated on the
