@@ -9,6 +9,7 @@ location:
   city: Gibsons
   region: BC
   country: Canada
+gathering: ""
 message_type: ["Guidance"]
 description: >
   Augustine prepares the group for an upcoming international retreat, urging them
@@ -35,14 +36,15 @@ related_messages:
   - 2016-03-30-af-alec-gaunt
 audio_url: ""
 canonical_url: "https://divinelovesanctuary.com/guidance-concerning-the-upcoming-retreat-embrace-all-who-are-coming/"
-notes: >
-  Message is given in preparation for an upcoming international retreat gathering
-  souls from around the world.
+notes: ""
 essential_teachings: []
+excerpt: >
+  Drink deep this blessing, my beloveds. Drink like a thirsty man in the
+  desert. Long for this blessing of Love.
 door: >
-  Every soul who comes to you is sent. Receive them accordingly
+  Every soul who comes to you is sent. Receive them accordingly.
 collections: ["The Saints & Apostles Speak"]
-last_edited: 2026-10-29
+last_edited: 2026-12-28
 ---
 
 It is your teacher, Augustine. May your souls open wide to the great inflowing of our Father's Divine Essence, the benediction of His Touch within you which will bring great change and transformation within your souls and lead you upon a path of Light and enlightenment that shall carry you far and beyond and into the flow of all eternity. This Love, this Path, this Light shall carry you and show you the way to all that your souls desire, to all Truth and all Love and all Being that is in the grace of God.

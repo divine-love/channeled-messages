@@ -9,7 +9,7 @@ location:
   city: Gibsons
   region: BC
   country: Canada
-gathering:
+gathering: ""
 message_type: ["Guidance"]
 description: >
   Faith teaches that belief is of the mind and therefore irrelevant to the deeper soul-to-soul connection that is true love in action. She calls the group to release judgment of others, to correct by example rather than instruction, and to pray confidently for those they love who struggle, trusting that God's Hand rests upon every soul being lifted in prayer.
@@ -35,16 +35,17 @@ related_messages:
   - 2019-01-31-af-augustine
 audio_url: ""
 canonical_url: ""
-notes: >
-  Personally addressed to a specific group; includes references to "your sons" and a soul struggling in "a small center of Light across your continent." Questions reframed universally.
+notes: ""
 essential_teachings: []
 collections: []
 language: en
 excerpt: >
-  It is not for you to correct this, it is for you to show Truth within yourselves and who you are in the world, to be an example. It is for God to lead them into the Light.
+  It is not for you to correct this, it is for you to show Truth within
+  yourselves and who you are in the world, to be an example. It is for God to
+  lead them into the Light
 door: >
   Belief is of the mind. Love is of the soul. Only one of them changes anything.
-last_edited: 2026-10-29
+last_edited: 2026-12-28
 ---
 
 Yes, every soul must take its unique journey, an enfoldment and an unfolding of his path and purpose upon their journey which is guided and touched by God as the soul becomes infused with the Father's Love and your Gifts emerge accordingly. As you begin to release your will to the Father's Will, so your worries and cares are absorbed in your faith and trust in your Heavenly Father. And so you see, my beloveds, how God guides you along your chosen path, and you begin to see what opportunities are placed before you and what precious souls you meet upon your path and what opportunities to be a channel of Love that come with these connections with others.

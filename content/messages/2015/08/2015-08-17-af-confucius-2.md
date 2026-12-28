@@ -33,12 +33,7 @@ questions:
 related_messages: []
 audio_url: ""
 canonical_url: ""
-notes: >
-  Six spirits spoke in sequence during the August 2015 Gibsons Retreat:
-  Confucius (primary), followed by Mary, John the Beloved, Peter,
-  Goldie, and Jesus in that order. All are listed in spirits[]. Jesus
-  speaks last, identified in the message text by the parenthetical
-  "(Jesus)."
+notes: ""
 essential_teachings: []
 language: en
 excerpt: >
@@ -50,7 +45,7 @@ door: >
 collections:
   - "The Saints & Apostles Speak"
   - "Jesus Speaks"
-last_edited: 2026-12-09
+last_edited: 2026-12-28
 ---
 
 I am Confucius, I bring my Love. Precious, precious souls. Continue to walk together and many will walk with you….. many, many await you upon the Path. God bless you.

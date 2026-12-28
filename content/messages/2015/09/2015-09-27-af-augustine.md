@@ -38,13 +38,16 @@ related_messages: []
 audio_url: ""
 canonical_url: "https://divinelovesanctuary.com/his-love-clears-away-the-shadows-and-the-mists-allowing-you-to-know-your-own-souls/"
 notes: >
-  Augustine references 'our dear friend Faith' as having given instruction;
-  Faith appears to be another spirit communicator.
+  The "Faith" Augustine speaks of is Faith Nyquist, who spoke to the circle
+  the same day (2015-09-27-af-faith-nyquist).
 essential_teachings: []
+excerpt: >
+  do not allow your mind to countermand what your souls know, my beloveds.
+  Allow that deep knowing to be your anchor and your guide
 door: >
   The fog that obscures your soul is not permanent. Love is already clearing it.
 collections: ["The Saints & Apostles Speak"]
-last_edited: 2026-12-09
+last_edited: 2026-12-28
 ---
 
 It is Augustine, my beloveds, God bless you. Yes, you will be guided and fully engaged in the work, my beloveds, as our dear friend Faith has instructed. As you clear away the obstructions within you and learn to truly love and acknowledge yourselves as the true and beautiful souls that you are, as this awareness dawns within you fully and completely, you will be more easily guided, the insights will come in deeper and clearer ways, the guidance will lead you and show you the way towards the fulfillment of your purpose and part in the salvation of mankind. For each of you has an important role to play and through your life experiences, perspectives and gifts you will contribute important pieces to this puzzle, this picture, this plan that is of God's making.

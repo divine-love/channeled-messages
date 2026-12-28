@@ -40,19 +40,18 @@ related_messages:
 audio_url: ""
 canonical_url: ""
 notes: >
-  Second message from Augustine on August 16, 2015 during the August 2015
-  Gibsons Retreat. Continues directly from the discernment exercise
-  introduced in 2015-08-16-af-augustine.
+  Carries on the discernment exercise Augustine gives in
+  2015-08-16-af-augustine.
 essential_teachings: []
 language: en
 excerpt: >
-  Application, my dear students, application of these gifts and potentials
-  is what you are after.
+  Application, my dear students, application of these gifts and potentials is
+  what you are after
 door: >
   You already have the gifts; the only thing left is to decide how much of
   your life you are willing to give to using them.
 collections: ["The Saints & Apostles Speak"]
-last_edited: 2026-10-29
+last_edited: 2026-12-28
 ---
 
 It is your teacher Augustine. God bless you, my students. To share in this way, in your own personal way, not only reflects your own personality, but reflects your approach to your spiritual life and your life in general, and I think each have learned much of the others through this sharing. It is not so much the words that you speak but the feelings that you carry, the intentions that you have, the thoughts that roll around within your minds which then encounters the wisdom of your souls.

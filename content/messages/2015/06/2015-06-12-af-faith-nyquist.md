@@ -9,7 +9,7 @@ location:
   city: Gibsons
   region: BC
   country: Canada
-gathering:
+gathering: ""
 message_type: ["Guidance"]
 description: >
   Faith speaks comfort and encouragement to a soul who has encountered an unexpected
@@ -44,19 +44,17 @@ related_messages:
   - 2017-09-23-af-faith-nyquist
 audio_url: ""
 canonical_url: ""
-notes: >
-  Message addressed to a specific individual concerning a specific ministry situation.
-  Questions reframed universally per archive convention.
+notes: ""
 essential_teachings: []
 language: en
 excerpt: >
   Do not underestimate the Will of God or the power of His Love to make change
-  in this world. Even through the maze of human conditions, God will work and
-  bring His Will and purpose.
+  in this world, to bring Love into this world.
 collections: []
 door: >
-  Even through the maze and forest of these human conditions, God will work and bring His Will and purpose
-last_edited: 2026-10-29
+  A closed door is not the end of God's plan. Keep loving, and leave the
+  outcome with Him.
+last_edited: 2026-12-28
 ---
 
 So I see you have hit another roadblock and you are surprised with what has transpired, but I tell you, you will be surprised at the outcomes of what has transpired. Do not give up hope or your desire to be a channel of Light in that place. For God's Will is and will manifest there. And it is true that the present minister has very little to give towards this outcome and this Light. Of all that have gone before him, he is the least of them and it saddens us in spirit to see him supported as he is in a hollow ministry, with no true purpose, without God's guidance and touch. And yet here before you sits a man with great desire to do God's Will and be a channel of His Love in this place.

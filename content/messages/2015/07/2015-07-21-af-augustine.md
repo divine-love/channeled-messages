@@ -9,6 +9,7 @@ location:
   city: Gibsons
   region: BC
   country: Canada
+gathering: ""
 message_type: ["Guidance"]
 description: >
   Augustine prepares the group for their upcoming gathering, urging them to
@@ -37,14 +38,17 @@ related_messages: ["2015-07-06-af-augustine"]
 audio_url: ""
 canonical_url: "https://divinelovesanctuary.com/door-opens-will-enter-threshold/"
 notes: >
-  Second message in preparation for the upcoming international retreat. Related
-  to 2015-07-06-af-augustine which also addresses retreat preparation.
+  Given as the circle prepared for a coming retreat that would gather souls
+  from around the world.
 essential_teachings: []
+excerpt: >
+  The door that you have held shut and now you are willing to release your
+  grasp and allow God to open it.
 door: >
   The door is already open. The only question is whether you will walk through
   it.
 collections: ["The Saints & Apostles Speak"]
-last_edited: 2026-12-09
+last_edited: 2026-12-28
 ---
 
 It is your teacher Augustine here. God bless you, my beloved students. Your coming gathering has great import. You are all aware of this and you want to be a part of whatever it is that is meant to come from this and you will be, my beloveds, you will be. But now is a time of preparation, of prayer, of releasing those old ways that cling to you, the encrustations of your soul that are cracking and peeling and falling away. And at times you feel the emotional stress of this, the discomfort of this, but I tell you all of these emotions and discomforts are well worth the pain that you feel, for in the end you will come to that place of liberation that our Master speaks of, and in this much is possible, great works will be accomplished as you struggle for this elevated place above the conditions of this world and in the conditions of harmony with our Heavenly Father.

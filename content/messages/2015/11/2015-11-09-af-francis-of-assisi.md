@@ -40,14 +40,16 @@ questions:
 related_messages: ["2015-08-17-af-jesus", "2017-09-24-af-lotus-blossom"]
 audio_url: ""
 canonical_url: "https://divinelovesanctuary.com/healing-for-this-precious-world-is-required/"
-notes: >
-  Francis opens by describing a personal moment with the medium in his garden,
-  noting the beauty of his creative work there.
+notes: ""
 essential_teachings: []
+excerpt: >
+  Each soul has a creative urge to bring beauty in the world in their own way,
+  unique and full of grace.
 door: >
-  The world is not beyond healing, but it needs souls willing to be instruments of that healing
+  The world is not beyond healing, but it needs souls willing to be
+  instruments of that healing.
 collections: ["The Saints & Apostles Speak"]
-last_edited: 2026-12-08
+last_edited: 2026-12-28
 ---
 
 It is Francis of Assisi and I was with this instrument in the garden and we enjoyed some moments together in the sunlight surrounded by God's beautiful creation and his beautiful creations which he has made in his place of residence.

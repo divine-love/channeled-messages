@@ -9,7 +9,7 @@ location:
   city: Gibsons
   region: BC
   country: Canada
-gathering:
+gathering: ""
 message_type: ["Teaching"]
 description: >
   Joseph Smith speaks from the Celestial Heavens, acknowledging that while angels
@@ -44,23 +44,21 @@ questions:
   - "Can souls from any religious background reach the Celestial Heavens through Divine Love?"
 related_messages:
   - 2016-04-12-af-moses
-  - 2017-05-13-af-yogananda
   - 2016-07-04-af-francis-of-assisi
+  - 2017-05-13-af-yogananda
 audio_url: ""
 canonical_url: ""
-notes: >
-  Message addressed partly to a specific individual within the Mormon Church.
-  Questions reframed universally per archive convention. First and only message
-  from Joseph Smith in the archive.
+notes: ""
 essential_teachings: ["Core Teaching"]
 language: en
 excerpt: >
-  The will of man usurps the Will of God. The imaginings and ideas of men create
-  falsehoods and misinterpretations of the laws and Love of God.
+  The will of man usurps the Will of God. The imaginings and ideas of men
+  create falsehoods and misinterpretations of the laws and Love of God
 collections: ["Letters from History"]
 door: >
-  The will of man usurps the Will of God. The imaginings and ideas of men create falsehoods and misinterpretations of the laws and Love of God
-last_edited: 2026-06-26
+  The true church is not a building or a label. It is people seeking God's
+  Love together.
+last_edited: 2026-12-28
 ---
 
 I am Smith, Joseph Smith, and I was talked about not too long ago amongst you and the great Mormon faith which I founded and I wish to make some commentary upon your conversation. I am now in the Celestial Heavens. I have adopted the truth of Divine Love and though I had glimpses of this Truth while on Earth, I did not fully understand the workings of this Love, the importance of this Love. And yes the angels did indeed come to support me and influence me in my work in creating this great church. But now I see that this church and its workings have become too infected by the human condition. It is indeed a great machine desirous of consuming all of humanity in what it perceives to be the truth. And its workings are complex and its understandings unfortunately contain more error than truth.

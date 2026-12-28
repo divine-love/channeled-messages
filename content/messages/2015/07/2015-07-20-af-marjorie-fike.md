@@ -9,7 +9,7 @@ location:
   city: Gibsons
   region: BC
   country: Canada
-gathering:
+gathering: ""
 message_type: ["Guidance"]
 description: >
   Marjorie, mother of the medium, speaks through her son to address her grandson,
@@ -39,22 +39,21 @@ questions:
   - "What does the Bible mean when it says we are surrounded by a great cloud of witnesses?"
   - "How does a prayer circle create an oasis of love for those in need?"
 related_messages:
-  - 2015-06-08-af-mary
   - 2015-05-11-af-mary
+  - 2015-06-08-af-mary
 audio_url: ""
 canonical_url: ""
-notes: >
-  Personal message from Al Fike's mother in spirit, addressed to her grandson.
-  Questions reframed universally per archive convention.
+notes: ""
 essential_teachings: []
 language: en
 excerpt: >
-  You have the advantage of knowing this truth of God's Love now, in your youth.
-  Imagine what you can do with it.
+  But you have the advantage of knowing this now in your youth. Imagine what
+  you can do with this truth of God's Love
 collections: []
 door: >
-  You create an oasis, a place of respite for all who wish to partake of this beautiful blessing and healing and peace
-last_edited: 2026-10-29
+  A grandmother you never met can know your struggles and love you through
+  them.
+last_edited: 2026-12-28
 ---
 
 I am this instrument's mother and I wish to address my grandson who did not know me when I was on this Earth, but I want to reassure him that I have been with him very often in his trials and his struggles, and I want him to know how much he is loved by his grandmother and his grandfather, who he knew, and his other grandparents and relatives on this side of life. I want him to know that he is surrounded in Love and when he encounters troubles to ask for us who love him to be with him to help him through his struggles.

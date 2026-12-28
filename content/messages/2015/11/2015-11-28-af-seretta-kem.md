@@ -9,7 +9,7 @@ location:
   city: Gibsons
   region: BC
   country: Canada
-gathering:
+gathering: ""
 message_type: ["Teaching"]
 description: >
   Seretta Kem congratulates the group for creating a powerful healing merkaba
@@ -40,13 +40,15 @@ canonical_url: "https://divinelovesanctuary.com/healing-merkaba/"
 essential_teachings: ["Divine Healing"]
 collections: ["Healing Path"]
 notes: >
-  Message received after the prayer circle created a healing merkaba. Editor's
-  note in source: 'This message came through after our prayer circle created a
-  healing merkaba.' See content/practices/healing-merkaba.md for instructions.
-  Source: http://new-birth.net/healing_circle.htm
+  Received after the prayer circle made a healing merkaba: a ball of healing
+  Light and Love that a group builds in prayer and sends out to those in need.
+excerpt: >
+  Do not seek to change the thinking of another, seek to love all, embrace all
+  in tolerance and acceptance and generosity of Love.
 door: >
-  When souls join hands in prayer, they share not just intention but their very being
-last_edited: 2026-07-08
+  When souls join hands in prayer, they share not just intention but their
+  very being.
+last_edited: 2026-12-28
 ---
 
 Beautiful and beloved souls, welcome to this circle of Light.

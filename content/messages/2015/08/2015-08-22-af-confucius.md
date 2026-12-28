@@ -42,13 +42,14 @@ questions:
 related_messages: ["2015-08-22-af-augustine", "2015-08-22-af-jesus"]
 audio_url: ""
 canonical_url: "https://divinelovesanctuary.com/confucius-urges-group-participants-to-start-circles-of-light-where-they-live/"
-notes: >
-  Closing message of the August 2015 Gibsons Retreat. Confucius sends each
-  participant home with a unique calling to start their own Circle of Light.
+notes: ""
 essential_teachings: []
+excerpt: >
+  And the Truth remains simple, my beloveds, it has always been simple. It has
+  always been powerful in its simplicity.
 door: >
   Every city, every town, every home can become a point of Light in the world.
-last_edited: 2026-12-09
+last_edited: 2026-12-28
 ---
 
 Beloved brothers and sisters upon the Path Divine, I am Confucius and I come to tell you that the angels weep in joy at your efforts and your willingness to love one another, to bring this Light to the world. And you have each journeyed far, journeyed far within yourselves and shall continue on this journey for all eternity to come to know yourselves in the Grace of our Father's Love.

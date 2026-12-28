@@ -40,21 +40,19 @@ related_messages: []
 audio_url: ""
 canonical_url: ""
 notes: >
-  Delivered during the August 2015 Gibsons Retreat. Confucius references
-  an encounter one retreat participant had with whales, describing it as
-  God's answer to the call of their love and light. Personal reference
-  noted; questions reframed universally.
+  Confucius speaks of one man's encounter with whales during the retreat.
 essential_teachings: []
 language: en
 excerpt: >
   When you walk upon this Earth you are God's purveyors of Love and Truth,
-  remember this, my beloveds. Wherever you go, you bring this Love.
+  remember this, my beloveds. Remember that wherever you go, you bring this
+  Love.
 door: >
   You are sowing seeds of hope with every step you take; you just cannot
   see yet which ones will bloom.
 collections:
   - "Service & Mission"
-last_edited: 2026-12-09
+last_edited: 2026-12-28
 ---
 
 Precious and beloved souls, I am Confucius and I come to greet you this morning with my love and to give you some guidance.

@@ -20,7 +20,7 @@ secondary_subjects:
   - "Teaching & Sharing the Message"
   - "Mediumship & Developing as an Instrument"
 people: []
-spirits: ["james-padgett"]
+spirits: ["james-padgett", "solomon"]
 keywords: ["wisdom", "soul faculties", "truth", "intellect", "teaching", "credibility", "Padgett messages", "prayer", "soul perception", "vision"]
 questions:
   - "How do I develop the soul faculties that allow me to perceive spiritual truth?"
@@ -34,12 +34,7 @@ related_messages:
   - 2015-11-23-af-solomon
 audio_url: ""
 canonical_url: ""
-notes: >
-  Delivered immediately after 2015-11-23-af-solomon, explicitly confirming
-  Solomon's teaching. Professor Salyards identifies himself as having written
-  essays through James Padgett, referring to the Padgett messages, a
-  foundational body of Divine Love channeled writings received in the early 20th
-  century.
+notes: ""
 essential_teachings: []
 language: en
 excerpt: >
@@ -49,7 +44,7 @@ excerpt: >
 door: >
   Solomon said it first. Salyards confirms it: the soul sees what the intellect can never reach.
 collections: []
-last_edited: 2026-12-09
+last_edited: 2026-12-28
 ---
 
 I am Professor Salyards and some of you know me through the writings of James Padgett for I did many essays through him regarding the Truth of God's Love as I took my journey of discovery and prayer towards God and His Great Soul, and I wish to confirm what Solomon has shared with you.

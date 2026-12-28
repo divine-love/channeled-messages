@@ -8,7 +8,7 @@ Status, 2026-12-28: the notes settled with the curator are done (listed at the e
 |Action|Notes|What happens|
 |---|---|---|
 |Keep|30|The note stays as it is, for readers|
-|Rewrite|113|The note stays for readers, in shorter, plainer words|
+|Rewrite|74|The note stays for readers, in shorter, plainer words|
 |Move|8|What the note says goes into a field or a spirit or medium file, and the note goes|
 |Cut|119|Already recorded elsewhere, or not needed|
 
@@ -57,164 +57,6 @@ All settled 2026-12-28. The answers are in the messages, and the list is under D
 ## 3. Rewrite
 
 Old note, then the new note a reader would see.
-
-**2015-03-27-af-confucius**, You Are All Members of a Family  
-Old: Delivered in New York, NY on the same day as 2015-03-27-af-andrew, to a larger and more diverse gathering. Confucius promises to return to speak again during the gathering.  
-New: Given to a larger gathering, of many backgrounds.
-
-**2015-06-12-af-faith-nyquist**, Do Not Lose Faith in God's Plan  
-Old: Message addressed to a specific individual concerning a specific ministry situation. Questions reframed universally per archive convention.  
-New: Faith speaks to one person about their ministry.
-
-**2015-06-15-af-joseph-smith**, The Imaginings and Ideas of Men Create Falsehoods and Misinterpretations  
-Old: Message addressed partly to a specific individual within the Mormon Church. Questions reframed universally per archive convention. First and only message from Joseph Smith in the archive.  
-New: Joseph Smith speaks in part to one member of the Mormon Church.
-
-**2015-06-29-af-alec-gaunt**, Release the Pains of Your Soul, for God Needs You to Be Strong and Clear  
-Old: Message references a garden sanctuary being developed by the medium and alludes to 'coming days of disruption and difficulty' and 'two choices for humanity.' Jesus is mentioned as having asked the group to come together.  
-New: The garden sanctuary Alec speaks of was being made by the medium.
-
-**2015-07-06-af-augustine**, Guidance Concerning the Upcoming Retreat: Embrace All Who Are Coming  
-Old: Message is given in preparation for an upcoming international retreat gathering souls from around the world.  
-New: Given as the circle prepared for a coming retreat that would gather souls from around the world.
-
-**2015-07-20-af-marjorie-fike**, A Grandmother's Love and Guidance from Spirit  
-Old: Personal message from Al Fike's mother in spirit, addressed to her grandson. Questions reframed universally per archive convention.  
-New: A personal message from Al Fike's mother in spirit to her grandson.
-
-**2015-07-21-af-augustine**, A Door Opens: Will You Enter through Its Threshold?  
-Old: Second message in preparation for the upcoming international retreat. Related to 2015-07-06-af-augustine which also addresses retreat preparation.  
-New: Given as the circle prepared for a coming retreat that would gather souls from around the world.
-
-**2015-07-25-af-andrew**, You Are Already Channels of God's Love  
-Old: Message delivered on Al Fike's birthday. Andrew addresses him directly as "my beloved son" and "this instrument," confirming his long role as Al Fike's personal guide.  
-New: Given on Al Fike's birthday.
-
-**2015-07-25-af-goldie**, Birthday Blessings for Al  
-Old: Birthday blessing for Al Fike, delivered on the same day as Andrew's birthday message (2015-07-25-af-andrew).  
-New: A birthday blessing for Al Fike.
-
-**2015-07-27-af-augustine**, Guidance Regarding the Retreat That Is about to Take Place  
-Old: Third message in preparation for the upcoming international retreat. Related to 2015-07-06-af-augustine and 2015-07-21-af-augustine which also address retreat preparation.  
-New: Given as the circle prepared for a coming retreat that would gather souls from around the world.
-
-**2015-08-13-af-jesus**, I Too Encountered Difficulty in Teaching This Simple Truth  
-Old: This is one of the most personally addressed messages in the archive. Jesus speaks at length to several specific individuals in the gathering, each addressed as "daughter" or "son," affirming their unique gifts and purpose. Questions reframed universally. Part of the August 13, 2015 pre-retreat series.  
-New: Jesus speaks in turn to several people in the gathering, affirming the gifts and purpose of each.
-
-**2015-08-15-af-confucius**, Confucius Addresses the Men in This Circle, Those Who He Is Charged With Guiding  
-Old: Addressed specifically to the men of the circle during the August 2015 Gibsons Retreat. Confucius opens with characteristic humour about carrying "the burden of the men." "(laughter)" changed to "[laughter]" per schema convention.  
-New: Confucius speaks to the men of the circle.
-
-**2015-08-15-af-mary**, The Chain of Love  
-Old: Message is addressed specifically to the women in the circle, whom Mary describes as being in her special charge.  
-New: Mary speaks to the women of the circle, whom she calls her special charge.  
-Also: The gathering stays blank.
-
-**2015-08-16-af-augustine-2**, Application of Your Spiritual Gifts Is Required  
-Old: Second message from Augustine on August 16, 2015 during the August 2015 Gibsons Retreat. Continues directly from the discernment exercise introduced in 2015-08-16-af-augustine.  
-New: Carries on the discernment exercise Augustine gives in 2015-08-16-af-augustine.
-
-**2015-08-16-af-augustine-3**, Bringing Forward the Gift of Yourselves in Service to God Will Bring Many Rewards  
-Old: Third message from Augustine on August 16, 2015 during the August 2015 Gibsons Retreat. Closes the day's exercises and sets the task for the following day's circle.  
-New: Closes the day's exercises and sets the task for the next day's circle.
-
-**2015-08-16-af-confucius**, Amendment to Augustine's Guidance  
-Old: Confucius follows immediately after 2015-08-16-af-augustine-3 to amend Augustine's instruction about bringing five questions to the next circle. Delivered during the August 2015 Gibsons Retreat.  
-New: Confucius speaks right after 2015-08-16-af-augustine-3, to change Augustine's request that each person bring five questions to the next circle.
-
-**2015-08-17-af-augustine-2**, Strengthen One Another in Love  
-Old: Closing blessing at the end of the August 2015 Gibsons Retreat.  
-New: The closing blessing of the retreat.
-
-**2015-08-17-af-confucius**, Sow Seeds of Love Upon Your Journey  
-Old: Delivered during the August 2015 Gibsons Retreat. Confucius references an encounter one retreat participant had with whales, describing it as God's answer to the call of their love and light. Personal reference noted; questions reframed universally.  
-New: Confucius speaks of one participant's encounter with whales during the retreat.
-
-**2015-08-17-af-confucius-2**, The Angels Come to Bless a Retreat Gathering in Gibsons  
-Old: Six spirits spoke in sequence during the August 2015 Gibsons Retreat: Confucius (primary), followed by Mary, John the Beloved, Peter, Goldie, and Jesus in that order. All are listed in spirits[]. Jesus speaks last, identified in the message text by the parenthetical "(Jesus)."  
-New: Six spirits speak in turn: Confucius, Mary, John the Beloved, Peter, Goldie and Jesus.
-
-**2015-08-17-af-isaiah**, The Power of the Love Bonds Shared by Those Who Pray for God's Love Together  
-Old: Delivered during the August 2015 Gibsons Retreat. Two spirits spoke in sequence: Isaiah delivered the opening portion, followed by Jesus who continues from "Jesus continues:" in the message text. Isaiah is the primary spirit (first to speak); Jesus is listed in spirits[].  
-New: Isaiah speaks first, and Jesus continues from the words "Jesus continues:".
-
-**2015-08-22-af-confucius**, Confucius Urges Group Participants to Start Circles of Light Where They Live  
-Old: Closing message of the August 2015 Gibsons Retreat. Confucius sends each participant home with a unique calling to start their own Circle of Light.  
-New: Given at the close of the retreat.
-
-**2015-08-22-af-jesus**, Jesus Gives His Blessing to Those in the Retreat  
-Old: Closing message of the August 2015 Gibsons Retreat. Jesus expresses deep pleasure at what the group accomplished and sends them forward into the world.  
-New: Given at the close of the retreat.
-
-**2015-08-23-af-jesus**, Many Angels Give Their Message of Reassurance and Comfort to a Group Which Came Together for a Prayer Retreat  
-Old: Unique multi-spirit message in which ten celestial spirits each speak briefly. Primary spirit assigned to Jesus as he gives the closing prayer and most substantial contribution.  
-New: Ten Celestial spirits each speak briefly, and Jesus gives the closing prayer.
-
-**2015-08-24-af-augustine**, Discernment and Soul Alignment after the Retreat  
-Old: Delivered at the close of the August 2015 Gibsons Retreat. Augustine opens by correcting a misperception expressed by the medium, who had said that a special spiritual dispensation given during the retreat had been withdrawn; Augustine clarifies the medium was feeling the effects of an undisciplined diet, not a withdrawal of blessing.  
-New: Augustine opens by answering the medium, who had felt that a blessing given during the retreat had been withdrawn.  
-Also: The diet detail is left out as personal; tell me if you want it kept.
-
-**2015-09-21-af-confucius**, Continue to Seek the Truth and Express the Gifts of Your Soul  
-Old: First paragraph addressed personally to a specific individual in the circle whose name has been redacted in the transcript. Questions reframed universally.  
-New: The opening paragraph is spoken to one person, whose name is left out of the transcript.
-
-**2015-09-21-af-mary**, Each of You Has Been Given a Special Gift  
-Old: Message begins mid-sentence ("…Love."), suggesting the opening was not captured in the transcript. "My beloved son" refers to Jesus.  
-New: The recording begins partway through the message. "My beloved son" is Jesus.
-
-**2015-09-27-af-augustine**, His Love Clears away the Shadows and the Mists, Allowing You to Know Your Own Souls  
-Old: Augustine references 'our dear friend Faith' as having given instruction — Faith appears to be another spirit communicator.  
-New: The "Faith" Augustine speaks of is Faith Nyquist, who spoke to the circle the same day (2015-09-27-af-faith-nyquist).
-
-**2015-10-12-af-augustine**, The Difference Between the Material Mind and the Soul Mind  
-Old: Delivered in response to a question asked before the message about the difference between the material mind and the soul mind.  
-New: Given in answer to a question about the difference between the material mind and the soul mind.
-
-**2015-10-26-af-faith-nyquist**, Guidance about Our Choices in the Flow of God's Love  
-Old: Personally addressed to a specific group; includes references to "your sons" and a soul struggling in "a small center of Light across your continent." Questions reframed universally.  
-New: Faith speaks to a particular group about their own concerns, among them a small Centre of Light across the continent.
-
-**2015-11-02-af-seretta-kem**, Seretta Kem Speaks to a Beginners Group  
-Old: Delivered to a beginners group. Personally addressed in part to a specific woman preparing to travel; questions reframed universally.  
-New: Given to a beginners' group. Part of it is spoken to one woman preparing to travel.
-
-**2015-11-09-af-francis-of-assisi**, Healing for This Precious World Is Required  
-Old: Francis opens by describing a personal moment with the medium in his garden, noting the beauty of his creative work there.  
-New: Francis opens by speaking of a moment with the medium in the medium's garden.
-
-**2015-11-16-af-alec-gaunt**, Do Not Hide Away but Express Your Gifts in the World  
-Old: Alec references the group having been researching his history and family, suggesting some members had been studying the Padgett Messages legacy. He describes himself as family to those on the Divine Love path.  
-New: Alec speaks of the circle having looked into his life and family.
-
-**2015-11-23-af-professor-salyards**, Professor Salyards Affirms the Truth Spoken by King Solomon  
-Old: Delivered immediately after 2015-11-23-af-solomon, explicitly confirming Solomon's teaching. Professor Salyards identifies himself as having written essays through James Padgett, referring to the Padgett messages — a foundational body of Divine Love channeled writings received in the early 20th century.  
-New: Professor Salyards speaks right after 2015-11-23-af-solomon and confirms its teaching.
-
-**2015-11-25-af-augustine**, Guidance and Reassurance Regarding Creating Centres of Light  
-Old: Delivered in response to a question from the group about creating Centres of Light.  
-New: Given in answer to a question from the group about creating Centres of Light.
-
-**2015-11-25-af-white-cloud**, Be Warriors of Light  
-Old: Delivered at what appears to be a long-established prayer circle in West Vancouver, referred to as "this place, this refuge" and "a beacon of Light for many, many years." White Cloud identifies himself as a lifelong guide to Barbara, the host of the circle, and states he also watches over Al Fike. White Cloud refers to God as the "Great White Spirit," reflecting his Indigenous spiritual tradition.  
-New: Given at Barbara's prayer circle in West Vancouver, "a beacon of Light for many, many years". White Cloud calls God the "Great White Spirit".
-
-**2015-11-28-af-seretta-kem**, Healing Merkaba  
-Old: Message received after the prayer circle created a healing merkaba. Editor's note in source: 'This message came through after our prayer circle created a healing merkaba.' See content/practices/healing-merkaba.md for instructions. Source: http://new-birth.net/healing_circle.htm  
-New: Received after the prayer circle made a healing merkaba.
-
-**2015-11-30-af-mary**, A Blessing for the Women of Light  
-Old: Addressed specifically to the women present in the gathering.  
-New: Mary speaks to the women of the gathering.
-
-**2015-12-27-af-alec-gaunt**, Allow the Love in Your Souls to Open Many Doors  
-Old: Opens with reference to a specific soul the group is praying for; details kept general. Questions reframed universally.  
-New: Alec opens by speaking of a soul the group was praying for.
-
-**2015-12-27-af-confucius**, Awakening of the Soul Mind  
-Old: Confucius opens by noting he has been with "the dear soul and the soul that is transitioning into spirit," indicating a specific person near death was being prayed for in this gathering.  
-New: Given while the gathering prayed for a person close to death, the "soul that is transitioning into spirit".
 
 **2016-01-18-af-mary**, Mary Will Be with You in Your Prayers  
 Old: Partial transcription with several inaudible gaps marked by ellipses; text preserved as received. Given during a visit to pray with a particular soul.  
@@ -525,8 +367,8 @@ New: Received in the circle after the passing of Kay Dunbar, the mother of a cir
 The note goes; what it says is kept here instead.
 
 - **2015-08-15-af-augustine**: The gathering stays blank. Keep only this in the note, since no field records it: Given during an international Divine Love retreat.
-- **2015-08-20-af-andrew**: The gathering stays blank. Keep only this in the note, since no field records it: Given on the final day of an international retreat in August 2015.
-- **2015-08-20-af-martin-luther**: The gathering stays blank. Keep only this in the note, since no field records it: Given on the final day of an international retreat in August 2015. The rest is a summary.
+- **2015-08-20-af-andrew**: The gathering stays blank. Keep only this in the note, since no field records it: Given during an international retreat in August 2015.
+- **2015-08-20-af-martin-luther**: The gathering stays blank. Keep only this in the note, since no field records it: Given during an international retreat in August 2015. The rest is a summary.
 - **2015-09-27-af-faith-nyquist**: Move to spirits/faith-nyquist.yml, citing this message: she lived God's Love in her Earth life but did not speak the Truth of Divine Love clearly, because of the teachings of her time. Then cut the note.
 - **2017-09-13-af-keea-atta-kem**: Move to mediums/al-fike.yml, citing this message: Keea Atta Kem says he has seen in vision some things that are coming. Then cut the note.
 - **2018-11-21-af-james**: Move to mediums/al-fike.yml, citing this message: James says the medium has seen in vision many portals being set up around the world. Then cut the note.
@@ -718,6 +560,50 @@ Shortened or cut after her review, 2026-12-28, with last_edited set to that date
 - **2018-11-25-af-michael**
 - **2019-02-23-af-confucius**
 - **2019-02-24-af-andrew**
+
+The 2015 notes, with their excerpts and doors, also 2026-12-28:
+
+- **2015-03-27-af-confucius**, note cut
+- **2015-06-12-af-faith-nyquist**, note cut
+- **2015-06-15-af-joseph-smith**, note cut
+- **2015-06-29-af-alec-gaunt**, note cut
+- **2015-07-06-af-augustine**, note cut
+- **2015-07-20-af-marjorie-fike**, note cut
+- **2015-07-21-af-augustine**
+- **2015-07-25-af-andrew**, note cut
+- **2015-07-25-af-goldie**, note cut
+- **2015-07-27-af-augustine**, note cut
+- **2015-08-13-af-jesus**, note cut
+- **2015-08-15-af-confucius**, note cut
+- **2015-08-15-af-mary**, note cut
+- **2015-08-16-af-augustine-2**
+- **2015-08-16-af-augustine-3**, note cut
+- **2015-08-16-af-confucius**
+- **2015-08-17-af-augustine-2**, note cut
+- **2015-08-17-af-confucius**
+- **2015-08-17-af-confucius-2**, note cut
+- **2015-08-17-af-isaiah**, note cut
+- **2015-08-22-af-confucius**, note cut
+- **2015-08-22-af-jesus**, note cut
+- **2015-08-23-af-jesus**
+- **2015-08-24-af-augustine**, note cut
+- **2015-09-21-af-confucius**, note cut
+- **2015-09-21-af-mary**
+- **2015-09-27-af-augustine**
+- **2015-10-12-af-augustine**, note cut
+- **2015-10-26-af-faith-nyquist**, note cut
+- **2015-11-02-af-seretta-kem**, note cut
+- **2015-11-09-af-francis-of-assisi**, note cut
+- **2015-11-16-af-alec-gaunt**, note cut
+- **2015-11-23-af-professor-salyards**, note cut
+- **2015-11-25-af-augustine**, note cut
+- **2015-11-25-af-white-cloud**, note cut
+- **2015-11-28-af-seretta-kem**
+- **2015-11-30-af-mary**, note cut
+- **2015-12-27-af-alec-gaunt**, note cut
+- **2015-12-27-af-confucius**
+
+The closing day of the August 2015 retreat is not known, so no note names one.
 
 Found already done: 2015-01-05-af-mary, 2015-03-23-af-goldie and 2018-06-04-af-augustine.
 

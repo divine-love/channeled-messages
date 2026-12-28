@@ -38,11 +38,7 @@ questions:
 related_messages: []
 audio_url: ""
 canonical_url: ""
-notes: >
-  Addressed specifically to the men of the circle during the August
-  2015 Gibsons Retreat. Confucius opens with characteristic humour
-  about carrying "the burden of the men." "(laughter)" changed to
-  "[laughter]" per schema convention.
+notes: ""
 essential_teachings: []
 language: en
 excerpt: >
@@ -52,7 +48,7 @@ door: >
   You carry a flame in your soul that God has been stoking for years; doubt
   is the only water that can put it out.
 collections: []
-last_edited: 2026-10-29
+last_edited: 2026-12-28
 ---
 
 I am Confucius, and I carry the burden of the men [laughter].

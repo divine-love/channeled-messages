@@ -35,10 +35,9 @@ related_messages:
 audio_url: ""
 canonical_url: ""
 notes: >
-  Confucius follows immediately after 2015-08-16-af-augustine-3 to
-  amend Augustine's instruction about bringing five questions to
-  the next circle. Delivered during the August 2015 Gibsons
-  Retreat.
+  Confucius speaks right after 2015-08-16-af-augustine-3, to change
+  Augustine's request that each person bring five questions to the next
+  circle.
 essential_teachings: []
 language: en
 excerpt: >
@@ -48,7 +47,7 @@ door: >
   Even heaven works within limits; wisdom is knowing which question matters
   most and asking only that one.
 collections: []
-last_edited: 2026-10-29
+last_edited: 2026-12-28
 ---
 
 Beloveds, 'tis Confucius, I wish to amend this guidance somewhat for this instrument has not received in its entirety what is meant. For if you were to each put forward five questions, we would be answering questions till the day is done. Formulate these questions, my beloveds, and discuss amongst yourselves what is important and bring this forward, for I believe that many of your questions will be similar.

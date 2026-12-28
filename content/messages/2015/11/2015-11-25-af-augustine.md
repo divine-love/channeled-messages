@@ -33,16 +33,17 @@ questions:
 related_messages: []
 audio_url: ""
 canonical_url: ""
-notes: >
-  Delivered in response to a question from the group about creating Centres of Light.
+notes: ""
 essential_teachings: []
 language: en
 excerpt: >
-  When you find resistance, when it is difficult and convoluted and complex, you must wait, continue to pray and put your good intentions towards these efforts.
+  when you find resistance, when it is difficult and convoluted and complex
+  you must wait, continue to pray and to put your good intentions towards
+  these efforts
 door: >
   When the door stays shut, pray harder. God's Will cannot ultimately be blocked.
 collections: ["Service & Mission", "The Saints & Apostles Speak"]
-last_edited: 2026-12-09
+last_edited: 2026-12-28
 ---
 
 My students, I am Augustine, your teacher. You have asked for guidance regarding creating Centres of Light in the world. It is important to note that the doors will open to each of these places in harmony and when you find resistance, when it is difficult and convoluted and complex you must wait, continue to pray and to put your good intentions towards these efforts and do what is required to continue your connection and your Light within that place. And yes, there will be resistance to many of these efforts, for the negative forces of this world are continually trying to put out the Light and where there is fear and resistance there is an opening for this negativity, and you must persevere my students. Continue in your prayers, express your truth but above all, be loving and respectful and sensitive. For who can fight and oppose those who are loving and those who are strong in their Love and those who are willing to lay down their fears and their anger and take up the torch of Truth and Love?

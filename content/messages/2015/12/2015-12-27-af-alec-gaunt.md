@@ -34,8 +34,7 @@ questions:
 related_messages: []
 audio_url: ""
 canonical_url: ""
-notes: >
-  Opens with reference to a specific soul the group is praying for; details kept general. Questions reframed universally.
+notes: ""
 essential_teachings: []
 language: en
 excerpt: >
@@ -45,7 +44,7 @@ excerpt: >
 door: >
   Fear and wilfulness are the locks. Love is the key. Your soul has always known this.
 collections: []
-last_edited: 2026-12-09
+last_edited: 2026-12-28
 ---
 
 I'm so pleased to see you come together in this way for prayer and I want to assure you that an angel is with those precious souls you are praying for. Indeed, your support of the soul who has suffered much, but has overcome much and has dedicated his life to help others in their suffering, in their struggles and who is in need of your prayers and your support, your love, we will bring blessings to him.

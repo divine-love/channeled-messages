@@ -38,20 +38,17 @@ questions:
 related_messages: []
 audio_url: ""
 canonical_url: ""
-notes: >
-  First paragraph addressed personally to a specific individual in the
-  circle whose name has been redacted in the transcript. Questions
-  reframed universally.
+notes: ""
 essential_teachings: []
 language: en
 excerpt: >
-  As you think of these spiritual things you draw the angels to you,
-  my beloveds.
+  For as you think of these spiritual things you draw the angels to you, my
+  beloveds.
 door: >
   Every question your soul asks is already drawing the angels closer;
   keep asking and God will keep opening doors.
 collections: []
-last_edited: 2026-06-26
+last_edited: 2026-12-28
 ---
 
 ...beautiful circle, my beloved, beautiful soul. Feel the Love here, my beloved. Know that God will guide you further and that spark that you feel deep within you shall grow to a mighty flame, my daughter, a mighty flame. Come to know God and His Love for you, my beloved, and this shall open the doors to greater life and deeper purpose in this world. Beloved daughter, God is with you and touches your soul and brings His Love to you, bringing great Light. You are beautiful and truly loved, precious soul, truly loved. And your deep curiosity, my daughter, springs from your soul. Beloved [name-removed], continue to question and to pray and to seek your answers, for God does not hold back the Truth. He opens doors for you to understand the Truth of His creation, the intricacies of life, the power of His Love. It comes as you yearn from your soul and it comes as you forge your bond with your Creator in Love, in Love, always in Love, beloved soul, God bless you. I am Confucius and I guide you, beloved soul, upon your Path, God bless you. Yes, the Gift of healing, continue in this way and I will support you in your healing Gift, beloved soul. God bless you.

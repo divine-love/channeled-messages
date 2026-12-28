@@ -9,7 +9,7 @@ location:
   city: New York
   region: NY
   country: United States of America
-gathering:
+gathering: ""
 message_type: ["Blessing"]
 description: >
   Confucius blesses a diverse gathering in New York, affirming that despite
@@ -36,10 +36,7 @@ related_messages:
   - 2018-07-17-af-mary
 audio_url: ""
 canonical_url: ""
-notes: >
-  Delivered in New York, NY on the same day as 2015-03-27-af-andrew, to a
-  larger and more diverse gathering. Confucius promises to return to speak
-  again during the gathering.
+notes: ""
 essential_teachings: []
 language: en
 excerpt: >
@@ -50,7 +47,7 @@ collections: []
 door: >
   Set down your judgments and fears for a while. Come to God's Love as simply
   as a child comes to warm water.
-last_edited: 2026-12-11
+last_edited: 2026-12-28
 ---
 
 God bless you my beloved souls. I am Confucius.

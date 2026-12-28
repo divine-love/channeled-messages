@@ -38,8 +38,7 @@ questions:
 related_messages: []
 audio_url: ""
 canonical_url: ""
-notes: >
-  Delivered at what appears to be a long-established prayer circle in West Vancouver, referred to as "this place, this refuge" and "a beacon of Light for many, many years." White Cloud identifies himself as a lifelong guide to Barbara, the host of the circle, and states he also watches over Al Fike. White Cloud refers to God as the "Great White Spirit," reflecting his Indigenous spiritual tradition.
+notes: ""
 essential_teachings: []
 language: en
 excerpt: >
@@ -48,7 +47,7 @@ excerpt: >
 door: >
   Not words. Not arguments. A life so full of love that souls shift simply by standing near you.
 collections: []
-last_edited: 2026-12-09
+last_edited: 2026-12-28
 ---
 
 I am White Cloud and I've come to acknowledge the efforts that you have made to bring many beautiful souls into our midst both here in the flesh and in spirit. There are many beautiful spirits from many different cultures and places within the spirit realms that have been drawn here to the Light seeking truth, seeking answers, and much Light has been brought to this place, this refuge that has been indeed, a beacon of Light for many, many years.

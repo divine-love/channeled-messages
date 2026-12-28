@@ -9,7 +9,7 @@ location:
   city: Gibsons
   region: BC
   country: Canada
-gathering:
+gathering: ""
 message_type: ["Guidance"]
 description: >
   Seretta Kem welcomes a group of newer seekers, teaching that the soul's longing drew them to prayer and community long before the mind could explain why. He affirms that knowledge and truth come in time, but the soul's desire must come first, and that this longing will carry each soul forward for all eternity as God's Love ignites their gifts and draws others to them.
@@ -33,16 +33,17 @@ questions:
 related_messages: []
 audio_url: ""
 canonical_url: ""
-notes: >
-  Delivered to a beginners group. Personally addressed in part to a specific woman preparing to travel; questions reframed universally.
+notes: ""
 essential_teachings: []
 collections: []
 language: en
 excerpt: >
-  The soul is drawn and takes precedence with those who are willing to allow this, who feel their souls and feel themselves being lifted up by God to a place of Light.
+  the soul is drawn and takes precedence with those who are willing to allow
+  this, who feel their souls and feel themselves being lifted up by God to a
+  place of Light.
 door: >
   Your soul found this Light before your mind knew what it was looking for.
-last_edited: 2026-10-29
+last_edited: 2026-12-28
 ---
 
 Precious and beloved souls, I am Seretta Kem and I come to bring a blessing to you, my beloveds, to assist you upon your journeys. And you, my dear daughter, who journeys, God will use you in many ways upon this travel and you will be aware each day how you are being used and how the flow of Love will connect to many. And this is what is meant for all of you, my beloveds, to journey in the world and be a channel of Love affecting many souls who await, who await you to be that channel of Love awakening something within them, a deep desire.

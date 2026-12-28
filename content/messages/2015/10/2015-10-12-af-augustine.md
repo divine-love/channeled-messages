@@ -9,7 +9,7 @@ location:
   city: West Vancouver
   region: BC
   country: Canada
-gathering:
+gathering: ""
 message_type: ["Teaching"]
 description: >
   Augustine delivers a structured teaching on the two distinct forms of consciousness within every person: the material mind, developed through intellect and sensory perception, and the soul mind, which lies largely dormant until ignited by Divine Love. He explains that the natural love path perfects the spiritual mind, while the Divine Love path expands the soul mind into an ever-deepening comprehension of God's creation that continues for all eternity.
@@ -47,16 +47,17 @@ related_messages:
   - 2019-04-04-af-matthew
 audio_url: ""
 canonical_url: ""
-notes: >
-  Delivered in response to a question asked before the message about the difference between the material mind and the soul mind.
+notes: ""
 essential_teachings: ["Core Teaching"]
 collections: ["Mind & Soul", "Two Paths", "The Saints & Apostles Speak"]
 language: en
 excerpt: >
-  The soul is imbued with many qualities and attributes which mostly lie dormant without being ignited and brought to life by God's Divine Essence. It is a knowing, a deep understanding that is not the result of deduction and analysis.
+  And this Gift comes on the wings of Love as the Heavenly Father's Holy
+  Spirit touches your souls, ignites this flame within you and opens your
+  eyes.
 door: >
   The mind analyses. The soul knows. Only one of these can comprehend God.
-last_edited: 2026-12-05
+last_edited: 2026-12-28
 ---
 
 It is Augustine. I have come to teach a lesson this night for a question was asked about the difference between the mind of the soul and the material mind. And, indeed, these are two distinct entities within one being, within all of you. Many of you are quite familiar and have developed to a great degree the consciousness of the material mind and all its attributes of the intellect and the perceptions of the senses and your mental perceptions of the world around you, making sense of your lives, of the world and functioning within these human conditions. And this is what is predominant in your beings and consciousness.

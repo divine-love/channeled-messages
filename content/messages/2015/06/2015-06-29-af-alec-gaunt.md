@@ -9,6 +9,7 @@ location:
   city: Gibsons
   region: BC
   country: Canada
+gathering: ""
 message_type: ["Teaching"]
 description: >
   Alec Gaunt speaks of the great preparations being made in spirit for those
@@ -38,14 +39,15 @@ related_messages:
   - 2016-08-15-af-alec-gaunt
 audio_url: ""
 canonical_url: "https://divinelovesanctuary.com/release-pains-soul-god-needs-strong-clear/"
-notes: >
-  Message references a garden sanctuary being developed by the medium and alludes
-  to 'coming days of disruption and difficulty' and 'two choices for humanity.'
-  Jesus is mentioned as having asked the group to come together.
+notes: ""
 essential_teachings: []
+excerpt: >
+  Do not hold on to those conditions which are causing you grief and
+  consternation, anger and pain. Ask for this to be released and it shall be.
 door: >
-  God cannot fully use you until you are willing to let Him heal the places you are still protecting
-last_edited: 2026-10-29
+  God cannot fully use you until you are willing to let Him heal the places
+  you are still protecting.
+last_edited: 2026-12-28
 ---
 
 God bless you my friends.
