@@ -60,4 +60,4 @@ And each of you are drawn to this light, this possibility, this gift. Each of yo
 
 You have all come here because you desire this and you shall all be gifted with this gift because you are open to it. And I merely wish to clarify the difference, the difference between that which is bestowed within you from God and that which you possess innately upon your birth, your creation, the Divine Love and the natural love.
 
-Beloveds, continue in your prayers, your fellowship, your efforts to be together and I shall continue to come and pray with you and speak with you as will so many other Angels who have your care and your tutelage as their blessing and their desire to support and love you all. Precious souls, God bless you. Confucius loves you, beloveds, precious beloveds.
+Beloveds, continue in your prayers, your fellowship, your efforts to be together and I shall continue to come and pray with you and speak with you as will so many other angels who have your care and your tutelage as their blessing and their desire to support and love you all. Precious souls, God bless you. Confucius loves you, beloveds, precious beloveds.

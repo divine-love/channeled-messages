@@ -26,7 +26,7 @@ secondary_subjects:
   - "Direct Voice Communication"
 people: []
 spirits: []
-keywords: ["India", "invitation", "faith", "service", "risk", "free will", "direct voice", "limitations", "journey", "disciples", "America", "choice", "God's plan", "reticence", "soul yearning"]
+keywords: ["India", "invitation", "faith", "service", "risk", "free will", "Direct Voice", "limitations", "journey", "disciples", "America", "choice", "God's plan", "reticence", "soul yearning"]
 questions:
   - "How do I know if a prompting to serve God is really from Him?"
   - "What happens if I say no to God's invitation to serve?"

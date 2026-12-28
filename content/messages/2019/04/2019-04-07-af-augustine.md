@@ -13,7 +13,7 @@ gathering: ""
 message_type: ["Guidance"]
 description: >
   Augustine teaches that the power of God's Love within human souls is what
-  enables the Celestial Angels to reach and speak to mortals, and that every
+  enables the Celestial angels to reach and speak to mortals, and that every
   member of the circle carries a myriad of hidden gifts the material mind
   blocks from awareness through its fear, its demand for control, and its
   pressure to walk as others walk. He calls those gathered to step forward in
@@ -54,10 +54,10 @@ excerpt: >
 door: >
   The gifts are already in you. It is your mind, demanding to understand them first, that keeps them hidden.
 collections: ["Prism of the Soul", "The Saints & Apostles Speak"]
-last_edited: 2026-07-11 
+last_edited: 2026-12-28
 ---
 
-Dear souls, I am your teacher Augustine. How the influence of the Celestial Angels is infecting you all, is it not? There is a touch of the Divine infiltrating the Earth, bringing Light and Truth, and using many instruments to bring this forward in the world. What empowers this, beloved souls? What empowers the possibilities of the angels high up in the Celestial Heavens to touch, to be with, to speak to mortals on Earth? It is the power of God’s Love within your souls.
+Dear souls, I am your teacher Augustine. How the influence of the Celestial angels is infecting you all, is it not? There is a touch of the Divine infiltrating the Earth, bringing Light and Truth, and using many instruments to bring this forward in the world. What empowers this, beloved souls? What empowers the possibilities of the angels high up in the Celestial Heavens to touch, to be with, to speak to mortals on Earth? It is the power of God’s Love within your souls.
 
 Each of you who are a part of this Circle of Light today have some influence, some gift, some way in which you may be used to bring greater light and truth to the world. It is for you to discover this, beautiful souls, for you to elect to step forward. At times when you do so, you are not even sure of what it is that you are involved in, these expressions of gifts that flow not from the preparation of the mind, but the knowing of the soul. In this way, faith is required. In this way, trust in God’s Will is required.
 

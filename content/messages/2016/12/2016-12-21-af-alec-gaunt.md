@@ -29,7 +29,7 @@ secondary_subjects:
   - "Temptations & Attachments"
 people: []
 spirits: []
-keywords: ["earth changes", "breaking point", "population", "natural cycles", "safeguards", "laws of creation", "coming storms", "waves of change", "consequences", "free will", "choice and consequence", "harsh lesson", "materialism", "moderation", "greed", "accelerated growth", "soul perceptions", "gifts of healing", "called upon to give", "pillar of strength", "bearer of truth", "protecting loved ones", "dark forest", "future generations", "technology", "renewal of the world", "confirmation of guidance", "love will prevail"]
+keywords: ["Earth changes", "breaking point", "population", "natural cycles", "safeguards", "Laws of Creation", "coming storms", "waves of change", "consequences", "free will", "choice and consequence", "harsh lesson", "materialism", "moderation", "greed", "accelerated growth", "soul perceptions", "gifts of healing", "called upon to give", "pillar of strength", "bearer of truth", "protecting loved ones", "dark forest", "future generations", "technology", "renewal of the world", "confirmation of guidance", "love will prevail"]
 questions:
   - "Is the world heading for a breaking point?"
   - "Why is the Earth reacting to what humanity is doing to it?"
@@ -61,7 +61,7 @@ excerpt: >
 door: >
   As the storm draws closer, God grows you faster.
 collections: ["Awakening Humanity", "Service & Mission"]
-last_edited: 2026-11-01
+last_edited: 2026-12-28
 ---
 
 Beautiful friends, it is Alec. May the light of God’s Love carry you forward my beloved friends. As you begin to open, your soul perceptions and awarenesses begin to flower and come forth in surprising ways, each of you feels a difference, an opening, the beginnings of something new within you. And as God’s Love ignites your gifts, the beautiful talents and abilities that lie within you, each unique, each powerful, full of promise, open up doors of perception, gifts of healing and communication and ways in which love may be expressed for the benefit of all you meet. Beloveds, you must expect this in your life that these new awarenesses and perceptions will come and bring a different perspective and bring many abilities of sight and wisdom and strength and perception and ways in which love can come and be manifest in your lives, within your beings, as God uses what He has implanted within you for the benefit of mankind.
@@ -74,7 +74,7 @@ God has strengthened you, my friends. He has strengthened you and has prepared y
 
 This is a time of strengthening, my friends. This is a time of gathering yourself to God and coming to those realizations and openings and strengthenings so that you may increase your faith and your abilities to cope with a changing world.
 
-You will not be abandoned by us, not ever. We will be ever closer to you as these things come and we will be there to advise and guide and protect. God has placed His hands upon you, beloveds. Do you realize the power of this, this protection that is provided, the Angels surrounding you, His Love flowing into you? This is what you must show to your brothers and sisters, how the power of God’s Love and His hand upon you will bring the harmony that all will seek. When they seek you must be there to tell them the truth, the simple truth, not to reprimand and judge, but to show the way gently and firmly to God.
+You will not be abandoned by us, not ever. We will be ever closer to you as these things come and we will be there to advise and guide and protect. God has placed His hands upon you, beloveds. Do you realize the power of this, this protection that is provided, the angels surrounding you, His Love flowing into you? This is what you must show to your brothers and sisters, how the power of God’s Love and His hand upon you will bring the harmony that all will seek. When they seek you must be there to tell them the truth, the simple truth, not to reprimand and judge, but to show the way gently and firmly to God.
 
 There is much to come, many changes, travels, shifts in your thinking and how you are in your lives, readjustments, new priorities, new focus. And each time you shift into a greater light, a deeper understanding, a greater expression of love, you will know within your souls that you have come to that right place, a place that is meant for you. And all will adjust as you adjust. As God blesses in harmony, so harmony comes to you.
 

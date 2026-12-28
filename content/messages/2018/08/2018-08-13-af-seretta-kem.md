@@ -25,7 +25,7 @@ secondary_subjects:
   - "Prayer & Devotion"
 people: []
 spirits: []
-keywords: ["earth changes", "imbalance", "harmony", "prayer", "light", "darkness", "service", "awakening", "humanity", "suffering", "wisdom", "God's plan", "channel of love", "salvation of mankind", "truth", "integrity"]
+keywords: ["Earth changes", "imbalance", "harmony", "prayer", "light", "darkness", "service", "awakening", "humanity", "suffering", "wisdom", "God's plan", "channel of love", "salvation of mankind", "truth", "integrity"]
 questions:
   - "What is causing the imbalance in the world today?"
   - "How do I help heal the world when I feel so small?"
@@ -57,7 +57,7 @@ door: >
 last_edited: 2026-12-28
 ---
 
-Yes, you can see plainly the changes that are happening in your world, how the earth is imbalanced and needs to come back into balance, back into harmony with the rhythms and cycles that God has created in your world. These conditions will unfortunately intensify, as so many blindly ignore the warnings and the manifestations that have come because humanity has not lived in this world with a sense of love, kindness, respect, wisdom. Beloved souls, God compels you and every soul in this world, to seek to uplift your thinking and to uplift your souls in love. That you may walk the world in peace and harmony, in wisdom and love. What greater thing can you do at this time than to do this; to pray and be close to God, to seek to be in harmony within yourself and at harmony with the world.
+Yes, you can see plainly the changes that are happening in your world, how the Earth is imbalanced and needs to come back into balance, back into harmony with the rhythms and cycles that God has created in your world. These conditions will unfortunately intensify, as so many blindly ignore the warnings and the manifestations that have come because humanity has not lived in this world with a sense of love, kindness, respect, wisdom. Beloved souls, God compels you and every soul in this world, to seek to uplift your thinking and to uplift your souls in love. That you may walk the world in peace and harmony, in wisdom and love. What greater thing can you do at this time than to do this; to pray and be close to God, to seek to be in harmony within yourself and at harmony with the world.
 
 So little, so little knowledge and wisdom exists in the world. Yes, there is material understanding and there are marvellous inventions and creations that mankind has brought to this world. Yet there is so little knowledge of the true purpose of life and the true reason why this world exists, why you exist. It is this kind of wisdom, this understanding, that comes from deep within you, that will save the world. It is not more inventions, more ideas, more efforts to build a great structure that magnifies the conditions of mankind. This will not bring the solutions that you require, beloved souls.
 

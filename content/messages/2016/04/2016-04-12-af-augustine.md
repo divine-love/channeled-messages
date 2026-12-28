@@ -76,6 +76,6 @@ Within your minds you are often confused, bewildered and resistant. And you cond
 
 So much to release, so much to change and it does cause pain if you resist. But it must come. And you are ready, each one of you are ready to accept this and to walk in this Light. It comes. It comes with each prayer, each tear, each time you are confronted with a choice. It comes as you choose Light, as you let go, as you let God be more fully in your consciousness and your life.
 
-I bless you beloved souls. It does require strength to walk this path. And in this God has given you His Angels to walk with you, to uphold you. God has placed His hand upon you and He clears the path for you in many respects. And what He asks of you is small compared in what He gives, to love and support, to guide and protect you.
+I bless you beloved souls. It does require strength to walk this path. And in this God has given you His angels to walk with you, to uphold you. God has placed His hand upon you and He clears the path for you in many respects. And what He asks of you is small compared in what He gives, to love and support, to guide and protect you.
 
 Bless you beloved souls, you continue to grow in the Love and you will continue to grow in the Light. God bless you. I am Augustine, your teacher, I am Augustine and I love you. God bless you.

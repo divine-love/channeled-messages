@@ -15,7 +15,7 @@
   cannot be given through a soul that is not entirely cleansed and purified
   by the Love," and "there are no perfect mediums in this world";
   2016-11-27-af-james-reid adds who is admitted and on whose decision, the
-  instrument lowering a threshold so that spirits "not yet a Celestial Angel
+  instrument lowering a threshold so that spirits "not yet a Celestial angel
   but are well on our way" may speak, reported by a communicator from his own
   side; 2016-12-06-af-seretta-kem gives the conditions and laws, the circle's
   prime objective being the Divine Love rather than a message, harmonious
@@ -24,7 +24,7 @@
   gifts their own helpers, the rapport being hard from the Celestial side,
   "it is often difficult for we in the Celestial Heavens to make the necessary
   rapport in order to develop these gifts in a physical way," so spirits
-  "many of whom are in the fifth sphere" are brought in, "think of circles
+  "many of whom are in the Fifth Sphere" are brought in, "think of circles
   within circles";
   2018-08-29-af-seretta-kem is the pivot, that the basic laws are the same on
   both paths but Divine Love transforms the quality of what comes through,
@@ -59,7 +59,7 @@
   communication.
   Testimony. 2019-01-30-af-jesus grounds the thread experientially: no medium
   is one hundred percent accurate, the harmonization of mind and soul bears
-  directly on the quality of a celestial message, and excessive mental
+  directly on the quality of a Celestial message, and excessive mental
   expectation draws eager higher spirits mistaken for Celestials. It also
   speaks to the instrument, and to how a channel is designated by soul
   progression rather than by the mind's ambition.

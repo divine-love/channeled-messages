@@ -24,7 +24,7 @@ secondary_subjects:
   - "Soul Awakening"
 people: []
 spirits: []
-keywords: ["mind", "soul", "judgment", "discipline", "alignment", "channel of love", "light", "transformation", "direct voice"]
+keywords: ["mind", "soul", "judgment", "discipline", "alignment", "channel of love", "light", "transformation", "Direct Voice"]
 questions:
   - "Why is it so hard to change my thought patterns even when I pray?"
   - "Does prayer alone change the mind or do I have to make effort too?"

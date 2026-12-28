@@ -29,7 +29,7 @@ questions:
   - "How does free will determine what can be given in a spirit circle?"
   - "How does receiving truth together with others create a unity between souls?"
   - "What does it mean to seek truth that resonates with the soul rather than just the mind?"
-  - "How do I prepare myself to receive guidance and wisdom from celestial spirits?"
+  - "How do I prepare myself to receive guidance and wisdom from Celestial spirits?"
 related_messages: []
 audio_url: ""
 canonical_url: "https://divinelovesanctuary.com/what-is-the-desire-of-your-soul-in-terms-of-truth/"
@@ -55,7 +55,7 @@ Beloved souls, you barely know your own power, your own capabilities, this deep 
 
 In this you must always seek for the highest. Yearn for the Father's Love to flow into your souls. Draw to you the angels who may speak and share their wisdom, that you may soak up all of this beautiful Light and Truth and Love into your souls, that your minds may accept and clearly understand the words which we will speak, the guidance that we will give so the Truth is plainly understood and your soul may indeed ripple in joy and light and love in this experience. So we work together beloveds. You and we and God will work together upon this small journey and effort to bring Truth to mankind.
 
-Be uplifted in your thoughts. Try to focus your intentions, your prayers, your desires upon this for this short time so that we may all indeed harmonize and come together in a condition that is in the Light beyond these earth plane conditions to a place where Truth may flow with gentle breezes into your minds and souls. In this a deep joy resonates and expands out amongst you and to many others.
+Be uplifted in your thoughts. Try to focus your intentions, your prayers, your desires upon this for this short time so that we may all indeed harmonize and come together in a condition that is in the Light beyond these Earth plane conditions to a place where Truth may flow with gentle breezes into your minds and souls. In this a deep joy resonates and expands out amongst you and to many others.
 
 We are pleased that you are together. We are pleased that you are willing, and we are eager that you may be willing to spend this time in prayer, openness, and longing, so that we may work together and bring truth that will bring greater comfort, knowledge, peace, stillness, and love amongst you in our continued effort to unify all the children in your world who are seeking God's Love. When Truth is shared and the souls recognize and feel the upliftment of this, there is a unity that is formed amongst you, a common understanding, a focus that is shared and acknowledged amongst you. Allow the Light to flow and carry you upwards, closer to God, and we shall all meet there, beloved souls, in joyous harmony, in soulful recognition of this magnificent journey of the soul.
 

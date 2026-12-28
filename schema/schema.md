@@ -410,7 +410,7 @@ The following conventions have been established through the curation process and
 - **Redacted personal names**, where a personal name has been blanked out of the message body (appearing in the source as a run of x's, underscores, dashes, or similar), replace the blank with the token `[name-removed]`. This keeps redactions unambiguous and consistent with the square-bracket editorial convention. Example: `My dear [name-removed], I love you so dearly.`
 - **Personal names in the body**, names that appear in the published text of a message are preserved exactly as published. The `[name-removed]` token applies only to unpublished transcripts and to names already blanked out of the source; it is never used to redact a name that the public source prints openly.
 - **Personal sections**, portions of a message addressed to one individual are bracketed as `[Personal to Name] ... [End Personal]`.
-- **Standard spellings and terms**, "at-onement" is always hyphenated with a lowercase a (except at the start of a sentence); "earth plane" (never "earth plain"); "Law of Attraction" and other named spiritual Laws are capitalized; "Keea Atta Kem" is always three capitalized words.
+- **Standard spellings and terms**, "at-onement" is always hyphenated with a lowercase a (except at the start of a sentence); "Earth plane" (never "earth plain"); "Law of Attraction" and other named spiritual Laws are capitalized; "Keea Atta Kem" is always three capitalized words.
 
 ### The DLSF Style Guide
 
@@ -428,6 +428,7 @@ The curator's own writing (descriptions, doors, questions, notes, threads) uses 
 - grey, greyness; catalogue, dialogue; cheque; tonne
 - defence and licence as nouns; license as a verb
 - realize, recognize, utilize (-ize)
+- One exception: "channeled" and "channeling" keep one l, to match the repository's name, `channeled-messages` (curator's ruling, 2026-12-28)
 
 **Capitals**
 
@@ -435,7 +436,7 @@ The curator's own writing (descriptions, doors, questions, notes, threads) uses 
 - What belongs to God, when it comes straight after a word for God: God's Love, His Will, Your Presence, the Father's Touch, God's Hand, His Essence, God's Light, God's Truth, His Soul. Words between do not change this: "God's great Love", with a small "great".
 - **Love** also keeps its capital wherever it clearly means God's Love, as in "this Love" or "filled with the Love", because the capital tells it apart from natural love (curator's ruling, 2026-12-28).
 - Divine Love, Divine Path (and Path Divine), Divine Hand, Holy Communion, Living Waters.
-- Earth, Heaven, Celestial Heavens, Celestial Kingdom, and the spheres by name (Sixth Sphere).
+- Earth, Heaven, Celestial Heavens, Celestial Kingdom, Celestial Spheres, and the spheres by name (Sixth Sphere). "Celestial" always has its capital: "a Celestial angel". But "earth" is small when it means soil or the ground, as in "parched earth", and so is "earthly".
 - Named Laws: Law of Love, Laws of Creation, Law of Rapport.
 - Circle of Light, Centre of Light, Portal of Light, Lattice of Light, Direct Voice.
 - Master, when it means Jesus.

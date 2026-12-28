@@ -12,7 +12,7 @@ location:
 gathering: ""
 message_type: ["Guidance"]
 description: >
-  Seretta Kem celebrates the group's ongoing travels and efforts to weave together the lattice of Light, describing it as God's great blanket of connection enveloping all souls. He teaches that each day of prayer and service draws angels closer and builds momentum within the soul, until resistance falls away and the soul's unique gifts unfold petal by petal like a perfect flower.
+  Seretta Kem celebrates the group's ongoing travels and efforts to weave together the Lattice of Light, describing it as God's great blanket of connection enveloping all souls. He teaches that each day of prayer and service draws angels closer and builds momentum within the soul, until resistance falls away and the soul's unique gifts unfold petal by petal like a perfect flower.
 primary_subjects: "Lattice of Light & Global Prayer Network"
 secondary_subjects:
   - "Unique Soul Gifts"
@@ -21,7 +21,7 @@ secondary_subjects:
   - "Surrender to God's Will"
 people: []
 spirits: []
-keywords: ["lattice of light", "soul gifts", "flower of the soul", "momentum", "awakening", "soul chambers", "destiny", "prayer and service", "connection", "world healing"]
+keywords: ["Lattice of Light", "soul gifts", "flower of the soul", "momentum", "awakening", "soul chambers", "destiny", "prayer and service", "connection", "world healing"]
 questions:
   - "How does daily prayer and service build spiritual momentum over time?"
   - "What does it mean for the petals of the soul to unfold one by one?"
@@ -48,7 +48,7 @@ collections: ["Healing Path"]
 last_edited: 2026-12-28
 ---
 
-This is Seretta Kem. Yes, you have all been engaged in many travels and activities, prayers, communications, efforts to continue to weave together this great lattice of light in your world. And we have been guiding you upon this path, this effort to bring many together with a sense of connection and family, of love and acknowledgement for none need be alone or feel that they are struggling alone in your world in this climate of harshness and inability to love. My children, beloved friends, beloved souls, all are part of God's great blanket enveloping you all, this blanket of light pulling you together bringing comfort and strength in your connections and love of one another.
+This is Seretta Kem. Yes, you have all been engaged in many travels and activities, prayers, communications, efforts to continue to weave together this great Lattice of Light in your world. And we have been guiding you upon this path, this effort to bring many together with a sense of connection and family, of love and acknowledgement for none need be alone or feel that they are struggling alone in your world in this climate of harshness and inability to love. My children, beloved friends, beloved souls, all are part of God's great blanket enveloping you all, this blanket of light pulling you together bringing comfort and strength in your connections and love of one another.
 
 This is part of God's plan, to bring all together at least in a sense that your souls are connected by the light. And there is a comfort there, is there not, a knowing that your brothers and sisters share in this experience and the awakening of your souls through the Father's Love? And in this, are you not strengthened? Do you not feel a part of this great wave of love that is washing over your world? And rather than resist, are moving with this great wave of love and light that is bringing healing and change to your world.
 

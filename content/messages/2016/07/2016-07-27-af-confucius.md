@@ -54,14 +54,14 @@ door: >
   The blessing does not stop with you. It travels along every bond of love you
   have ever made.
 collections: ["Service & Mission"]
-last_edited: 2026-10-29
+last_edited: 2026-12-28
 ---
 
 Precious and beautiful souls, I am Confucius. I come to bless you in your efforts and prayers to be with God and His Love. Yes, my beloveds, open yourselves to this mighty blessing of Love. It is the key to many blessings. It is the key to your journey to truly know yourselves and know your Heavenly Father and all the truths and wonderment of His Universe shall be laid at your feet. For with the opening of your soul and the awakening of your soul in this Love, the Essence of God, you become aware through the perceptions that awaken with this blessing of many aspects of the universe, many subtleties of Creation, many truths of love and understandings regarding your spiritual journey in life.
 
 The door opens wide for each of you to walk through and that step forward is a personal journey of awakening. No, you need not join any others in this but yet the Heavenly Father provides fellowship for each who desire it so. For each who wish to walk and support another and all others upon this journey of Light and understanding, of knowing at-onement with God through His Love will be blessed with others who are loving souls, who are true and beautiful Lights in this world.
 
-And so you have found one another, my beloveds; your souls have drawn you to one another. God has guided you to this humble refuge of Light and He shall continue to guide you as you are open to His blessings, His whispers, His promptings and inspiration and in so doing you will be a channel of Light for many others. As you enter this sacred place, this circle of Light, you bring many with you, all of your loved ones. All who have a connection of Light with you, my beloveds, are benefitting by your prayers this night.
+And so you have found one another, my beloveds; your souls have drawn you to one another. God has guided you to this humble refuge of Light and He shall continue to guide you as you are open to His blessings, His whispers, His promptings and inspiration and in so doing you will be a channel of Light for many others. As you enter this sacred place, this Circle of Light, you bring many with you, all of your loved ones. All who have a connection of Light with you, my beloveds, are benefitting by your prayers this night.
 
 Many of you are healers. Many make great efforts to help those who are needy and suffering and all of you are Lights in this world. All of those you have touched in your lives, those you have created a bond of Light with, have benefitted from these prayers and your prayers which are made every day to God, a great benefit flows through you to them. And so the world is touched with Light as you make these efforts to connect with God, to allow this mighty flow to enter your plane of existence. And all those in spirit who are around you, those who have departed and were close to you and many more, benefit from these prayers, from your efforts. Each one here influences many, many souls, my beloveds, through your simple desire and intentions to be a channel of Light and love in this world.
 

@@ -27,7 +27,7 @@ secondary_subjects:
   - "Awakening Mass Consciousness"
 people: []
 spirits: []
-keywords: ["bees and nectar", "soul longing", "invitation", "God's love", "yoke", "human condition", "preconceptions", "faculties", "plumb the depths", "innocence", "at-onement", "circle of light", "angels", "benediction"]
+keywords: ["bees and nectar", "soul longing", "invitation", "God's love", "yoke", "human condition", "preconceptions", "faculties", "plumb the depths", "innocence", "at-onement", "Circle of Light", "angels", "benediction"]
 questions:
   - "How do I know if I am truly longing for God or just longing for something I can't name?"
   - "Why do I feel so empty and alone?"
@@ -58,10 +58,10 @@ excerpt: >
 collections: ["The Saints & Apostles Speak"]
 door: >
   'God places His Hand upon you and asks: Will you accept my Love? Even when your soul truly knows me, I shall continue to bless you'
-last_edited: 2026-10-29
+last_edited: 2026-12-28
 ---
 
-May the touch of God's Love enter your souls and awaken the longings and desires deep within you for God. For His longing is to be close to you and for you to know that you are loved, and for you to receive the blessing of His Love within you. Just as the bees seek the nectar of the flowers, so your souls long for the sweet nectar of God's Love to sustain and enrich your souls. For those of you of earth, it is hard to truly know your own souls, for you are engaged in a world that values thoughts and aspects of the mind over the wisdom and desires of the soul. The atmosphere of this world is thick with the thoughts of humanity. This reality that humanity has created with their thoughts and deeds, aspirations and desires, that are not of soul, but of mind.
+May the touch of God's Love enter your souls and awaken the longings and desires deep within you for God. For His longing is to be close to you and for you to know that you are loved, and for you to receive the blessing of His Love within you. Just as the bees seek the nectar of the flowers, so your souls long for the sweet nectar of God's Love to sustain and enrich your souls. For those of you of Earth, it is hard to truly know your own souls, for you are engaged in a world that values thoughts and aspects of the mind over the wisdom and desires of the soul. The atmosphere of this world is thick with the thoughts of humanity. This reality that humanity has created with their thoughts and deeds, aspirations and desires, that are not of soul, but of mind.
 
 So when a gathering such as yours comes together in this way, seeking to know your souls and seeking to know God through Love, you draw to you the angels. You draw to you a Light and blessing from God, so that you may come to realize this great Truth, that God is indeed Love and that His Love is the highest of all loves. The blessing of this Love is the most powerful of all blessings. To seek it in this world and receive this gift, despite all the conditions and aspects of this world that draws you away from this experience, you are bringing a powerful Light to this world and to yourselves.
 
@@ -73,4 +73,4 @@ You, my beloveds, beloved souls, you attempt to walk in the world but not of the
 
 My beloveds, I extend to you this invitation. God places His Hand upon you and asks, "Will you accept my Love? Are you willing to receive this gift that I give and will continue to give in abundance until your souls truly know me? Even then, I shall continue to bless you, beloved souls." This is how much God loves you, my beloveds. This is the way to at-onement, the awakening of your souls, to truly understand why you were created, and to know the journey that God wishes you to take, to be in at-onement, to truly know the power of Love.
 
-God bless you beloved souls, I am John, John the Beloved. My love and prayers are with you as you continue to create this circle of Light together, as are many angels and many spirits who join you in these times of seeking, praying for, and creating Light together. God bless you, beloveds. God bless you.
+God bless you beloved souls, I am John, John the Beloved. My love and prayers are with you as you continue to create this Circle of Light together, as are many angels and many spirits who join you in these times of seeking, praying for, and creating Light together. God bless you, beloveds. God bless you.

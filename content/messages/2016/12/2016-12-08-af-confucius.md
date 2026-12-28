@@ -30,7 +30,7 @@ people: []
 spirits: []
 keywords: ["layers of truth", "pray over the teachings", "flow of truth", "milestones", "shifts of consciousness", "need for control", "leap of faith", "anchor in God", "subtle conditions", "expiation", "hardened shell", "new creature of love", "forging a path", "wider road", "capacity to teach", "self-doubt", "momentum"]
 questions:
-  - "How should I read channelled messages?"
+  - "How should I read channeled messages?"
   - "Is there more to a spiritual teaching than I see the first time?"
   - "Why do I feel resistant to the changes happening inside me?"
   - "How do I stop my mind from trying to control my spiritual growth?"
@@ -57,7 +57,7 @@ door: >
   When the obvious errors are gone, the hidden ones rise. That is the Love
   working, not failing.
 collections: ["Mind & Soul", "Service & Mission"]
-last_edited: 2026-11-20
+last_edited: 2026-12-28
 ---
 
 It is Confucius.

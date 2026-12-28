@@ -12,7 +12,7 @@ location:
 gathering: ""
 message_type: ["Guidance"]
 description: >
-  James Reid speaks from the fifth sphere to friends he knew on Earth, telling
+  James Reid speaks from the Fifth Sphere to friends he knew on Earth, telling
   them he is happy, that he has changed some of his beliefs since passing, and
   that much of what he pursued in the flesh was clutter around the one simple
   truth of God's Love. He teaches that as the soul expands the things of the
@@ -27,12 +27,12 @@ secondary_subjects:
   - "Being a Channel of Love"
 people: ["Geoff"]
 spirits: []
-keywords: ["fifth sphere", "speaking from spirit", "changed beliefs", "clutter around the truth", "hunger for details", "foundation of love", "test for a new idea", "saved by love not facts", "intellectual ruminations", "knowing your souls", "gratitude", "lowered barrier", "progressing spirit"]
+keywords: ["Fifth Sphere", "speaking from spirit", "changed beliefs", "clutter around the truth", "hunger for details", "foundation of love", "test for a new idea", "saved by love not facts", "intellectual ruminations", "knowing your souls", "gratitude", "lowered barrier", "progressing spirit"]
 questions:
   - "Does all the spiritual knowledge I have gathered actually matter?"
   - "What happens to the things we believed once we die?"
   - "How do I tell a true teaching from an interesting idea?"
-  - "What is the fifth sphere like?"
+  - "What is the Fifth Sphere like?"
   - "Why does my mind crave facts about the spirit world?"
   - "Can someone who has died still help the people they left behind?"
   - "How do I put love at the centre of my decisions?"
@@ -59,7 +59,7 @@ My friends, it is James, James Reid.
 
 How different it is to speak on this side of the voice. To be a channel in this way, to speak to you in this way and how delighted I am to have this opportunity to speak to my friends and to you my friend Geoff, who has been my staunch supporter and dear friend.
 
-I wish to tell you that I am very happy in the realms of spirit. I dwell within the 5th sphere and am finding much to do here and am learning much as I progress through this beautiful sphere. And I want to tell you all, especially my dear friend, you are not wasting your time coming together. Each time you come together in this way, each time you connect with others as you have done this day you are building a light, you are making change in this world, you are bringing about greater awareness, and touching souls as a channel of God’s love in the world.
+I wish to tell you that I am very happy in the realms of spirit. I dwell within the 5th Sphere and am finding much to do here and am learning much as I progress through this beautiful sphere. And I want to tell you all, especially my dear friend, you are not wasting your time coming together. Each time you come together in this way, each time you connect with others as you have done this day you are building a light, you are making change in this world, you are bringing about greater awareness, and touching souls as a channel of God’s love in the world.
 
 And I have committed to your group, to the efforts made by all those who are praying for Divine Love and trying to bring this knowledge to the world. I’ve committed myself to support and to assist you in any way that I can.
 
@@ -79,4 +79,4 @@ So continue in your efforts, utilize the time you have together, my friends, in 
 
 And to do so, to work for God, to work for love is not a hardship, is not that difficult, but it requires focus and a desire to do so. Prayer, faith, trust in God, an eagerness for love; this is simple. Put aside all else that is not a part of these efforts and be in the mighty flow of God’s love. My friends, I will join you there, the angels will join you there and much will come of this, this dedication, this service, these prayers.
 
-God bless you friends, I’m very happy to be able to speak to you and I hope that I will be able to speak again through this instrument for he has let down a barrier allowing those of us who are not yet a Celestial Angel but are well on our way. Thank you my friends. God bless you and may His Love flow into your souls my friends with great abundance, great abundance. This is your focus; this is why you come together. To help one another in this great effort, to rise above the conditions of this world, the conditions of your mind and truly come to know your souls. What a wonderful, wonderful prospect to know your souls, my friends. So happy to be with you. Know that I will be with you as you continue in these prayers and efforts together. God bless you, your friend James Reid loves you and is with you. God bless you.
+God bless you friends, I’m very happy to be able to speak to you and I hope that I will be able to speak again through this instrument for he has let down a barrier allowing those of us who are not yet a Celestial angel but are well on our way. Thank you my friends. God bless you and may His Love flow into your souls my friends with great abundance, great abundance. This is your focus; this is why you come together. To help one another in this great effort, to rise above the conditions of this world, the conditions of your mind and truly come to know your souls. What a wonderful, wonderful prospect to know your souls, my friends. So happy to be with you. Know that I will be with you as you continue in these prayers and efforts together. God bless you, your friend James Reid loves you and is with you. God bless you.

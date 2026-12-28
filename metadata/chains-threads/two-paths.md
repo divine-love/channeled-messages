@@ -13,7 +13,7 @@
   natural path perfecting the mind already held, "they seek perfection of the
   material mind which, in essence, is the spiritual mind," the Divine path
   growing the other, and sets the comprehension ceiling, "those upon the
-  Natural path do indeed get glimpses of these realities, but it is not a
+  natural path do indeed get glimpses of these realities, but it is not a
   full and comprehensive understanding and never can be";
   2016-02-15-af-augustine states the choice plainly, a real but lesser
   closeness against a fulfilment natural love cannot equal, "I wish for you
@@ -48,7 +48,7 @@
   Divine Love refines the natural love and every human part as well, "you must
   not resist this." 2017-09-12-af-leytergus clears the idea that those on the
   natural road do not know God, "I do not wish for you to think of those in
-  the sixth sphere as not knowing God, for they do," though their knowing is
+  the Sixth Sphere as not knowing God, for they do," though their knowing is
   not the knowing the Divine Love brings. 2018-05-12-af-luke honours the natural destination from the
   inside, "Their interactions with one another are harmonious and joyful,"
   while keeping the ceiling, "There is a state of harmony but it can go no
@@ -68,17 +68,17 @@
   gifts of my soul" answering the Love.
   Testimony, anchor: 2016-05-29-af-aman, the whole architecture walked by a
   single soul: the refusal, the fall, the climb up the natural path to "our
-  previous exalted state within the sixth sphere or natural heavens," and
+  previous exalted state within the Sixth Sphere or natural Heavens," and
   then, once the door reopens, "we were able to choose, this time more wisely,
   the way of the Divine Love." Section members. 1963-12-26-ds-mary shows one
   love becoming the other in two lives, of Jesus, "Jeshu's love for his family
   was a natural love, purified. It later became Divine through prayer," and of
   herself, her love deepening into the Divine Love only after his death.
-  2017-09-12-af-leytergus lived on the natural road in the sixth sphere before
+  2017-09-12-af-leytergus lived on the natural road in the Sixth Sphere before
   he prayed for the Love, and compares the two from having known both, "I have
   experienced both, both conditions, both realities," with what he gained on
-  the Divine road "far greater than anything I experienced in the sixth
-  sphere."
+  the Divine road "far greater than anything I experienced in the Sixth
+  Sphere."
   2018-11-22-af-yogananda testifies from the Celestial Kingdom looking back,
   that the natural love spheres are real but not the summit.
   2019-02-12-af-osho-bhagwan testifies from inside the climb, a guru who
@@ -103,10 +103,10 @@
   one dispersing "those clouds of the human condition"; 2016-09-08-af-jesus,
   the choice put as a formal question with two named alternatives;
   2016-11-28-af-seretta-kem, both roads named as roads to the light, "Be it
-  upon the path of the Natural Love or the path of God's Divine Love, but
+  upon the path of the natural love or the path of God's Divine Love, but
   choose they must a path to the light"; 2017-01-04-af-james, "two distinct
   pathways leading to two distinct places, endpoints. They are both heavens";
-  2017-09-11-af-leytergus, the natural road ending in the sixth sphere with an
+  2017-09-11-af-leytergus, the natural road ending in the Sixth Sphere with an
   understanding that stays limited, "all that can be accomplished is the
   purification of the soul, the nurturing of the natural love within that
   soul"; 2017-09-15-af-aekarius, real insight on the natural path, held within
@@ -137,7 +137,7 @@
   `divine-love-without-knowing`: that thread is about receiving the Love
   without recognizing it; this one is about a choice made knowingly.
   What is awaited: the sphere-numbering question raised at
-  2016-11-27-af-james-reid, a Divine Love seeker placing himself in the fifth
-  sphere and inviting the circle to join him there, a Divine Love communicator
+  2016-11-27-af-james-reid, a Divine Love seeker placing himself in the Fifth
+  Sphere and inviting the circle to join him there, a Divine Love communicator
   locating himself by sphere number where the thread treats the numbered
   spheres as the natural path's progression.

@@ -54,11 +54,11 @@ door: >
   Caring for yourself is not taking from God's work. It is honouring what God
   made.
 collections: ["The Saints & Apostles Speak", "Mind & Soul"]
-last_edited: 2026-11-27
+last_edited: 2026-12-28
 ---
 I have come to comment upon this instrument's physical condition. He experienced an episode this morning that was quite dramatic. He will continue to experience these episodes if he is not careful of the limitations of his diet. He cannot go through life expecting that these physical limitations are not relevant.
 
-If he is to continue to be an instrument for God, to travel this earth and to be a channel wherever he is guided to be, then he must take into consideration the needs of his body and his spirit. He cannot pretend to be sensitive and attending to those needs for there will be consequences. The body responds with every act that you take in regards to its functioning in this earth plane.
+If he is to continue to be an instrument for God, to travel this Earth and to be a channel wherever he is guided to be, then he must take into consideration the needs of his body and his spirit. He cannot pretend to be sensitive and attending to those needs for there will be consequences. The body responds with every act that you take in regards to its functioning in this Earth plane.
 
 This, my beloveds, you must all take into account. A deep honesty on all levels is important for you to be in harmony, for you to be vital, and for you to experience the joy of your own being. Like so many, this instrument thinks more of others than himself. He finds more gratification in this loving flow, giving to others in whatever way he is able. Yet when it comes to his own self, he does not leave much in reserve. A balance must be obtained, a balance of receiving and giving, and of loving oneself. Yes, we have implored you to be a channel of Love in this world, to walk in Light, to give to others. Each of you does so in your own way. You all have generous hearts, my beloveds. You all walk in this world in the Light. But often you cannot see your own needs with clarity. Yet in the universe of God and His Love, Love must be given to all aspects of your life, including yourself. For when you love yourself, you say, "I honour my existence, the creation that You have made, my dear Heavenly Father."
 

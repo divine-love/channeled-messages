@@ -22,7 +22,7 @@ secondary_subjects:
   - "Faith & Trust"
 people: []
 spirits: []
-keywords: ["earth changes", "materialism", "transformation", "calamity", "new world", "harmony", "detachment", "faith", "God's plan", "dawning age"]
+keywords: ["Earth changes", "materialism", "transformation", "calamity", "new world", "harmony", "detachment", "faith", "God's plan", "dawning age"]
 questions:
   - "Is God really going to transform the Earth and bring humanity into greater harmony?"
   - "Why does spiritual growth require releasing attachment to material comfort?"
@@ -76,4 +76,4 @@ There is nothing to fear. Rather, a sense of gratitude, rejoicing in the healing
 
 Much will be changing, beloved friends. Much is changing. You must change with it and awaken to receive the dawning new age of light. Consider these things, my friends. Consider how you may step forward in your world in harmony and peace, in love and joy.
 
-God bless you, beloved souls, I am your teacher Augustine. I am with you. I am very close, as are many angels that will assist you in your efforts to come closer to God and be in greater harmony with His laws of Love and creation. God bless you, God bless you.
+God bless you, beloved souls, I am your teacher Augustine. I am with you. I am very close, as are many angels that will assist you in your efforts to come closer to God and be in greater harmony with His Laws of Love and creation. God bless you, God bless you.

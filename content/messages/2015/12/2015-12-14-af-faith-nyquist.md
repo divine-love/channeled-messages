@@ -23,7 +23,7 @@ secondary_subjects:
   - "Walking the Divine Path"
 people: []
 spirits: []
-keywords: ["soul growth", "transformation", "fellowship", "prayer", "barriers", "preparation", "service", "emerging", "living waters", "communion", "peace", "joy", "bonds", "unique gifts"]
+keywords: ["soul growth", "transformation", "fellowship", "prayer", "barriers", "preparation", "service", "emerging", "Living Waters", "communion", "peace", "joy", "bonds", "unique gifts"]
 questions:
   - "How does praying together with others help my soul grow?"
   - "How does God's Love dissolve the barriers between people?"
@@ -55,7 +55,7 @@ last_edited: 2026-12-28
 
 God bless you, my beloveds, this is Faith and I love you.
 
-Such beautiful souls who come together faithfully and come to drink from these living waters of God's Love, who come to share themselves in this loving communion of God's Touch upon each beautiful soul. How your bonds have grown, my beloveds, and how you have progressed in this way. And how surprising it is to some to realize that in being together in prayer, can bring such comfort and peace, joy and fellowship. Beloveds, this is God's Touch upon each one of you, bringing this peace, bringing this sense of belonging, being together in the Light of God's Love. And this will grow, it will grow and you will feel a greater peace, greater Love, a stronger connection with one another and with God. For as the Love flows into your souls, so the barriers will evaporate, be no more, and you will truly be brothers and sisters in this loving flow of your soul opening to God's deep and beautiful Touch.
+Such beautiful souls who come together faithfully and come to drink from these Living Waters of God's Love, who come to share themselves in this loving communion of God's Touch upon each beautiful soul. How your bonds have grown, my beloveds, and how you have progressed in this way. And how surprising it is to some to realize that in being together in prayer, can bring such comfort and peace, joy and fellowship. Beloveds, this is God's Touch upon each one of you, bringing this peace, bringing this sense of belonging, being together in the Light of God's Love. And this will grow, it will grow and you will feel a greater peace, greater Love, a stronger connection with one another and with God. For as the Love flows into your souls, so the barriers will evaporate, be no more, and you will truly be brothers and sisters in this loving flow of your soul opening to God's deep and beautiful Touch.
 
 Beloved souls, you embark upon a journey together, a journey of discovery, of knowing, of knowing yourselves, of knowing one another, of loving yourselves and loving one another. And this is God's beautiful healing Touch upon you, to remove those barriers in order to bring a deeper sense of Love, affection, acceptance, peace, deep and abiding peace, my beloveds.
 

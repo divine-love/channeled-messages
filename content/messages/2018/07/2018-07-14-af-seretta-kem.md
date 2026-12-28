@@ -27,7 +27,7 @@ secondary_subjects:
   - "Mediumship & Developing as an Instrument"
 people: []
 spirits: []
-keywords: ["expiation", "midwives", "new birth", "crevices", "dark forest", "joy and pain", "incremental", "grey not dark", "direct voice", "sensitivity", "release", "intractable", "searing insight", "peace that passes understanding"]
+keywords: ["expiation", "midwives", "new birth", "crevices", "dark forest", "joy and pain", "incremental", "grey not dark", "Direct Voice", "sensitivity", "release", "intractable", "searing insight", "peace that passes understanding"]
 questions:
   - "Why does spiritual growth sometimes feel more painful than before I started?"
   - "Why do I feel great peace one day and deep distress the next?"
@@ -86,4 +86,4 @@ May you truly walk in light beloved souls. That all things that are not of light
 
 Beloved souls, know that you are loved beyond measure and that someday you will come to know with ecstatic joy the power of this Love from God that is not obscured or obstructed but pure and intense in Light and expression towards you.
 
-God bless you beloveds. I am Seretta Kem and I love you dearly, each one. And yes, my daughter we do draw you in when we pray for the gift of direct voice and we utilize your gifts for the benefit of those in the circle. You are well aware, I know. Continue in your prayers and your efforts to synchronize your prayers with those brothers and sisters so that you may all work together towards these ends of success of this gift, so unique and beautiful. All those who are willing to support these efforts will have their opportunities to be a part of this great plan. God bless you all and my love is with you. God bless you and keep you in His Light. God bless you.
+God bless you beloveds. I am Seretta Kem and I love you dearly, each one. And yes, my daughter we do draw you in when we pray for the gift of Direct Voice and we utilize your gifts for the benefit of those in the circle. You are well aware, I know. Continue in your prayers and your efforts to synchronize your prayers with those brothers and sisters so that you may all work together towards these ends of success of this gift, so unique and beautiful. All those who are willing to support these efforts will have their opportunities to be a part of this great plan. God bless you all and my love is with you. God bless you and keep you in His Light. God bless you.

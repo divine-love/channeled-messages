@@ -12,7 +12,7 @@ location:
 gathering: ""
 message_type: ["Teaching"]
 description: >
-  Augustine teaches how the lattice of Light is built: love and soul
+  Augustine teaches how the Lattice of Light is built: love and soul
   recognition between two people create a strand of light, which praying
   together and praying for one another at a distance make stronger, and as God
   energizes these strands they will encompass the world, dissipate its
@@ -29,10 +29,10 @@ secondary_subjects:
   - "Rebirth of the Soul (New Birth)"
 people: []
 spirits: []
-keywords: ["simultaneous prayer", "lattice of light", "network of light", "strand of light", "soul recognition", "bonds of love", "praying for one another", "circles of light", "change the conditions of the world", "dissipate darkness", "God's plan", "tapestry", "travel to forge connections", "soul bond", "different understanding", "pendulum", "confusion of the mind", "steadiness of the soul", "new consciousness", "birthing process", "the true you", "fountain of love"]
+keywords: ["simultaneous prayer", "Lattice of Light", "network of light", "strand of light", "soul recognition", "bonds of love", "praying for one another", "Circles of Light", "change the conditions of the world", "dissipate darkness", "God's plan", "tapestry", "travel to forge connections", "soul bond", "different understanding", "pendulum", "confusion of the mind", "steadiness of the soul", "new consciousness", "birthing process", "the true you", "fountain of love"]
 questions:
   - "Does praying with people in other countries make a difference?"
-  - "How does the lattice of light work?"
+  - "How does the Lattice of Light work?"
   - "Can prayer really change the world?"
   - "What happens when I pray for someone far away?"
   - "Do people in my prayer group need to believe the same things?"
@@ -59,7 +59,7 @@ collections: ["The Saints & Apostles Speak", "Awakening Humanity"]
 last_edited: 2026-12-28
 ---
 
-Beautiful souls, it is your teacher Augustine here. How important it is for you to pray and connect with those groups from around the world who are themselves praying for the Father’s Love, praying together in circles of light. For in this effort that is coordinated amongst you there comes a mutual benefit and a benefit to we who serve in God’s desire to bless all of you.
+Beautiful souls, it is your teacher Augustine here. How important it is for you to pray and connect with those groups from around the world who are themselves praying for the Father’s Love, praying together in Circles of Light. For in this effort that is coordinated amongst you there comes a mutual benefit and a benefit to we who serve in God’s desire to bless all of you.
 
 It is important to build these bonds of love, to forge this network of light amongst you and we have told you so as you have come together in various combinations of gatherings, different groups in different places. We have told you how important it is to be together in prayer and to connect with one another, to embrace one another, to love one another. Because, as you do so, you create through this love, this connection, this soul recognition a strand of light connecting you and that other individual. As you sit together in circles, gatherings of prayer, you reinforce that light and that bond and as you pray for the other, wherever they be in the world, you reinforce that bond of light, you make it stronger. As God energizes these strands and lattice work of light, this is how the world will be changed, my beloveds. Through strengthening and expanding these strands of light, which will become a lattice that will encompass the world and the influence of this light and the power of this blessing, this effort will change the conditions of this world. It will dissipate much of the darkness and will open doors of opportunity to serve and to be God’s channel in the world. It is all part of God’s plan, my beloveds, as you reach out and connect, as you are part of this beautiful flow of light that reverberates around your globe and brings a resonance of love to others.
 

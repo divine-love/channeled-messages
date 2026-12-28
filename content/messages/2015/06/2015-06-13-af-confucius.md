@@ -22,16 +22,16 @@ secondary_subjects:
   - "Law of Attraction"
 people: []
 spirits: []
-keywords: ["prayer circle", "circle of light", "angels", "spirits", "law of attraction", "light", "healing", "fellowship", "global network", "Divine Love", "at-onement", "longing", "community", "bonds of love"]
+keywords: ["prayer circle", "Circle of Light", "angels", "spirits", "Law of Attraction", "light", "healing", "fellowship", "global network", "Divine Love", "at-onement", "longing", "community", "bonds of love"]
 questions:
   - "What happens spiritually when we pray together in a group?"
   - "Do angels come to prayer circles?"
   - "How does a prayer circle affect spirits on the other side?"
   - "Can my prayers help people I have never met?"
   - "How does praying together create more Light than praying alone?"
-  - "What is the law of attraction in a spiritual context?"
+  - "What is the Law of Attraction in a spiritual context?"
   - "How are souls around the world connected through prayer?"
-  - "What is a circle of Light?"
+  - "What is a Circle of Light?"
   - "How does group prayer benefit the world?"
   - "Can spirits of deceased loved ones attend prayer circles?"
 related_messages:
@@ -43,10 +43,10 @@ notes: ""
 essential_teachings: []
 door: >
   When souls pray together their Light multiplies beyond what any one could generate alone
-last_edited: 2026-10-29
+last_edited: 2026-12-28
 ---
 
-God bless you, my beloved beloved souls, this is Confucius. Yes, the dear beloved mothers who have passed to this side of life are present with you, my beloveds, as are many many spirits. For each of you have many spirits of all levels of progression with you as you walk in this world. Your Light attracts this, my beloveds. How you are in the world brings those who are curious and those who are drawn by the law of attraction to you, and when you sit in this circle of Love and prayer many spirits are drawn to this Light. Some are curious, some have been brought and many angels surround you, my beloveds, for your work and your efforts to reach for God elicit many responses from my side of life. And as you draw in the angels, each one an angel to assist you in your prayers this night, a great Light is formed, a great Light of healing, and peace, and comfort, and God's Love and presence is part of your beloved circle of Light.
+God bless you, my beloved beloved souls, this is Confucius. Yes, the dear beloved mothers who have passed to this side of life are present with you, my beloveds, as are many many spirits. For each of you have many spirits of all levels of progression with you as you walk in this world. Your Light attracts this, my beloveds. How you are in the world brings those who are curious and those who are drawn by the Law of Attraction to you, and when you sit in this circle of Love and prayer many spirits are drawn to this Light. Some are curious, some have been brought and many angels surround you, my beloveds, for your work and your efforts to reach for God elicit many responses from my side of life. And as you draw in the angels, each one an angel to assist you in your prayers this night, a great Light is formed, a great Light of healing, and peace, and comfort, and God's Love and presence is part of your beloved Circle of Light.
 
 So many benefit from this, my beloveds. Many benefit from your prayers and your actions, and you are watched, my beloveds, every moment of your lives you are watched. So I would urge you to conduct yourselves in such a way as to be a teaching vehicle for all those spirits who watch you and all those mortals who surround you in your lives. Each moment is a moment of choice to reach for Light, to be a channel of Love, to seek your Heavenly Father in all that you do. And in this way you draw many to you, both in spirit and in this Earth plane, many are drawn and they are drawn in many different ways.
 

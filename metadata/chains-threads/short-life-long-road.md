@@ -11,7 +11,7 @@
   not of Light."
   Witnesses. 2015-08-20-af-james-padgett, "this short life on Earth is but a
   stepping stone to greater life"; 2016-05-02-af-andrew, "your journey of life
-  upon this Earth-plane is short but has a great bearing upon where you will
+  upon this Earth plane is short but has a great bearing upon where you will
   continue life in spirit," with the soul that prays for the Love "creating for
   yourself a wonderful heritage of Light"; 2017-09-20-af-augustine, "when that
   time comes when you enter into the world of spirit, you will reap the

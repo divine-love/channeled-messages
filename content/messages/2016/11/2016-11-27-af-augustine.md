@@ -27,7 +27,7 @@ secondary_subjects:
   - "Surrender to God's Will"
 people: []
 spirits: []
-keywords: ["kindred spirits", "souls in the light", "law of attraction", "common spiritual light", "powerful channel", "a smile, a look, a touch", "bell toll of truth", "completing the connection", "pearls beyond price", "Circles of Truth", "laying down resistance", "travel"]
+keywords: ["kindred spirits", "souls in the light", "Law of Attraction", "common spiritual light", "powerful channel", "a smile, a look, a touch", "bell toll of truth", "completing the connection", "pearls beyond price", "Circles of Truth", "laying down resistance", "travel"]
 questions:
   - "How do I recognize a fellow seeker who uses different words than I do?"
   - "Do people need the right doctrine to be in the light?"
@@ -61,7 +61,7 @@ It is your teacher Augustine.
 
 Yes, you will come to meet many kindred spirits. Those whose souls are open to the love, awakened in their actions, in the light. Though they may not share your perspective, your clear understanding of the mechanisms of Divine Love, nonetheless they are in the light and know the light, and are drawn to the light. And you are all drawn together into this light, this beckoning calm, this clearing calm, to be together as brothers and sisters, in loving harmony, in beautiful soulful acknowledgement of one another.
 
-Beloved souls, this experience will happen again and again for each one of you as you travel this world and connect with many kindred spirits in this light. Drawn together by the law of attraction, by God’s Guidance and Will. You will be drawn together and there will be deep within you and deep within the others an acknowledgement of this common spiritual light and love.
+Beloved souls, this experience will happen again and again for each one of you as you travel this world and connect with many kindred spirits in this light. Drawn together by the Law of Attraction, by God’s Guidance and Will. You will be drawn together and there will be deep within you and deep within the others an acknowledgement of this common spiritual light and love.
 
 And what is it that makes you, my beloveds, a powerful channel of God’s love? It is because you have a clear understanding of this truth and you acknowledge the power of this wondrous gift of Love and you have a deep desire to share this Love with others. With these motivations and inner soul conditions you create within yourselves a powerful condition of love and a channel of love and this you must nurture each and every day and you must look forward and see the opportunities that lay before you.
 

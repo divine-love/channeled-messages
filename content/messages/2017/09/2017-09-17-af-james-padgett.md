@@ -57,9 +57,9 @@ door: >
   carry. Life is short: listen to your soul, take everything to prayer, and
   all will be given.
 collections: ["Letters from History", "Service & Mission"]
-last_edited: 2026-12-06
+last_edited: 2026-12-28
 ---
-I am so happy to hear my sweet wife speak the Truths and to speak to you. She is right, when I walked the earth and performed my mission which God gave to me, and Jesus spoke his words of Truth, I was reluctant to share these Truths in an overt way. I relied upon my friends to bring this Truth into the world in whatever way they were able to do.
+I am so happy to hear my sweet wife speak the Truths and to speak to you. She is right, when I walked the Earth and performed my mission which God gave to me, and Jesus spoke his words of Truth, I was reluctant to share these Truths in an overt way. I relied upon my friends to bring this Truth into the world in whatever way they were able to do.
 
 Remember, my friends, life is fleeting and it is short. Yet God brings to you many opportunities, many opportunities to bring Light. Within your souls is a deep desire to serve in this way. Always listen to your souls. Seek the truth, continue to pray and pray again for the gift of the Father's Love. For in this, all is possible. All will be given. You will not be confused or reluctant or hampered in any way, for you will have the great Light of God's Hand upon you, and you will serve in many facets and aspects your fellow man.
 

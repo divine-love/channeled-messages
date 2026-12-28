@@ -24,7 +24,7 @@ secondary_subjects:
   - "Unity in Diversity"
 people: []
 spirits: []
-keywords: ["judgment", "love", "diversity", "empty basket", "filled soul", "channel of love", "darkness", "compassion", "touch", "healing", "God's laws", "choice", "flame", "replenishment"]
+keywords: ["judgment", "love", "diversity", "empty basket", "filled soul", "channel of love", "darkness", "compassion", "touch", "healing", "God's Laws", "choice", "flame", "replenishment"]
 questions:
   - "How do I love others without judging them?"
   - "Why does God ask us not to judge others?"

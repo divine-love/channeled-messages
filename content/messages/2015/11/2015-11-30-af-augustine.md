@@ -21,7 +21,7 @@ secondary_subjects:
   - "At-onement"
 people: []
 spirits: []
-keywords: ["purpose", "unique gifts", "legacy", "soul discovery", "fear", "joy", "at-onement", "God's Will", "holy communion", "salvation of mankind"]
+keywords: ["purpose", "unique gifts", "legacy", "soul discovery", "fear", "joy", "at-onement", "God's Will", "Holy Communion", "salvation of mankind"]
 questions:
   - "How do I discover the unique purpose God placed me on Earth to fulfil?"
   - "What does it mean to express my soul gifts in the flow of God's Love?"

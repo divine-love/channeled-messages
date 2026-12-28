@@ -95,7 +95,7 @@
   2017-10-28-af-thomas-aquinas makes the circle's becoming one the last and
   hardest step, "the last third is the hardest," each bringing "your special
   piece of this perfect circle," with the work to begin only then, "when this
-  is so, then we will begin upon our journey of developing direct voice";
+  is so, then we will begin upon our journey of developing Direct Voice";
   2017-10-29-af-lotus-blossom adds the body, since physical mediumship needs
   "these energetic and physical aspects of yourselves," and with body, mind
   or soul out of order "there is no possibility to have this gift come to the

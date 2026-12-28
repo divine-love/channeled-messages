@@ -22,7 +22,7 @@ secondary_subjects:
   - "At-onement"
 people: []
 spirits: []
-keywords: ["natural love path", "Divine Love path", "two paths", "soul awakening", "free will", "human condition", "transformation", "birthright", "at-onement", "living waters"]
+keywords: ["natural love path", "Divine Love path", "two paths", "soul awakening", "free will", "human condition", "transformation", "birthright", "at-onement", "Living Waters"]
 questions:
   - "What is the difference between the natural love path and the Divine Love path?"
   - "Does God bless everyone equally regardless of which path they choose?"
@@ -53,7 +53,7 @@ collections: ["Two Paths", "The Saints & Apostles Speak"]
 last_edited: 2026-12-28
 ---
 
-God bless you, I am your teacher Augustine. God's mantle of peace has descended upon you, beloveds. Like the wings of doves spreading out, enveloping you in Light, so you are uplifted and blessed with the Grace of God upon you. The great peace that passes all understanding is with you, beloved souls. When you sense this presence of peace, know that God is near and that you are indeed enveloped in the Light of God's Presence. In this beautiful Light, open your souls, open your souls, beloveds, and drink deep of these living waters, for the Holy Spirit comes to convey God's Love and awaits your thirst for this blessing.
+God bless you, I am your teacher Augustine. God's mantle of peace has descended upon you, beloveds. Like the wings of doves spreading out, enveloping you in Light, so you are uplifted and blessed with the Grace of God upon you. The great peace that passes all understanding is with you, beloved souls. When you sense this presence of peace, know that God is near and that you are indeed enveloped in the Light of God's Presence. In this beautiful Light, open your souls, open your souls, beloveds, and drink deep of these Living Waters, for the Holy Spirit comes to convey God's Love and awaits your thirst for this blessing.
 
 You walk the road less travelled, beloved souls. As your brothers and sisters continue to sleep and seek elsewhere for their sustenance, you come to the Source, to the Fountainhead of Love. You seek this nourishment for your souls that you may awaken with the blessed waters of God's Essence, infilling and awakening those chambers within. Your souls expand and come alive, awakened in Love. In this way you come to know the hidden treasures of your soul, come to be in the Grace of God, and recognize God's Presence with you.
 

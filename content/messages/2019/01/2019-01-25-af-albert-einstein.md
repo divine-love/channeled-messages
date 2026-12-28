@@ -19,7 +19,7 @@ secondary_subjects:
   - "Redemption of Humanity"
 people: []
 spirits: []
-keywords: ["Einstein", "scientists in spirit", "spirit communication", "harmony", "universe", "truth", "coming changes", "threshold", "conduit", "direct voice"]
+keywords: ["Einstein", "scientists in spirit", "spirit communication", "harmony", "universe", "truth", "coming changes", "threshold", "conduit", "Direct Voice"]
 questions:
   - "Are there scientists and intellectuals in the spirit world working to bring knowledge to humanity?"
   - "How does the spirit world attempt to communicate advanced knowledge to the physical world?"
@@ -40,7 +40,7 @@ excerpt: >
 door: >
   The scientist who mapped the universe has come to map something larger: the path from truth to harmony.
 collections: ["Letters from History"]
-last_edited: 2026-12-09
+last_edited: 2026-12-28
 ---
 
 Bless you my friends. I am Albert Einstein. I too am involved in this work to forge deeper communications between the world of spirit and the physical world. For your world is in great need of our support and our wisdom, and so there is a great effort to bring what we can through to your side of life and to do so with wisdom and with clarity and precision. And so we will be working with you in times to come, to bring what we can that will be helpful and important to deal with the coming changes in the world.

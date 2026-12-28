@@ -14,7 +14,7 @@ message_type: ["Guidance"]
 description: >
   In the circle following the passing of Jeanne's mother, Yogananda offers
   comfort to those grieving: those who have passed live in realms of light
-  far above the earth plane, progressing toward the Celestial Heavens, and it
+  far above the Earth plane, progressing toward the Celestial Heavens, and it
   is the living who grieve their own loss rather than the departed. He assures
   the grieving that loved ones remain close, coming when called and thought
   of, and turns the circle from sadness toward joy, for the concerns of this
@@ -55,12 +55,12 @@ excerpt: >
 door: >
   The grief is real, but it is yours, not theirs. They have gone toward the light, and they have not gone far.
 collections: ["Letters from History"]
-last_edited: 2026-12-27
+last_edited: 2026-12-28
 ---
 
 I am Yogananda. I come with God’s Love for all.
 
-I wish to remind you that the Master said “there are many mansions in my Father’s house”. Those who have passed on, so many live in realms of light so far above this earth plane. For in most cases, it is we who grieve. It is our loss but their gain. They wish for us to know, as the dear one just stated that “when you call they will come”. (*Maureen receiving a message from Mary on behalf of Jeanne’s mom who had just passed*), “when you think of them, they are there”. This is reflected in this statement “ask and you shall receive”, “if you knock, the door will be opened”. So to those here who have lost ones to spirit world and are grieving, please know they are progressing in realms of light and love towards the Celestial Heavens. This is our wish for all of you.
+I wish to remind you that the Master said “there are many mansions in my Father’s house”. Those who have passed on, so many live in realms of light so far above this Earth plane. For in most cases, it is we who grieve. It is our loss but their gain. They wish for us to know, as the dear one just stated that “when you call they will come”. (*Maureen receiving a message from Mary on behalf of Jeanne’s mom who had just passed*), “when you think of them, they are there”. This is reflected in this statement “ask and you shall receive”, “if you knock, the door will be opened”. So to those here who have lost ones to spirit world and are grieving, please know they are progressing in realms of light and love towards the Celestial Heavens. This is our wish for all of you.
 
 So yes, work with them, remember them, hold them close to your heart. They are not going anywhere. They are not leaving your heart. They shall always be with you. But the responsibility now is yours and the choices you make, these are yours. You have free will. The Heavenly Father wishes to be at one with you and should you ask, it will be so, this you know.
 

@@ -58,7 +58,7 @@ excerpt: >
 collections: ["Letters from History"]
 door: >
   When different souls bring their truth together, they create something more beautiful than any one of them could alone.
-last_edited: 2026-11-29
+last_edited: 2026-12-28
 ---
 
 Friends, I am indeed Yogananda and I thank you for coming to my sanctuary, for being in this place and adding your prayers to this beautiful garden. You see, Light is everywhere, beloveds, Light is everywhere.
@@ -67,7 +67,7 @@ I am happy that the scales have fallen from your eyes, my two precious friends, 
 
 Is this not God's Will? Is not my God your God? Everyone's God? Think of the world in this way, my friends. Everyone is a child of God. Everyone must be loved and accepted and embraced. I do indeed inhabit the Celestial Kingdom and I know that you have wondered about this. Do not let your biases get in the way of your acceptance of the Truth. Know that each beautiful soul will bring forth their truth, their understanding, in their unique ways and their unique voice. Accept this, beloveds, the world is diverse, it is full of differences, but you have a choice, as do all. Will you accept the differences of others and be tolerant or will you reject and say "what is like me is the most valid truth"?
 
-Beloved souls, this earth is full of diversity. Wherever you go you will encounter differences, different perspectives, even different colours of skin. This is the way of the world. This is how God created us all, is it not, with these differences? When we bring them together, we create Truth, beautiful Truth.
+Beloved souls, this Earth is full of diversity. Wherever you go you will encounter differences, different perspectives, even different colours of skin. This is the way of the world. This is how God created us all, is it not, with these differences? When we bring them together, we create Truth, beautiful Truth.
 
 My friend [J W], I am with you often and we have many conversations in spirit as you sleep. I thank you for introducing these dear souls to this place and to my presence. This will, I believe, create a beautiful relationship amongst you all as I continue to make efforts to bring Truth to this world, as do all the angels in Heaven.
 

@@ -20,7 +20,7 @@ secondary_subjects:
   - "Circle of Light & Prayer Circles"
 people: []
 spirits: []
-keywords: ["gratitude", "prayer", "answers within", "truth", "soul awakening", "transcripts", "cornucopia of truth", "circles of light", "gathering", "closing blessing"]
+keywords: ["gratitude", "prayer", "answers within", "truth", "soul awakening", "transcripts", "cornucopia of truth", "Circles of Light", "gathering", "closing blessing"]
 questions:
   - "How do I find the answers to my spiritual questions within myself rather than always seeking them externally?"
   - "How does my soul become a repository of truth as it awakens in Divine Love?"

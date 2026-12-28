@@ -25,7 +25,7 @@ secondary_subjects:
   - "Teaching & Sharing the Message"
 people: []
 spirits: []
-keywords: ["circles of light", "purpose", "unique path", "faith", "stepping forward", "miracles", "simplicity of truth", "humility", "integrity", "God's timing", "soul gifts", "channel of love", "truth", "guidance"]
+keywords: ["Circles of Light", "purpose", "unique path", "faith", "stepping forward", "miracles", "simplicity of truth", "humility", "integrity", "God's timing", "soul gifts", "channel of love", "truth", "guidance"]
 questions:
   - "How do I start a Circle of Light in my community?"
   - "How do I create a prayer group in my home?"

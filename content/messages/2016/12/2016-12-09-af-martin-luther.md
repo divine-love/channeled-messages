@@ -58,10 +58,10 @@ door: >
   The world will not change until someone stands up, with love in one hand and
   truth in the other.
 collections: ["Service & Mission"]
-last_edited: 2026-10-29
+last_edited: 2026-12-28
 ---
 
-Yes, your circle is very large indeed. You have brought in many souls who are on this earth plane to the circle and many souls who are in spirit, basking in this light all together, beloved souls. God is pouring his love within you, answering your prayers, bringing you to a place closer to his great soul.
+Yes, your circle is very large indeed. You have brought in many souls who are on this Earth plane to the circle and many souls who are in spirit, basking in this light all together, beloved souls. God is pouring his love within you, answering your prayers, bringing you to a place closer to his great soul.
 
 There is a great deal of error in this world of yours, layers upon layers, and there is a great deal of pain in this world. Many, many suffer the pangs of feeling unloved. Many suffer from physical disharmonies and ailments. Many suffer the abuses which they put upon one another and all is predicated upon the error that they see within their minds as truth.
 

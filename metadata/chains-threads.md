@@ -8,7 +8,7 @@ description: >
   file per thread. Companion to chains-log.md, which holds the rules for the
   chronological per-message evidence. This layer is NOT generated and NOT a
   schema. Nothing here is final.
-last_updated: 2026-12-27
+last_updated: 2026-12-28
 status: working notes only, do not generate from this file
 companion: chains-log.md
 ---
@@ -187,9 +187,9 @@ message_ids already carry the dates.
 | `armour-of-the-world` | The soul moves through the world in clothing that is not its own, and it must be exchanged | A person navigates a wounding world in armour: a shield against betrayal, a cloak of accumulated pain, mental assumptions worn as protection → the armour is worn deliberately and for good reason, since the world it answers is real → but it is the same thing that keeps God out, so it cannot be reinforced, only set down → and it is not simply removed and gone, it is exchanged, the cloak of error shed for a cloak of Light | Surrender & Trust in God; Overcoming Fear & Doubt |
 | `bell-toll-instrumentality` | The awakened soul is itself the instrument that awakens others | A soul carrying Divine Love radiates a signal like a tolling bell → this reaches other souls wordlessly and ignites their longing for God → the stronger the Love within, the further it resonates → this silent instrumentality is the greatest gift and the true agent that changes the world | Service, Ministry & Being a Channel of Love; Service & Mission; Awakening Humanity |
 | `challenges-as-blessings` | Every difficulty is a blessing that strengthens the soul | Hardship, whatever its source, is redeemed into soul-growth by God's design → every struggle, test, and challenge brings insights and lessons that strengthen the soul → the strengthened soul becomes a more powerful channel of Love → so the challenge is met with trust rather than resentment | Soul Growth through Challenges |
-| `comfort-dulls-longing` | A good life can make the mind reluctant to pursue the Divine Love path | A soul whose life is already good, even a bright, purified soul on the natural love road, can see nothing of value in the Divine Love path → it is not weak; its life seems so complete that it cannot imagine anything greater, so it turns the gift away → contentment, not sin, is what refuses the gift, from the first parents in paradise to the spirits of the sixth sphere → the good life is not wrong, only not enough, and seekers already on the Divine road could move faster if their desire were greater → contentment holds because a satisfied mind has settled what is real and is hard to change, while an innocent soul is more open | Receiving the Divine Love through Prayer; Natural Love Path vs Divine Love Path |
+| `comfort-dulls-longing` | A good life can make the mind reluctant to pursue the Divine Love path | A soul whose life is already good, even a bright, purified soul on the natural love road, can see nothing of value in the Divine Love path → it is not weak; its life seems so complete that it cannot imagine anything greater, so it turns the gift away → contentment, not sin, is what refuses the gift, from the first parents in paradise to the spirits of the Sixth Sphere → the good life is not wrong, only not enough, and seekers already on the Divine road could move faster if their desire were greater → contentment holds because a satisfied mind has settled what is real and is hard to change, while an innocent soul is more open | Receiving the Divine Love through Prayer; natural love Path vs Divine Love Path |
 | `conditions-of-a-people` | A place and its people carry a collective condition laid down by their own history | A people's shared history of injury lays down a condition that outlasts the events that caused it → the condition attaches to the place and to everyone in it rather than to individuals separately → it passes down the generations and spreads by projection onto whoever is met → it has a signature, a particular fear that marks that people → so it is met by declining to take it on and declining to armour against it, since self-protection is what admits it | Earthly Challenges & Human Condition; Darkness vs Light |
-| `conduit-not-scripture` | The recorded message as living conduit, never sacred object | Guidance reaches the soul by rapport → channelled messages are one form of that guidance → the rapport does not end at delivery but attends every later reader, so the written record is itself an instrument, not a transcript → and the words are never sacred, the rapport is, which keeps the message useful while stripping it of authority | Discernment & Truth-Seeking; Religious Error & Reformation |
+| `conduit-not-scripture` | The recorded message as living conduit, never sacred object | Guidance reaches the soul by rapport → channeled messages are one form of that guidance → the rapport does not end at delivery but attends every later reader, so the written record is itself an instrument, not a transcript → and the words are never sacred, the rapport is, which keeps the message useful while stripping it of authority | Discernment & Truth-Seeking; Religious Error & Reformation |
 | `death-transition` | Death is not an ending but a seamless transition to an eternal journey | Fear of death arises from the mind's reliance on the senses → death is merely transition → the soul continues through the spheres → Divine Love expands every faculty without limit toward at-onement | Soul Spheres & Progression; The Hells & Dark Spheres |
 | `desire-shapes-a-life` | What a person truly desires shapes the course of their life, in this world and the next | Every desire comes from the soul or from the mind, and the one that leads steers the life → following the mind's desires takes a person away from what the soul longs for → choosing the soul's desire draws help from God and the angels, as much as the person wants and works for → that choice begins to change the person, so that good choices come more easily → so what a person truly wants shapes their life, here and in the next world | Law of Desire; Mind vs Soul Conflict |
 | `divine-love-healing` | Divine Love as the greatest healing energy | Divine Love is the one healing that cannot be given from one to another and must come from God through longing and prayer → it stands among the other healing energies without demoting them, enhancing all other gifts → its primacy rests on eternality, for nothing else in creation is eternal | Divine Healing; Healing Path |
@@ -210,7 +210,7 @@ message_ids already carry the dates.
 | `love-ends-loneliness` | God's Love ends a soul's loneliness | A soul without the Love feels alone, and in its longing it can turn to God → the Love comes in and the soul begins to know that God is present → once it knows this, it cannot feel alone, whatever company it has → and it can carry the Love to others who feel alone | Emotional Struggles; Knowing God |
 | `love-the-greatest-influence` | Once received, the Divine Love becomes the greatest influence on a life | Many influences bear on a person: the planets, the Earth, the cycles of creation, other people's thoughts, parents, experience and spirit → once the soul opens to the Divine Love, it becomes the greatest of them, because its power comes above the natural laws and cycles that govern the rest → outside conditions are changed or neutralized by the Light within, and touch the soul less and less as it grows → in the end the soul can be freed from the lower laws altogether, as Jesus was | Laws of Creation; Law of Compensation |
 | `mind-vs-soul` | The soul, not the mind, is the seat of truth and the receiver of Divine Love | The mind and soul are distinct faculties → the mind constructs and can obstruct → the soul knows and receives directly → truth and Divine Love come through the soul, not intellectual effort → the two minds are ultimately integrated into one consciousness | Mind vs Soul Conflict; Mind & Soul |
-| `opposition-to-the-light-worker` | The Light a soul carries provokes opposition, and the response is never counter-attack | A soul growing in Divine Love becomes visible, and what is visible is opposed → the opposition arrives from three directions: organized forces that conspire, energies drawn by the seeker's own reactivity, and human hostility from those not close to God → it scales with the Light rather than diminishing as the soul grows, so hostility is a sign of progress and not of error → and the response differs in each case, a fortress of prayer, discipline of thought, non-reaction in love, but is never counter-attack | Darkness vs Light; Earthly Challenges & Human Condition |
+| `opposition-to-the-light-worker` | The Light a soul carries provokes opposition, and the response is never counter-attack | A soul growing in Divine Love becomes visible, and what is visible is opposed → the opposition arrives from three directions: organized forces that conspire, energies drawn by the seeker's own reactivity, and human hostility from those not close to God → it scales with the Light rather than diminishing as the soul grows, so hostility is a sign of progress and not of error → and the response differs in each case, a fortress of prayer, discipline of thought, non-reaction in love, but is never counter-attack | Darkness vs Light; earthly Challenges & Human Condition |
 | `pentecost` | The two modes of soul awakening, sudden and gradual | The Pentecost was a real and sudden infilling, a fire that did not burn but healed → it arose from specific conditions of longing and readiness in those present → most seekers instead walk the incremental road of cleansing they have chosen → which mode arrives turns on the depth and urgency of the soul's yearning, not on merit → and a gathering of sufficient longing can still produce it | Soul Awakening; Personal Transformation Journey |
 | `portals` | Portals of Light: conferred conduits of concentrated blessing | A portal is a mechanism for communication and the concentrated flow of God's blessings, made of energy with substance → it cannot be built by human effort; it is conferred by God's Will upon souls committed to serve, constructed by a team of spirits, and the foundation of each portal known to this circle was ignited by Jesus → humans supply the conditions: presence and dedicated prayer in a place anchor one end of the bridge, and prayer sustains what it cannot create → portals attach to places and may be conferred wherever committed souls pray, including temporarily, and their proliferation to elevate the world's conditions is God's Will → BOUNDARY: communication does not require a portal; portals concentrate blessing, they do not gate contact | Circle of Light & Prayer Circles; Lattice of Light & Global Prayer Network |
 | `prayer-changes-world-conditions` | Prayer as an outward force on the world | Intercessory prayer acts on distant souls and conditions through a describable route: collection in a vessel within the praying circle → overflow into directed streams → angelic division, direction, and exponential multiplication → arrival at thousands never met, with the intended end that God places in them the desire for His Love → the same laws work when the prayer is for one person, for protection or for healing, as when it is for many. FENCE: `earth-conditions-and-prayer` is defensive (the darkness-field met by prayer, respite and protection); this thread looks outward (prayer discharged outward to change conditions and souls elsewhere) | Prayer & Devotion; Awakening Humanity |
@@ -231,7 +231,7 @@ message_ids already carry the dates.
 | `spiritual-fellowship` | The company of other seekers is a requirement of the path, not a comfort | Fellowship holds the seeker against the pull back into the human conditions → it also supplies perception the seeker cannot reach alone, since each journey reveals what another's cannot → but fellowship sought for its own sake costs the truth, when belonging is traded for what one is told to believe → so a true church is any community that seeks Light together, with no institution, label or office required | Spiritual Community & Fellowship |
 | `the-fall` | The fall as the declining of a gift, not a transgression punished | God placed His individuated reflection in the first parents → He offered them the Essence of His Being, and offered it as a choice → content in what they already had, they declined it → the Gift was withdrawn until Jesus, a soul again free of sin and error, accepted it and brought it back → so the fall is a refusal, and the Essence remains a choice for every soul since | Free Will & Human Error; Redemption of Humanity |
 | `the-gift-and-the-channel` | The gifts come second to the Truth and wait on those who carry them | The gifts the circle prays for, Direct Voice among them, are a means of carrying the Truth and come second to it → the work does not wait on the gift: the Truth goes out with it or without it → the gift waits on the condition of those who would carry it: a clear and loving life and an example of the Love → because the gift's power comes through souls grown in the Love, and a group without that growth cannot bring it through → so the Love comes first, and the gift follows | Direct Voice Communication; Service & Mission |
-| `two-paths` | The natural love path and the Divine Love path are distinct, and the Divine path is swifter and higher | Every soul carries wounds requiring purification → two paths exist: natural love (long, by full conscious recompense) and Divine Love (swift, by God's transforming fire) → natural love is itself a gift from God and its road leads to real harmony and joy, so the roads differ in how far they reach, not in whether the love is good → Divine Love reaches the Celestial Heavens where natural love cannot → the choice is open to all | Two Paths; Natural Love Path vs Divine Love Path |
+| `two-paths` | The natural love path and the Divine Love path are distinct, and the Divine path is swifter and higher | Every soul carries wounds requiring purification → two paths exist: natural love (long, by full conscious recompense) and Divine Love (swift, by God's transforming fire) → natural love is itself a gift from God and its road leads to real harmony and joy, so the roads differ in how far they reach, not in whether the love is good → Divine Love reaches the Celestial Heavens where natural love cannot → the choice is open to all | Two Paths; natural love Path vs Divine Love Path |
 | `vanguards-of-change` | The commission to mobile service | God has commissioned these souls as vanguards and will open the doors in His timing → answering the commission requires releasing material burdens to be free to go wherever guided → the release is operational, mobility at a moment's notice, and the fears blocking it are unfounded → the world changes through changed people walking through opened doors | Preparation for Earth Mission; Service & Mission |
 | `who-jesus-was` | Correcting the record on Jesus' nature and relationships | Jesus was not God incarnate but a man who found the way to the Father's Love → what made him able was the soul he incarnated with, complete and purified by prior agreement with God → so the doctrines resting on his divinity fall with it: the birth record, the soulmate legend, and the worship of him → the record went wrong because those closest to him did not understand him while he lived → what he did was open the door to Divine Love for mankind and all spirits, and he lives still, which is why impersonation is possible | Jesus Speaks; Religious Error & Reformation |
 | `world-in-harmony-with-gods-laws` | The world comes to desire harmony with God's Laws of Love, and His Laws ensure that it will get there | The world runs on an order of man's making, not God's → the goal of God's Plan is a world governed by a desire for harmony, and God's Laws of Harmony and Love ensure that a state of harmony will be reached: a world that desires to live in harmony with God's Laws of Love → God forces no one, so free will decides how long the road takes, and when the world is out of alignment the Laws set a compensating effect in motion, meant in love to bring it back into harmony → the same order is made inside each person first, a life led by the soul and a soul in harmony with God, and changed people give rise to the new world → so harmony will come one way or another, through willing souls or through great struggle | Laws of Creation; Law of Compensation; Redemption of Humanity |
@@ -309,7 +309,7 @@ only stating it.
   prayers... God will send an angel to you, to help you in this struggle";
   2016-11-29-af-judas, a spirit offering himself by name, "Ask for my
   assistance and I will come to you"; 2017-05-19-af-laila, "Pray for my
-  assistance and I will be there"; 2017-07-06-af-seretta-kem, "ask the Angels to come close to you";
+  assistance and I will be there"; 2017-07-06-af-seretta-kem, "ask the angels to come close to you";
   2017-08-05-hm-jesus, the uncertainties to be spoken first, "You need to
   express these things for us to enter into your presence";
   2017-08-06-af-seretta-kem, "If you find this difficult to do, ask for
@@ -339,9 +339,9 @@ only stating it.
   who keep praying for the Love are promised a standing accompaniment in their
   lives, addressed to that company rather than to everyone:
   2014-07-26-af-augustine, a teacher to his circle, "Your teacher Augustine is
-  always by your side"; 2014-10-11-af-confucius, "so many other Angels who
-  have your care and your tutelage"; 2014-12-15-af-mary, "we your Angel
-  friends will always be close"; 2015-01-05-af-andrew, "the Angels surround
+  always by your side"; 2014-10-11-af-confucius, "so many other angels who
+  have your care and your tutelage"; 2014-12-15-af-mary, "we your angel
+  friends will always be close"; 2015-01-05-af-andrew, "the angels surround
   you supporting what is in every way the rebirth of the soul";
   2015-01-05-af-mary, "we will guide you and take you on a wondrous journey";
   2015-03-23-af-goldie, "we will walk with you and sing with you as you
@@ -382,7 +382,7 @@ only stating it.
   angels accompanying you upon this journey"; 2017-06-14-af-augustine, "I am
   ever by your side"; 2017-06-14-af-goldie, "we will always be your friends,
   your helpers"; 2017-06-23-af-seretta-kem, "you have the support of the
-  Angels and God's Hand upon you to guide you through";
+  angels and God's Hand upon you to guide you through";
   2017-06-24-af-confucius, "know that we are with you always";
   2017-07-03-af-andrew, "I accompany you on your journeys and shall do so for
   all eternity"; 2017-07-09-af-matthew, "As you live through each day we will
@@ -391,7 +391,7 @@ only stating it.
   accompanied at all times by the angels"; 2017-07-22-af-seretta-kem, the path
   walked "accompanied by the angels"; 2017-07-30-af-augustine, "We will walk
   beside you"; 2017-07-30-af-seretta-kem, "We will continue to walk with you as
-  you travel the earth"; 2017-08-01-af-augustine, "we will accompany you, the
+  you travel the Earth"; 2017-08-01-af-augustine, "we will accompany you, the
   angels will surround you"; 2017-08-02-hm-augustine, "You are never alone. We
   walk with you."; 2017-08-06-af-jesus-2, "We accompany you with every moment";
   2017-08-07-af-augustine, "to protect and guide you as you continue to find
@@ -457,7 +457,7 @@ only stating it.
   charge of your little circle work tirelessly for your benefit";
   2017-10-27-af-martin-luther, "May the angels continue to walk with you";
   2017-10-28-af-thomas-aquinas, "we will continue in our efforts to help you
-  build the conditions that are required to open this gift of direct voice";
+  build the conditions that are required to open this gift of Direct Voice";
   2017-10-29-af-james, "So much effort is being made to help you to find your
   way"; 2017-10-29-af-lotus-blossom, "I receive such joy observing and
   assisting you, beloved souls"; 2017-10-30-af-gandhi, "I will continue to
@@ -477,7 +477,7 @@ only stating it.
   2019-02-18-af-augustine, "We will
   be with you clearly and powerfully in your life"; 2019-02-27-af-andrew,
   "every soul who desires to be guided is blessed and accompanied by an angel
-  or many angels"; 2019-04-16-af-matthew, "He sends His Angels amongst you so
+  or many angels"; 2019-04-16-af-matthew, "He sends His angels amongst you so
   that you are never alone"; 2020-01-07-jw-yogananda, "we shall be there with
   you." And Jesus assigns Celestial spirits as guides to mortals
   who walk the path of Love: 2017-05-19-af-laila, given to a group as its
@@ -599,8 +599,8 @@ only stating it.
   natural side is shown at 2016-05-29-af-aman: the first parents, "perfect in
   every way," declined "a further gift of His Love, the essence of His soul
   into our hearts," and "fell from grace quickly," regaining only long
-  afterwards "our previous exalted state within the sixth sphere or natural
-  heavens." The Divine side is told to praying seekers as a promise:
+  afterwards "our previous exalted state within the Sixth Sphere or natural
+  Heavens." The Divine side is told to praying seekers as a promise:
   2015-11-02-af-seretta-kem, which comes nearest to a threshold by tying it to
   the strength of the Touch, "when this Touch is powerful within you, you
   cannot turn back"; 2015-12-14-af-faith-nyquist, "you cannot turn back,
@@ -864,7 +864,7 @@ only stating it.
   you are secure with God in His Love," also without saying the differences
   make the Truth fuller. 2017-09-27-af-samuel says it of the gifts within one
   circle, "to acknowledge that each one is unique. This is beautiful," with
-  the gifts joined "in a beautiful circle of Light, a beautiful expression
+  the gifts joined "in a beautiful Circle of Light, a beautiful expression
   that makes the circle whole," without saying that the differences make the
   Truth fuller. 2017-09-30-af-joshua has the variety of humanity as God's
   beauty, "in this diversity is such beauty, such an overwhelming amount of
@@ -971,7 +971,7 @@ only stating it.
 
 Recurring observations recorded but not penned as candidate threads.
 
-- **The lattice of Light, held as a layer rather than a thread.**
+- **The Lattice of Light, held as a layer rather than a thread.**
   chains-log.md records it as a structure across threads that `portals`
   connects to and feeds, so it is held as a layer and not penned.
   2016-09-10-af-andrew adds what joining the network returns to the person who
@@ -1063,7 +1063,7 @@ Larger structural questions to revisit when building begins.
   and when you come together in groups, you increase the power of this
   exponentially." The direction splits the sentence at the "and", but what is
   multiplied is the same thing that went out, so the fence will also need to
-  say how one flow is divided between the two threads. The lattice of Light
+  say how one flow is divided between the two threads. The Lattice of Light
   (see Patterns) is a third direction that belongs to neither.
 
 - **Consequences of two promotions.** 2016-09-09-af-andrew is an Elaboration

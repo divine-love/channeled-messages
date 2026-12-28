@@ -54,7 +54,7 @@ excerpt: >
 collections: ["Letters from History"]
 door: >
   Those who bring the simple truth of God's Love are the greatest scientists of all.
-last_edited: 2026-11-18
+last_edited: 2026-12-28
 ---
 
 Are you surprised? I am so pleased to be with you my friends. Yes there are many of us working in unison to help you in these ventures. And my particular understanding of the mechanics of the universe come into play in my assistance of the development of your gift. For in many respects this gift has an electrical component and of course it is all energy, is it not? Many different forms of energy. I've had the opportunity since being in spirit to explore these concepts and experiment in many different ways. And so I am excited of the prospects of working with you to bring a deeper understanding of the mechanics of your world, and of the universe of God. There is so much that can be given to humanity through your efforts. These things may be given once humanity is able to utilize these gifts with wisdom and to bring greater harmony into the world. For now it would not be advisable, but in the coming times which are almost upon us, there will be greater opportunity for humanity to shift in its awareness and objectives and desires for the world.
@@ -65,6 +65,6 @@ For Love can alter many things and influence many aspects of the material and sp
 
 Oh how we long to inspire those in the world, each one has such a capacity and potential to know the Truths. Yet much of this is wasted because their intentions and desires are not in harmony with God. You must understand that this must come first. Not to kowtow to some religion, but to truly come to know your own selves in relationship with God. To know the potentials and powers of the soul, which is immense. As the souls of this world are ignited in Love, the world indeed will change dramatically. Many of your problems and dilemmas in this world will disappear. Is this not the goal of any scientist, researcher, and inventor to bring something of value to the world, to change the world for the better? May they come to understand this, but first they must build a foundation within themselves that is good and strong and full of Love as so many avenues of understanding will open to them.
 
-I thank you for listening to me, my friends. I am Nikola Tesla and I hope to manifest direct voice in the world. Another one with a keen interest in your efforts.
+I thank you for listening to me, my friends. I am Nikola Tesla and I hope to manifest Direct Voice in the world. Another one with a keen interest in your efforts.
 
 You would be very surprised how many know of you. You are causing quite a stir in spirit, quite a stir. God bless you my friends. I am with you. I continue to pray for the Father's Love to fill my soul so that I may know more of the world, the universe of God. Such a wonderful adventure, is it not? God bless you. God bless you my friends.

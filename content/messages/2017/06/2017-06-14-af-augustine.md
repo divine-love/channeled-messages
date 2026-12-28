@@ -29,7 +29,7 @@ secondary_subjects:
   - "Humility"
 people: []
 spirits: ["seretta-kem"]
-keywords: ["praying for the Love", "articles", "research", "natural phenomenon", "natural spirits", "celestial angels", "catalyst", "earnest prayer", "soul-felt longing", "the highest", "results", "cart before the horse", "communion with God", "distraction", "guidance"]
+keywords: ["praying for the Love", "articles", "research", "natural phenomenon", "natural spirits", "Celestial angels", "catalyst", "earnest prayer", "soul-felt longing", "the highest", "results", "cart before the horse", "communion with God", "distraction", "guidance"]
 questions:
   - "Is all mediumship the same, or does the Divine Love change it?"
   - "How is Direct Voice in the Divine Love different from séance phenomena?"
@@ -59,10 +59,10 @@ excerpt: >
 door: >
   Without the Love, even a miracle is only a phenomenon.
 collections: ["The Saints & Apostles Speak", "Service & Mission"]
-last_edited: 2026-12-12
+last_edited: 2026-12-28
 ---
 
-I wish to remind you and to reinforce the idea and effort to pray for Divine Love always. I know your minds are directed upon this project of Direct Voice and I know this is indeed required of you to be vigilant and mindful and have your desires aligned towards this wondrous effort. But remember, my beloveds, it is the power of God's great Love, His Holy Essence that will bring about this gift in all its fullness. You may read many articles, research this phenomena, and consider the possibilities of this gift. Remember, beloved souls, that these gifts were brought forward by spirits that did not have the soul development that even you possess at this time, nor did they have the celestial angels assisting them in this effort. Nor was this manifestation especially blessed by God. No, my beloveds, this was an effort by natural spirits and mortals to bring about a natural phenomenon to this world.
+I wish to remind you and to reinforce the idea and effort to pray for Divine Love always. I know your minds are directed upon this project of Direct Voice and I know this is indeed required of you to be vigilant and mindful and have your desires aligned towards this wondrous effort. But remember, my beloveds, it is the power of God's great Love, His Holy Essence that will bring about this gift in all its fullness. You may read many articles, research this phenomena, and consider the possibilities of this gift. Remember, beloved souls, that these gifts were brought forward by spirits that did not have the soul development that even you possess at this time, nor did they have the Celestial angels assisting them in this effort. Nor was this manifestation especially blessed by God. No, my beloveds, this was an effort by natural spirits and mortals to bring about a natural phenomenon to this world.
 
 When one prays and develops their souls in the flow of God's Love it changes every gift, it brings about a new way, an opening, a manifestation that may have similarities to these natural phenomena but are different in many ways and as you already realize there is a higher goal, a more spiritual purpose to what you are about to embark upon. If this is to be of the highest then you must continue to pray and to redouble your efforts in prayer, to receive the Divine Love. Indeed, you may ask that God may develop the gift of Direct Voice within you and the earnestness of your prayers will bring about a powerful catalyst for this development.
 

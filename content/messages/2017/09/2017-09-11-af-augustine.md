@@ -28,7 +28,7 @@ secondary_subjects:
   - "Soul's True Nature"
 people: []
 spirits: []
-keywords: ["gift of Love", "acknowledge", "ask", "longing", "lamplight", "never diminish", "Father's Essence", "dissolution of conditions", "joy", "simple prayer", "true self", "daily concerns", "greyness", "mediocrity", "nurture", "living waters", "Divine Love"]
+keywords: ["gift of Love", "acknowledge", "ask", "longing", "lamplight", "never diminish", "Father's Essence", "dissolution of conditions", "joy", "simple prayer", "true self", "daily concerns", "greyness", "mediocrity", "nurture", "Living Waters", "Divine Love"]
 questions:
   - "How do I receive God's Love?"
   - "Do I have to ask God for His Love?"
@@ -38,7 +38,7 @@ questions:
   - "Why is something so simple as prayer so hard to keep doing?"
   - "Why do I feel stuck in a grey, ordinary life?"
   - "How does God's Love free me from worry and pain?"
-  - "What does the Bible mean by living water?"
+  - "What does the Bible mean by Living Water?"
 related_messages:
   - 2017-01-30-af-augustine
   - 2017-07-31-af-andrew
@@ -61,6 +61,6 @@ So, my beloveds, you continue to seek the Truth, to long for healing, to be free
 
 It is so simple, my beloveds, so very simple. Yet for many of you, it is hard to do. You get caught up in the daily concerns, a condition of this world, your own inner condition. You fall to a place of greyness and mediocrity where you might have a great joy, a great excitement, the acknowledgement of the presence of God within your consciousness, your being. Surely you wish this gift to come to you. All it requires is to put these other concerns aside, to accept the gift of Love and to nurture this gift within you that you may continue to bring the Light within, to bring it forward into your consciousness.
 
-This powerful Light of Love, the beautiful Touch from God that is here for you now, my beloveds. Drink deep, drink deep of these living waters that you might truly know your Heavenly Father Who longs to be known by you for He knows you well. He loves you beyond measure. He is truly connected to your being. It is for you to discover this, to accept and know it with every fibre of your being, every aspect of your consciousness, the very depths of your soul. So we join you in prayer and continue to exhort you to seek the Love of God, this blessing that is for you to ask and seek and know. May you do so with humility and grace, faith and trust in your Heavenly Father.
+This powerful Light of Love, the beautiful Touch from God that is here for you now, my beloveds. Drink deep, drink deep of these Living Waters that you might truly know your Heavenly Father Who longs to be known by you for He knows you well. He loves you beyond measure. He is truly connected to your being. It is for you to discover this, to accept and know it with every fibre of your being, every aspect of your consciousness, the very depths of your soul. So we join you in prayer and continue to exhort you to seek the Love of God, this blessing that is for you to ask and seek and know. May you do so with humility and grace, faith and trust in your Heavenly Father.
 
 God bless you, beloveds. I am Augustine, Bishop of Hippo and your teacher. God bless you, beloveds. God bless you.

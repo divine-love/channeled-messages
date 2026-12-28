@@ -17,7 +17,7 @@ description: >
   the change that is coming. There will be storms, shakings of the Earth and
   risings of the tide as the Earth cleanses and readies itself for a new era
   of life. He puts the cause in the disharmony mankind has brought into
-  itself and the world: the laws of creation cannot be ignored, and the
+  itself and the world: the Laws of Creation cannot be ignored, and the
   world responds to indifference. The seeker's part is to stay close to the
   Creator, listen for guidance, stay flexible, and carry hope rather than
   fear.
@@ -30,17 +30,17 @@ secondary_subjects:
   - "Soul Awakening"
 people: []
 spirits: []
-keywords: ["earth changes", "storms", "shakings of the Earth", "rising tide", "cleansing", "new era", "balance", "disharmony", "indifference", "flexibility", "adaptation", "hope rather than fear", "protection", "support one another", "eyes of the soul"]
+keywords: ["Earth changes", "storms", "shakings of the Earth", "rising tide", "cleansing", "new era", "balance", "disharmony", "indifference", "flexibility", "adaptation", "hope rather than fear", "protection", "support one another", "eyes of the soul"]
 questions:
   - "Why do natural disasters seem to be increasing?"
   - "Is God punishing the world with earthquakes and storms?"
-  - "What are the earth changes and should I be afraid of them?"
+  - "What are the Earth changes and should I be afraid of them?"
   - "How do I prepare for a world that is changing this fast?"
-  - "What are the laws of creation?"
+  - "What are the Laws of Creation?"
   - "Does the way humanity treats the Earth have spiritual consequences?"
   - "How do I hold on to hope when the news is frightening?"
   - "How do I stay close to God in a time of upheaval?"
-  - "What does the Bible mean when it says there will be signs in the earth?"
+  - "What does the Bible mean when it says there will be signs in the Earth?"
 related_messages:
   - 2015-08-17-af-jesus
   - 2016-12-21-af-alec-gaunt

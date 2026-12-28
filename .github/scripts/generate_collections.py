@@ -58,7 +58,7 @@ DESCRIPTIONS = {
         "through prayer and God's Love."
     ),
     "Jesus Speaks": (
-        "Messages channelled directly from Jesus of Nazareth. Jesus is the "
+        "Messages channeled directly from Jesus of Nazareth. Jesus is the "
         "foremost teacher in the Divine Love archive, speaking on prayer, "
         "the soul, at-onement, service, and the truth of God's Love as the "
         "heart of his original mission."

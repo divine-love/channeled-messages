@@ -22,11 +22,11 @@ secondary_subjects:
   - "Perseverance & Steadfastness"
 people: []
 spirits: []
-keywords: ["earth changes", "prophecy", "world conditions", "distortion", "time", "guidance", "planning", "fog", "compass", "God's plan"]
+keywords: ["Earth changes", "prophecy", "world conditions", "distortion", "time", "guidance", "planning", "fog", "compass", "God's plan"]
 questions:
-  - "How accurate are spirit predictions about world events and earth changes?"
+  - "How accurate are spirit predictions about world events and Earth changes?"
   - "Why do prophecies sometimes not come true exactly as given?"
-  - "How does the distortion of the veil between worlds affect the accuracy of channelled guidance?"
+  - "How does the distortion of the veil between worlds affect the accuracy of channeled guidance?"
   - "How do spirits experience time differently from those on Earth?"
   - "How do I use my inner compass to navigate uncertain times?"
   - "Can I make plans for the future and trust them when I feel guided to do so?"

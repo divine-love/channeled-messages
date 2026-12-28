@@ -31,7 +31,7 @@ questions:
   - "Why was even a gifted spiritual teacher's mission incomplete?"
   - "What does it mean to let the Divine truly guide your spiritual work?"
   - "How does Eastern teaching about taming desire relate to the path of Divine Love?"
-  - "Can someone who has not reached the highest heavens still yearn for and seek God's Love?"
+  - "Can someone who has not reached the highest Heavens still yearn for and seek God's Love?"
 related_messages:
   - 2019-01-31-af-yogananda
   - 2018-11-21-af-yogananda
@@ -46,7 +46,7 @@ excerpt: >
 door: >
   A guru who spent his life teaching liberation now says he missed the real one. Love was the passion he was looking for all along.
 collections: ["Letters from History"]
-last_edited: 2026-06-29
+last_edited: 2026-12-28
 ---
 
 I am the one who you call Osho. I have come to greet my friend, who I have known and he knows me. I have learned much in this time that I dwell in the spirit body, and I wish to comment on my life.

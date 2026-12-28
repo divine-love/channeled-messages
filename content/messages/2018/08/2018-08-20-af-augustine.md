@@ -28,7 +28,7 @@ secondary_subjects:
   - "Laws of Creation"
 people: []
 spirits: []
-keywords: ["earth changes", "fires", "floods", "imbalance", "humanity", "free will", "God's plan", "salvation", "prayer", "faith", "joy", "Divine Love", "darkness", "light", "Celestial Heavens", "natural love", "harmony", "momentum", "prophecy"]
+keywords: ["Earth changes", "fires", "floods", "imbalance", "humanity", "free will", "God's plan", "salvation", "prayer", "faith", "joy", "Divine Love", "darkness", "light", "Celestial Heavens", "natural love", "harmony", "momentum", "prophecy"]
 questions:
   - "Why are there so many natural disasters and catastrophes in the world?"
   - "Is climate change a spiritual problem as well as a physical one?"
@@ -36,7 +36,7 @@ questions:
   - "How do I prepare spiritually for the changes coming to the world?"
   - "Why should I pray with joy rather than fear?"
   - "Will the world be healed?"
-  - "What happens to people who die in earth changes and disasters?"
+  - "What happens to people who die in Earth changes and disasters?"
   - "How do I stay strong in faith when the world seems to be falling apart?"
   - "What role does prayer play in healing the world?"
   - "Why has humanity's free will led to such destruction?"
@@ -61,9 +61,9 @@ door: >
 last_edited: 2026-12-28
 ---
 
-I am Augustine, your teacher. Indeed, you see the outward manifestations of man's condition, a result of humanity's lack of love for their planet, for themselves, for one another. For when love is present, there is harmony and when the human condition intensifies as it has, and the viewpoint, perspective, of most in your world is that of the material, and a great desire for the accumulation of wealth with no concern for the effects upon your earth and upon your brothers and sisters, there comes outward manifestations of the disharmony that exists in your world.
+I am Augustine, your teacher. Indeed, you see the outward manifestations of man's condition, a result of humanity's lack of love for their planet, for themselves, for one another. For when love is present, there is harmony and when the human condition intensifies as it has, and the viewpoint, perspective, of most in your world is that of the material, and a great desire for the accumulation of wealth with no concern for the effects upon your Earth and upon your brothers and sisters, there comes outward manifestations of the disharmony that exists in your world.
 
-I am sorry to say that it will intensify, that humanity has not yet come to a place of recognition, of love, of that which should be held sacred, your mother earth, each and every soul upon this planet and understand that the laws of creation that govern the workings of your planet, of your souls, your spirits bodies, your physical bodies, all function within the workings of the laws of creation. Yet, the power that mankind wields in the world, because each of you has the gift of free will, is great enough to upset the balance in your world. The momentum of this imbalance builds and carries with it a great destructive force. As you see, the fires burn, the earth rumbles, the waters rise, all manner of havoc upon the world continues to take place. Yet, humanity buries its head in the sand, too fearful to look, too apathetic to act.
+I am sorry to say that it will intensify, that humanity has not yet come to a place of recognition, of love, of that which should be held sacred, your mother Earth, each and every soul upon this planet and understand that the Laws of Creation that govern the workings of your planet, of your souls, your spirits bodies, your physical bodies, all function within the workings of the Laws of Creation. Yet, the power that mankind wields in the world, because each of you has the gift of free will, is great enough to upset the balance in your world. The momentum of this imbalance builds and carries with it a great destructive force. As you see, the fires burn, the earth rumbles, the waters rise, all manner of havoc upon the world continues to take place. Yet, humanity buries its head in the sand, too fearful to look, too apathetic to act.
 
 The lack of love in your world, beloveds, continues to fuel the unfortunate circumstances that you see yourselves in. In the minds of so many they wish to point fingers and blame others. Yet, you are all complicit in these conditions to some degree. This is because the momentum and power of the condition of humanity is so great that it is indeed very difficult to stop and correct this terrible imbalance in the world.
 
@@ -93,7 +93,7 @@ Pray beloveds. Pray for yourselves, pray for your children, pray for your loved 
 
 Those who will not survive these conditions will continue to grow and have their life in the world of spirit. In God's Love and mercy for mankind, there is always a way towards light. None are condemned to darkness, but given ample opportunity to be in light, to flourish in love. So, it is in this world many opportunities are given but few respond in ways that bring change and healing, growth of the soul, awakening and wisdom. Yet, this must come and will come in these coming times.
 
-I am sorry to be so serious tonight. Indeed, our desire is to encourage you, to show you the way to greater light but I see you recognize the seriousness of your earth condition and I wish to acknowledge that your awareness, your budding awareness, can be your strength and will bring greater wisdom. You cannot hide, beloveds, and you cannot ignore. Instead, you must pray and seek guidance and seek God's Love and comfort. His Light shall guide you and protect you. His Hand upon you is firm. His desire for you is for the utmost and greatest blessing in your life. As long as you carry the faith and trust that this will be so, then, it shall be so.
+I am sorry to be so serious tonight. Indeed, our desire is to encourage you, to show you the way to greater light but I see you recognize the seriousness of your Earth condition and I wish to acknowledge that your awareness, your budding awareness, can be your strength and will bring greater wisdom. You cannot hide, beloveds, and you cannot ignore. Instead, you must pray and seek guidance and seek God's Love and comfort. His Light shall guide you and protect you. His Hand upon you is firm. His desire for you is for the utmost and greatest blessing in your life. As long as you carry the faith and trust that this will be so, then, it shall be so.
 
 May the power of God's Love bring deep peace to you, beloved souls, and a firm understanding and awareness that all moves towards harmony and light and in time, all will be saved, their salvation assured, either in the light of the natural love or the glory of the Divine Love. Their souls shall find light and shall awaken to Truth.
 

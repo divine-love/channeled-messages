@@ -34,7 +34,7 @@ questions:
   - "Can prayer change conditions in the world?"
   - "Why should I keep praying when I never see any result?"
   - "How do angels work with a prayer circle?"
-  - "What is a portal of Light?"
+  - "What is a Portal of Light?"
   - "Do I need to understand how prayer works for it to work?"
   - "How should I prepare before meeting to pray with others?"
   - "Can prayer influence world leaders and events?"

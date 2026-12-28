@@ -13,7 +13,7 @@ secondary_subjects:
   - "Being a Channel of Love"
   - "Prayer & Devotion"
 description: >
-  A prayer of blessing spoken by Jesus within the message "Many Angels Give
+  A prayer of blessing spoken by Jesus within the message "Many angels Give
   Their Message of Reassurance and Comfort to a Group Which Came Together for
   a Prayer Retreat". It asks God to open the eyes, hearts and souls of those
   gathered, to guide their steps, and to keep them within His Light and

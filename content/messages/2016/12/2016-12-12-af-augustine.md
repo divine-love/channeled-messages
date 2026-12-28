@@ -41,7 +41,7 @@ questions:
   - "Why do I feel like I'm never doing enough for God?"
   - "Why do I feel guilty when people don't understand my faith?"
   - "What should I do when I don't know what to do next?"
-  - "What does the Bible mean by 'Thy will be done on earth as it is in heaven'?"
+  - "What does the Bible mean by 'Thy will be done on Earth as it is in Heaven'?"
 related_messages:
   - 2015-12-14-af-augustine
   - 2016-02-02-af-jesus
@@ -57,7 +57,7 @@ excerpt: >
 door: >
   God's Will is as clear as the sun. It is the weather down here that clouds it.
 collections: ["Mind & Soul", "The Saints & Apostles Speak"]
-last_edited: 2026-10-30
+last_edited: 2026-12-28
 ---
 
 It is Augustine your teacher and I wish to discuss the topic of the will of God, how it is manifest in your lives, and in this world.

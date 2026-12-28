@@ -42,7 +42,7 @@ excerpt: >
   A grateful soul is an open soul. When you look at your lives in this way, when you seek the Light, when you accentuate all that which is positive in your life, you are closer to God.
 door: >
   A grateful soul is an open soul. It is that simple.
-last_edited: 2026-10-29
+last_edited: 2026-12-28
 ---
 
 A grateful soul is an open soul. When you look at your lives in this way, when you seek the Light, when you accentuate all that which is positive in your life, you are closer to God, you are closer to harmony and peace within yourselves. And when the blessing of God's Love clears away all the fear and the error, when you are in that place of gratitude and Love, when you find that deep peace within yourselves, the world changes around you, my beloveds, because you see the world differently, you know the world from a place of soul and Love and perception that comes from the soul.
@@ -51,4 +51,4 @@ Do not grasp the negative. Do not allow these thoughts and conditions to enter i
 
 Beloveds, you are a Light, all of you, a beautiful Light. Walk in the world in this way rather than engaging in conditions that are not harmonious with Light. Walk in the world with this attitude that is gracious and grateful, loving and kind, generous and innocent, and God will protect you and guide you as you walk through your life in this way, and He will use you as His channels of Love, and this Light will be infectious all about you to those who encounter you, they will feel this condition and Light and they cannot but help to be drawn in, to change and shift within themselves, to be drawn into the Light.
 
-Beloveds, it is so simple, this Grace that you carry with you and within you to express this in simple ways and to be truly yourselves in the world, a beautiful soul seeking to live a life in harmony with God's Creation and laws of Love. Carry on, my beloveds, carry on in this way and know that you are truly loved and that Love expressed in your life is a choice, it is always a choice. Allow that choice to be an expression of your beautiful souls and God's beautiful Gift of His Love. Thank you, my beloveds, I am Keea and I love you, beautiful souls, I love you. God bless you.
+Beloveds, it is so simple, this Grace that you carry with you and within you to express this in simple ways and to be truly yourselves in the world, a beautiful soul seeking to live a life in harmony with God's Creation and Laws of Love. Carry on, my beloveds, carry on in this way and know that you are truly loved and that Love expressed in your life is a choice, it is always a choice. Allow that choice to be an expression of your beautiful souls and God's beautiful Gift of His Love. Thank you, my beloveds, I am Keea and I love you, beautiful souls, I love you. God bless you.

@@ -38,7 +38,7 @@ questions:
   - "How do I stop nurturing old anxieties and hurts with my thoughts?"
   - "How do I trust my soul instead of my fearful mind?"
   - "How can I keep a higher perspective when daily life feels overwhelming?"
-  - "What does the Bible mean by living water?"
+  - "What does the Bible mean by Living Water?"
   - "How does one soul awakening in love change the world?"
   - "What does it mean for the mind and soul to be one?"
 related_messages:

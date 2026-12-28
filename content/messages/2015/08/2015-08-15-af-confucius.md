@@ -26,7 +26,7 @@ secondary_subjects:
   - "Mind vs Soul Conflict"
 people: []
 spirits: []
-keywords: ["flame of truth", "doubt", "faith", "living waters", "gifts", "men", "responsibility", "soul"]
+keywords: ["flame of truth", "doubt", "faith", "Living Waters", "gifts", "men", "responsibility", "soul"]
 questions:
   - "How do I stop doubting my spiritual gifts?"
   - "What does it mean to carry a flame of truth within the soul?"

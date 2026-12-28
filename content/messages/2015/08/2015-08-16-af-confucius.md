@@ -44,7 +44,7 @@ excerpt: >
   For awareness comes with soul growth and with soul growth comes greater
   awareness. There are limits. You are all human.
 door: >
-  Even heaven works within limits; wisdom is knowing which question matters
+  Even Heaven works within limits; wisdom is knowing which question matters
   most and asking only that one.
 collections: []
 last_edited: 2026-12-28

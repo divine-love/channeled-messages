@@ -26,7 +26,7 @@ secondary_subjects:
   - "At-onement"
 people: []
 spirits: []
-keywords: ["soul mind", "material mind", "integration", "fusion", "consciousness", "soul faculties", "transformation", "Divine Love", "awakening", "chambers of the soul", "oneness", "birthing", "progression", "at-onement", "living waters", "parched soul"]
+keywords: ["soul mind", "material mind", "integration", "fusion", "consciousness", "soul faculties", "transformation", "Divine Love", "awakening", "chambers of the soul", "oneness", "birthing", "progression", "at-onement", "Living Waters", "parched soul"]
 questions:
   - "How does Divine Love transform more than just my soul?"
   - "What does it mean for the soul mind and material mind to merge into one?"
@@ -56,7 +56,7 @@ essential_teachings: ["Core Teaching"]
 language: en
 excerpt: >
   Yet even with this beginning touch, the soul stirs and awakens. Emanating from
-  the soul is a deep desire for more of this sustenance, these living waters, to
+  the soul is a deep desire for more of this sustenance, these Living Waters, to
   refresh the parched soul, to enliven all that is the soul.
 door: >
   As the soul and mind embrace in joyful recognition, they begin to merge until there is no sense of separation, only the singular consciousness of the soul mind and material mind as one.
@@ -68,7 +68,7 @@ The transformation of the soul does not end with changes within the structure of
 
 So you see, my beloveds, this transformation is truly profound and will bring many changes to your perceptions, your physicality, your mindsets, your thoughts, your aspirations, your desires, and your motivations. The power of Love, my beloveds, is immense. Its touch upon you is deep. It brings changes that are permanent. It brings and infuses the evolution of your being with every prayer. Every drop of God's Love that comes within you adds to the light, the light that glows and infuses all of you.
 
-In the beginning of this journey, the effects are very subtle indeed. Yet even with this beginning touch, the soul stirs and awakens. Emanating from the soul is a deep desire for more of this sustenance, these living waters, to refresh the parched soul, to enliven all that is the soul. So each of you have been on a journey that has been, for some, many years and you have experienced many shifts and changes which originate from this soulful awakening. Now we have asked you to consider how your material mind and the mind of your souls may become integrated, fused together into one mind, one consciousness. So that there is no guessing as to what is happening within you, that there is no confusion or misinterpretation. This process does not happen in an instant, but the more that you are awakened by the soul, aware as you honour your soul in love, as you continue to migrate your consciousness towards that of the soul, it becomes easier, it becomes more evident. The connections are forged so that there is a clear passage of consciousness between the two and this is the first step.
+In the beginning of this journey, the effects are very subtle indeed. Yet even with this beginning touch, the soul stirs and awakens. Emanating from the soul is a deep desire for more of this sustenance, these Living Waters, to refresh the parched soul, to enliven all that is the soul. So each of you have been on a journey that has been, for some, many years and you have experienced many shifts and changes which originate from this soulful awakening. Now we have asked you to consider how your material mind and the mind of your souls may become integrated, fused together into one mind, one consciousness. So that there is no guessing as to what is happening within you, that there is no confusion or misinterpretation. This process does not happen in an instant, but the more that you are awakened by the soul, aware as you honour your soul in love, as you continue to migrate your consciousness towards that of the soul, it becomes easier, it becomes more evident. The connections are forged so that there is a clear passage of consciousness between the two and this is the first step.
 
 As your soul becomes more readily accessed by your mind, then this fusion begins, wearing the passage more permanently within your consciousness, bringing these two very different aspects of you together in harmony and mutual understanding, mutual recognition. Yes, it is like a birthing, this awakening of the soul, this consciousness so tender and vulnerable, soft, and in need of the strength that you carry in a conscious way, the love that you carry, the wisdom and knowledge that you carry. This all strengthens the soul in its overt expression. In return the soul gives deep and varied perceptions, profound wisdom, joy, and love. As these aspects merge together in a joyful recognition and acknowledgement, embracing one another in conscious and loving desire for deep connection, these parts of you begin to merge and blend until there comes a time, given enough of this gift of Divine Love within your soul, that all will merge into oneness. There will be no sense of separation. There will only be the singular consciousness of the soul mind merging with the material mind.
 

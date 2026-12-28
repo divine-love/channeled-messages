@@ -21,7 +21,7 @@ secondary_subjects:
   - "Soul Awakening"
 people: []
 spirits: []
-keywords: ["lattice of light", "online circle", "internet", "love bond", "trust", "prayer", "soul and mind reconciliation", "network", "composure", "God's will"]
+keywords: ["Lattice of Light", "online circle", "internet", "love bond", "trust", "prayer", "soul and mind reconciliation", "network", "composure", "God's will"]
 questions:
   - "How does an online prayer group contribute to the global Lattice of Light?"
   - "How do I learn to trust my soul's guidance over my mind's doubts?"

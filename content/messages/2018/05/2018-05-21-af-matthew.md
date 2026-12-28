@@ -52,7 +52,7 @@ collections: ["The Saints & Apostles Speak"]
 door: >
   What has lain dormant in you for years is not lost. It is eager for the light
   of day.
-last_edited: 2026-12-05
+last_edited: 2026-12-28
 ---
 
 Bless these, thy children, who seek to know their souls, who continue to pursue the path to know You, to know your Love. Father bless them, for in this world each one struggles for Light and desires to know Truth. Each one, your blessed creation, your beloved child. May they be blessed accordingly, in conjunction with their desires for Light and Love, healing and peace. May they be blessed and touched by your Love that heals the soul and brings comfort and Truth to all those who seek.
@@ -65,4 +65,4 @@ May you come to know this deep relationship with the Creator and that you may se
 
 Drink in this blessing, my beloveds. You are in the Light at this moment. Drink in these blessings, all that God has to give to you, all that you may be receptive to and able to truly commune with God. This is what your souls seek, beloveds. It is the answer to your souls' longings. Receive and acknowledge the Source of all Love.
 
-God bless you, beloved souls. I am Matthew and I pray with you in this beloved circle of Light. God bless you. God bless you.
+God bless you, beloved souls. I am Matthew and I pray with you in this beloved Circle of Light. God bless you. God bless you.

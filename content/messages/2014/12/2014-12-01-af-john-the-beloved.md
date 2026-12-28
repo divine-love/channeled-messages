@@ -20,7 +20,7 @@ secondary_subjects:
   - "Circle of Light & Prayer Circles"
 people: []
 spirits: []
-keywords: ["prayer", "yearning", "soul longing", "fellowship", "prayer circle", "light", "faith", "humility", "service", "God's will", "channel of love", "self-love", "guidance", "divine love"]
+keywords: ["prayer", "yearning", "soul longing", "fellowship", "prayer circle", "light", "faith", "humility", "service", "God's will", "channel of love", "self-love", "guidance", "Divine Love"]
 questions:
   - "How do I express my soul's longing to God?"
   - "Why is it important to pray together in a group?"
@@ -39,7 +39,7 @@ essential_teachings: []
 door: >
   Your longing is already a prayer and God hears it before you find the words
 collections: ["The Saints & Apostles Speak"]
-last_edited: 2026-10-29
+last_edited: 2026-12-28
 ---
 
 God bless you, beloved souls, who come together in prayer, who come together because they desire fellowship, who come because their souls yearn for the love of God. And in this yearning, you all express yourselves to God and create a light amongst you that is powerful and beautiful as God responds to your prayers, your soul longings and bring you fully into His presence. Beloved souls, can you see how precious is this circle and how rare this is for mortals to come together in this way with this purity of intention, with this soul desire?

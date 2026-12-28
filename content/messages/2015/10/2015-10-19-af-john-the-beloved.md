@@ -26,7 +26,7 @@ secondary_subjects:
   - "Lattice of Light & Global Prayer Network"
 people: []
 spirits: []
-keywords: ["instruments of God", "channel of love", "faith", "unique purpose", "honouring others", "God's garden", "chain of light", "lattice of light", "soul gifts", "protection", "service", "alignment", "yearnings", "cascading love"]
+keywords: ["instruments of God", "channel of love", "faith", "unique purpose", "honouring others", "God's garden", "chain of light", "Lattice of Light", "soul gifts", "protection", "service", "alignment", "yearnings", "cascading love"]
 questions:
   - "How do I become God's instrument of Love in the world?"
   - "How does God carry me along my spiritual path?"

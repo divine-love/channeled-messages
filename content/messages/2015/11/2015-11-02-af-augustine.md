@@ -17,7 +17,7 @@ description: >
   group that as their souls grow in discernment, choices become clearer and less
   cluttered with fear and judgment. He acknowledges the struggle of human life
   with compassion, affirming that the human conditions are gradually being burnt
-  away by God's Love and that celestial spirits walk alongside them always.
+  away by God's Love and that Celestial spirits walk alongside them always.
 primary_subjects: "Free Will & Human Error"
 secondary_subjects: ["Soul Growth through Challenges", "Mind vs Soul Conflict", "Surrender & Trust in God"]
 people: []
@@ -31,7 +31,7 @@ questions:
   - "How do I stop judging others for the choices they make?"
   - "How do I align my choices with God's Will?"
   - "Does God judge me when I make mistakes?"
-  - "How do celestial spirits support me when I struggle?"
+  - "How do Celestial spirits support me when I struggle?"
   - "How does soul growth change the choices I make?"
   - "Why is it so hard to consistently choose Light over darkness?"
 related_messages: 

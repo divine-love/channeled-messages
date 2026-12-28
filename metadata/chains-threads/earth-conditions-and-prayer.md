@@ -40,7 +40,7 @@
   than a practice, "in this alliance that you have with Heaven, with your
   Creator, with the Love flowing within your lives much of that darkness... is
   turned to light and harmony within your lives", and bounds the field to
-  mortal life, "When you pass into Spirit, these situations, this impinging
+  mortal life, "When you pass into spirit, these situations, this impinging
   darkness will not beset you and cause you strife. But until that day, you
   are mortal"; 2015-03-29-af-seretta-kem; 2015-08-15-af-jesus, standing in
   the Light as what keeps the conditions off, "all the conditions of the
@@ -91,7 +91,7 @@
   2018-06-18-af-matthew; 2018-08-27-af-augustine, the world "infused with
   many thoughts, many spirits and many energetic conditions";
   2018-11-05-af-andrew, a circle at prayer "uplifted from the conditions of
-  this earth";
+  this Earth";
   2020-01-07-jw-yogananda, prayer as what lifts the
   seekers above the world's conditions, "this raft of prayer in an ocean of
   madness."

@@ -32,8 +32,8 @@
   bridge built from both ends, "You are one side and we are the other and we
   work together to weave this connection," and the anchoring account, that
   sustained presence in a place dedicated to prayer is what lets the conduit
-  be created, with the purpose named as connection to "the great lattice of
-  light" and stability "given the unstable conditions of your world." The
+  be created, with the purpose named as connection to "the great Lattice of
+  Light" and stability "given the unstable conditions of your world." The
   collaborative language resolves against the conferral law as a division of
   labour, humans anchoring what spirits formulate and God confers.
   Objection-removed: 2019-04-06-af-yogananda clears the belief that
@@ -57,7 +57,7 @@
   desire to bring to this world," to be weighed beside the Objection-removed,
   which says communication needs no portal.
   2017-11-02-af-jesus has the circle as the ones who opened them, "You have
-  opened the lines of communication and the portals of light," and resolves
+  opened the lines of communication and the Portals of Light," and resolves
   as 2017-02-23-af-andrew does. 2017-11-02-af-seretta-kem calls the gift
   itself "this opening, this portal of communication to mankind," as
   2017-07-16-af-goldie does, to be weighed beside the Objection-removed.
@@ -68,8 +68,8 @@
   does not carry, to promote if another message develops it;
   2016-08-29-af-faith-nyquist, visions as the epistemology;
   2017-10-08-af-seretta-kem, the angels building the portal for the gift,
-  "the angels will work together to create an opening, a portal of light and
-  energy that will manifest the direct voice";
+  "the angels will work together to create an opening, a Portal of Light and
+  energy that will manifest the Direct Voice";
   2019-02-01-af-confucius, the term in developed use, "This portal opens wide.
   Many gifts are coming."
   Fences. Against `divine-love-mediumship`: that thread is how a message

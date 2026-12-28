@@ -26,7 +26,7 @@ secondary_subjects:
   - "Releasing Judgment"
 people: []
 spirits: []
-keywords: ["river of Love", "living waters", "immersion", "wading in", "mental assumptions", "yoke of fears", "judgments of the mind", "release", "Christ spirit", "Holy Spirit", "spirit of Truth", "true freedom", "ceaseless flow"]
+keywords: ["river of Love", "Living Waters", "immersion", "wading in", "mental assumptions", "yoke of fears", "judgments of the mind", "release", "Christ spirit", "Holy Spirit", "spirit of Truth", "true freedom", "ceaseless flow"]
 questions:
   - "Why do I hold back from God even when I want to be closer?"
   - "What is stopping me from feeling God's Love fully?"
@@ -35,7 +35,7 @@ questions:
   - "What does it mean to be immersed in God's Love?"
   - "Why is it not enough to just believe and pray a little?"
   - "How do I stop judging everything and everyone?"
-  - "What does the Bible mean by living water?"
+  - "What does the Bible mean by Living Water?"
 related_messages:
   - 2016-08-15-af-alec-gaunt
   - 2016-09-09-af-francis-of-assisi
@@ -54,4 +54,4 @@ collections: ["The Saints & Apostles Speak"]
 last_edited: 2026-12-28
 ---
 
-Come down to the river with me, beloved souls. Come down to that river of God’s great Love. And I not only ask you to bend down and sip of these waters but to remove the clothing of your mental assumptions. All that, that is within your mind, release this. Release the yoke of your fears. Release the judgments of your mind and come and wade within these waters of Love. Let them carry you. Let them envelop you. Let them heal you. For within this blessing, this great wondrous living waters, comes the true freedom, comes the true understanding, comes the Christ spirit, the Holy Spirit, the spirit of Truth, the spirit of Love. Yes, all these things come in God’s Living Waters of Love and it is for each one of you, beloved souls, to release all that which holds you from being immersed in this wondrous Gift flowing ceaselessly to you, around you, within you. Beloved souls, come with me, wade with me within these waters of Love, for in this all will unfold and the harmony of God’s Will and the unity of God’s plan and the greatness of God’s Love. God bless you, beloveds. I am Francis and I love you.
+Come down to the river with me, beloved souls. Come down to that river of God’s great Love. And I not only ask you to bend down and sip of these waters but to remove the clothing of your mental assumptions. All that, that is within your mind, release this. Release the yoke of your fears. Release the judgments of your mind and come and wade within these waters of Love. Let them carry you. Let them envelop you. Let them heal you. For within this blessing, this great wondrous Living Waters, comes the true freedom, comes the true understanding, comes the Christ spirit, the Holy Spirit, the spirit of Truth, the spirit of Love. Yes, all these things come in God’s Living Waters of Love and it is for each one of you, beloved souls, to release all that which holds you from being immersed in this wondrous Gift flowing ceaselessly to you, around you, within you. Beloved souls, come with me, wade with me within these waters of Love, for in this all will unfold and the harmony of God’s Will and the unity of God’s plan and the greatness of God’s Love. God bless you, beloveds. I am Francis and I love you.

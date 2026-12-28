@@ -7,7 +7,7 @@
   on every soul, but the Love works above them, "the power of Divine Love
   comes above the Laws of Compensation and Harmony in the natural cycle of
   things." It lifts the soul by degrees, "In time your souls do not become
-  subject to these lower laws of creation," and it can go all the way,
+  subject to these lower Laws of Creation," and it can go all the way,
   "Potentially, the obedience to these laws may be completely eradicated by
   the power of Love," a place Jesus reached. Then the soul lives under one
   influence only, "you will live in the flow of God's influence."

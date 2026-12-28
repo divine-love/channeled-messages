@@ -21,7 +21,7 @@ secondary_subjects:
   - "Unique Soul Gifts"
 people: []
 spirits: ["confucius"]
-keywords: ["lattice of light", "online circle", "prayer", "love bonds", "net of love", "world conditions", "preparation", "strength", "interlacing light", "construction"]
+keywords: ["Lattice of Light", "online circle", "prayer", "love bonds", "net of love", "world conditions", "preparation", "strength", "interlacing light", "construction"]
 questions:
   - "How does an online prayer circle contribute to healing the world?"
   - "What is the Lattice of Light and how is it built through prayer?"
@@ -45,7 +45,7 @@ excerpt: >
 door: >
   Every prayer you send into this online circle is a thread. Together they will encircle the world.
 collections: ["Healing Path"]
-last_edited: 2026-06-26
+last_edited: 2026-12-28
 ---
 
 I am Seretta Kem and I wish to tell you that your efforts here are having an impact upon the conditions of your world. For as you continue to pray together in this way and your prayer sessions grow in numbers and strength, you are helping to build the Lattice of Light in the world. This Lattice of Light built upon the love bonds and prayers that you continue to express is important. It will help to bring many blessings to souls that you do not know of but are indeed receptive to these ministrations and flows of energies and love.

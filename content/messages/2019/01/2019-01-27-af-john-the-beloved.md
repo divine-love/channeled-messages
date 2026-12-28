@@ -33,13 +33,13 @@ questions:
   - "Are there educational places or clinics in the spirit world we can visit during sleep?"
   - "Can people in different time zones meet in the spirit world during sleep?"
   - "Are we more aware of our soul condition when we are asleep than when we are awake?"
-  - "Can the medium be used as a channel for celestial spirits during the sleep state?"
+  - "Can the medium be used as a channel for Celestial spirits during the sleep state?"
   - "Do we plan future events in our physical lives during the sleep state?"
 related_messages: []
 audio_url: ""
 canonical_url: "https://divinelovesanctuary.com/sleep-state-q-a/"
 notes: >
-  Structured as a teaching followed by a live Q&A with those gathered. Questions are attributed to initials J, L, and M in the transcript; these have been preserved. John mentions that he tutors those gathered in their sleep state, and that the medium has been used as an instrument to speak through for celestial angels while in the sleep state without his conscious awareness.
+  Structured as a teaching followed by a live Q&A with those gathered. Questions are attributed to initials J, L, and M in the transcript; these have been preserved. John mentions that he tutors those gathered in their sleep state, and that the medium has been used as an instrument to speak through for Celestial angels while in the sleep state without his conscious awareness.
 essential_teachings: ["Core Teaching"]
 language: en
 excerpt: >
@@ -62,7 +62,7 @@ So you are very busy, beloved souls, in this condition that you often do not rem
 
 There is not a day that is wasted, beloved souls. There is always some time spent in this blessed state and condition of service and learning and growing. For there are times when you are learning from others, as well as times when you are teaching others. You are actually reaching greater numbers with the message of Divine Love in the world of spirit than those in the flesh. Those opportunities are many while you are in the sleep state.
 
-This instrument through which I speak has been used many times even though he is not aware to teach the message of Divine Love to many souls. He may also be surprised to learn that he has been used as an instrument to speak through for the celestial angels in these circumstances.
+This instrument through which I speak has been used many times even though he is not aware to teach the message of Divine Love to many souls. He may also be surprised to learn that he has been used as an instrument to speak through for the Celestial angels in these circumstances.
 
 You see, there are many layers and surprises, possibilities, creative expressions of your spiritual work that may be accomplished in the sleep state. Each of you is engaged in this. This has been part of your development and training as you have come together in these Circles of Light. For some, it has been many years. As you sit in these circles, so we prepare you and acclimatize you to these tasks at hand. Each time you are within this state of sleep, we experiment and you practise in your ability to travel and connect on this Earth plane and other planes of spirit.
 

@@ -26,7 +26,7 @@ secondary_subjects:
   - "Surrender & Trust in God"
 people: []
 spirits: []
-keywords: ["node of light", "centre of light", "portal", "spiritual collaboration", "God's guidance", "channel of love", "humility", "surrender"]
+keywords: ["node of light", "Centre of Light", "portal", "spiritual collaboration", "God's guidance", "channel of love", "humility", "surrender"]
 questions:
   - "How do I trust God's plan when I can't see the results of my efforts?"
   - "Does God guide us through our dreams and prayers?"
@@ -45,7 +45,7 @@ notes: >
   Message addressed to three specific individuals gathered in Sydney,
   including a reference to "your beloved brother" continuing a prayer vigil
   there. Seretta Kem describes the group's efforts as creating a node of
-  light and portal of light in Sydney for future use. Questions reframed
+  light and Portal of Light in Sydney for future use. Questions reframed
   for universal applicability.
 essential_teachings: []
 language: en

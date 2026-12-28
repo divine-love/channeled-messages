@@ -14,7 +14,7 @@ message_type: ["Teaching"]
 description: >
   Keea Atta Kem explains how guidance from spirit reaches those on Earth: not
   through the five senses but through a rapport formed with the mind and the
-  soul. She teaches that channelled messages are one form of this guidance
+  soul. She teaches that channeled messages are one form of this guidance
   among many, that the rapport grows clearer as the soul develops in Divine
   Love, and that those who gather in Circles of Light will know the rightness
   of their steps as they set aside fear, judgment, and pain.
@@ -27,7 +27,7 @@ secondary_subjects:
   - "Acceleration of Change"
 people: []
 spirits: []
-keywords: ["guidance", "rapport", "spirit communication", "channelled messages", "Circles of Light", "mission", "clarity", "discernment", "fear", "judgment", "instrument", "truth"]
+keywords: ["guidance", "rapport", "spirit communication", "channeled messages", "Circles of Light", "mission", "clarity", "discernment", "fear", "judgment", "instrument", "truth"]
 questions:
   - "How do spirits guide us if we cannot see or hear them?"
   - "How do I know whether guidance is from God or from my own mind?"
@@ -52,7 +52,7 @@ door: >
   You are not waiting for guidance to arrive. You are waiting for the lens to
   come into focus.
 collections: ["Service & Mission"]
-last_edited: 2026-07-19
+last_edited: 2026-12-28
 ---
 
 God bless you, dear souls. I have come to speak to you on receiving guidance.

@@ -26,7 +26,7 @@ secondary_subjects:
   - "Self-Love & Acceptance"
 people: []
 spirits: []
-keywords: ["two selves", "soul", "material mind", "human condition", "soul consciousness", "Divine Love", "earth changes", "choice", "self-love", "channel of love", "preparation", "strength", "light", "transformation"]
+keywords: ["two selves", "soul", "material mind", "human condition", "soul consciousness", "Divine Love", "Earth changes", "choice", "self-love", "channel of love", "preparation", "strength", "light", "transformation"]
 questions:
   - "What are the two selves within me, the soul and the mind?"
   - "How do I bring my soul into greater alignment with my daily consciousness?"

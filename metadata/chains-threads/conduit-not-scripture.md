@@ -58,7 +58,7 @@
   to the thread's claim that words are never the sacred thing but is aimed at
   the seeker's own reading rather than at the standing of a recorded message.
   Fences. Against `religious-error`: that thread argues that inherited
-  doctrines are human constructs; this one argues what a channelled record is
+  doctrines are human constructs; this one argues what a channeled record is
   and is not. 2016-04-12-af-moses serves both, a compatible dual reading.
   Against `divine-love-mediumship`: that thread is the crossing itself and how
   faithful it can be; this is the standing of what results. The

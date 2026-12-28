@@ -40,7 +40,7 @@
   the armour cracks, "an opening, a crack in the armour where the fears fall
   away."
   2016-10-15-af-confucius carries the water half of the cluster
-  rather than the clothing, "Open your souls. Drink in these living waters.
+  rather than the clothing, "Open your souls. Drink in these Living Waters.
   Allow yourselves to be fully immersed in this great Love."
   2016-12-02-af-white-cloud carries the clothing as pain and error, shed
   rather than exchanged, "you will shed whatever mantle of pain and error that

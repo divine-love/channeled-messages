@@ -23,7 +23,7 @@ secondary_subjects:
   - "Readiness & Spiritual Maturity"
 people: []
 spirits: ["jesus"]
-keywords: ["soul healing", "release", "inharmony", "transformation", "God's channels", "discipleship", "garden", "sanctuary", "earth changes", "two choices", "preparation", "angels", "healing touch", "honesty"]
+keywords: ["soul healing", "release", "inharmony", "transformation", "God's channels", "discipleship", "garden", "sanctuary", "Earth changes", "two choices", "preparation", "angels", "healing touch", "honesty"]
 questions:
   - "How do I release deep emotional pain to God?"
   - "What are the last vestiges of inharmony in the soul?"

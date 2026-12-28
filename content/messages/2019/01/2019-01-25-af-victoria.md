@@ -20,7 +20,7 @@ secondary_subjects:
   - "Divine Plan & Timing"
 people: []
 spirits: []
-keywords: ["spirit communication", "Queen Victoria", "séances", "angelic spirits", "rare gift", "lost souls", "world of spirit", "high calibre", "direct voice", "hope"]
+keywords: ["spirit communication", "Queen Victoria", "séances", "angelic spirits", "rare gift", "lost souls", "world of spirit", "high calibre", "Direct Voice", "hope"]
 questions:
   - "How does the world of spirit view our efforts to communicate across the veil?"
   - "What makes some spirit circles of higher calibre than others?"
@@ -40,7 +40,7 @@ excerpt: >
 door: >
   She sat in séance rooms once. This is nothing like those rooms.
 collections: ["Letters from History"]
-last_edited: 2026-12-09
+last_edited: 2026-12-28
 ---
 
 Beloved souls, I am Victoria, once the Queen of England. My beloved friends, you have no idea how many spirits are interested in your work and what you may accomplish through your efforts of communication. To do so in this way, having these beautiful and bright angelic spirits with you in your circle is exciting indeed and something that is rare upon your Earth. In my day on Earth, I understood the possibilities of spirit communication. Though I did indeed come to be a part of certain circles, these circles were not of the high calibre and light that you proliferate here. And so, this excites many of us in the world of spirit who see the possibilities and potentials that may come with your efforts and your gifts to bring the wisdom of the world of spirit forward to the peoples of your Earth.

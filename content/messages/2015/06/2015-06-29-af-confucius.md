@@ -16,7 +16,7 @@ description: >
   what follows will be deeply challenging for both the world and each soul within
   it. He calls them to redouble their efforts in prayer, to accelerate the
   cleansing of their souls, and to release all attachments that pull them toward
-  the earth condition, so that when the storm arrives they are clothed in the
+  the Earth condition, so that when the storm arrives they are clothed in the
   raiments of Light and strong enough to serve as God's channels of Truth.
 primary_subjects: "Readiness & Spiritual Maturity"
 secondary_subjects:
@@ -26,7 +26,7 @@ secondary_subjects:
   - "Prayer & Devotion"
 people: []
 spirits: []
-keywords: ["calm before the storm", "earth changes", "preparation", "prayer", "cleansing", "expiation", "attachments", "raiments of light", "channel of love", "God's purpose", "storm", "acceleration", "commitment", "faith", "trust", "doors opening"]
+keywords: ["calm before the storm", "Earth changes", "preparation", "prayer", "cleansing", "expiation", "attachments", "raiments of light", "channel of love", "God's purpose", "storm", "acceleration", "commitment", "faith", "trust", "doors opening"]
 questions:
   - "How do I spiritually prepare for difficult times ahead?"
   - "What does it mean to be clothed in the raiments of Light?"
@@ -67,6 +67,6 @@ And I tell you God is with you always, as are the angels surrounding you and sup
 
 And your journey is unique, your understandings and awarenesses unique, as each soul is unique in this world. But now comes the time when you cannot hold back God's intended purpose for each one of you and the flow of His Love to permeate each and every part of your being and your lives. You cannot compromise in this, but move forward in faith and strength and trust. For God needs your strength, my beloveds, God needs your trust. And in your relationship with your Creator, your faith will blossom and grow.
 
-Walk in the Light and know that we who love you have been with you and will continue to support you and bring you more fully into the Light. There is much work to do, my beloveds, and you are so desperately needed in a world so desperately out of harmony with the laws of creation, the laws of Love. You will see how the forces that draw humanity away from God shall come into disarray and will no longer have its power and control over the minds of men. And in this you have an opportunity as God's channels of Truth to make that difference, to have that effect in the world of Light which you have always dreamed of and desired. Doors will open, my beloveds, and you will joyfully walk through with strength and purpose, wisdom and humility.
+Walk in the Light and know that we who love you have been with you and will continue to support you and bring you more fully into the Light. There is much work to do, my beloveds, and you are so desperately needed in a world so desperately out of harmony with the Laws of Creation, the Laws of Love. You will see how the forces that draw humanity away from God shall come into disarray and will no longer have its power and control over the minds of men. And in this you have an opportunity as God's channels of Truth to make that difference, to have that effect in the world of Light which you have always dreamed of and desired. Doors will open, my beloveds, and you will joyfully walk through with strength and purpose, wisdom and humility.
 
 Continue to pray for the Father's Love to make a great inflowing into your souls. This is the key to all, as you well know, and you make these efforts daily to be with God in this way. Yes the times ahead will be challenging but as you witness and are a part of the great changes in your world there is much to experience and learn and grow and serve, and this will be a fulfilling time in your lives, a time of great joy and wonderment. Release your fears, release all those conditions which hold you from joyful union with your Creator. We will help you. We are with you and God's mighty hand is upon you, beloved beautiful souls. Continue to walk in the Light and be that channel of Love, and I will continue to serve as your guide and teacher and healer in your lives, my beautiful charges. I love you so. I love you so. God bless you. Confucius loves you.

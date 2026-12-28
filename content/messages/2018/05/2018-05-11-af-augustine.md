@@ -15,7 +15,7 @@ description: >
   Augustine blesses a physical gathering place as a refuge ordained by God for
   many to come and receive His Love. He calls those gathered to continue opening
   their doors to all who seek solace and peace, to encourage others to pray and
-  join their circles of Light, and to trust that all pain and heartache will fall
+  join their Circles of Light, and to trust that all pain and heartache will fall
   away as the power of God's Love continues its deep healing work within them.
 primary_subjects: "Circle of Light & Prayer Circles"
 secondary_subjects:
@@ -24,7 +24,7 @@ secondary_subjects:
   - "Lattice of Light & Global Prayer Network"
 people: []
 spirits: []
-keywords: ["refuge", "place of blessing", "open doors", "threshold", "transformation", "healing", "redemption", "circles of light", "gathering space", "solace", "peace", "marshal", "forces of change"]
+keywords: ["refuge", "place of blessing", "open doors", "threshold", "transformation", "healing", "redemption", "Circles of Light", "gathering space", "solace", "peace", "marshal", "forces of change"]
 questions:
   - "How do I create a space of spiritual refuge in my home?"
   - "How do I welcome spiritual seekers into my life and circle?"
@@ -39,8 +39,8 @@ related_messages:
 audio_url: ""
 canonical_url: "https://divinelovesanctuary.com/this-is-a-place-of-refuge/"
 notes: >
-  Augustine opens by referencing the presence of "the master" in the circle,
-  suggesting Jesus or another high celestial spirit had recently been present.
+  Augustine opens by referencing the presence of "the Master" in the circle,
+  suggesting Jesus or another high Celestial spirit had recently been present.
   The blessed refuge appears to refer to a specific physical gathering place,
   likely in Gibsons, BC.
 essential_teachings: []
@@ -52,14 +52,14 @@ excerpt: >
 collections: ["Service & Mission", "The Saints & Apostles Speak"]
 door: >
   Open your doors. Let those who come feel the peace. In time they will carry this Light and create their own refuge wherever they are
-last_edited: 2026-12-09
+last_edited: 2026-12-28
 ---
 
-It is your teacher Augustine. How fortunate we are to have the blessings of the master, for his presence in your midst. It is the longings of your souls, my beloveds, that brings this gift and this blessing so close to you and may you continue to long for the highest and be in that great flow of God's Love that brings many of these gifts, in which you are grateful for, forward in your lives and expressed and manifest so powerfully.
+It is your teacher Augustine. How fortunate we are to have the blessings of the Master, for his presence in your midst. It is the longings of your souls, my beloveds, that brings this gift and this blessing so close to you and may you continue to long for the highest and be in that great flow of God's Love that brings many of these gifts, in which you are grateful for, forward in your lives and expressed and manifest so powerfully.
 
 This place is blessed by God. This refuge is meant for many to come and feel the peace, the beauty and to avail themselves of the Love of God in a setting that inspires and envelops all who come. This is part of your work. This is an aspect of God's blessings, not only for yourselves but for many others who will come, who are drawn to this Light and seek solace and peace in this place of refuge.
 
-Continue to open your doors my beloveds, to embrace all those who walk through its threshold, to encourage your brothers and sisters to pray with you and be within these circles of Light so that they may know the beauty and power and glory of God's Love, that they may be encouraged to seek this blessing within their souls, that they may carry this Light within them and in time create their own refuge of Light wherever they are in the world.
+Continue to open your doors my beloveds, to embrace all those who walk through its threshold, to encourage your brothers and sisters to pray with you and be within these Circles of Light so that they may know the beauty and power and glory of God's Love, that they may be encouraged to seek this blessing within their souls, that they may carry this Light within them and in time create their own refuge of Light wherever they are in the world.
 
 Is this not God's plan, to build the Light, to secure His children in Light, to have His children know of His Love for them and the power of that Love that can heal all things? All things in this world and the next may be healed in Love and the touch of God.
 

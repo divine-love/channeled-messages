@@ -28,7 +28,7 @@ secondary_subjects:
   - "Teaching & Sharing the Message"
 people: ["Elizabeth"]
 spirits: []
-keywords: ["invitation", "earth changes", "collapse of structures", "survival", "needs met", "preparation", "tempered steel", "threshold", "rock of comfort", "beacon of light", "leaders of the world", "chosen before birth", "true purpose", "God is not cruel", "suffering", "responsibility", "wholehearted acceptance", "materialization", "support of the Celestial Kingdom", "awakening"]
+keywords: ["invitation", "Earth changes", "collapse of structures", "survival", "needs met", "preparation", "tempered steel", "threshold", "rock of comfort", "beacon of light", "leaders of the world", "chosen before birth", "true purpose", "God is not cruel", "suffering", "responsibility", "wholehearted acceptance", "materialization", "support of the Celestial Kingdom", "awakening"]
 questions:
   - "Is God punishing the world with disasters?"
   - "Why does God let so much suffering happen?"

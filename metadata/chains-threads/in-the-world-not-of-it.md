@@ -25,7 +25,7 @@
   to be in the Light of God's Presence and reality." It is hard to stay
   there, for the soul is "pulled at, partly by your own will and partly by
   the power of the human condition." The Love gives "the strength to detach
-  from these Earthly conditions." 2018-08-27-af-augustine: Augustine says
+  from these earthly conditions." 2018-08-27-af-augustine: Augustine says
   what the world is, and why a soul belongs to it without choosing to. From
   birth a person takes in what people have made and believes it, "the
   reality that you see all about you is more the creation of man than the

@@ -27,7 +27,7 @@ secondary_subjects:
   - "Discipleship"
 people: []
 spirits: ["jesus"]
-keywords: ["automatic writing", "Padgett Messages", "Divine Love", "truth", "speaking truth", "boldness", "doubt", "fear", "reputation", "courage", "testimony", "simplicity", "service", "spirit communication", "rewards", "celestial kingdom", "eternity", "commitment"]
+keywords: ["automatic writing", "Padgett Messages", "Divine Love", "truth", "speaking truth", "boldness", "doubt", "fear", "reputation", "courage", "testimony", "simplicity", "service", "spirit communication", "rewards", "Celestial Kingdom", "eternity", "commitment"]
 questions:
   - "Who was James Padgett?"
   - "What are the Padgett Messages?"

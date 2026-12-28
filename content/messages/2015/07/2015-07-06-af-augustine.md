@@ -22,7 +22,7 @@ secondary_subjects:
   - "Receiving the Divine Love through Prayer"
 people: []
 spirits: []
-keywords: ["retreat", "gathering", "fellowship", "Divine Love", "embrace", "preparation", "international", "living waters", "opening", "soul awakening", "Light", "unity", "God's children"]
+keywords: ["retreat", "gathering", "fellowship", "Divine Love", "embrace", "preparation", "international", "Living Waters", "opening", "soul awakening", "Light", "unity", "God's children"]
 questions:
   - "How do I prepare spiritually for a retreat or gathering?"
   - "How do I embrace people at different stages of the spiritual path?"

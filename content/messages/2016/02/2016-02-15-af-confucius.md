@@ -24,7 +24,7 @@ secondary_subjects:
   - "Circle of Light & Prayer Circles"
 people: []
 spirits: []
-keywords: ["open the soul", "longing", "warmth", "winter", "Father's Love", "healing", "comfort", "at-onement", "joy", "peace", "circle of light", "angels", "resistance", "doubt"]
+keywords: ["open the soul", "longing", "warmth", "winter", "Father's Love", "healing", "comfort", "at-onement", "joy", "peace", "Circle of Light", "angels", "resistance", "doubt"]
 questions:
   - "How do I open my soul to receive God's Love?"
   - "How do I set aside doubt and resistance when I pray?"
@@ -44,10 +44,10 @@ door: >
 collections: []
 essential_teachings: []
 notes: ""
-last_edited: 2026-10-29
+last_edited: 2026-12-28
 ---
 
-God bless you, my little birds, 'tis Confucius and I see you alight again in this little circle of Light. You come for your nourishment to be together in this prayer for Love.
+God bless you, my little birds, 'tis Confucius and I see you alight again in this little Circle of Light. You come for your nourishment to be together in this prayer for Love.
 
 Open wide your souls, my beloveds, open wide your souls for you must put aside any resistance and doubt of this great Gift, which you must beseech your Heavenly Father to receive. Feel the longings within your souls, and on this winter's night, my beloveds, do you not feel the warmth of the Father's Love flowing into your souls kindling that fire, that warmth, that glow of Light within you? For the Father warms you, embraces you and lifts you up into that place of warmth and sunshine, Light and openness that you may feel His Loving Touch, His powerful presence within your consciousness.
 

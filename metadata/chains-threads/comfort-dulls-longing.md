@@ -3,7 +3,7 @@
 - `comfort-dulls-longing`: running from why a soul whose life is already good
   sees no need for the Divine Love to why that contentment is so hard to move.
   Foundation, presumptive anchor: 2017-09-12-af-leytergus, speaking of the
-  sixth sphere he once lived in, says many bright souls there do not seek the
+  Sixth Sphere he once lived in, says many bright souls there do not seek the
   Love because their condition already satisfies them, "Many spirits are
   satisfied with this condition, so many do not pursue the development of the
   soul and the mind of the soul." The Love "is not seen as necessary to those

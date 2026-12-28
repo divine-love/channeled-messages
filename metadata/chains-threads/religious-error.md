@@ -64,7 +64,7 @@
   spiritual pursuits. 2019-04-01-jw-yogananda gives the same correction in
   full first-person form with its origin story, that among all his loved ones
   and the ancient teachers in spirit "NONE of them had ever had any experience
-  of reincarnation on earth." 2019-04-06-af-yogananda makes the correction an
+  of reincarnation on Earth." 2019-04-06-af-yogananda makes the correction an
   ongoing project rather than a retrospective confession, planning to correct
   his own published books, "I desire to rectify the error... and to bring the
   Truth of Divine Love in these teachings."

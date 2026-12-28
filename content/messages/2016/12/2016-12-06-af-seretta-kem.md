@@ -27,7 +27,7 @@ secondary_subjects:
   - "Law of Communication & Rapport"
 people: []
 spirits: []
-keywords: ["mediumship", "spirit communication", "rapport", "laws of communication", "conditions", "discernment", "trance", "direct voice", "expectation", "gifts", "Divine Path", "Natural Path", "Celestial angels", "soul gifts", "circle of light"]
+keywords: ["mediumship", "spirit communication", "rapport", "Laws of Communication", "conditions", "discernment", "trance", "Direct Voice", "expectation", "gifts", "Divine Path", "natural path", "Celestial angels", "soul gifts", "Circle of Light"]
 questions:
   - "How does spirit communication through a medium actually work?"
   - "What conditions are needed for angels to communicate?"
@@ -37,7 +37,7 @@ questions:
   - "How do I develop my mediumistic gifts without forcing them open prematurely?"
   - "What is the difference between trance mediumship and conscious mediumship?"
   - "Why should we not have expectations of receiving a message in prayer circles?"
-  - "How do I discern between teachings of the Natural Path and the Divine Path?"
+  - "How do I discern between teachings of the natural path and the Divine Path?"
   - "Can every soul develop some form of mediumship?"
   - "What happens spiritually in a Circle of Light beyond what we can see?"
   - "How do I know if my desire for spiritual gifts is coming from ego or genuine service?"
@@ -82,7 +82,7 @@ There are many mechanics involved from our side of life that I will not go into 
 
 Indeed, your sense of responsibility in this regard comes somewhat naturally for those who have practised this routine. It is not difficult to pray, to be quiet, to be open and to listen but at times it can be challenging for the medium to continue an extended time of rapport and communication when there are distractions about, noises and lights.
 
-For the medium must allow a certain channel and component of their material minds to be opened and allow the words to flow without interruption and without their particular thoughts coming in so as to affect what is spoken with the message. A medium who is able to focus in this way and to step beyond their own mental condition is a good medium and some go very deep into trance, while others are aware of what is being spoken. It varies from one to another, and we work with many mediums and on many different levels. Each soul has some mediumistic qualities and can be used in many different ways from healing, by giving impressions, to bringing voices though, even direct voice.
+For the medium must allow a certain channel and component of their material minds to be opened and allow the words to flow without interruption and without their particular thoughts coming in so as to affect what is spoken with the message. A medium who is able to focus in this way and to step beyond their own mental condition is a good medium and some go very deep into trance, while others are aware of what is being spoken. It varies from one to another, and we work with many mediums and on many different levels. Each soul has some mediumistic qualities and can be used in many different ways from healing, by giving impressions, to bringing voices though, even Direct Voice.
 
 Yes, there are many aspects to mediumship as there are with many things to do with the spirit and the soul and I know you all find this very interesting. You all are eager to have experiences which bring inspiration and truth forwards into your consciousness. But I would not recommend that you push the issue in as much as your will intervenes to a point that certain gifts are opened prematurely. For gifts open and flower with God's blessings in a fluid and harmonious way. And in many respects the gifts that are opened within you are often ignored because you are firmly planted within your minds, your material minds, and you do not recognize what is happening on a deeper level. This recognition can only come when you have attuned yourself to your souls; when you are aware of what is percolating within yourself and what can manifest through you, your beautiful souls.
 
@@ -100,7 +100,7 @@ So, my beloveds, is the gift of mediumship a crucial gift? No. It is a blessing;
 
 But I will warn you, if within a message there is no mention of God's Love, that it is not about the opening and flowering of the soul, it is not from an angel and you must discern for yourself through your own soul's acknowledgement to the spirit of truth what comes through as true and relevant to the development of your souls.
 
-There are many messages in the world and philosophies, understandings that contain truth, of course. I do not mean to say that they are irrelevant, but you must, if you are committed to the Divine Path, be able to discern between the teachings of the Natural Path and those of the Divine Path, if you are to remain consistently upon this path. I do not suggest that you reject all else but that which is of the angel's teachings but to have a discernment and not to be overly distracted by these teachings is beneficial to you. For, remember it is your souls you are developing not your minds and most teachings upon the natural path are based upon the development of the mental faculties, the purification of the soul but not the expansion of the soul in the Divine Love.
+There are many messages in the world and philosophies, understandings that contain truth, of course. I do not mean to say that they are irrelevant, but you must, if you are committed to the Divine Path, be able to discern between the teachings of the natural path and those of the Divine Path, if you are to remain consistently upon this path. I do not suggest that you reject all else but that which is of the angel's teachings but to have a discernment and not to be overly distracted by these teachings is beneficial to you. For, remember it is your souls you are developing not your minds and most teachings upon the natural path are based upon the development of the mental faculties, the purification of the soul but not the expansion of the soul in the Divine Love.
 
 So when you encounter a circle and there are messages therein, listen carefully, use your ability to discern. Be strong and of good faith and you will know, you will know.
 

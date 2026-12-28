@@ -32,7 +32,7 @@ questions:
   - "How do I clear my connection with God?"
   - "Will God's will always prevail over human will?"
   - "How do I find peace when the world is full of darkness?"
-  - "What does it mean to enact God's will on earth?"
+  - "What does it mean to enact God's will on Earth?"
 related_messages: []
 audio_url: ""
 canonical_url: "https://divinelovesanctuary.com/understand-follow-will-god/"

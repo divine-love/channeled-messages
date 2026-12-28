@@ -54,10 +54,10 @@ door: >
   and let God do the rest.
 collections:
   - "Service & Mission"
-last_edited: 2026-12-09
+last_edited: 2026-12-28
 ---
 
-God bless you my friends, my name is Michael and I am guiding the two dear souls whom you will meet. I am an inhabitant of the Celestial Kingdom, another angel amongst many who work with you all on earth. You have been invited in earnest to speak to those dear souls who will gather and be a part of your Circle of Light. We are busy arranging and urging others to come to be a part of this circle and we are very pleased that you have taken up this call.
+God bless you my friends, my name is Michael and I am guiding the two dear souls whom you will meet. I am an inhabitant of the Celestial Kingdom, another angel amongst many who work with you all on Earth. You have been invited in earnest to speak to those dear souls who will gather and be a part of your Circle of Light. We are busy arranging and urging others to come to be a part of this circle and we are very pleased that you have taken up this call.
 
 Beloved souls, you will find for the most part that when you gather a circle together such as this that there will be many from many different perspectives, understandings of the mind, and yet within the soul there is a longing and a desire for this truth of Divine Love. This you must realize with each encounter that you have, for there will be many in years to come, you will be guided as you have been to be with others. Some are curious, some are in deep need and some are confused. Many are seeking greater light and truth.
 

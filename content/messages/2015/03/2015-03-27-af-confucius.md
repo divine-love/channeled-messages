@@ -23,7 +23,7 @@ secondary_subjects:
   - "Reassurance & Strength"
 people: []
 spirits: []
-keywords: ["family of humanity", "diversity", "commonality", "little children", "living waters", "warmth of the Son", "brothers and sisters", "New York", "judgment", "openness", "radiant", "gathering"]
+keywords: ["family of humanity", "diversity", "commonality", "little children", "Living Waters", "warmth of the Son", "brothers and sisters", "New York", "judgment", "openness", "radiant", "gathering"]
 questions:
   - "How do I connect with people who see the world very differently from me?"
   - "What does Jesus mean when he says we must become like little children?"

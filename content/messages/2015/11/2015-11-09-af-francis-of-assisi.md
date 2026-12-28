@@ -25,14 +25,14 @@ secondary_subjects:
   - "Unique Soul Gifts"
 people: []
 spirits: []
-keywords: ["healing", "world", "creation", "beauty", "creativity", "harmony", "balance", "creatures", "disruptions", "earth changes", "God's handiwork", "channels of love", "soul faculties", "garden"]
+keywords: ["healing", "world", "creation", "beauty", "creativity", "harmony", "balance", "creatures", "disruptions", "Earth changes", "God's handiwork", "channels of love", "soul faculties", "garden"]
 questions:
   - "How do I bring healing and beauty into the world?"
   - "What is God's plan for healing the Earth?"
   - "Why is the world going through so much disruption and change?"
   - "How do I serve God in simple and loving ways?"
   - "How does caring for creation express God's Love?"
-  - "How will coming earth changes affect all living creatures?"
+  - "How will coming Earth changes affect all living creatures?"
   - "How do I see with the eyes of my soul what God is doing in the world?"
   - "How do I overcome my fears and be open to serve?"
   - "What is my creative gift and how do I use it in God's service?"

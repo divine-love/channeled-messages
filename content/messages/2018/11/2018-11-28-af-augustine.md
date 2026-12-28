@@ -22,7 +22,7 @@ secondary_subjects:
   - "Humility"
 people: []
 spirits: []
-keywords: ["truth", "soul mind", "material mind", "spirit world", "thought forms", "discernment", "humility", "speculative mind", "soul knowing", "living waters"]
+keywords: ["truth", "soul mind", "material mind", "spirit world", "thought forms", "discernment", "humility", "speculative mind", "soul knowing", "Living Waters"]
 questions:
   - "How do I know if something I have read or heard is spiritually true?"
   - "Why are there so many contradictory spiritual teachings in the world?"
@@ -71,4 +71,4 @@ Indeed, many of you are challenged by the power of your own mind that is engaged
 
 I say to you, as I say to all dilemmas of those in the material world, pray, pray, and pray. Allow God to continue to establish a relationship with Him. This will awaken your soul, bit by bit, day by day and this is the source of truth. This is the path of truth. This is the way to truth. And it comes. It is infilling your soul at this very moment. It comes with faith and trust, patience and persistence. You will walk upon this path and find jewels of truth beyond price, jewels of understanding that cannot possibly come from the material mind but will come with the awakenings of your soul. Allow this to come to you, beloved souls. Continue to pray for the inflowing of this wondrous blessing of the Father's Love and you will find what you are looking for. Even your minds will feel satisfied with the great, bounteous meal that the Father offers you that is filled with kernels upon kernels of truth. God does not deprive you of anything, my beloved souls. God continues to nourish you and awaken you. There is no need to feel inadequate. Even the hungering of your mind may be acquiesced by the peace within your soul. Continue beloved souls upon your quest for love and awakening, truth and joy and all will flow in accordance to your desires, your true desires that come from your soul.
 
-God bless you, my beloveds. I am your teacher Augustine and I will continue to bring some measure of truth to you as you are able to open yourselves and receive these gifts. God bless you. My love is with you. You know I am never far away and I am here to support and guide you as are many of my friends in the celestial kingdom. God bless you. God loves you, beloveds. God loves you. God bless you.
+God bless you, my beloveds. I am your teacher Augustine and I will continue to bring some measure of truth to you as you are able to open yourselves and receive these gifts. God bless you. My love is with you. You know I am never far away and I am here to support and guide you as are many of my friends in the Celestial Kingdom. God bless you. God loves you, beloveds. God loves you. God bless you.

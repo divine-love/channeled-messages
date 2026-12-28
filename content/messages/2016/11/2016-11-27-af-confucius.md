@@ -13,8 +13,8 @@ gathering: ""
 message_type: ["Guidance"]
 description: >
   Confucius greets a circle that has gathered again in one place, saying that
-  when they pray together they form a great channel of love and a portal of
-  light to the world. He tells them not to fret over how the task will be
+  when they pray together they form a great channel of love and a Portal of
+  Light to the world. He tells them not to fret over how the task will be
   accomplished or who will be involved, since God will accomplish it and the
   only thing required of them is to come together in harmony and prayer. Each
   will learn something from the gathering, barriers will fall, and a new joy
@@ -26,7 +26,7 @@ secondary_subjects:
   - "Joyful Living"
 people: []
 spirits: []
-keywords: ["little birds", "flocking together", "channel of love", "portal of light", "not fretting over details", "harmony and prayer", "answering a call", "shifts within the soul", "barriers falling", "new joy", "gathering"]
+keywords: ["little birds", "flocking together", "channel of love", "Portal of Light", "not fretting over details", "harmony and prayer", "answering a call", "shifts within the soul", "barriers falling", "new joy", "gathering"]
 questions:
   - "What happens when people pray together?"
   - "How do I stop worrying about how a spiritual project will get done?"
@@ -35,7 +35,7 @@ questions:
   - "What does it mean to answer a call from God?"
   - "How do I know I am in the right place doing the right thing?"
   - "Can joy be a sign of spiritual progress?"
-  - "What is a portal of light?"
+  - "What is a Portal of Light?"
 related_messages:
   - 2016-05-09-af-seretta-kem
   - 2016-12-02-af-confucius
@@ -53,10 +53,10 @@ door: >
   Stop working out how it will happen and who will do it. Your only task is to
   come together.
 collections: []
-last_edited: 2026-11-02
+last_edited: 2026-12-28
 ---
 
-This is Confucius. My little birds you have flocked together once more and how we rejoice when this comes to be. When you come to pray together and come to form a great channel of love, a portal of light to this world.
+This is Confucius. My little birds you have flocked together once more and how we rejoice when this comes to be. When you come to pray together and come to form a great channel of love, a Portal of Light to this world.
 
 Do not fret, my beloveds, over the details of how this will be accomplished and who will be involved, my beloveds, God is involved, God will accomplish this task. All that we require of you is for you to come together in harmony and prayer and all will enfold in beautiful harmony, beloved souls. Seek for the highest, walk in this great flow of God’s Love and all will unfold in beautiful, loving harmony.
 

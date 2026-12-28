@@ -22,7 +22,7 @@ secondary_subjects:
   - "Personal Transformation Journey"
 people: []
 spirits: []
-keywords: ["fellowship", "gathering", "prayer", "soul perception", "God's will", "river of love", "alignment", "embrace", "progression", "circle of light", "Divine Love", "harmony", "guidance"]
+keywords: ["fellowship", "gathering", "prayer", "soul perception", "God's will", "river of love", "alignment", "embrace", "progression", "Circle of Light", "Divine Love", "harmony", "guidance"]
 questions:
   - "How do I align myself with God's will?"
   - "What does it mean to be in the flow of God's Love?"
@@ -39,7 +39,7 @@ essential_teachings: []
 door: >
   The doors God opens are not always the ones you were expecting
 collections: ["The Saints & Apostles Speak"]
-last_edited: 2026-10-29
+last_edited: 2026-12-28
 ---
 
 It is your teacher Augustine. We are pleased that you have heard our call to gather together in small and large groups, to be in prayer and conversation with one another. I think you have all benefitted from this time together. Each one has benefitted differently, has gleaned different perceptions and understandings within their minds. But truly the great benefit has been within your souls, receiving the Father's Love together, being in communion together and witnessing the power of this and the beauty of this.

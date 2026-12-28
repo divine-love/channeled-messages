@@ -59,7 +59,7 @@ door: >
   You are using only half of what you are. The other half is a soul full of
   sealed chambers, and Divine Love is the light that opens them.
 collections: ["Prism of the Soul", "Letters from History"]
-last_edited: 2026-11-18
+last_edited: 2026-12-28
 ---
 
 May His Love find a great inflowing into your soul. My name is Josephus, I have not spoken through this instrument before but I have been asked to speak about the faculties of the soul. I was a philosopher and teacher of the Jewish faith and helped to formulate the scriptures of this religion. Now I reside within the Celestial Kingdom. I have followed the teachings of the Messiah of Israel, our beloved Jesus.
@@ -68,7 +68,7 @@ I have studied in detail the composition of the soul and what makes up the facul
 
 When God created humanity, they were created with a dual consciousness. One was that of the animal, that of the flesh and beast that utilizes the many aspects of the material mind in order to survive and live on the material world. The faculties of the material mind are well understood in your day and there is no need to go into these details. Suffice to say that the mind may and will function without any great development of the soul, but indeed only half of the creature that is mankind is alive and functioning without the awakened soul.
 
-We encourage and cajole you all upon the earth plane and in those spheres of spirit to develop through this great gift and boon of the Divine Love your souls that have within in them many hidden treasures and capacities not found within the mind, the material mind. You ask, what are these faculties? What am I striving towards to develop, to awaken through my prayers and efforts to be in a place of light and harmony and alignment with God?
+We encourage and cajole you all upon the Earth plane and in those spheres of spirit to develop through this great gift and boon of the Divine Love your souls that have within in them many hidden treasures and capacities not found within the mind, the material mind. You ask, what are these faculties? What am I striving towards to develop, to awaken through my prayers and efforts to be in a place of light and harmony and alignment with God?
 
 I cannot tell you of all your faculties my friends, it would take too much effort to bring such things forward in your world. Nor is it necessary to know, but I will expound upon a few, which I hope will be comprehensible to your minds. Since those who are listening to this message have a certain measure of soul development, I am sure that you will come to understand of that to which I speak of.
 
@@ -76,7 +76,7 @@ The greatest faculty of the soul is the emerging awareness of God, since God is 
 
 Those of us within the Celestial Kingdom continue to develop our faculties in order to know God more clearly and to communicate with the Source of all. For us to convey what it is that we comprehend, our experience with God, would be like one of your brilliant mathematicians trying to teach formulas to a child. So we must make this simple and comprehensible so that you, at the level of your present soul development, may comprehend what we say.
 
-Your capacity to see and feel and sense the presence of spirits, to see beyond the veil of the material world, is partly a function of areas of your material mind, but these are greatly enhanced by the faculties of your soul. Without these faculties enlivened, your ability to know us from the Celestial spheres is greatly limited. So understanding and communicating with the higher spirits and angels in the universe of spirit is made possible because of soul awakening. This is another indicator of the development of your soul. A clear and unambiguous sense and communication with we in the Celestial realms.
+Your capacity to see and feel and sense the presence of spirits, to see beyond the veil of the material world, is partly a function of areas of your material mind, but these are greatly enhanced by the faculties of your soul. Without these faculties enlivened, your ability to know us from the Celestial Spheres is greatly limited. So understanding and communicating with the higher spirits and angels in the universe of spirit is made possible because of soul awakening. This is another indicator of the development of your soul. A clear and unambiguous sense and communication with we in the Celestial Realms.
 
 The capacity to know Truth is another faculty of the soul. Truth in a pure form can only be understood by the soul. For Truth in a pure form is not formulated by language, words or mental concepts. Truth in a pure form is known by the soul and Truth can be conveyed by God directly to the soul and through the inflow of the Divine Love comes an element, an aspect of this gift which is Truth. When you come to a realization, a knowing, something that you are very sure about from deep within you, you have garnered some Truth within your soul and your soul then communicates this to your mind in some way. Often that way is feeling, possibly visions, some sense of something that you know is true through some experience that you may have in life.
 

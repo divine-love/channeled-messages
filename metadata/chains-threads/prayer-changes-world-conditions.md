@@ -5,7 +5,7 @@
   Foundation, presumptive anchor: 2016-07-25-af-seretta-kem gives the
   mechanism step by step. Angelic healers and circles "which rise up through
   the spheres of spirit" join the gathering; "with this comes a great Light, a
-  portal of Light, directly from God"; "amongst you within this circle is a
+  Portal of Light, directly from God"; "amongst you within this circle is a
   great vessel, a vessel that collects these energies"; the energies "overflow
   from this vessel into various streams travelling in all directions in the
   world"; "many angels are directing and dividing this energy to various

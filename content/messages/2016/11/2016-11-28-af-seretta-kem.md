@@ -54,7 +54,7 @@ excerpt: >
 door: >
   You think you are a few people praying in a room. The room is full.
 collections: ["Awakening Humanity", "Service & Mission"]
-last_edited: 2026-11-02
+last_edited: 2026-12-28
 ---
 
 Blessings to you beloveds, I am Seretta Kem.
@@ -69,7 +69,7 @@ The power of prayer, of each one of you coming together in harmony with a common
 
 As you continue to pray in your circles and walk the truth of God’s love, God uses you each day, in ways you do not know, in areas where you are completely oblivious of the impact which you create as souls who have said to God, “I am willing to serve you and to be in the truth of your love.” So much extends and expands out from each one of you and when you come together in groups, you increase the power of this exponentially. It is so important that you come together in prayer and when you cannot come together physically it is also important to come together at an appropriate time to pray together from your own places of residence in order to add to this power, to continue the momentum of this great force of change that is coming to the world.
 
-For change must come. Love must bring harmony. Light must disperse the darkness. It is coming to that time in the history of this world that there is no choice but to penetrate the darkness, to bring the change that is required, to bring the harmony and to bring the souls back to God in whatever way that they so choose. Be it upon the path of the Natural Love or the path of God’s Divine Love, but choose they must a path to the light.
+For change must come. Love must bring harmony. Light must disperse the darkness. It is coming to that time in the history of this world that there is no choice but to penetrate the darkness, to bring the change that is required, to bring the harmony and to bring the souls back to God in whatever way that they so choose. Be it upon the path of the natural love or the path of God’s Divine Love, but choose they must a path to the light.
 
 Too long has darkness, confusion, and error ruled this world. It is time to bring hope, to bring healing, to bring love back into the lives of those who are lost and afraid and ignorant and live in ways that they are blind and deaf so they do not see the influence of their lives, the beauty of their existence, the power of their choices, the possibilities that lay before each soul in this world.
 

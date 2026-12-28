@@ -4,7 +4,7 @@
 The 2016-01-08-af-jesus truncation ended mid-sentence on a comma. Files
 catalogued before the batch kit's programmatic body-fidelity check have never
 been verified against their sources, so this sweep applies a cheap heuristic
-to every message: a channelled message body should end in terminal
+to every message: a channeled message body should end in terminal
 punctuation (usually a benediction). Flags bodies ending in a comma,
 semicolon, colon, dash, or a bare lowercase word, plus suspiciously short
 bodies. Heuristic only: it catches mid-sentence truncation, not a cleanly

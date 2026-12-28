@@ -33,13 +33,13 @@
   the same circle as 2019-04-08-jw-yogananda: one teaches that the departed
   progress in realms of light, the other shows one doing it.
   Witnesses, the soul's condition deciding its place. 2016-05-02-af-andrew,
-  "your journey of life upon this Earth-plane is short but has a great bearing
+  "your journey of life upon this Earth plane is short but has a great bearing
   upon where you will continue life in spirit"; 2016-05-11-af-james-padgett,
   the starting plane set by soul condition; 2018-05-12-af-luke, the same as
   preparation in this life, "so that you will progress into higher spheres
   when that time comes of your passing to spirit."
   Witnesses, the transition lived. 2016-11-27-af-james-reid, a report from the
-  fifth sphere, "I am very happy in the realms of spirit," with an invitation
+  Fifth Sphere, "I am very happy in the realms of spirit," with an invitation
   to join him there; 2017-09-13-af-goldie, a soul who died as a little girl
   and grew up in spirit until she came into the Celestial Kingdom, "I grew up
   in spirit"; 2018-09-29-af-goldie, a memorial at which a passing is

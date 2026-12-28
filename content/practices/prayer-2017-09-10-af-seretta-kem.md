@@ -24,9 +24,9 @@ notes: >
   soul what will be and you bravely step forward and say,". It opens as a
   declaration of willingness and turns to address God directly. Given in the
   context of preparing the circle to serve God in the changing times ahead.
-last_edited: 2026-11-30
+last_edited: 2026-12-28
 ---
-Yes, I am willing. I will be an instrument of God's Will and I will let God guide me. I will do so with great desire and eagerness. I will accept with the strength of my faith and the knowing of my soul that You will guide me, dear Father, as I continue to walk this earth and that You, my dear God, will help me to love always, to love always, and to release all that which is not of Love.
+Yes, I am willing. I will be an instrument of God's Will and I will let God guide me. I will do so with great desire and eagerness. I will accept with the strength of my faith and the knowing of my soul that You will guide me, dear Father, as I continue to walk this Earth and that You, my dear God, will help me to love always, to love always, and to release all that which is not of Love.
 
 ---
 *Given by Seretta Kem through Al Fike, September 10, 2017. The full message is at [2017-09-10-af-seretta-kem](../messages/2017/09/2017-09-10-af-seretta-kem.md).*

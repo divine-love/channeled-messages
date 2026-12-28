@@ -25,7 +25,7 @@ secondary_subjects:
   - "Walking the Divine Path"
 people: []
 spirits: []
-keywords: ["change", "law of change", "resistance", "acceptance", "transitions", "growth", "God's will", "security", "stability", "circles of light", "fear", "flow", "doors", "opportunity"]
+keywords: ["change", "law of change", "resistance", "acceptance", "transitions", "growth", "God's will", "security", "stability", "Circles of Light", "fear", "flow", "doors", "opportunity"]
 questions:
   - "How do I stop resisting change in my life?"
   - "Why does resisting change cause pain?"

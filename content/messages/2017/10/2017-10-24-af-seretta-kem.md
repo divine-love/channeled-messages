@@ -14,7 +14,7 @@ message_type: ["Guidance"]
 description: >
   In a Direct Voice sitting, Seretta Kem says the morning's session went well
   and that this first week is one of adjustment and housekeeping. He asks the
-  circle to see what the gift may bring: help for all the earth's suffering
+  circle to see what the gift may bring: help for all the Earth's suffering
   creatures, and a world in harmony. Great changes will come quickly, and
   many will mistake God for mankind's enemy and grow angry and afraid as their
   power slips away; the circle will be needed to bring Truth into what is

@@ -28,14 +28,14 @@ secondary_subjects:
   - "Being a Channel of Love"
 people: []
 spirits: []
-keywords: ["homecoming", "travels", "expanding work", "calling", "unseen plan", "finding your place", "purpose", "soulful gifts", "trust", "living waters", "full immersion", "peace that passes all understanding", "storm", "family of the children of God"]
+keywords: ["homecoming", "travels", "expanding work", "calling", "unseen plan", "finding your place", "purpose", "soulful gifts", "trust", "Living Waters", "full immersion", "peace that passes all understanding", "storm", "family of the children of God"]
 questions:
   - "How do I find my purpose in life?"
   - "Why can I not see where my life is going?"
   - "How do I know I have a place in God's plan?"
   - "What does it mean to trust God when nothing is clear?"
   - "How do I stay peaceful when everything around me is chaotic?"
-  - "What are the living waters?"
+  - "What are the Living Waters?"
   - "How do I know whether my spiritual work mattered to anyone?"
   - "Why does so much about God remain a mystery?"
 related_messages:
@@ -47,7 +47,7 @@ notes: ""
 essential_teachings: []
 language: en
 excerpt: >
-  Open your souls. Drink in these living waters. Allow yourselves to be fully
+  Open your souls. Drink in these Living Waters. Allow yourselves to be fully
   immersed in this great Love and know that great peace that passes all
   understanding.
 door: >
@@ -63,6 +63,6 @@ The work will expand, my beloveds. Each of you feels a calling, a desire to cont
 
 Trust in God, my beloveds. Trust in His Will, His Love, His great care for each one of you, for you will be enveloped and healed and carried and guided and He will open your souls to this great blessing of Love and bring you into this family of the children of God.
 
-So much remains a mystery to you, my beloveds, yet you continue to walk forward, seeking the Light, trusting in God’s Hand which rests upon you, bringing such blessings and protection and wisdom and Love. Dear souls, be in this flow, allow God’s Hand to transform every aspect of your being and your lives so that it will be a beautiful expression of Light and grace and loving action. Open your souls. Drink in these living waters. Allow yourselves to be fully immersed in this great Love and know that great peace that passes all understanding.
+So much remains a mystery to you, my beloveds, yet you continue to walk forward, seeking the Light, trusting in God’s Hand which rests upon you, bringing such blessings and protection and wisdom and Love. Dear souls, be in this flow, allow God’s Hand to transform every aspect of your being and your lives so that it will be a beautiful expression of Light and grace and loving action. Open your souls. Drink in these Living Waters. Allow yourselves to be fully immersed in this great Love and know that great peace that passes all understanding.
 
 Beloveds, though the storm rages around you, God’s love and protection, His peace and Light, surround you. God bless you. Confucius loves you.

@@ -27,7 +27,7 @@ secondary_subjects:
   - "Mind vs Soul Conflict"
 people: []
 spirits: ["jesus"]
-keywords: ["speaking truth", "silence", "meekness", "humility", "clarity", "materialism", "slumbering souls", "sin of omission", "agents of change", "Jesus", "direct voice", "soul emergence", "strength", "forthright", "seeds of truth", "soul awareness"]
+keywords: ["speaking truth", "silence", "meekness", "humility", "clarity", "materialism", "slumbering souls", "sin of omission", "agents of change", "Jesus", "Direct Voice", "soul emergence", "strength", "forthright", "seeds of truth", "soul awareness"]
 questions:
   - "How do I find the right words to speak spiritual truth to people who are not interested?"
   - "Is it wrong to stay silent when I see error around me?"
@@ -60,7 +60,7 @@ excerpt: >
 collections: ["The Saints & Apostles Speak"]
 door: >
   Silence in the presence of error is an acceptance of error
-last_edited: 2026-11-22
+last_edited: 2026-12-28
 ---
 
 You have been discussing ways in which to communicate with your brothers and sisters, those who do not understand nor have experience the blessing of the Divine Love. You will meet many in your time on Earth who may not know your experience or understand your way of prayer. I say to you, beloved souls, ask to be guided when you are reaching out to another or another reaches out to you. We will assist you and inspire within you the words to be spoken. For this to happen, you must have a loving appreciation of each soul, an understanding of their condition and state of mind. With your soul perceptions, this is possible, to truly receive insight into another in a way that increases your own sense of love and compassion for another.

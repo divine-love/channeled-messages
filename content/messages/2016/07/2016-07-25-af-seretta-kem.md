@@ -14,7 +14,7 @@ message_type: ["Teaching"]
 description: >
   Seretta Kem teaches what happens when a circle prays for the healing of the
   world. Angelic healers and other circles of prayer rising through the spheres
-  join the gathering, a portal of Light opens directly from God, and a vessel
+  join the gathering, a Portal of Light opens directly from God, and a vessel
   among them collects the healing energies and overflows into streams that
   angels divide and direct across the world, so that one beam of Light is
   multiplied exponentially and touches many thousands beyond those prayed for
@@ -29,7 +29,7 @@ secondary_subjects:
   - "Global Spiritual Work"
 people: []
 spirits: []
-keywords: ["healing circles", "intercessory prayer", "portal of Light", "vessel", "streams of Light", "angelic healers", "world leaders", "multiplication", "exponential", "prayer for the world", "comfort", "change agent", "spheres of spirit", "far reaching effects"]
+keywords: ["healing circles", "intercessory prayer", "Portal of Light", "vessel", "streams of Light", "angelic healers", "world leaders", "multiplication", "exponential", "prayer for the world", "comfort", "change agent", "spheres of spirit", "far reaching effects"]
 questions:
   - "Does praying for other people actually do anything?"
   - "Why should I pray for people I will never meet?"
@@ -65,7 +65,7 @@ collections: ["Healing Path"]
 last_edited: 2026-12-28
 ---
 
-[I am Seretta Kem] and I thank you for allowing me to speak tonight for what I have to say will educate you regarding the efforts you are making in these circles of prayer for healing for this world. Yes, many healers, angelic healers, are with you and many circles of prayer which rise up through the spheres of spirit are joining you in your prayer and efforts for this world. And with this comes a great Light, a portal of Light, directly from God and within this Light are many healing energies, hues of all colours flowing forth. And amongst you within this circle is a great vessel, a vessel that collects these energies. And these energies overflow from this vessel into various streams travelling in all directions in the world. And as this Light and energy and blessing overflows and flows into this world, many angels are directing and dividing this energy to various places in the world. So this one great beam of Light is multiplied over and over again exponentially and touches many, many thousands in the world, not only the children you pray for and those loved ones and those you know, but many, many more.
+[I am Seretta Kem] and I thank you for allowing me to speak tonight for what I have to say will educate you regarding the efforts you are making in these circles of prayer for healing for this world. Yes, many healers, angelic healers, are with you and many circles of prayer which rise up through the spheres of spirit are joining you in your prayer and efforts for this world. And with this comes a great Light, a Portal of Light, directly from God and within this Light are many healing energies, hues of all colours flowing forth. And amongst you within this circle is a great vessel, a vessel that collects these energies. And these energies overflow from this vessel into various streams travelling in all directions in the world. And as this Light and energy and blessing overflows and flows into this world, many angels are directing and dividing this energy to various places in the world. So this one great beam of Light is multiplied over and over again exponentially and touches many, many thousands in the world, not only the children you pray for and those loved ones and those you know, but many, many more.
 
 It is important that you pray for the leaders of the world. It is important that you pray for all those who are making an effort to bring Light and change to this world. It is important that you pray for all those who pray, that their prayers may reach the Heavenly Father and flow and add to your efforts.
 

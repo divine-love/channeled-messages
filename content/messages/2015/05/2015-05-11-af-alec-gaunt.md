@@ -15,7 +15,7 @@ description: >
   Alec Gaunt speaks warmly to a loyal prayer circle, affirming that the global
   network of souls praying for Divine Love is a vital and expanding part of God's
   plan for the salvation of mankind. He teaches that simply walking with God each
-  day activates the laws of Love, that blessings flow to souls near and far through
+  day activates the Laws of Love, that blessings flow to souls near and far through
   this network, and that each soul has a role to play, whether they travel or remain
   at home, as God's timing draws everything together.
 primary_subjects: "Lattice of Light & Global Prayer Network"
@@ -31,7 +31,7 @@ questions:
   - "How does praying with others around the world make a difference?"
   - "Is there a global network of souls working together for God?"
   - "How do I know my prayers are reaching people far away?"
-  - "What does it mean to activate the laws of Love through prayer?"
+  - "What does it mean to activate the Laws of Love through prayer?"
   - "How does simply walking with God change the world around me?"
   - "Why does spiritual growth feel so slow?"
   - "Can I be a part of God's work even when confined at home?"
@@ -59,7 +59,7 @@ last_edited: 2026-12-28
 
 I am so happy to see you all here, my friends, my family and each precious soul who comes to pray for the Divine Love. And so many of you have been loyal and consistent and I have been with you so very, very often as you have faced life's challenges, as you have gone upon your individual roads seeking truth and seeking your Heavenly Father receiving God's Love within your souls. And you have grown, all of you, in whatever space of time you have taken upon this road, the love has changed you, has influenced your thinking, and your choices, and the road that you have taken. And we in spirit come to assist you and we are with you often as you face whatever lies upon your path, and we pray for you and help to bring Light to surround you and protection to guard you against the negative forces in this world.
 
-And I would urge you my dear friends to continue to pray earnestly for the Father's Love and protection, help and assistance. As you face each day, be with your Heavenly Father, walk that road with him. And as your intentions are with God then all else that you require to face your day will be provided. For the simple desire to be with your Heavenly Father, to walk in His Love and Light, brings so much into your lives, into your beings, and into this world. For you bring this Light into this world. With this desire you activate the laws of Love, through your prayers, and your thoughts, your desires.
+And I would urge you my dear friends to continue to pray earnestly for the Father's Love and protection, help and assistance. As you face each day, be with your Heavenly Father, walk that road with him. And as your intentions are with God then all else that you require to face your day will be provided. For the simple desire to be with your Heavenly Father, to walk in His Love and Light, brings so much into your lives, into your beings, and into this world. For you bring this Light into this world. With this desire you activate the Laws of Love, through your prayers, and your thoughts, your desires.
 
 You walk in the world differently from most because you bring this condition with you and many benefit from this, many who you are not aware are benefiting at the time, but nonetheless these benefits, the Light, the healing, the comfort, and the peace goes with you and about you. And in your prayers as you pray for those who are on distant shores and are not with you in this room, but you have a Love bond with and who seek to pray with you for Love, great benefits go to them, prayers are answered, and angels are present as God's hand is laid upon each precious soul.
 

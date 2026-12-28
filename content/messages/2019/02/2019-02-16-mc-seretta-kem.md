@@ -46,7 +46,7 @@ excerpt: >
 door: >
   When God feels furthest away, the angels are standing closest. They are not absent. They are letting the wound come up so it can leave.
 collections: ["Healing Path"]
-last_edited: 2026-10-29
+last_edited: 2026-12-28
 ---
 
 It is Seretta Kem. I am here to make comment and to give more explanation on the process of expiation. I wish to use the example of this dear soul's recent experience for she is willing to allow me to make reference to her current experience of expiating condition upon her soul.
@@ -65,7 +65,7 @@ In her description to her friends afterward she shared it felt as though an ice 
 
 So it is my friends with all of you, the process of expiating the conditions that inhibit your soul's expression of love and harmony and joy are cleansed and released with the prayer for Divine Love. This is a deep cause and effect you bring to your souls. Allowing the Love of God to lift off these conditions and grace the soul with His Essence. The Essence of God actively living within the soul ever more deeply with every expiation.
 
-My dear beloved friends on the path Divine, you are encouraged to allow the Love of God to move through you, to bring these deep experiences. The profound feelings of love, peace, and joy and warmth and comfort to replace those parts in you that are inharmonious, for you all carry these beloveds, you are human.
+My dear beloved friends on the Path Divine, you are encouraged to allow the Love of God to move through you, to bring these deep experiences. The profound feelings of love, peace, and joy and warmth and comfort to replace those parts in you that are inharmonious, for you all carry these beloveds, you are human.
 
 Allow God to touch you in deep and profound ways and be courageous when the expiation that you experience wells up deep hurts within you. Be close to God at this time, though it may be challenging to feel the presence of God during these times. Know, my dear friends, know that we are there, that God is there assisting in your process. And on the outside of the expiation you too will come into a greater sense of gratitude, your desire to continue upon this path, awakening your souls, allowing your purpose to come forth. Feeling an awareness of what your purpose is and desiring to be in service of Love. It is not enough to pay lip service upon this journey for this is a journey of Truth and in Truth that which is not harmonious with Love shall be excavated. And in Truth what can then flow into this place, in the soul free of that condition is the Love of God. You all desire, every soul desires to feel the deep connection with God.
 

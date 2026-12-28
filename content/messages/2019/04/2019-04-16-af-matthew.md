@@ -27,7 +27,7 @@ secondary_subjects:
   - "Law of Give and Receive"
 people: []
 spirits: []
-keywords: ["never alone", "loneliness", "isolation", "friendship", "comfort", "God's Presence", "feeling unloved", "angels", "Holy Spirit", "reaching out", "breaking barriers", "brothers and sisters", "lattice of light", "service", "giving love", "Law of Free Will", "gift of life", "transformation"]
+keywords: ["never alone", "loneliness", "isolation", "friendship", "comfort", "God's Presence", "feeling unloved", "angels", "Holy Spirit", "reaching out", "breaking barriers", "brothers and sisters", "Lattice of Light", "service", "giving love", "Law of Free Will", "gift of life", "transformation"]
 questions:
   - "Why do I feel so alone?"
   - "Does God see me when no one else does?"
@@ -55,10 +55,10 @@ door: >
   Loneliness has an answer that never leaves you. Once you know it, you can
   carry it to someone else who feels alone.
 collections: ["The Saints & Apostles Speak", "Service & Mission"]
-last_edited: 2026-12-27
+last_edited: 2026-12-28
 ---
 
-May Love be upon you, beloved and beautiful souls, brothers and sisters all in the Father’s Love. I am Matthew. I come to tell you, beloved souls, that you are never alone. Though you may feel apart and the distances are great amongst you, you are never alone. God is always with you. As you continue to pray for the Father’s Love, He sends His Angels amongst you so that you are never alone. When you are in need of comfort, when you are in need of healing, of upliftment, of love, all you need do is pray and ask for this blessing. It will come in some way that you recognize and understand and feel as a truth. For you are never alone.
+May Love be upon you, beloved and beautiful souls, brothers and sisters all in the Father’s Love. I am Matthew. I come to tell you, beloved souls, that you are never alone. Though you may feel apart and the distances are great amongst you, you are never alone. God is always with you. As you continue to pray for the Father’s Love, He sends His angels amongst you so that you are never alone. When you are in need of comfort, when you are in need of healing, of upliftment, of love, all you need do is pray and ask for this blessing. It will come in some way that you recognize and understand and feel as a truth. For you are never alone.
 
 Even though in this human condition that you reside within, that lacks so much in love, that for some, having fellowship is difficult, even friendship, know that you are never alone, that God’s hand is upon you, beloved souls. He embraces you in Love. He carries you in Light. He pours upon you His Blessings. The Holy Spirit touches your soul each time you are open and send this desire forth to God to receive a Holy Benediction of Love. In this way, when this Love increases and grows within your soul, you cannot feel alone. For the understanding and acceptance and knowing of God’s Presence comes as your souls are awakened in Love. So it is not possible for you to feel alone once your souls recognize that God is present and God touches and embraces your soul. At any moment, at any time that you reach out, there is a response and His Love pours forth in compassion, in joy, in God’s desire for each of His children to awaken in the Light and Truth of His Love.
 
@@ -74,4 +74,4 @@ It is your choice, beloved souls. God does not force anything upon you. God wait
 
 May you see how your souls expand in love, how your souls wish to influence the biases and thoughts of your mind and turn it to love. As you do so, God will bless you and help you in this transformation of being, of expression, bringing forth your true self. Life is a great gift, beloved souls, and life gifts you with many opportunities. May you grasp what God has given you and may you act upon the perceptions and understanding that come with the awakening of your souls and may you serve your brothers and sisters in love always. The Earth needs love. The world is in desperate need of light and harmony and truth. May you find your way to be a channel of some degree to bring this so, to turn the world from darkness to light, to help heal and bring peace to your world. God waits for each of you to step forward in this way. At times you do and as you do so, so it will become easier and more fluid, more beautiful as you express the gifts of your souls.
 
-May God bless you upon this journey, beloved souls. I am Matthew. My love is with you. I have been with each one of you at various times, as have many beautiful Angels been with you in your day and in your night. May God bless you abundantly so that you will recognize and know that you are never alone. God bless you, beloved souls, my love is with you. God bless you.
+May God bless you upon this journey, beloved souls. I am Matthew. My love is with you. I have been with each one of you at various times, as have many beautiful angels been with you in your day and in your night. May God bless you abundantly so that you will recognize and know that you are never alone. God bless you, beloved souls, my love is with you. God bless you.

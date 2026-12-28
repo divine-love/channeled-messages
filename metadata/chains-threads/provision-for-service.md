@@ -69,7 +69,7 @@
   your soul and spirit, all will be provided," and ties it to the people's
   part, "All the resources that are available to us are available to you if
   you so elect to receive, to act in this responsible manner";
-  2017-06-24-af-confucius, "the Angels will be in full support of you and will
+  2017-06-24-af-confucius, "the angels will be in full support of you and will
   give you what you require to fulfil your roles in this venture";
   2017-07-22-af-seretta-kem, the same work promised all it needs when the
   circle is in harmony, "In this harmony and one voice, all will come that is

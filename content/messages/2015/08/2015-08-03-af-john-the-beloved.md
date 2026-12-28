@@ -20,7 +20,7 @@ primary_subjects: "Soul Awakening"
 secondary_subjects: ["Knowing God", "Receiving the Divine Love through Prayer"]
 people: []
 spirits: []
-keywords: ["truth", "soul awakening", "yearning", "Divine Love", "mind vs soul", "living waters", "faith", "resistance", "openness", "vulnerability", "encrustations", "presence of God", "eternal truth", "prayer"]
+keywords: ["truth", "soul awakening", "yearning", "Divine Love", "mind vs soul", "Living Waters", "faith", "resistance", "openness", "vulnerability", "encrustations", "presence of God", "eternal truth", "prayer"]
 questions:
   - "How do I know what is spiritually true?"
   - "Can the mind know absolute truth?"
@@ -42,7 +42,7 @@ essential_teachings: []
 door: >
   The sweet yearning you feel is your soul showing you the way to Truth
 collections: ["The Saints & Apostles Speak"]
-last_edited: 2026-04-13
+last_edited: 2026-12-28
 ---
 
 Beloved souls, it is John the Beloved. The Heavenly Father longs to touch each of your souls, my beloveds, to bring His benediction of Love into your souls. And He awaits your longings; He awaits your prayers. He awaits that part of you, that small part that seeks to break through the encrustations of your soul, the filters of your mind, that you and your Heavenly Father may connect in Love, in recognition that you may truly know from whence you have come and you may truly know where you are going so that those age-old questions may be answered within your souls. For Truth comes from the recognition of the soul, the understanding and awareness of the soul that is touched by the Heavenly Grace, the Love of God.

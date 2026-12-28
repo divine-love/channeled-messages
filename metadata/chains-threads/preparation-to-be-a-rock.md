@@ -159,7 +159,7 @@
   who are crying out for Truth and comfort, that you do not weaken in your
   stance";
   2018-01-21-af-professor-salyards, "You are being well prepared, my friends,
-  to bring this message of Truth in conjunction with the earth changes that
+  to bring this message of Truth in conjunction with the Earth changes that
   are coming"; 2018-06-04-af-augustine, the change inside making ready for
   the change outside, "preparing you for the great change that is coming to
   the world";
