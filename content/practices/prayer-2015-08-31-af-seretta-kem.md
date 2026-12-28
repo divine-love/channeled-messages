@@ -21,12 +21,12 @@ description: >
 language: en
 notes: >
   Appears in the source message in single quotation marks, introduced with
-  "Now is the time, my beloveds, to embrace this Truth completely without
+  "Now is the time, my beloveds, to embrace this truth completely without
   reservation or doubt or reticence. To say:". Given as Seretta Kem speaks of
   the work God will ask of those who pray to be used as channels of His Love.
 last_edited: 2026-12-28
 ---
-I am Your child, dear Father, and I walk with You and I know that what You do in this world, Your love of all Your beautiful creation needs this healing and this change and shift so that all will survive in harmony in Your Grace and Light. I am with You, dear Father, I walk with You. I trust in You. My faith in You knows no bounds. My Love for You is constant. My desire to be Your channel of Love is my consuming passion. I walk with You, dear Father, and I love You. I love You.
+I am Your child, dear Father, and I walk with You and I know that what You do in this world, Your Love of all Your beautiful creation needs this healing and this change and shift so that all will survive in harmony in Your grace and Light. I am with You, dear Father, I walk with You. I trust in You. My faith in You knows no bounds. My love for You is constant. My desire to be Your channel of Love is my consuming passion. I walk with You, dear Father, and I love You. I love You.
 
 ---
 *Given by Seretta Kem through Al Fike, August 31, 2015. The full message is at [2015-08-31-af-seretta-kem](../messages/2015/08/2015-08-31-af-seretta-kem.md).*

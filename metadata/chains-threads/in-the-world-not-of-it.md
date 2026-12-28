@@ -68,11 +68,11 @@
   trouble a person, "there are no barriers to this flow of Love." They still
   see those conditions, but they "perceive them in a different way," and the
   people caught in them "will turn to you and ask how they may too be in
-  that place of Peace and Love." He calls it "the most challenging
+  that place of peace and Love." He calls it "the most challenging
   invitation of all," and he tells them they can do it, "you are all capable
-  of walking in this Light."
+  of walking in this light."
   Witnesses. 2015-11-02-af-augustine, what the soul belongs to instead, "to
-  be of the Light, the Will of God, to be motivated and informed by the
+  be of the light, the Will of God, to be motivated and informed by the
   wisdom of your souls"; 2016-03-06-af-jesus, "you will be in this world but
   not of this world, a great and mighty channel of Love";
   2016-04-14-af-john-the-beloved, the seeker's own wish to live this way,

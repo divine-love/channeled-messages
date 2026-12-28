@@ -6,7 +6,7 @@
   of the premise, the cleansing of the Earth, environmental abuse, and a
   coming time of chaos, "the storm is just upon the horizon." The Earth "has
   been abused so greatly by the will of men... and the Earth is fighting
-  back," the agent being "God's Creation, which responds to the actions of
+  back," the agent being "God's creation, which responds to the actions of
   men," and the end a cleansing followed by "a thousand years of peace upon
   this world."
   Elaborations, what the changes are and what causes them.

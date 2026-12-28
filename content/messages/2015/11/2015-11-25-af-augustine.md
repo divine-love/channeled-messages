@@ -12,7 +12,7 @@ location:
 gathering: ""
 message_type: ["Guidance"]
 description: >
-  Augustine responds to a request for guidance on establishing Centres of Light, teaching that resistance and complexity are signs to wait and pray rather than force, and that negative forces will always attempt to oppose where Light is being planted. He urges patience, love, and persistent prayer as the tools that will ultimately clear every obstacle and bring God's Will to fruition.
+  Augustine responds to a request for guidance on establishing Centres of Light, teaching that resistance and complexity are signs to wait and pray rather than force, and that negative forces will always attempt to oppose where light is being planted. He urges patience, love, and persistent prayer as the tools that will ultimately clear every obstacle and bring God's Will to fruition.
 primary_subjects: "Perseverance & Steadfastness"
 secondary_subjects:
   - "Surrender to God's Will"
@@ -26,7 +26,7 @@ questions:
   - "What do I do when my efforts to do God's work face resistance and opposition?"
   - "How do I know when to push forward and when to wait in a difficult spiritual endeavour?"
   - "How does prayer overcome resistance and opposition in the world?"
-  - "Why do negative forces resist the establishment of places of Light and prayer?"
+  - "Why do negative forces resist the establishment of places of light and prayer?"
   - "How do I stay loving and patient when facing aggression or hostility?"
   - "Is it possible for God's Will to be delayed but not ultimately thwarted?"
   - "How do I keep hope alive when spiritual work seems to be going nowhere?"
@@ -45,7 +45,7 @@ collections: ["Service & Mission", "The Saints & Apostles Speak"]
 last_edited: 2026-12-28
 ---
 
-My students, I am Augustine, your teacher. You have asked for guidance regarding creating Centres of Light in the world. It is important to note that the doors will open to each of these places in harmony and when you find resistance, when it is difficult and convoluted and complex you must wait, continue to pray and to put your good intentions towards these efforts and do what is required to continue your connection and your Light within that place. And yes, there will be resistance to many of these efforts, for the negative forces of this world are continually trying to put out the Light and where there is fear and resistance there is an opening for this negativity, and you must persevere my students. Continue in your prayers, express your truth but above all, be loving and respectful and sensitive. For who can fight and oppose those who are loving and those who are strong in their Love and those who are willing to lay down their fears and their anger and take up the torch of Truth and Love?
+My students, I am Augustine, your teacher. You have asked for guidance regarding creating Centres of Light in the world. It is important to note that the doors will open to each of these places in harmony and when you find resistance, when it is difficult and convoluted and complex you must wait, continue to pray and to put your good intentions towards these efforts and do what is required to continue your connection and your light within that place. And yes, there will be resistance to many of these efforts, for the negative forces of this world are continually trying to put out the light and where there is fear and resistance there is an opening for this negativity, and you must persevere my students. Continue in your prayers, express your truth but above all, be loving and respectful and sensitive. For who can fight and oppose those who are loving and those who are strong in their love and those who are willing to lay down their fears and their anger and take up the torch of truth and Love?
 
 In time all of those who resist and are angry and fearful will let go of these conditions and acknowledge God's Will. But it does require your persistence in prayer, in Love, and in effort. Do not display aggression but instead wisdom and patience and much prayer. For the power of prayer along with the power of Love can accomplish much in this world, it will overcome much and will bring harmony to many situations.
 

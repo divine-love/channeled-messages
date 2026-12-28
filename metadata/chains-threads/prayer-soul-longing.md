@@ -92,7 +92,7 @@
   seek in greater depths, in greater yearning";
   2014-12-01-af-john-the-beloved, the circle's yearning answered, "as God
   responds to your prayers, your soul longings and bring you fully into His
-  presence"; 2015-01-05-af-mary, "The desires of your souls bring God's
+  Presence"; 2015-01-05-af-mary, "The desires of your souls bring God's
   Love"; 2015-03-27-af-peter, "Send your longings to God and God will respond
   in powerful ways"; 2015-03-29-af-seretta-kem, the gift not imposed, "It is your
   choice. It is your prayer. It is your longing"; 2016-07-10-af-augustine,

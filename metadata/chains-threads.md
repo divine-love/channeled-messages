@@ -602,7 +602,7 @@ only stating it.
   afterwards "our previous exalted state within the Sixth Sphere or natural
   Heavens." The Divine side is told to praying seekers as a promise:
   2015-11-02-af-seretta-kem, which comes nearest to a threshold by tying it to
-  the strength of the Touch, "when this Touch is powerful within you, you
+  the strength of the Touch, "when this touch is powerful within you, you
   cannot turn back"; 2015-12-14-af-faith-nyquist, "you cannot turn back,
   beloveds, but only move forward"; 2016-01-09-af-faith-nyquist, "you cannot
   turn back"; 2016-03-12-af-john-the-beloved, "There is no turning back for
@@ -1095,7 +1095,7 @@ Larger structural questions to revisit when building begins.
   teaching messages move through several distinct ideas, which breaks the
   assumption that a whole message is the unit. Known case: 2015-03-24-af-augustine
   ("There Is Fate and Yet There Is No Fate") moves through fate and free will,
-  the laws of cause and effect, angelic orchestration through circuitous
+  the Laws of Cause and Effect, angelic orchestration through circuitous
   routes, the willing soul as treasure, and the invitation to lost souls. It
   is anchored in `free-will-and-gods-plan` as Foundation, but its material
   close to the bell-toll thread and its "seek ye the Heavenly Father" material

@@ -12,7 +12,7 @@ location:
 gathering:
 message_type: ["Blessing"]
 description: >
-  Augustine blesses the gathered souls and urges them to take the Gift of God's
+  Augustine blesses the gathered souls and urges them to take the gift of God's
   Love into their lives, cherish it, protect it, and feed it through prayer so it
   may grow into a great flame guiding everything they do. He calls them to reach
   out to God in prayer and open themselves to a full and rich relationship with
@@ -21,7 +21,7 @@ primary_subjects: "Receiving the Divine Love through Prayer"
 secondary_subjects: ["Prayer & Devotion", "Knowing God"]
 people: []
 spirits: []
-keywords: ["cherish", "light", "flame", "prayer", "God's love", "gift", "protection", "relationship with God", "grace", "joy", "peace", "blessing"]
+keywords: ["cherish", "light", "flame", "prayer", "God's Love", "gift", "protection", "relationship with God", "grace", "joy", "peace", "blessing"]
 questions:
   - "How do I protect and nurture the spiritual light within me?"
   - "How do I keep the flame of God's Love burning within my soul?"
@@ -34,9 +34,9 @@ canonical_url: "https://divinelovesanctuary.com/cherish-this-light/"
 notes: ""
 essential_teachings: []
 door: >
-  The Light within you is precious. Treat it accordingly
+  The light within you is precious. Treat it accordingly
 collections: ["The Saints & Apostles Speak"]
-last_edited: 2026-04-13
+last_edited: 2026-12-28
 ---
 
-You have each received the blessing of the Father's Love within your souls. Take this Gift into your lives. Cherish this Light. Protect it and feed it through your prayers for more of this Love that may be a great flame burning within you, my beloveds, guiding all that you do, informing all that you are. Beloved children, know that God awaits your prayers beseeching Him to receive this Gift. He awaits your prayers. Reach out to Him, open yourselves to His Love that you may come to know God in a full and rich relationship filled with Love and Grace, joy and peace. Thank you, my beloveds. Bless you. Bless you on your journeys. Your teacher Augustine loves you. God bless you. God bless you.
+You have each received the blessing of the Father's Love within your souls. Take this gift into your lives. Cherish this light. Protect it and feed it through your prayers for more of this Love that may be a great flame burning within you, my beloveds, guiding all that you do, informing all that you are. Beloved children, know that God awaits your prayers beseeching Him to receive this gift. He awaits your prayers. Reach out to Him, open yourselves to His Love that you may come to know God in a full and rich relationship filled with Love and grace, joy and peace. Thank you, my beloveds. Bless you. Bless you on your journeys. Your teacher Augustine loves you. God bless you. God bless you.

@@ -12,7 +12,7 @@ location:
 gathering:
 message_type: ["Guidance"]
 description: >
-  Augustine calls the circle to carry the Light they have received boldly into
+  Augustine calls the circle to carry the light they have received boldly into
   the world, walking as true children of God and allowing His Love to work
   through them as agents of change for all they encounter.
 primary_subjects: "Discipleship"
@@ -39,15 +39,15 @@ notes: ""
 language: en
 excerpt: >
   Carry it held high with Love, with the sure knowledge that God has touched your
-  souls deeply with His Mighty Hand and Light and Love.
+  souls deeply with His mighty Hand and Light and Love.
 collections: ["The Saints & Apostles Speak"]
 door: >
   Carry it held high with Love and with the sure knowledge that God has touched your souls
-last_edited: 2026-10-29
+last_edited: 2026-12-28
 ---
 
-May God's peace be with you, my beloveds, and may you carry the Light that you have received this night into the darkened world, for each of you has prayed for this to bring Light to this darkened world and each of you, in your own way, may do so as God's channel of Love as you carry this Light within you. Do not hide it, do not forget it, but carry it held high with Love, with the sure knowledge that God has touched your souls deeply with His Mighty Hand and Light and Love. And you must carry this high and walk boldly in the world acknowledging that you are a true child of the Heavenly Father and you are loved and a beautiful creation of God.
+May God's peace be with you, my beloveds, and may you carry the light that you have received this night into the darkened world, for each of you has prayed for this to bring light to this darkened world and each of you, in your own way, may do so as God's channel of Love as you carry this light within you. Do not hide it, do not forget it, but carry it held high with Love, with the sure knowledge that God has touched your souls deeply with His mighty Hand and Light and Love. And you must carry this high and walk boldly in the world acknowledging that you are a true child of the Heavenly Father and you are loved and a beautiful creation of God.
 
-Beloved souls, be with God each day, send your prayers forth, be open to what God has to give you and allow God to work through you, for how else will the world be changed but by each soul willing to enact that change that is present within them and to bring this into their world, their consciousness, their being. And to all those whom they may encounter in the world bring this Love, bring this Light, bring this peace.
+Beloved souls, be with God each day, send your prayers forth, be open to what God has to give you and allow God to work through you, for how else will the world be changed but by each soul willing to enact that change that is present within them and to bring this into their world, their consciousness, their being. And to all those whom they may encounter in the world bring this Love, bring this light, bring this peace.
 
 Beloveds, you will carry this and it will bring change in the world. God bless you, beloved souls, walk in peace. Bring the Love. God bless you, Augustine loves you dearly.

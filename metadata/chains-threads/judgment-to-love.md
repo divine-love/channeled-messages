@@ -20,7 +20,7 @@
   Why the correction is not yours. 2015-10-26-af-faith-nyquist grants that the
   error is real, "there are times when you see error and disharmony in
   another," and hands the correcting to two other agents, "It is for God to
-  lead them into the Light and for their souls to draw them into the Light,"
+  lead them into the light and for their souls to draw them into the light,"
   which is what makes the restraint something other than indifference;
   2016-04-12-af-moses rules against saying so, "Do not confront others and
   say: 'you are wrong'," and then draws the one boundary that keeps this from

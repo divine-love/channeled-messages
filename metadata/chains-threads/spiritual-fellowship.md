@@ -11,7 +11,7 @@
   and the bar for membership.
   Elaborations, what fellowship gives. 2014-12-15-af-mary has God care for
   each seeker through the others in the circle, "God is caring for you
-  through your beloved friends who pray with you for the love," each one "a
+  through your beloved friends who pray with you for the Love," each one "a
   channel of love for the other," and the others holding up the one who
   falters. 2016-11-28-af-luke states the exchange
   as an obligation running both ways, at the moment a circle is being formed,
@@ -58,7 +58,7 @@
   Elaborations, what it costs and what prevents it. 2015-06-15-af-joseph-smith
   defines what a church actually is, which the Foundation does not attempt,
   not a building, an institution or a label but "a true church, a church of
-  Love, a community in fellowship that seeks Light and true understanding,"
+  Love, a community in fellowship that seeks light and true understanding,"
   and names the cost of getting it wrong, which is the reverse of the usual
   warning: the danger is not isolation but the trade people make to avoid it,
   "some seek community and long for that fellowship and are willing to

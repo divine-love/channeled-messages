@@ -42,6 +42,6 @@ door: >
 last_edited: 2026-12-28
 ---
 
-Alec here, wishing to say a few words of encouragement. You are all walking the Path and heading in the directions that are intended, and keeping close to you the Truth of God's Love. Do not doubt this, but continue to be sure of your steps and confirm within you what is the right direction, for God will indeed help you to see that you are heading in the direction intended, towards Light, towards the Truth, towards service, growth, Love.
+Alec here, wishing to say a few words of encouragement. You are all walking the path and heading in the directions that are intended, and keeping close to you the truth of God's Love. Do not doubt this, but continue to be sure of your steps and confirm within you what is the right direction, for God will indeed help you to see that you are heading in the direction intended, towards light, towards the truth, towards service, growth, Love.
 
 Carry on, carry on, my friends, and your friend Alec is ever with you, encouraging, guiding, influencing, and working, working behind the scenes, helping in this great orchestra of the dance of the souls and this life, influencing and directing, as are all the angels engaged in this great service for the healing of this world and helping you to find your place within that flow of change and healing. I love you deeply and I am with each one of you often. I love you. God bless you. God bless you.

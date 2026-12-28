@@ -20,7 +20,7 @@ secondary_subjects:
   - "Circle of Light & Prayer Circles"
 people: []
 spirits: []
-keywords: ["prayer", "yearning", "soul longing", "fellowship", "prayer circle", "light", "faith", "humility", "service", "God's will", "channel of love", "self-love", "guidance", "Divine Love"]
+keywords: ["prayer", "yearning", "soul longing", "fellowship", "prayer circle", "light", "faith", "humility", "service", "God's Will", "channel of love", "self-love", "guidance", "Divine Love"]
 questions:
   - "How do I express my soul's longing to God?"
   - "Why is it important to pray together in a group?"
@@ -42,9 +42,9 @@ collections: ["The Saints & Apostles Speak"]
 last_edited: 2026-12-28
 ---
 
-God bless you, beloved souls, who come together in prayer, who come together because they desire fellowship, who come because their souls yearn for the love of God. And in this yearning, you all express yourselves to God and create a light amongst you that is powerful and beautiful as God responds to your prayers, your soul longings and bring you fully into His presence. Beloved souls, can you see how precious is this circle and how rare this is for mortals to come together in this way with this purity of intention, with this soul desire?
+God bless you, beloved souls, who come together in prayer, who come together because they desire fellowship, who come because their souls yearn for the Love of God. And in this yearning, you all express yourselves to God and create a light amongst you that is powerful and beautiful as God responds to your prayers, your soul longings and bring you fully into His Presence. Beloved souls, can you see how precious is this circle and how rare this is for mortals to come together in this way with this purity of intention, with this soul desire?
 
-Yes, many seek light and live the Love within their souls in this world but few have the clarity of understanding of this truth. And I would urge you to express this clarity, this truth that is within you in all that you do, wherever you go and how you are in the world, my children. For God needs you to be an example of this Love to carry this light within you and to allow it to flow through you freely and abundantly. For every soul longs for this, every soul cries out to be loved. And for those of you who have been long and hard upon this path, I beseech you to continue in your prayers and your desires to serve God, to work for these ends to accumulate the wisdom that comes from your expression in this world and from the love that pours into you.
+Yes, many seek light and live the Love within their souls in this world but few have the clarity of understanding of this truth. And I would urge you to express this clarity, this truth that is within you in all that you do, wherever you go and how you are in the world, my children. For God needs you to be an example of this Love to carry this light within you and to allow it to flow through you freely and abundantly. For every soul longs for this, every soul cries out to be loved. And for those of you who have been long and hard upon this path, I beseech you to continue in your prayers and your desires to serve God, to work for these ends to accumulate the wisdom that comes from your expression in this world and from the Love that pours into you.
 
 You have learned great lessons, my children. You have sought to grow within yourselves. You have sought to release the burdens of your pains and errors and you have indeed made great progress. There are times when you find it difficult to acknowledge this but I tell you there is great light within each one of you. Indeed it is your challenge to love yourselves and in so doing to truly love your fellow man. May you walk in faith beloveds, walk in simplicity and humility and may your ears open to God's guidance, that still voice within you.
 

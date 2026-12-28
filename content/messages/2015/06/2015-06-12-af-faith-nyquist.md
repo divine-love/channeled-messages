@@ -25,7 +25,7 @@ secondary_subjects:
   - "Reassurance & Strength"
 people: []
 spirits: []
-keywords: ["faith", "God's plan", "obstacles", "roadblock", "ministry", "stewardship", "God's will", "hope", "prayer", "compassion", "human condition", "channel of light", "perseverance", "trust"]
+keywords: ["faith", "God's plan", "obstacles", "roadblock", "ministry", "stewardship", "God's Will", "hope", "prayer", "compassion", "human condition", "channel of light", "perseverance", "trust"]
 questions:
   - "How do I keep faith in God's plan when I hit a roadblock?"
   - "What do I do when those in spiritual authority seem unworthy of their role?"
@@ -57,8 +57,8 @@ door: >
 last_edited: 2026-12-28
 ---
 
-So I see you have hit another roadblock and you are surprised with what has transpired, but I tell you, you will be surprised at the outcomes of what has transpired. Do not give up hope or your desire to be a channel of Light in that place. For God's Will is and will manifest there. And it is true that the present minister has very little to give towards this outcome and this Light. Of all that have gone before him, he is the least of them and it saddens us in spirit to see him supported as he is in a hollow ministry, with no true purpose, without God's guidance and touch. And yet here before you sits a man with great desire to do God's Will and be a channel of His Love in this place.
+So I see you have hit another roadblock and you are surprised with what has transpired, but I tell you, you will be surprised at the outcomes of what has transpired. Do not give up hope or your desire to be a channel of light in that place. For God's Will is and will manifest there. And it is true that the present minister has very little to give towards this outcome and this light. Of all that have gone before him, he is the least of them and it saddens us in spirit to see him supported as he is in a hollow ministry, with no true purpose, without God's guidance and Touch. And yet here before you sits a man with great desire to do God's Will and be a channel of His Love in this place.
 
-Yes it saddens us to see the choices made, but do not give up faith and hope in the Will of God. And outcomes and possibilities still exist for this true purpose of this instrument to manifest as is in God's Will and Plan. Do not underestimate the Will of God or the power of His Love to make change in this world, to bring Love into this world.
+Yes it saddens us to see the choices made, but do not give up faith and hope in the Will of God. And outcomes and possibilities still exist for this true purpose of this instrument to manifest as is in God's Will and plan. Do not underestimate the Will of God or the power of His Love to make change in this world, to bring Love into this world.
 
 Yes many are misguided and their intentions are not pure. Yet even through the maze and forest of these human conditions God will work and bring His Will and purpose. Continue to pray for those involved. Continue to be loving and at peace. Do not judge and condemn, but have compassion and Love. And there will be an answer, there will be an answer. I am Faith and I love you, beloveds, and I care for you all and I pray for you all. You are loved, deeply loved. God bless you, beloveds.

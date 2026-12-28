@@ -80,7 +80,7 @@
   they will find, a place where "all questions are answered, all hurts are
   healed, all fear is resolved, and all wisdom flows." Then she asks them to
   go there with her, "to that place of deep peace, of stillness and Love
-  where God is with us and we are aware of His presence."
+  where God is with us and we are aware of His Presence."
   Witnesses. 2015-01-05-af-andrew has the cleansing lead to both knowings at
   once, "You will know God," and "you will know how very loved you are, how
   very precious and beautiful and glorious is your wondrous soul and being";

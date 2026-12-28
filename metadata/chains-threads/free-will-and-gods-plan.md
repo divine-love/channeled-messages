@@ -8,7 +8,7 @@
   circle beginning something new. It carries three separable Foundation
   passages. The premise, "there is fate and yet there is no fate," God holding
   an intended outcome and seeing the whole of it while "the power of free will
-  buffets the enactment of God's will, turns and twists this flow," with the
+  buffets the enactment of God's Will, turns and twists this flow," with the
   constraint stated as legal rather than practical. Then the delay as chosen
   rather than imposed, "the power of God's Love is greater than all the power
   of man's will," followed at once by the reaffirmation that the laws must be

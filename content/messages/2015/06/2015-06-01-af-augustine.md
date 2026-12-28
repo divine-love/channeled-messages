@@ -23,15 +23,15 @@ secondary_subjects:
   - "Humility"
 people: []
 spirits: []
-keywords: ["ministry", "titles", "humility", "God's will", "church", "compliance", "soul progression", "fellowship", "Divine path", "grace", "acceptance", "light", "channel of love"]
+keywords: ["ministry", "titles", "humility", "God's Will", "church", "compliance", "soul progression", "fellowship", "Divine path", "grace", "acceptance", "light", "channel of love"]
 questions:
   - "How do I serve God within the structures of religion?"
   - "Does having a religious title make me more spiritual?"
   - "How do I carry a position of authority with humility?"
   - "How do I work with others who have different spiritual views?"
-  - "How do I accept God's will when it surprises me?"
+  - "How do I accept God's Will when it surprises me?"
   - "Can I serve God within a traditional church?"
-  - "How do I find joy in doing God's will even when it's unexpected?"
+  - "How do I find joy in doing God's Will even when it's unexpected?"
   - "What is the relationship between soul progression and religious roles?"
 related_messages: []
 audio_url: ""
@@ -52,8 +52,8 @@ A title does not automatically give soul progression but a title may reflect sou
 
 Yes there are times when you must all accept and work with the structures and rules of this world and your culture and country. Each soul is not immune to the demands of this world, yet within these conditions a soul can have great freedom and deep awareness and much Love. And it indeed does take humility to carry a title without seeking the recognition and the authority which it may contain. We ask you, my beloveds, to do this work in humility and grace, Love, to work with others, to sense how you are equals in the eyes of God, equally loved, equally precious. And you, my beloveds, are at that place of true understanding of this and indeed do you not see how this work flows, how your efforts in this regard become easy and fulfilling? A sure sign that this is God's Will and within the plan that God has for you.
 
-Walk in the Light, all of you, my beloveds, walk in the Light and know that there will be surprises upon your road, unexpected and beautiful and at times you will be asked to do what you have not anticipated. At times these chores and efforts may be things that you, within your minds, reject but when this is in the flow of God's Love and Will you will find joy in it and acceptance and a fulfilment of the purpose. To walk the Divine Path in Light and humility is to seek the Will of God and to humbly accept the Will of God and when you are asked to fulfil God's desire for you, to enact the chore, an action, you must comply with Love and joy and if this feeling does not come to you, you must pray and come to that realization of its truth and its purpose.
+Walk in the light, all of you, my beloveds, walk in the light and know that there will be surprises upon your road, unexpected and beautiful and at times you will be asked to do what you have not anticipated. At times these chores and efforts may be things that you, within your minds, reject but when this is in the flow of God's Love and Will you will find joy in it and acceptance and a fulfilment of the purpose. To walk the Divine Path in light and humility is to seek the Will of God and to humbly accept the Will of God and when you are asked to fulfil God's desire for you, to enact the chore, an action, you must comply with Love and joy and if this feeling does not come to you, you must pray and come to that realization of its truth and its purpose.
 
-God blesses all His children in many ways guiding them on their unique Paths, taking them on that journey that unfolds in the flow of His Love. And with the blessings of God's Love, your souls begin to recognize in a more conscious way what you are meant to do and the timing of this becomes clear and more elegant in its unfolding and enacting.
+God blesses all His children in many ways guiding them on their unique paths, taking them on that journey that unfolds in the flow of His Love. And with the blessings of God's Love, your souls begin to recognize in a more conscious way what you are meant to do and the timing of this becomes clear and more elegant in its unfolding and enacting.
 
-We are pleased with your efforts, all of your efforts, my beloveds, and we continue to support you and be with you in your prayers and while you live your lives day by day you step incrementally ever closer towards your Heavenly Father. And we feel great joy to see the Light within you glow brighter as the Love of God works its transformative powers upon you. Blessings to you, my beloveds, blessings to all the children, all those whom you love, all those within the orbit of your Light. Be a channel for the world, be an agent of change to bring harmony and peace, be with God always and we will be with you always in this great pursuit of healing, of transformation, of change, of Light. God bless you, your teacher Augustine has great love for each one of you. You are beautiful souls and you walk in Light. You are loved. God bless you.
+We are pleased with your efforts, all of your efforts, my beloveds, and we continue to support you and be with you in your prayers and while you live your lives day by day you step incrementally ever closer towards your Heavenly Father. And we feel great joy to see the light within you glow brighter as the Love of God works its transformative powers upon you. Blessings to you, my beloveds, blessings to all the children, all those whom you love, all those within the orbit of your light. Be a channel for the world, be an agent of change to bring harmony and peace, be with God always and we will be with you always in this great pursuit of healing, of transformation, of change, of light. God bless you, your teacher Augustine has great love for each one of you. You are beautiful souls and you walk in light. You are loved. God bless you.

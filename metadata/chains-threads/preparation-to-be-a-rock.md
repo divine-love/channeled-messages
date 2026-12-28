@@ -8,12 +8,12 @@
   Foundation, anchor: 2015-08-17-af-jesus, the premise at its most urgent.
   Great change is coming, "the storm is just upon the horizon," and the
   gathered must prepare themselves and prepare places of refuge, "those
-  lifeboats of Light for those who are caught in the storms," so that they can
+  lifeboats of light for those who are caught in the storms," so that they can
   be channels of Love through the chaos.
   Foundation section, beneath the anchor: 2015-06-29-af-confucius, the
   calm-before-the-storm call, redouble prayer, accelerate cleansing, release
   attachments, so that the storm finds the seeker clothed in the raiments of
-  Light and strong enough to serve.
+  light and strong enough to serve.
   Elaborations. 2016-05-12-af-alec-gaunt gives the readying a purpose the
   Foundation does not state, readiness to be sent, "pick up at a moment's
   notice and be guided to a place, a person, an opportunity," with "even

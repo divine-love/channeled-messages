@@ -14,15 +14,15 @@ message_type: ["Blessing"]
 description: >
   Confucius offers a beautiful prayer to the Heavenly Father on behalf of those
   gathered, asking that their burdens be lifted, that they be freed from the
-  shackles of earthly conditions, and that they be uplifted into glorious Light
-  and the joy of God's presence within.
+  shackles of earthly conditions, and that they be uplifted into glorious light
+  and the joy of God's Presence within.
 primary_subjects: "Prayer & Devotion"
 secondary_subjects:
   - "Joyful Living"
   - "Healing Through Prayer"
 people: []
 spirits: []
-keywords: ["prayer", "freedom", "joy", "burdens", "Light", "shackles", "earthly conditions", "uplifted", "God's presence", "circle", "blessing"]
+keywords: ["prayer", "freedom", "joy", "burdens", "light", "shackles", "earthly conditions", "uplifted", "God's Presence", "circle", "blessing"]
 questions:
   - "How do I pray to be freed from my burdens?"
   - "How do I find joy and lightness in my spiritual life?"
@@ -36,9 +36,9 @@ notes: ""
 essential_teachings: []
 door: >
   Prayer is not an obligation. It is the most direct path to freedom and joy
-last_edited: 2026-10-29
+last_edited: 2026-12-28
 ---
 
-Father, bless these thy children and lift their burdens that they may feel the glory and joy of your Love, that they may be light of heart, clear of mind, filled with Love within their souls. That those burdens of their flesh and of their spirits may be lifted. That in this circle they be uplifted into glorious Light. Father lift their burdens, free them from the shackles of these earthly conditions and bring them the joy of Your presence within.
+Father, bless these Thy children and lift their burdens that they may feel the glory and joy of Your Love, that they may be light of heart, clear of mind, filled with Love within their souls. That those burdens of their flesh and of their spirits may be lifted. That in this circle they be uplifted into glorious light. Father lift their burdens, free them from the shackles of these earthly conditions and bring them the joy of Your Presence within.
 
 My beloved, beloved souls, Confucius loves you, beloveds. God bless you. God bless you.

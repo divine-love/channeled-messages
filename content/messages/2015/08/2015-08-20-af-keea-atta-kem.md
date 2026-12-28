@@ -50,7 +50,7 @@ essential_teachings: []
 language: en
 excerpt: >
   Shall we go now to that place of deep peace, of stillness and Love where
-  God is with us and we are aware of His presence?
+  God is with us and we are aware of His Presence?
 door: >
   The place where God meets you is already within you. Go there again and
   again, until it becomes home.
@@ -62,4 +62,4 @@ God bless you, I am Keea Atta Kem. Yes, my beloveds, when you walk the Earth you
 
 My beloved, beautiful souls, come to know God in this way, trust in this journey within yourselves, pray for God to bring you to the sacred place within you where you and He will meet in loving communion and let the world, the troubles of the world, the conditions of the world fall away that you may be in Holy Communion, in loving rapport with your God. Feel this peace that passes all understanding, know this Love that is not like any other love. It is Divine; it is of God. Accept this Love within you and allow it to heal your soul, heal your hurts, heal your body, heal your spirit, and bring all into harmony and alignment and balance that your consciousness may truly be from that place of soul, that your perceptions and your awareness and your wisdom may come from that place of the soul.
 
-This is your goal, my dear and beloved brothers and sisters, to shift your consciousness from that of the human condition and your mind to that place of soul and God, for there all questions are answered, all hurts are healed, all fear is resolved, and all wisdom flows, and all Love envelops and infuses everything and every part of you. Shall we go there together, my beloveds? Shall we go now to that place of deep peace, of stillness and Love where God is with us and we are aware of His presence? Be with us, my beloveds, in that place. God bless you. I am Keea and I love you.
+This is your goal, my dear and beloved brothers and sisters, to shift your consciousness from that of the human condition and your mind to that place of soul and God, for there all questions are answered, all hurts are healed, all fear is resolved, and all wisdom flows, and all Love envelops and infuses everything and every part of you. Shall we go there together, my beloveds? Shall we go now to that place of deep peace, of stillness and Love where God is with us and we are aware of His Presence? Be with us, my beloveds, in that place. God bless you. I am Keea and I love you.

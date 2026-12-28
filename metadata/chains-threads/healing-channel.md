@@ -12,7 +12,7 @@
   does not take many souls to be in this beautiful condition."
   Elaborations, what makes the channel clear. 2015-03-27-af-andrew makes being
   healed within the precondition, "In order to be a clear channel of Love one
-  must be healed within to allow the love of God to do its work";
+  must be healed within to allow the Love of God to do its work";
   2016-02-10-af-confucius gives the working method, "pray for God to touch
   that soul through you," with the precondition, "Remember to nourish your
   soul foremost"; 2017-06-08-af-augustine gives the reason for healing

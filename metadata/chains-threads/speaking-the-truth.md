@@ -68,13 +68,13 @@
   Testimony, anchor: 2015-08-20-af-james-padgett, the medium of the
   foundational messages on his own fear, "I was afraid of what others thought
   of me. I was fearful for my career, my reputation, my standing in the
-  community because to hold up the Truth in this way is unusual," and "I must
+  community because to hold up the truth in this way is unusual," and "I must
   confess that my fears held me back to some degree," with the call he draws
   from it, "Can you walk boldly and say, Dear brothers and sisters, I have
-  something that may change your life, a simple Truth so profound that it can
+  something that may change your life, a simple truth so profound that it can
   change everything?"
   Witnesses. 2015-08-15-af-jesus, the moment to speak comes when people see
-  your peace and ask, "this will be your opportunity to speak the Truth";
+  your peace and ask, "this will be your opportunity to speak the truth";
   2016-04-12-af-moses marks where restraint ends, "there are times
   when a gross error, when those around you speak blatant error and express
   profound negativity, in these times you must confront error. In these times

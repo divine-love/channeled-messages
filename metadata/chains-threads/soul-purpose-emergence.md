@@ -75,9 +75,9 @@
   you from this understanding and knowledge"; 2015-10-26-af-faith-nyquist
   states the claim in its opening line, "every soul must take its unique
   journey, an enfoldment and an unfolding of his path and purpose... as the
-  soul becomes infused with the Father's Love and your Gifts emerge
+  soul becomes infused with the Father's Love and your gifts emerge
   accordingly"; 2015-12-14-af-augustine, "each soul is imbued with a great
-  purpose which is reflected by the many Gifts which God has given you," known
+  purpose which is reflected by the many gifts which God has given you," known
   through the soul enlivened by the Love; 2016-09-03-af-james has knowing what
   to do arrive as a by-product of the soul's growth, "what is necessary and
   required will be obvious as you look at the world through the eyes of your
