@@ -6,10 +6,10 @@ spirit_id: augustine
 spirit_name: Augustine
 medium: Al Fike
 location:
-  city: ""
-  region: ""
+  city: Cruise Ship
+  region: Caribbean
   country: ""
-gathering: ""
+gathering: "Eastern US/Caribbean Soul Awakening Tour"
 message_type: ["Teaching"]
 description: >
   Augustine teaches that humanity has been desensitized from childhood, its
@@ -52,10 +52,8 @@ door: >
   You were told you must clean yourself up before God will have you. Augustine says it is exactly the other way around.
 collections: ["Awakening Humanity", "Mind & Soul", "The Saints & Apostles Speak"]
 essential_teachings: ["Core Teaching"]
-notes: >
-  Received aboard a Caribbean cruise during the Eastern US and Caribbean Soul
-  Awakening Tour.
-last_edited: 2026-11-18
+notes: ""
+last_edited: 2026-12-28
 ---
 
 May God bless you, beloved students. I am your teacher, Augustine. I come to speak about the sensitivities that humanity carries in the world. In your western world, as you call it, your children are educated to the point where many of their intuitive capacities and sensitivities are trained away. They do not feel as they did as young children. They become immune to the feelings and perceptions that come with a sensitized soul living in the material world. Instead, this is overshadowed by intellect and discipline. Often, through their experiences as children interacting with one another, they desensitize each other with their actions.

@@ -19,6 +19,7 @@ secondary_subjects:
   - "Surrender to God's Will"
   - "Divine Plan & Timing"
   - "Circle of Light & Prayer Circles"
+  - "Teaching the Prayer Practice"
 people: []
 spirits: []
 keywords: ["Centers of Light", "perseverance", "obstacles", "God's Will", "material mind", "negotiation", "setbacks", "faith", "spirit assistance", "channels of love"]
@@ -35,11 +36,7 @@ related_messages: []
 audio_url: ""
 canonical_url: ""
 notes: >
-  Message opens with Faith praying directly to God on behalf of the group before
-  addressing them. Personally addressed to a group engaged in a specific effort
-  to establish or support a Center of Light at a distant location; questions
-  reframed universally. Faith discloses that during her Earth life she struggled
-  to be heard and acknowledged while doing God's work (see faith-nyquist.yml).
+  Faith speaks to a group working to support a Centre of Light far away.
 essential_teachings: ["Spirit Biography"]
 collections: []
 language: en
@@ -49,10 +46,10 @@ excerpt: >
   this road
 door: >
   God's Will cannot be thwarted. Keep going.
-last_edited: 2026-12-09
+last_edited: 2026-12-28
 ---
 
-Dear God, may you bless these earnest souls who come together from far and wide that have Your Love burning within their souls and desire to be Your channels of Love in this world. Bless them, keep them under Your cloak of protection with Your Loving Hand upon each beautiful soul in this circle and may Your Peace that passes all understanding be with them as they traverse this world, as they deal with the conditions in this world and help them to shed all that which is not in harmony with Your Love.
+Dear God, may You bless these earnest souls who come together from far and wide that have Your Love burning within their souls and desire to be Your channels of Love in this world. Bless them, keep them under Your cloak of protection with Your Loving Hand upon each beautiful soul in this circle and may Your Peace that passes all understanding be with them as they traverse this world, as they deal with the conditions in this world and help them to shed all that which is not in harmony with Your Love.
 
 My beloved souls, I am Faith and I love you and I have come to pray with you and ease your concerns regarding the future endeavours which you have all played a part and all are a part of these efforts to create Centers of Light in the world. And those whom you must deal with and negotiate with to bring about God's Will in a material way in this world, bring about dilemmas and consternation and great questions. It is not easy to bring Light into this world, a world filled with the concepts and constructs of the material mind lacking in soul perceptions and wisdom.
 

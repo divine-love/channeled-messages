@@ -11,6 +11,11 @@ catalogued with its date, the spirit who gave it, the medium who received it,
 the place where it was given, and the subjects it touches. You can see them
 all in one list on [[Browse|Browse All Messages]].
 
+**Square brackets** in a message hold words that the spirit did not say. They
+were added later, to supply a missing word, to describe a moment such as
+[laughter], or to show that a name has been left out, as in [name-removed]. A
+question mark inside them means that a word could not be heard clearly.
+
 **Spirits** holds a page for each spirit who has spoken here, gathering what
 is known of their lives in their own words. Everything on those pages is drawn
 from the messages themselves, not from history books, so where the record is

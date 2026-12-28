@@ -9,7 +9,7 @@ location:
   city: Gibsons
   region: BC
   country: Canada
-gathering:
+gathering: "Angel's Q&A Retreat January 2019"
 message_type: ["Guidance"]
 description: >
   Matthew closes a gathering of prayer and Q&A with gratitude, reminding the group that the answers to all their questions lie within their own awakening souls and that as they grow in God's Love, greater and higher truths will become available to them. He promises further gatherings and calls those connected to the circle to continue reaching for the highest.
@@ -29,8 +29,7 @@ questions:
 related_messages: []
 audio_url: ""
 canonical_url: "https://divinelovesanctuary.com/thank-you-for-your-efforts-in-prayer/"
-notes: >
-  Closing message of the January 2019 Gibsons gathering series.
+notes: ""
 essential_teachings: []
 language: en
 excerpt: >
@@ -38,7 +37,7 @@ excerpt: >
 door: >
   The answers are already inside you. The questions just haven't caught up with the soul yet.
 collections: ["The Saints & Apostles Speak"]
-last_edited: 2026-05-28
+last_edited: 2026-12-28
 ---
 
 I've come to thank you for your efforts in prayer, for all those who participated in this time together to receive messages of healing and love and truth. There will always be more to speak of, to teach about, to give in the way of answering the questions of the mind, but remember, beloved souls, the answers lie within you. The answers are there as you continue to awaken your souls and come to that place of conscious awakening, then truly many Truths will be available to you as you go to God, as you come to your own soul to commune with God.

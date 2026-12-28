@@ -1,77 +1,25 @@
 
 Made 2026-11-24. The rule: a reader sees a note only when it brings deeper understanding of the message. Everything else is recorded in another place, or it goes.
 
-Status, 2026-11-27: the 17 notes settled with the curator are done (listed at the end). Everything else waits for her review: mark up anything to change, and once she approves, the changes come as one zip built on her latest commit.
+Status, 2026-12-28: the notes settled with the curator are done (listed at the end). Everything else waits for her review: mark up anything to change, and once she approves, the changes come as one zip built on her latest commit.
 
 ## The count
 
 |Action|Notes|What happens|
 |---|---|---|
 |Keep|30|The note stays as it is, for readers|
-|Rewrite|138|The note stays for readers, in shorter, plainer words|
-|Move|9|What the note says goes into a field or a spirit or medium file, and the note goes|
-|Cut|120|Already recorded elsewhere, or not needed|
-|Your answer|8|Depends on something only you know|
+|Rewrite|133|The note stays for readers, in shorter, plainer words|
+|Move|8|What the note says goes into a field or a spirit or medium file, and the note goes|
+|Cut|119|Already recorded elsewhere, or not needed|
 
 Where a note says the same thing as another field (location, gathering, spirit, medium), or a spirit file already holds it, the note is simply cut. A few rewrites also carry a move or a question; those are marked.
 
 ## 1. Questions for you
 
-### Questions about several messages
+All settled 2026-12-28. The answers are in the messages, and the list is under Done.
 
-**January 2019 (2019-01-04 to 2019-01-30, Gibsons). The old notes speak of a gathering series and the consecration of a church as a Centre of Light. Did it have a name for the gathering field, and which church was it?**  
-Messages: 2019-01-04-af-augustine, 2019-01-05-af-mark, 2019-01-30-af-matthew
-
-**February 2019 cruise. 2019-02-23-af-confucius has gathering "Western Caribbean Cruise", but the 2019-02-18 messages from the same cruise have none. Should they carry it?**  
-Messages: 2019-02-18-af-andrew, 2019-02-18-af-augustine
-
-**2023-02-10-af-augustine has an empty location and gathering. The old note names the "Eastern US and Caribbean Soul Awakening Tour". Set that as the gathering? And what location?**  
-Messages: 2023-02-10-af-augustine
-
-- 2023-02-10-af-augustine: Received aboard a Caribbean cruise.
-
-**2019-04-06-af-yogananda. The old note says Yogananda's invitation to an unnamed member began a collaboration that later produced a book of his messages. Keep a reader note about the book (and name it?), or let it go?**  
-Messages: 2019-04-06-af-yogananda
-
-**Prayer check. 2016-06-06-af-john-the-beloved and 2016-09-12-af-jerome already have practice files, so their notes can go. 2015-11-09-af-faith-nyquist opens with Faith's prayer to God for the group and has no practice file. Shall I make one?**  
-Messages: 2015-11-09-af-faith-nyquist, 2016-06-06-af-john-the-beloved, 2016-09-12-af-jerome
-
-### Questions about one message
-
-**2015-03-29-af-confucius**, Answering the Call to Gather in Love  
-Old note: Confucius opens with a gentle comment about some present not understanding the courtesies of prayer, suggesting some Chinese attendees were unfamiliar with the circle's approach. He addresses two souls who have "journeyed far" - likely Al Fike and his partner. Delivered in New York, NY.  
-Question: The note guesses that some attendees were Chinese and new to the circle's way of prayer, and that the two who "journeyed far" were Al Fike and his partner. If you can confirm either, a reader note could say so; if not, cut.
-
-**2018-03-26-af-james**, Become the Winds of Change  
-Old note: James references "this dear and beloved soul, so new to this world" and "this little babe," suggesting a newborn or very young child was present in the circle.  
-Question: The note guesses that a newborn was present ("this little babe"). If you know one was, a reader note could say so; if not, cut.
-
-**2018-05-17-af-augustine**, 60/40 Soul Mind Guidance  
-Old note: Augustine is clarifying guidance he gave through this instrument a few days earlier, in which a 60/40 soul/mind ratio was apparently discussed.  
-Question: Augustine clarifies guidance he gave a few days earlier (the note guesses it was about a 60/40 soul and mind ratio). Is that earlier guidance in the archive? If so, a note can name it; if not, cut.
-
-**2018-07-07-af-aaron**, Angels Accompany All Who Seek God's Love  
-Old note: Aaron addresses "my dear and beloved sister" and "her dear sister," suggesting a close personal connection to at least one member of the circle. The context of "marks another step upon the path of life" suggests a birthday or similar milestone celebration.  
-Question: The note guesses at a birthday or similar occasion and a personal tie to one member. If you know the occasion, a reader note could say it; if not, cut.
-
-**2018-09-14-af-seretta-kem**, Awaken Others to the Purpose of Life  
-Old note: Delivered while the circle was attending what appears to be a spiritualist or psychic convention or seminar in Phoenix.  
-Question: The note guesses at "a spiritualist or psychic convention" in Phoenix. Was it the AREI conference named in 2018-09-15-af-augustine? If so: "Given while the circle was at the Afterlife Research and Education Institute (AREI) conference in Phoenix, Arizona."
-
-**2019-01-28-af-yogananda**, Divine Love Is Yours for the Asking  
-Old note: Yogananda opens by acknowledging a visit from his own teacher, referring to him as a great man and beautiful spirit of light, with a "(Sri ?)" notation in the source — likely Sri Yukteswar, Yogananda's guru. This has not been confirmed; details kept general.  
-Question: The source marks Yogananda's teacher "(Sri ?)". Is it Sri Yukteswar, who has a spirit file? If so: "The teacher Yogananda speaks of is Sri Yukteswar, his guru." If not, cut.
-
-**2019-03-29-af-mark**, Divine Love Brings Your Soul Nourishment Needed to Awaken  
-Old note: Delivered at the church in Burnaby, BC, of which Mark identifies himself as the guardian spirit.  
-Question: Is "the church in Burnaby" the First United Spiritualist Church? If so: "Received at the First United Spiritualist Church, Burnaby, BC, whose guardian spirit Mark says he is."
-
-### Other things found along the way
-
-- **A text question.** 2015-10-02-af-andrew: "the unfolding of His for the salvation of mankind" seems to be missing a word ("His Will" or "His Plan"). The old note flagged it and left it. Your call.
-- **Empty gathering fields.** 2015-08-15-af-augustine, 2015-08-15-af-jesus, 2015-08-15-af-mary, 2015-08-20-af-andrew and 2015-08-20-af-martin-luther had an empty gathering field. Settled 2026-12-27: a gathering is never made up from an old note. 2015-08-15-af-jesus is done, with "August 2015 Gibsons Retreat". The other four stay blank.
-- **An empty location.** 2023-02-10-af-augustine has no location at all (see the 2023 question above).
-- **Square brackets.** Several notes only explain that words in square brackets were added by the transcriber. One line on the site's How This Archive Is Organized page would cover them all, so those notes can go. Shall I draft it?
+- **Gatherings.** A gathering is never made up from an old note. 2015-08-15-af-augustine, 2015-08-15-af-mary, 2015-08-20-af-andrew and 2015-08-20-af-martin-luther stay blank. Only 2019-01-30-af-matthew is known to belong to the Angel's Q&A Retreat. The messages of 2019-02-21 to 2019-02-23 keep "Western Caribbean Cruise".
+- **Square brackets.** How This Archive Is Organized now explains them, so the notes that only explain brackets can go with the rest of section 5.
 
 ## 2. Keep as is
 
@@ -244,11 +192,6 @@ New: The recording begins partway through the message. "My beloved son" is Jesus
 Old: Augustine references 'our dear friend Faith' as having given instruction — Faith appears to be another spirit communicator.  
 New: The "Faith" Augustine speaks of is Faith Nyquist, who spoke to the circle the same day (2015-09-27-af-faith-nyquist).
 
-**2015-10-02-af-andrew**, Trust That God's Will Is Unfolding  
-Old: Personally addressed to a specific woman ("beloved daughter") and small group dealing with a situation involving obstruction at a particular institution or place. Questions reframed universally. "What is meant in the unfolding of His for the salvation of mankind" (paragraph 3) appears to have a missing word; likely "His Will" or "His Plan" — flagged but not corrected without permission.  
-New: Andrew speaks to one woman and a small group facing opposition at a particular place.  
-Also: TEXT: "the unfolding of His for the salvation of mankind" seems to be missing a word ("His Will" or "His Plan"). Your call, in chat.
-
 **2015-10-12-af-augustine**, The Difference Between the Material Mind and the Soul Mind  
 Old: Delivered in response to a question asked before the message about the difference between the material mind and the soul mind.  
 New: Given in answer to a question about the difference between the material mind and the soul mind.
@@ -260,10 +203,6 @@ New: Faith speaks to a particular group about their own concerns, among them a s
 **2015-11-02-af-seretta-kem**, Seretta Kem Speaks to a Beginners Group  
 Old: Delivered to a beginners group. Personally addressed in part to a specific woman preparing to travel; questions reframed universally.  
 New: Given to a beginners' group. Part of it is spoken to one woman preparing to travel.
-
-**2015-11-09-af-faith-nyquist**, Persist in Your Faith in Bringing about Centers of Light in the World  
-Old: Message opens with Faith praying directly to God on behalf of the group before addressing them. Personally addressed to a group engaged in a specific effort to establish or support a Center of Light at a distant location; questions reframed universally. Faith discloses that during her Earth life she struggled to be heard and acknowledged while doing God's work — see faith-nyquist.yml.  
-New: Faith opens with a prayer to God for the group, then speaks to those working to support a distant Centre of Light.
 
 **2015-11-09-af-francis-of-assisi**, Healing for This Precious World Is Required  
 Old: Francis opens by describing a personal moment with the medium in his garden, noting the beauty of his creative work there.  
@@ -597,14 +536,6 @@ New: Carries on from 2018-11-28-af-augustine; Augustine opens, "I wish to add to
 Old: Yogananda explains he was drawn to the gathering by the group's loving conversation about him. Addressed to two men. Questions reframed universally.  
 New: Yogananda came because the group had been talking lovingly about him.
 
-**2019-01-04-af-augustine**, Nurturing This Centre of Light Will Open Many Doors in the Future  
-Old: Delivered to a group gathered to make a commitment to serve a specific church as a Centre of Light. Augustine describes this as the beginning of a project with worldwide outreach.  
-New: Given to a group gathered to commit themselves to serving a church as a Centre of Light.
-
-**2019-01-05-af-mark**, Bring the Blessing of Divine Love to This Sanctuary  
-Old: Continuation of the January 4-5 gathering series centred on the consecration of a church as a Centre of Light. Mark references Jesus having already consecrated the space.  
-New: Given at the consecration of a church as a Centre of Light. Mark says Jesus had already consecrated the space.
-
 **2019-01-08-af-matthew**, Matthew's Message of Reassurance to the Group  
 Old: Delivered to an online Circle of Light connected to Fitzroy Falls, NSW. The source document includes a "Lattice Collection" tag, indicating this message belongs in the Lattice of Light thematic collection.  
 New: Given to an online Circle of Light linked to Fitzroy Falls, NSW.
@@ -665,10 +596,6 @@ New: The recording begins partway through the message.
 **2019-03-03-mc-keea-atta-kem**, Seek the Counsel of Your Soul  
 Old: Received through Maureen Cardoso during an online Circle of Light with participants praying together from their respective homes.  
 New: Received during an online Circle of Light, with those taking part praying from their own homes.
-
-**2019-04-06-af-yogananda**, Your Gifts Are Opening  
-Old: A conversational message with a sitter's questions interleaved, as published. Yogananda extends an invitation to an unnamed member of the group to develop a writing rapport with him for the purpose of correcting and completing his published teachings. This invitation marks the origin of a collaboration that later produced a book of Yogananda's messages.  
-New: A conversation, with a sitter's questions set between Yogananda's answers.
 
 **2019-04-08-jw-yogananda**, Realms of Light  
 Old: Received in the circle following the passing of Kay Dunbar, mother of a circle member. The parenthetical within the message is the medium's note identifying the companion message received the same day through Maureen Cardoso, in which Mary speaks on behalf of the departed, catalogued as 2019-04-08-mc-mary. The "dear one just stated" refers to that message.  
@@ -807,7 +734,6 @@ The note goes. The reason is given so you can catch any you would keep.
 - **2019-01-28-af-albert-einstein**: same day or same gathering; dates and the gathering field show it; the message itself says it. Old: Einstein references Augustine by name. Delivered at the same gathering as 2019-01-28-af-augustine and 2019-01-28-af-matthew-2.
 - **2019-01-28-af-matthew**: a correction to the text or title; GitHub's history keeps it. Old: Location in source given as "Gibson, BC" — standardised to "Gibsons, BC."
 - **2019-01-28-af-matthew-2**: the message itself says it. Old: Matthew indicates this message opens a Q&A session, closing with "I await your questions, beloved souls." He references a prior teaching about the Pentecost and the conditions required to receive that level of Divine Love inflowing.
-- **2019-01-30-af-matthew**: closing message of the January 2019 series; the gathering field would show it once the series has a name. Old: Closing message of the January 2019 Gibsons gathering series.
 - **2019-01-30-af-seretta-kem**: the message itself says it. Old: Seretta Kem opens by referring to a prior teaching by "the beloved Master" on mediumship.
 - **2019-02-12-af-osho-bhagwan**: the spirit file already has it; the message itself says it. Old: Osho Bhagwan's message in the archive; his spirit file was created from it. He states he has not yet entered the Celestial Spheres and speaks as a soul still seeking Divine Love. He closes by noting that the instrument's mind was reluctant to allow him to speak, but his soul permitted it.
 - **2019-02-15-af-matthew**: a summary; the description does this. Old: Matthew gives a first-person eyewitness account of the Pentecost, describing it as those present experienced it.
@@ -837,3 +763,23 @@ Changed 2026-11-27, with last_edited set to that date:
 - **2016-09-04-af-john-the-beloved**
 
 Also done: the 2015-08-13-af-augustine fact added to mediums/al-fike.yml; a duplicate last_edited line removed from 2016-03-12-af-faith-nyquist; em dashes removed from the descriptions of 2015-08-14-af-james, 2015-08-20-af-confucius and 2015-08-27-af-mark.
+
+Changed 2026-12-28, with last_edited set to that date:
+
+- **2015-10-02-af-andrew**
+- **2015-11-09-af-faith-nyquist**, with a practice file for its prayer
+- **2018-03-26-af-james**
+- **2018-05-17-af-augustine**
+- **2018-07-07-af-aaron**
+- **2018-09-14-af-seretta-kem**
+- **2019-01-04-af-augustine**
+- **2019-01-05-af-mark**
+- **2019-01-28-af-yogananda**
+- **2019-01-30-af-matthew**
+- **2019-03-29-af-mark**
+- **2019-04-06-af-yogananda**
+- **2023-02-10-af-augustine**, with its location and gathering
+
+Gathering only, with the note still to be reviewed: 2019-01-04-af-mark, 2019-01-04-af-matthew, 2019-02-18-af-andrew and 2019-02-18-af-augustine.
+
+Done before: 2015-03-29-af-confucius (its note is empty) and 2015-08-15-af-jesus.

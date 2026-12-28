@@ -46,11 +46,9 @@ related_messages:
 audio_url: ""
 canonical_url: "https://divinelovesanctuary.com/your-gifts-are-opening/"
 notes: >
-  A conversational message with a sitter's questions interleaved, as
-  published. Yogananda extends an invitation to an unnamed member of the
-  group to develop a writing rapport with him for the purpose of correcting
-  and completing his published teachings. This invitation marks the origin of
-  a collaboration that later produced a book of Yogananda's messages.
+  Yogananda invites one member of the group to write with him, to correct and
+  complete the teachings he gave on Earth. Their work together later became a
+  book of his messages.
 essential_teachings: ["Historical"]
 language: en
 excerpt: >
@@ -59,7 +57,7 @@ excerpt: >
 door: >
   The teacher whose books guided millions returns with one correction: the path he wrote down was missing its greatest Truth.
 collections: ["Letters from History"]
-last_edited: 2026-07-11
+last_edited: 2026-12-28
 ---
 
 I am here, Yogananda. My son, there are steps that need to be taken for us to establish rapport and communication together. You must take time, say a prayer, open yourself up to my presence. Think of me, think of my connection with you and my love for you. Allow me to come close. But most of all, take some time, dedicate some time to be with me and to try to be open to the communications that we have already experienced and will intensify. As we make this rapport together and bring this truth of my teachings and understanding of God to paper, it will be simple. Yes, like any venture in the beginning, it may not be perfect or easily obtained, but with practice and effort we will have a good working relationship.

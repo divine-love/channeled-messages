@@ -9,7 +9,7 @@ location:
   city: Gibsons
   region: BC
   country: Canada
-gathering:
+gathering: "FUSC Strategic Planning Retreat January 2019"
 message_type: ["Guidance"]
 description: >
   Augustine addresses a group making a commitment to nurture a small church as a Centre of Light, revealing that beneath its humble surface something tremendous is germinating. He teaches that this place of light will become a shelter for many during the great changes ahead, and that this small step of commitment will ignite a chain of doors, gifts, and outreach that will spread around the world in ways none present can yet imagine.
@@ -39,7 +39,8 @@ related_messages:
 audio_url: ""
 canonical_url: "https://divinelovesanctuary.com/nurturing-this-center-of-light-will-open-many-doors-in-the-future/"
 notes: >
-  Delivered to a group gathered to make a commitment to serve a specific church as a Centre of Light. Augustine describes this as the beginning of a project with worldwide outreach.
+  Given to a group gathered to commit themselves to serving their church, the
+  First United Spiritualist Church, Burnaby, BC, as a Centre of Light.
 essential_teachings: []
 language: en
 excerpt: >
@@ -47,7 +48,7 @@ excerpt: >
 door: >
   A small church. Humble participants. And beneath it, something tremendous already germinating.
 collections: ["Service & Mission", "Awakening Humanity", "The Saints & Apostles Speak"]
-last_edited: 2026-10-29
+last_edited: 2026-12-28
 ---
 
 I am your teacher Augustine. The pace of change in your world is quickening, beloved souls and the pace of change within your own lives is following suit, quickening as well. Many blessings are coming to you, each one of you, in order to bolster your efforts to serve humanity and to adjust to the coming times, the shifts and changes that are manifesting in your world.

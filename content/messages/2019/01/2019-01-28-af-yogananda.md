@@ -19,7 +19,7 @@ secondary_subjects:
   - "Natural Love Path vs Divine Love Path"
   - "Circle of Light & Prayer Circles"
 people: []
-spirits: []
+spirits: ["sri-yukteswar"]
 keywords: ["fountainhead", "living waters", "India", "materialism", "spiritual tradition", "innocence", "soul awakening", "immersion", "light", "Divine Love"]
 questions:
   - "How do I open my heart and soul to receive God's Love in prayer?"
@@ -31,10 +31,7 @@ related_messages: []
 audio_url: ""
 canonical_url: "https://divinelovesanctuary.com/divine-love-is-yours-for-the-asking/"
 notes: >
-  Yogananda opens by acknowledging a visit from his own teacher, referring to
-  him as a great man and beautiful spirit of light, with a "(Sri ?)" notation in
-  the source, likely Sri Yukteswar, Yogananda's guru. This has not been
-  confirmed; details kept general.
+  The teacher Yogananda speaks of is Sri Yukteswar, his guru.
 essential_teachings: []
 language: en
 excerpt: >
@@ -43,7 +40,7 @@ excerpt: >
 door: >
   One of the great yogis of the twentieth century has come to tell you that what he taught on Earth was only the beginning of what he now knows.
 collections: ["Letters from History"]
-last_edited: 2026-12-09
+last_edited: 2026-12-28
 ---
 
 I am Yogananda. Indeed my teacher did come to visit you dear son. He was a great man and still is a beautiful spirit of light [Sri ?]. He plowed many spiritual fields in my country of origin, a place where spiritual understanding was much more prevalent than in the Western world. Unfortunately, even my country seems to have come to the Western thought, the material thought. Many are giving up these old ways of living their lives closer to the spirit than the material and this saddens me. It saddens me that the entire world seems so consumed with material thinking and doing, leaving behind understandings that are deeper and of God.

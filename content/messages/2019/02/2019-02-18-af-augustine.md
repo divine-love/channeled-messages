@@ -9,7 +9,7 @@ location:
   city: Cruise Ship
   region: Florida
   country: United States of America
-gathering:
+gathering: "Soul Awakening Tour Eastern US 2019"
 message_type: ["Teaching"]
 description: >
   Augustine teaches that God assigns an angel to each soul earnest in seeking Divine Love, but that to know this presence one must set aside the preconceptions and barriers of the mind and perceive through the faculties of the soul and heart. He explains that this awareness cannot be forced and unfolds uniquely for each person, so no one can tell another exactly how it will be. He encourages the circle to support one another against the loneliness of the path, and reminds them that while they cannot place this blessing within another soul, they may be channels of love who clear the way.
@@ -48,7 +48,7 @@ excerpt: >
 door: >
   The angels are already with you. You miss them because you keep listening with your mind instead of your soul.
 collections: ["The Saints & Apostles Speak"]
-last_edited: 2026-10-29
+last_edited: 2026-12-28
 ---
 
 … Wherever there are those who have an interest and a desire to pursue this gift of Divine Love, we will be with you, beloved souls. We will be with you for God assigns an angel to each soul that is earnest in their efforts to receive this gift of Love. Now for you to know us you must put aside your preconceptions, your mental expectations and barriers, and allow our presence to be felt and known by the senses that are not of the mind and the physical but of the soul and the heart. We will be with you clearly and powerfully in your life. But it is within your will and desire to be open and receptive to this new awareness and presence in your life. This cannot be forced. It is a growing awakening that comes with the blessing of God's Love.
