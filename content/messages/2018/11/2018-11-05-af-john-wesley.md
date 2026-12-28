@@ -44,14 +44,11 @@ related_messages:
   - 2019-03-14-af-jesus
 audio_url: ""
 canonical_url: "https://divinelovesanctuary.com/speak-up-for-truth-and-change/"
-notes: >
-  Message contains a personal address to a specific individual in the circle:
-  "especially you my son who I have been close to often." John Wesley provides
-  significant biographical and spiritual detail; see spirit file notes.
+notes: ""
 essential_teachings: ["Historical", "Spirit Biography"]
 language: en
 excerpt: >
-  The road is straight and narrow, unadorned and clear as to its direction.
+  the road is straight and narrow, unadorned and clear as to its direction.
 door: >
   John Wesley reformed a church but never found the highest truth; now from
   the Celestial Kingdom he asks who will carry what he could not.
@@ -59,7 +56,7 @@ collections:
   - "Letters from History"
   - "Awakening Humanity"
   - "Service & Mission"
-last_edited: 2026-10-29
+last_edited: 2026-12-28
 ---
 
 I am John Wesley and I am happy that this individual has accepted my presence and is able to speak the words which I wish to convey. I am now an inhabitant of the Celestial Kingdom and in order to do so, many of my attitudes and ideas had to be changed and reconstructed within the Truth of Divine Love. This happens to many of us who pass into spirit. We must rethink everything because the spiritual planes are so different, and the options and possibilities of life are widened substantially in these higher planes of existence.

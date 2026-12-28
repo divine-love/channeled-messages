@@ -8,7 +8,7 @@ Status, 2026-12-28: the notes settled with the curator are done (listed at the e
 |Action|Notes|What happens|
 |---|---|---|
 |Keep|30|The note stays as it is, for readers|
-|Rewrite|133|The note stays for readers, in shorter, plainer words|
+|Rewrite|115|The note stays for readers, in shorter, plainer words|
 |Move|8|What the note says goes into a field or a spirit or medium file, and the note goes|
 |Cut|119|Already recorded elsewhere, or not needed|
 
@@ -62,21 +62,9 @@ Old note, then the new note a reader would see.
 Old: The body's reference "(*See comment at end)" also appears in the published source, but no comment follows there; the referenced comment is not present in the published text.  
 New: The words "(*See comment at end)" are in the published source too, but no comment follows them there.
 
-**2015-01-05-af-mary**, The Desires of Your Soul to Be in the Light  
-Old: Message begins mid-sentence, suggesting it is a partial transcription: '…Yes, I am Mary.' Opening text preserved as received.  
-New: The recording begins partway through the message.
-
-**2015-03-23-af-goldie**, Trust God to Lead You to Solid Ground  
-Old: Delivered in New York, NY on the same day as 2015-03-23-af-augustine. Goldie addresses one man in the circle personally.  
-New: Goldie speaks to one man in the circle.
-
 **2015-03-27-af-confucius**, You Are All Members of a Family  
 Old: Delivered in New York, NY on the same day as 2015-03-27-af-andrew, to a larger and more diverse gathering. Confucius promises to return to speak again during the gathering.  
 New: Given to a larger gathering, of many backgrounds.
-
-**2015-05-18-af-isaiah**, The Breath of God  
-Old: Message begins mid-sentence, indicating the opening portion was not captured in the transcript.  
-New: The recording begins partway through the message.
 
 **2015-06-12-af-faith-nyquist**, Do Not Lose Faith in God's Plan  
 Old: Message addressed to a specific individual concerning a specific ministry situation. Questions reframed universally per archive convention.  
@@ -113,10 +101,6 @@ New: A birthday blessing for Al Fike.
 **2015-07-27-af-augustine**, Guidance Regarding the Retreat That Is about to Take Place  
 Old: Third message in preparation for the upcoming international retreat. Related to 2015-07-06-af-augustine and 2015-07-21-af-augustine which also address retreat preparation.  
 New: Given as the circle prepared for a coming retreat that would gather souls from around the world.
-
-**2015-08-13-af-goldie**, Feel the Warmth of God's Love  
-Old: Goldie references specific individuals in the circle by name and circumstance; questions reframed universally.  
-New: Goldie speaks to members of the circle by name.
 
 **2015-08-13-af-jesus**, I Too Encountered Difficulty in Teaching This Simple Truth  
 Old: This is one of the most personally addressed messages in the archive. Jesus speaks at length to several specific individuals in the gathering, each addressed as "daughter" or "son," affirming their unique gifts and purpose. Questions reframed universally. Part of the August 13, 2015 pre-retreat series.  
@@ -176,10 +160,6 @@ Old: Delivered at the close of the August 2015 Gibsons Retreat. Augustine opens 
 New: Augustine opens by answering the medium, who had felt that a blessing given during the retreat had been withdrawn.  
 Also: The diet detail is left out as personal; tell me if you want it kept.
 
-**2015-08-31-af-seretta-kem**, The World Is Changing and Needs Many Souls in Service to God's Will  
-Old: Message opens with a reference to the medium being in physical pain, which Seretta Kem uses as a teaching moment about the soul's influence over the body.  
-New: Seretta Kem opens from the medium's physical pain at the time, to teach about the soul's influence over the body.
-
 **2015-09-21-af-confucius**, Continue to Seek the Truth and Express the Gifts of Your Soul  
 Old: First paragraph addressed personally to a specific individual in the circle whose name has been redacted in the transcript. Questions reframed universally.  
 New: The opening paragraph is spoken to one person, whose name is left out of the transcript.
@@ -212,10 +192,6 @@ New: Francis opens by speaking of a moment with the medium in the medium's garde
 Old: Alec references the group having been researching his history and family, suggesting some members had been studying the Padgett Messages legacy. He describes himself as family to those on the Divine Love path.  
 New: Alec speaks of the circle having looked into his life and family.
 
-**2015-11-16-af-goldie**, Be Joyful and Do Not Let the Worries of the World Affect You  
-Old: Message begins mid-sentence (".... and I am with you"), suggesting the opening was not captured in the transcript.  
-New: The recording begins partway through the message.
-
 **2015-11-23-af-professor-salyards**, Professor Salyards Affirms the Truth Spoken by King Solomon  
 Old: Delivered immediately after 2015-11-23-af-solomon, explicitly confirming Solomon's teaching. Professor Salyards identifies himself as having written essays through James Padgett, referring to the Padgett messages — a foundational body of Divine Love channeled writings received in the early 20th century.  
 New: Professor Salyards speaks right after 2015-11-23-af-solomon and confirms its teaching.
@@ -227,10 +203,6 @@ New: Given in answer to a question from the group about creating Centres of Ligh
 **2015-11-25-af-white-cloud**, Be Warriors of Light  
 Old: Delivered at what appears to be a long-established prayer circle in West Vancouver, referred to as "this place, this refuge" and "a beacon of Light for many, many years." White Cloud identifies himself as a lifelong guide to Barbara, the host of the circle, and states he also watches over Al Fike. White Cloud refers to God as the "Great White Spirit," reflecting his Indigenous spiritual tradition.  
 New: Given at Barbara's prayer circle in West Vancouver, "a beacon of Light for many, many years". White Cloud calls God the "Great White Spirit".
-
-**2015-11-28-af-alec-gaunt**, Walk in the World as Loving Channels to One Another  
-Old: Message begins mid-sentence ("... and I too wish to add my love"), suggesting it followed another message not captured in the transcript.  
-New: The recording begins partway through the message.
 
 **2015-11-28-af-seretta-kem**, Healing Merkaba  
 Old: Message received after the prayer circle created a healing merkaba. Editor's note in source: 'This message came through after our prayer circle created a healing merkaba.' See content/practices/healing-merkaba.md for instructions. Source: http://new-birth.net/healing_circle.htm  
@@ -247,10 +219,6 @@ New: Alec opens by speaking of a soul the group was praying for.
 **2015-12-27-af-confucius**, Awakening of the Soul Mind  
 Old: Confucius opens by noting he has been with "the dear soul and the soul that is transitioning into spirit," indicating a specific person near death was being prayed for in this gathering.  
 New: Given while the gathering prayed for a person close to death, the "soul that is transitioning into spirit".
-
-**2016-01-16-af-jesus**, Blessed Are You Who Seek to Be a Channel of Love  
-Old: Recording begins mid-sentence, suggesting the opening of the message was not captured.  
-New: The recording begins partway through the message.
 
 **2016-01-18-af-mary**, Mary Will Be with You in Your Prayers  
 Old: Partial transcription with several inaudible gaps marked by ellipses; text preserved as received. Given during a visit to pray with a particular soul.  
@@ -309,10 +277,6 @@ New: Brother Mandus speaks especially to one woman serving at the World Healing 
 Old: Faith's father-in-law, referred to at the opening ("my father-in-law is very pleased"), is Brother Mandus (Mandus Nyquist); Brother Mandus channelled a message to the same circle the same day, 2016-06-27-af-brother-mandus.  
 New: The "father-in-law" Faith speaks of is Brother Mandus, who spoke to the same circle that day (2016-06-27-af-brother-mandus).
 
-**2016-07-04-af-francis-of-assisi**, Love Is the True Currency of Life  
-Old: Message opens mid-sentence ('…I am Francis') suggesting the recording began partway through.  
-New: The recording begins partway through the message.
-
 **2016-07-25-af-seretta-kem**, Power of Prayers Multiplied in Healing Circles  
 Old: The recording was truncated at the start; the opening identification "[I am Seretta Kem]" was supplied by the transcriber.  
 New: The recording begins partway through the message. The opening "[I am Seretta Kem]" was added by the transcriber.
@@ -336,10 +300,6 @@ New: Given after those present had talked over a visit from someone who held his
 **2016-09-03-af-mary**, Love Brings Resolution to Disturbances  
 Old: The message begins without self-identification and responds to a situation already known to those present, concerning a person referred to only as "the daughter"; no name appears in the source.  
 New: Mary speaks to a situation those present already knew, about a person called only "the daughter".
-
-**2016-09-06-af-mary**, You Will Be Healed  
-Old: The opening two paragraphs are addressed to two individuals present, called only "beloved daughter" and "my son"; no names appear in the source.  
-New: The opening two paragraphs are spoken to two people present, a daughter and a son.
 
 **2016-09-08-af-jesus**, You Are My Disciple Here  
 Old: The message is addressed throughout to one man, called only "my beloved brother" and "my son"; no name appears in the source. Jesus refers to "my beloved brother and sister" sent to support him, also unnamed.  
@@ -386,11 +346,6 @@ New: Augustine spoke in a strong voice, as his opening line says.
 Old: Care speaks of her soulmate, Rev. Jimbeau Walsh, as "my dear, beloved Jim whom I am close to always".  
 New: "Jim" is Rev. Jimbeau Walsh, Care's soulmate.
 
-**2016-12-07-af-augustine**, Be Fully with God in Your Prayers  
-Old: Augustine opens by referring to a blessing Jesus, "Our Master," had just given the circle, believed to be 2016-12-07-af-jesus. He also refers to the circle's prayer bowl, in which the names of those to be prayed for are written and placed.  
-New: Augustine opens by speaking of a blessing Jesus had just given the circle (2016-12-07-af-jesus), and of the circle's prayer bowl, where the names of those to be prayed for are placed.  
-Also: The old note said "believed to be" for the Jesus message; confirm it is the one.
-
 **2016-12-21-af-jesus**, I Come to Take Your Burdens  
 Old: Received in the Christmas season; "this time" in the message refers to it.  
 New: "This time" is the Christmas season.
@@ -398,10 +353,6 @@ New: "This time" is the Christmas season.
 **2017-02-12-af-augustine**, The Power of Simultaneous Prayer Creates a Lattice of Light  
 Old: Praying simultaneously with Gemma's group in Swansea, Wales.  
 New: The circle prayed at the same time as Gemma's group in Swansea, Wales.
-
-**2017-05-11-af-jesus**, Jesus Speaks of the Pentecost  
-Old: Message appears incomplete — ends mid-sentence without a closing blessing, suggesting the transcription was cut short. Jesus also speaks personally about the crucifixion and his appearances to the disciples afterward, offering a first-person account of events surrounding the Pentecost.  
-New: The transcript ends partway through a sentence.
 
 **2017-05-18-af-goldie**, Goldie's Enthusiasm and Encouragement  
 Old: The transcript opens with the medium's framing, which is not part of the message: "Goldie comes in laughing, bringing great joy!"  
@@ -433,14 +384,6 @@ New: Given in answer to a question from the circle about the Bible's teaching th
 **2018-05-04-af-yogananda**, A Great Journey Awaits  
 Old: Yogananda addresses one individual in the circle as "my son" and "my beloved friend," referring to the invitation to visit India given in an earlier message (2017-10-25). References to music, song, and the role of minstrel suggest this person is a musician.  
 New: Yogananda speaks to one man, of the invitation to India he gave in 2017-10-25-af-yogananda.
-
-**2018-05-10-af-gandhi**, Change Comes One Soul at a Time  
-Old: Gandhi speaks in the first person about his Earth life, his passing into spirit, and his ongoing growth in the Light of God's Love. He confirms that on passing his joy and sense of fulfillment overflowed and his rewards were great. The group had been contemplating the conditions of India and the world's inequities before this message was given.  
-New: Before the message the group had been thinking about the conditions of India and the world's inequities.
-
-**2018-06-04-af-augustine**, Transitioning from Mind to Soul  
-Old: Augustine opens by responding to a specific question from someone in the circle about confusion and conflicting inner states during spiritual growth.  
-New: Given in answer to a question about confusion and conflicting feelings during spiritual growth.
 
 **2018-06-09-af-john-the-beloved**, Seek to Know God Through Love  
 Old: Received in the same circle as 2018-06-09-af-matthew, addressed to a gathering that includes newcomers from afar.  
@@ -480,10 +423,6 @@ Old: Received at First United Spiritualist Church, Burnaby, BC. Keea Atta Kem sa
 New: Received at First United Spiritualist Church, Burnaby, BC.  
 Also: Her Egypt and Ramses facts are already in her spirit file.
 
-**2018-11-05-af-john-wesley**, Speak Up for Truth and Change  
-Old: Message contains a personal address to a specific individual in the circle: "especially you my son who I have been close to often." John Wesley provides significant biographical and spiritual detail; see spirit file notes.  
-New: Part of the message is spoken to one man, "especially you my son who I have been close to often".
-
 **2018-11-14-af-seretta-kem**, Open Your Minds and Souls to God's Guidance  
 Old: Message addressed to three specific individuals gathered in Sydney, including a reference to "your beloved brother" continuing a prayer vigil there. Seretta Kem describes the group's efforts as creating a node of light and portal of light in Sydney for future use. Questions reframed for universal applicability.  
 New: Seretta Kem speaks to three people gathered in Sydney.
@@ -511,10 +450,6 @@ New: Given to two men after a healing session. Matthew speaks of a local prayer 
 **2018-11-21-af-gandhi**, Encouragement to Continue With Plans  
 Old: Message addressed to a small group of souls on a prayer mission in Sydney. Gandhi refers to their upcoming travel plans and encourages flexibility in following God's guidance.  
 New: Gandhi speaks to a small group on a prayer mission in Sydney, about their coming travels.
-
-**2018-11-25-af-michael**, An Invitation to a Beginners Group in Fitzroy Falls  
-Old: Delivered to a beginners group in Fitzroy Falls, NSW, Australia. Michael opens by acknowledging a specific woman present whom he has been working with, noting she is not fully aware of his presence. Message ends mid-sentence ("pour upon you") suggesting the transcript is incomplete.  
-New: Given to a beginners' group in Fitzroy Falls, NSW. Michael opens by speaking of a woman present whom he has been working with, though she is not fully aware of him. The transcript ends partway through a sentence.
 
 **2018-11-26-af-jesus**, Clarification on the Existence of Jesus  
 Old: Jesus references a specific individual known to the group who channels in his name but does so with what Jesus calls a "disconnect of understanding." Details kept general; questions reframed universally. Significant doctrinal disclosures: Jesus confirms he will never return in the flesh, identifies himself as the first to enter the Celestial Kingdom, and teaches that spirit impersonation is widespread and often unintentional.  
@@ -584,14 +519,6 @@ New: The medium framed the message with two notes of her own, which are not part
 **2019-02-18-af-augustine**, Be Receptive to God and the Celestial Angels  
 Old: Delivered while the circle was travelling aboard a cruise ship off Florida. The recording begins after Augustine had started speaking; the message opens mid-sentence, marked by a leading ellipsis.  
 New: Delivered while the circle was travelling aboard a cruise ship off Florida. The recording begins partway through the message.
-
-**2019-02-23-af-confucius**, May You Come to Know God's Blessings  
-Old: Message begins mid-sentence ('.... be with you beloved souls'), indicating the opening was not captured in the recording.  
-New: The recording begins partway through the message.
-
-**2019-02-24-af-andrew**, Each Uses Their Gifts to Help Each Other Heal  
-Old: Delivered in Homosassa Springs, Florida. Message begins mid-sentence ('.... this beloved son'), indicating the opening was not captured in the recording.  
-New: The recording begins partway through the message.
 
 **2019-03-03-mc-keea-atta-kem**, Seek the Counsel of Your Soul  
 Old: Received through Maureen Cardoso during an online Circle of Light with participants praying together from their respective homes.  
@@ -779,6 +706,26 @@ Changed 2026-12-28, with last_edited set to that date:
 - **2019-03-29-af-mark**
 - **2019-04-06-af-yogananda**
 - **2023-02-10-af-augustine**, with its location and gathering
+
+Shortened or cut after her review, 2026-12-28, with last_edited set to that date:
+
+- **2015-05-18-af-isaiah**
+- **2015-08-13-af-goldie**, note cut
+- **2015-08-31-af-seretta-kem**, note cut
+- **2015-11-16-af-goldie**
+- **2015-11-28-af-alec-gaunt**
+- **2016-01-16-af-jesus**
+- **2016-07-04-af-francis-of-assisi**
+- **2016-09-06-af-mary**
+- **2016-12-07-af-augustine**
+- **2017-05-11-af-jesus**, note cut
+- **2018-05-10-af-gandhi**, note cut
+- **2018-11-05-af-john-wesley**, note cut
+- **2018-11-25-af-michael**
+- **2019-02-23-af-confucius**
+- **2019-02-24-af-andrew**
+
+Found already done: 2015-01-05-af-mary, 2015-03-23-af-goldie and 2018-06-04-af-augustine.
 
 Gathering only, with the note still to be reviewed: 2019-01-04-af-mark, 2019-01-04-af-matthew, 2019-02-18-af-andrew and 2019-02-18-af-augustine.
 

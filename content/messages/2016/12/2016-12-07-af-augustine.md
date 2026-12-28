@@ -47,19 +47,18 @@ related_messages:
 audio_url: ""
 canonical_url: ""
 notes: >
-  Augustine opens by referring to a blessing Jesus, "Our Master," had just
-  given the circle, believed to be 2016-12-07-af-jesus. He also refers to the
-  circle's prayer bowl, in which the names of those to be prayed for are
-  written and placed.
+  Augustine opens by speaking of a blessing Jesus had just given the circle
+  (2016-12-07-af-jesus), and of the circle's prayer bowl, where the names of
+  those to be prayed for are placed.
 essential_teachings: []
 language: en
 excerpt: >
   Prayer cannot and should not be a burden nor should it be a distraction. It
-  is an expression of your soul.
+  is an expression of your soul
 door: >
   Your communion with God is not selfish. It is what God craves.
 collections: ["The Saints & Apostles Speak"]
-last_edited: 2026-10-19
+last_edited: 2026-12-28
 ---
 
 Our Master has given you a powerful blessing. He brings his love to encourage you upon your journey and in your efforts to work together in light. It is indeed good to pray for others, to give your loving support to many and have we not provided you with a vehicle to pray for others in the form of the prayer bowl? In this way you may write down their names, bring them into your consciousness and put them within this vessel.

@@ -35,17 +35,16 @@ related_messages:
 audio_url: ""
 canonical_url: "https://divinelovesanctuary.com/may-you-come-to-know-gods-blessings/"
 notes: >
-  Message begins mid-sentence ('.... be with you beloved souls'), indicating the
-  opening was not captured in the recording.
+  The recording begins partway through the message.
 essential_teachings: []
 language: en
 excerpt: >
-  May you come to know the deep blessings of God, the wonderment of His
+  may you come to know the deep blessings of God, the wonderment of His
   blessings that is in your soul.
 door: >
   The blessing you are hoping to receive is already in your soul. Confucius only asks that you come to know it.
 collections: ["Healing Path"]
-last_edited: 2026-07-03
+last_edited: 2026-12-28
 ---
 
 .... be with you beloved souls. As you continue to journey forth in the world, may you come to know the deep blessings of God, the wonderment of His blessings that is in your soul. I continue to bring healing to you, beloveds, to strengthen your bodies, to help you as you navigate the challenges of this world. May God bless you deeply, profoundly, joyfully, within your own souls. God bless you, I am Confucius.
