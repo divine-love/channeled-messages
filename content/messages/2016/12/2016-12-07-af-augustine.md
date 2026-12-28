@@ -53,8 +53,7 @@ notes: >
 essential_teachings: []
 language: en
 excerpt: >
-  Prayer cannot and should not be a burden nor should it be a distraction. It
-  is an expression of your soul
+  Prayer cannot and should not be a burden nor should it be a distraction.
 door: >
   Your communion with God is not selfish. It is what God craves.
 collections: ["The Saints & Apostles Speak"]

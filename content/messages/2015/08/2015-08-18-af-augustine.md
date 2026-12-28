@@ -12,12 +12,11 @@ location:
 gathering: "August 2015 Gibsons Retreat"
 message_type: ["Teaching"]
 description: >
-  Augustine closes the retreat with a rich teaching on the spiritual path,
-  urging the gathering to read the retreat messages again and again, plumb
-  the depths of their souls, put God first in all things, and take
-  responsibility for their choices. He assures them that the Light built
-  within the soul lasts for all eternity and is worth every effort and
-  sacrifice the path requires.
+  Augustine gives the retreat a rich teaching on the spiritual path, urging
+  the gathering to read the retreat messages again and again, plumb the depths
+  of their souls, put God first in all things, and take responsibility for
+  their choices. He assures them that the Light built within the soul lasts
+  for all eternity and is worth every effort and sacrifice the path requires.
 primary_subjects: "Faith & Trust"
 secondary_subjects:
   - "Soul Awakening"
@@ -54,7 +53,7 @@ door: >
 collections:
   - "Awakening Humanity"
   - "The Saints & Apostles Speak"
-last_edited: 2026-10-29
+last_edited: 2026-12-28
 ---
 
 It is your teacher Augustine. You have been given much in these past days together, much in guidance and much in blessings. Your souls shine with the Love that you have received, and this will carry you forward and assist you in your soul's progression and the unfolding of those faculties of the soul which are ignited by this Love. Each of you will receive transcripts of these messages that were given in these past days. I ask you to read these messages again and again for I promise that every time you read this information you will glean something new from it. There is much in these messages, much in the words we have spoken and it takes time for the soul to bring forth into the consciousness of your mind the significance of these words and the depth of what is shared by the angels.

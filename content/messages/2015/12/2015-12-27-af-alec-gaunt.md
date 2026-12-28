@@ -38,9 +38,9 @@ notes: ""
 essential_teachings: []
 language: en
 excerpt: >
-  It opens the floodgates for much to come through you to others and it is your
-  mind that restricts this, my beloveds, it is your mind and much of that is
-  based in fear and ignorance
+  It opens the floodgates for much to come through you to others and it is
+  your mind that restricts this, my beloveds, it is your mind and much of that
+  is based in fear and ignorance…
 door: >
   Fear and wilfulness are the locks. Love is the key. Your soul has always known this.
 collections: []

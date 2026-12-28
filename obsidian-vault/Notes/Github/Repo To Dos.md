@@ -6,7 +6,15 @@ Message notes don't appear on website
 
 # Excerpts in the spirit's words
 
-- Make every excerpt in the spirit's words an exact quote of the message (decided 2026-12-11). Plan and full list: the project doc `claude/excerpt-review.md`. First the `schema.md` ruling (and whether an excerpt in my own voice stays allowed), then a validator check, then the fixes in batches.
+The rule (2026-12-28, now in `schema.md`): the spirit's own words, copied exactly from one unbroken passage. Choose whole sentences where possible; where a sentence is cut, put an ellipsis (…) at the cut end. The full lists are in the project doc `claude/excerpt-review.md`.
+
+- [ ] Go through the other excerpts in the repo and bring each to the rule: 294 messages on 2026-12-28.
+    - 163 where only the punctuation or capitals differ from the message
+    - 30 with the exact words, but a sentence cut without an ellipsis
+    - 82 that reword the message
+    - 19 that join separate passages
+- [ ] Give an excerpt to the 54 messages that have none.
+- [ ] When those are done, add a check to `validate_messages.py` that each excerpt is the message's exact words.
 
 # Messages with no chains log entry
 

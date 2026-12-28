@@ -47,7 +47,7 @@ language: en
 excerpt: >
   It is not as others have said that they must first cleanse all of these
   conditions before they are able to know their soul or receive the great gift
-  of God's Love. Rather, the contrary is true.
+  of God's Love.
 door: >
   You were told you must clean yourself up before God will have you. Augustine says it is exactly the other way around.
 collections: ["Awakening Humanity", "Mind & Soul", "The Saints & Apostles Speak"]

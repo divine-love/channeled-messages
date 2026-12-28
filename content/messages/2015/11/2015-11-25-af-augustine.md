@@ -37,9 +37,8 @@ notes: ""
 essential_teachings: []
 language: en
 excerpt: >
-  when you find resistance, when it is difficult and convoluted and complex
-  you must wait, continue to pray and to put your good intentions towards
-  these efforts
+  For the power of prayer along with the power of Love can accomplish much in
+  this world, it will overcome much and will bring harmony to many situations.
 door: >
   When the door stays shut, pray harder. God's Will cannot ultimately be blocked.
 collections: ["Service & Mission", "The Saints & Apostles Speak"]

@@ -59,7 +59,7 @@ essential_teachings: []               # OPTIONAL. Use sparingly. Values: "Core T
 
 language: en                           # REQUIRED. Language code (ISO 639-1). Default is "en" for English.
 
-excerpt: >                             # OPTIONAL. Short pull quote or highlight. Aim for under 200 characters.
+excerpt: >                             # OPTIONAL. The spirit's exact words, one unbroken passage; an ellipsis (…) where a sentence is cut. Aim for under 200 characters.
   Evocative pull quote from the message text.
 
 door: >                                # OPTIONAL. One or two sentences distilling the transformative insight. Max 300 characters. No em dashes.

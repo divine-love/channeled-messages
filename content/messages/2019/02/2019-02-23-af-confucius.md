@@ -39,8 +39,8 @@ notes: >
 essential_teachings: []
 language: en
 excerpt: >
-  may you come to know the deep blessings of God, the wonderment of His
-  blessings that is in your soul.
+  As you continue to journey forth in the world, may you come to know the deep
+  blessings of God, the wonderment of His blessings that is in your soul.
 door: >
   The blessing you are hoping to receive is already in your soul. Confucius only asks that you come to know it.
 collections: ["Healing Path"]

@@ -12,7 +12,11 @@ location:
 gathering: August 2015 Gibsons Retreat
 message_type: ["Teaching"]
 description: >
-  Augustine closes the August 2015 Gibsons Retreat with a teaching on soul discernment and the human condition, urging the group to sustain their spiritual alignment through prayer and disciplined choice as they return home. He teaches that souls attuned to God become channels of Divine Love and agents of change in a world in desperate need.
+  Augustine teaches the group about soul discernment and the human condition,
+  urging them to sustain their spiritual alignment through prayer and
+  disciplined choice as they return home. He teaches that souls attuned to God
+  become channels of Divine Love and agents of change in a world in desperate
+  need.
 primary_subjects: "Discernment & Truth-Seeking"
 secondary_subjects:
   - "Mind vs Soul Conflict"
@@ -42,7 +46,8 @@ essential_teachings: []
 collections: ["Service & Mission", "The Saints & Apostles Speak"]
 language: en
 excerpt: >
-  God will insulate you from the human condition if you are willing to be attuned to Him in ways that you have been attuned to God in these past days.
+  …God will insulate you from the human condition if you are willing to be
+  attuned to Him in ways that you have been attuned to God in these past days.
 door: >
   Discern God's voice from the human condition and no storm will unsettle you.
 last_edited: 2026-12-28

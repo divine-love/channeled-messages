@@ -44,7 +44,7 @@ essential_teachings: []
 language: en
 excerpt: >
   If each of you did one thing, committed to one thing, you will bring greater
-  Light into this world
+  Light into this world…
 door: >
   God is not asking for everything at once; He is asking for one thing,
   done in love, with everything you have.

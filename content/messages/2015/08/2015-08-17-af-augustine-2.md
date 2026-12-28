@@ -12,11 +12,11 @@ location:
 gathering: "August 2015 Gibsons Retreat"
 message_type: ["Blessing"]
 description: >
-  Augustine joyfully closes the August 2015 Gibsons Retreat, releasing
-  participants to celebrate together and affirming that they have made a
-  great contribution to bringing Divine Love truth to the world. He
-  encourages them to strengthen their bonds, lean on one another, and
-  carry forward the fellowship and light they have found together.
+  Augustine releases the participants of the August 2015 Gibsons Retreat to
+  celebrate together, affirming that they have made a great contribution to
+  bringing Divine Love truth to the world. He encourages them to strengthen
+  their bonds, lean on one another, and carry forward the fellowship and light
+  they have found together.
 primary_subjects: "Circle of Light & Prayer Circles"
 secondary_subjects:
   - "Teaching & Sharing the Message"
@@ -42,8 +42,8 @@ excerpt: >
   Although you are never alone, now you know there are others upon this
   world who walk with you in Love.
 door: >
-  The retreat is over but the fellowship is not; you leave with brothers
-  and sisters who will walk beside you for the rest of the journey.
+  You do not walk this road alone. You have brothers and sisters beside you
+  for the rest of the journey.
 collections: ["The Saints & Apostles Speak"]
 last_edited: 2026-12-28
 ---

@@ -50,7 +50,8 @@ notes: >
 essential_teachings: []
 language: en
 excerpt: >
-  You are the emissaries of truth, spoken not in words but in light and love.
+  As you walk these halls, you are the emissaries of truth, spoken not in
+  words but in light and love.
 collections: []
 door: >
   You are the emissaries of truth, spoken not in words but in light and love

@@ -48,7 +48,8 @@ essential_teachings: []
 language: en
 excerpt: >
   But you have the advantage of knowing this now in your youth. Imagine what
-  you can do with this truth of God's Love
+  you can do with this truth of God's Love, how it will help you, how it has
+  helped all of those here in this circle.
 collections: []
 door: >
   A grandmother you never met can know your struggles and love you through

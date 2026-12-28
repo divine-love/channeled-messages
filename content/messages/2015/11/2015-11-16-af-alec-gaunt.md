@@ -41,8 +41,9 @@ canonical_url: "https://divinelovesanctuary.com/do-not-hide-away-but-express-you
 notes: ""
 essential_teachings: []
 excerpt: >
-  if you hide away, if you keep all to yourselves you inhibit your own growth,
-  your own expression of yourselves in the world
+  For if you hide away, if you keep all to yourselves you inhibit your own
+  growth, your own expression of yourselves in the world, which leads to many
+  blessings, my beloveds, not only for you but for many others.
 door: >
   Hiding your gifts is not humility. It is withholding blessings from those who
   need them.

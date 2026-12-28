@@ -33,7 +33,8 @@ notes: ""
 essential_teachings: []
 language: en
 excerpt: >
-  Within this gift of Love comes Truth. Within your souls there is a great repository of Truth that, given time and the continued alignment of your soul and your mind, will come to the fore of your consciousness.
+  Within this gift of Love comes Truth. Within your souls there is a great
+  repository of Truth…
 door: >
   The answers are already inside you. The questions just haven't caught up with the soul yet.
 collections: ["The Saints & Apostles Speak"]

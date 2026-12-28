@@ -53,7 +53,8 @@ essential_teachings: ["Core Teaching"]
 language: en
 excerpt: >
   The will of man usurps the Will of God. The imaginings and ideas of men
-  create falsehoods and misinterpretations of the laws and Love of God
+  create falsehoods and misinterpretations of the laws and Love of God and His
+  workings and creation.
 collections: ["Letters from History"]
 door: >
   The true church is not a building or a label. It is people seeking God's

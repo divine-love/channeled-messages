@@ -48,7 +48,7 @@ notes: ""
 essential_teachings: ["Historical", "Spirit Biography"]
 language: en
 excerpt: >
-  the road is straight and narrow, unadorned and clear as to its direction.
+  …the road is straight and narrow, unadorned and clear as to its direction.
 door: >
   John Wesley reformed a church but never found the highest truth; now from
   the Celestial Kingdom he asks who will carry what he could not.

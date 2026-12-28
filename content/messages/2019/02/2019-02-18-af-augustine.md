@@ -44,7 +44,8 @@ notes: >
 essential_teachings: []
 language: en
 excerpt: >
-  Allow our presence to be felt and known by the senses that are not of the mind and the physical but of the soul and the heart.
+  …allow our presence to be felt and known by the senses that are not of the
+  mind and the physical but of the soul and the heart.
 door: >
   The angels are already with you. You miss them because you keep listening with your mind instead of your soul.
 collections: ["The Saints & Apostles Speak"]

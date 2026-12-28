@@ -47,7 +47,7 @@ notes: ""
 essential_teachings: []
 excerpt: >
   God will work through you, my beloveds, and you will walk as a Light, a
-  beacon in the world. Trust in this, walk in faith
+  beacon in the world.
 door: >
   The world's need for souls in service is urgent, and you already have what it takes.
 last_edited: 2026-12-28

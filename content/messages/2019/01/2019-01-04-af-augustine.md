@@ -44,7 +44,9 @@ notes: >
 essential_teachings: []
 language: en
 excerpt: >
-  Beneath the superficial is something tremendous and beautiful that is beginning to germinate within this place. What will come of this will surprise all of you.
+  …beneath the superficial is something tremendous and beautiful that is
+  beginning to germinate within this place. What will come of this will
+  surprise all of you.
 door: >
   A small church. Humble participants. And beneath it, something tremendous already germinating.
 collections: ["Service & Mission", "Awakening Humanity", "The Saints & Apostles Speak"]

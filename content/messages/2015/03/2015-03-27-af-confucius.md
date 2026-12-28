@@ -40,9 +40,9 @@ notes: ""
 essential_teachings: []
 language: en
 excerpt: >
-  Allow yourselves the opportunity to be open to this, to put aside your
-  judgments and fears, to be as little children, bathing in these beautiful
-  waters of God's Love
+  Share with one another your longings and your thoughts, your prayers and
+  your love and in this you will all receive blessings of healing and comfort
+  and love.
 collections: []
 door: >
   Set down your judgments and fears for a while. Come to God's Love as simply

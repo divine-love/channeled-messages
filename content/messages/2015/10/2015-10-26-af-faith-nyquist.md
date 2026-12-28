@@ -41,8 +41,7 @@ collections: []
 language: en
 excerpt: >
   It is not for you to correct this, it is for you to show Truth within
-  yourselves and who you are in the world, to be an example. It is for God to
-  lead them into the Light
+  yourselves and who you are in the world, to be an example.
 door: >
   Belief is of the mind. Love is of the soul. Only one of them changes anything.
 last_edited: 2026-12-28

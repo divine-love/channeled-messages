@@ -38,7 +38,7 @@ essential_teachings: []
 collections: []
 language: en
 excerpt: >
-  the soul is drawn and takes precedence with those who are willing to allow
+  …the soul is drawn and takes precedence with those who are willing to allow
   this, who feel their souls and feel themselves being lifted up by God to a
   place of Light.
 door: >

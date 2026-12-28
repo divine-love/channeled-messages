@@ -42,8 +42,7 @@ notes: >
   the same day (2015-09-27-af-faith-nyquist).
 essential_teachings: []
 excerpt: >
-  do not allow your mind to countermand what your souls know, my beloveds.
-  Allow that deep knowing to be your anchor and your guide
+  And do not allow your mind to countermand what your souls know, my beloveds.
 door: >
   The fog that obscures your soul is not permanent. Love is already clearing it.
 collections: ["The Saints & Apostles Speak"]

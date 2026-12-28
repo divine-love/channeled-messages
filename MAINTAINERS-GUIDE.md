@@ -212,7 +212,7 @@ The top part is the **front matter**: the catalogue information, written by the 
 **The fields a reader meets first:**
 
 - **description**: what the message is about, in the curator's words.
-- **excerpt**: one passage of the spirit's own words, copied exactly.
+- **excerpt**: one passage of the spirit's own words, copied exactly. Choose whole sentences where possible; where a sentence is cut, an ellipsis (…) goes at the cut end.
 - **door**: one or two spare sentences by the curator that open the message to a newcomer, within 300 characters.
 - **questions**: questions a seeker might type into a search, which this message answers.
 - **subjects, collections, essential_teachings**: where the message is filed.
