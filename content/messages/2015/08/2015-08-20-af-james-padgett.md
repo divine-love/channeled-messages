@@ -61,10 +61,10 @@ excerpt: >
 door: >
   The truth you carry is needed, and the world cannot hear it if you keep it to yourself.
 collections: ["Letters from History", "Service & Mission"]
-last_edited: 2026-10-18
+last_edited: 2026-12-28
 ---
 
-Beloved souls, I am Padgett, James Padgett. I have been asked to speak to you and it is my honor and privilege to do so in this gathering of beautiful souls. The Light that you have created by your presence and prayers is tremendous. It reverberates far out into the spheres of spirit. It creates a place where many spirits are drawn and seek the Light. You do a great service, my friends, in your prayers, in your efforts to reach the highest, to reach for God's Love.
+Beloved souls, I am Padgett, James Padgett. I have been asked to speak to you and it is my honour and privilege to do so in this gathering of beautiful souls. The Light that you have created by your presence and prayers is tremendous. It reverberates far out into the spheres of spirit. It creates a place where many spirits are drawn and seek the Light. You do a great service, my friends, in your prayers, in your efforts to reach the highest, to reach for God's Love.
 
 Many of you know me and some do not know of me. Many years ago I was used by spirit to communicate the Truths of the Divine Love, to bring them into our era in a clear and understandable way, written through automatic writing. And I produced through the help of spirit many, many pages of information. And these pages exist still today and have been copied and printed and collated into volumes of books that are available to those who ask and desire to receive and read in order to further their knowledge of soul growth and the laws pertaining to Divine Love and the laws pertaining to the worlds of spirit and the worlds of the Celestial Kingdom.
 

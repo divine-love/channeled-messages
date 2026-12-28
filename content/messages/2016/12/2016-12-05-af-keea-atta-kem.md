@@ -58,7 +58,7 @@ excerpt: >
 door: >
   The world has studied everything but the soul. That research is yours.
 collections: ["Prism of the Soul", "Mind & Soul", "Service & Mission"]
-last_edited: 2026-10-18
+last_edited: 2026-12-28
 ---
 
 It is Keea Atta Kem.
@@ -87,6 +87,6 @@ Yes, you live in the material world, this is a given, and yet you begin to under
 
 Blessings to you my beloveds, I am Keea and I am with you often and I guide some of you here and I am a teacher and I will continue to teach you, if you have ears to listen and a heart and a desire to know truth. May the Father’s Love find a constant inflowing into your souls. May you feel that closeness with God that overshadows all things within you and within your lives, to know that connection as the mainstay and foundation of your life, to feel his love burning within you, burning away the clouds of misunderstanding and error and bringing the clarity and beauty of God’s truth embodied within your being, expressed through you as an instrument of God’s Love and truth and healing for the world.
 
-Beloved souls, you are truly loved, you have much to give and you will give as you grow more intensely, more beautifully to those whom you will encounter in this world. The world awaits your wisdom; it awaits God’s truth. Fulfill God’s desire that this truth and wisdom will come with simple clarity and powerful revelation and beautiful, gentle, reassuring and comforting words of beauty and truth and grace.
+Beloved souls, you are truly loved, you have much to give and you will give as you grow more intensely, more beautifully to those whom you will encounter in this world. The world awaits your wisdom; it awaits God’s truth. Fulfil God’s desire that this truth and wisdom will come with simple clarity and powerful revelation and beautiful, gentle, reassuring and comforting words of beauty and truth and grace.
 
 God bless you, Keea loves you, Keea loves you, God bless you.

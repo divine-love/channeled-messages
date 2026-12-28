@@ -1,6 +1,6 @@
 ---
 message_id: 2016-06-27-af-brother-mandus
-title: "You Will Fulfill Your Mandate to Be a Channel of Love at My Home"
+title: "You Will Fulfil Your Mandate to Be a Channel of Love at My Home"
 date: 2016-06-27
 spirit_id: brother-mandus
 spirit_name: "Brother Mandus"
@@ -13,7 +13,7 @@ gathering: ""
 message_type: ["Guidance"]
 description: >
   Brother Mandus, founder of the World Healing Crusade in Blackpool, England,
-  speaks to members of the circle who have been serving at his organisation,
+  speaks to members of the circle who have been serving at his organization,
   assuring them that despite opposition and mental obstacles, God's Will to use
   them as channels of Divine Love at his house will manifest, and that what is
   needed is not a strong personality but a humble, prayerful, soul-centred
@@ -26,13 +26,13 @@ secondary_subjects:
   - "Spirit Testimony & Personal Story"
 people: []
 spirits: []
-keywords: ["Brother Mandus", "World Healing Crusade", "World Healing Centre", "Blackpool", "England", "New Thought", "healing organisation", "open door", "God's Will", "humble servant", "opposition", "mind vs soul", "lifeboats", "coming storm", "mandate"]
+keywords: ["Brother Mandus", "World Healing Crusade", "World Healing Centre", "Blackpool", "England", "New Thought", "healing organization", "open door", "God's Will", "humble servant", "opposition", "mind vs soul", "lifeboats", "coming storm", "mandate"]
 questions:
   - "How do I persevere in God's work when others oppose or obstruct it?"
   - "Does God's Will prevail even when human resistance seems to block it?"
   - "What does God need from those who serve in a healing ministry?"
   - "Why is humility more powerful than a strong personality in spiritual work?"
-  - "How do I know if I am meant to serve in a particular place or organisation?"
+  - "How do I know if I am meant to serve in a particular place or organization?"
   - "How do I trust God's Will when I can only see obstacles with my mind?"
   - "What are the lifeboats God is preparing for the coming storm?"
   - "How does soul-centred ministry differ from mind-centred ministry?"
@@ -42,25 +42,21 @@ related_messages:
 audio_url: ""
 canonical_url: "https://divinelovesanctuary.com/you-will-fulfill-your-mandate-to-be-a-channel-of-love-at-my-home/"
 notes: >
-  Brother Mandus addresses the circle with particular focus on one woman ('my
-  daughter') who has been serving at the World Healing Centre in Blackpool,
-  England, his organisation. His surname Nyquist may connect him to Faith
-  Nyquist; to be confirmed if addressed in future messages. Message opens
-  mid-sentence ('…. to receive the benediction') suggesting the recording began
-  partway through.
+  "My house" is the World Healing Centre in Blackpool, England, which Brother
+  Mandus founded. The recording begins partway through the message.
 essential_teachings: ["Spirit Biography", "Historical"]
 language: en
 excerpt: >
   For it does not require a personality, a strong man or woman to be exemplary
   of some image concocted by our cultures. No, it requires a soul earnest,
-  simple, clear and loving, close to God
+  simple, clear and loving, close to God…
 collections: ["Letters from History"]
 door: >
   What is needed is not a strong personality but a humble, prayerful soul.
-last_edited: 2026-12-09
+last_edited: 2026-12-28
 ---
 
-…. to receive the benediction of God's Great Love, I am Brother Mandus and I come because, my daughter, of your service to my house and because of all of your connections and desires to serve though this channel in that far off place. And I come to reassure you that the door still remains open for God to work through all of you to bring Light to my country, to bring Truth of God's Love into the rooms and hallways of that place. Yes, the door remains open and though with your minds you see many obstacles and judgements directed towards you, towards all of you, I would say that the time fast approaches when the tables will be turned and that door which is opened will allow you to walk through and do God's work there.
+…. to receive the benediction of God's Great Love, I am Brother Mandus and I come because, my daughter, of your service to my house and because of all of your connections and desires to serve though this channel in that far off place. And I come to reassure you that the door still remains open for God to work through all of you to bring Light to my country, to bring Truth of God's Love into the rooms and hallways of that place. Yes, the door remains open and though with your minds you see many obstacles and judgments directed towards you, towards all of you, I would say that the time fast approaches when the tables will be turned and that door which is opened will allow you to walk through and do God's work there.
 
 Yes, this is God's Will. This continues to be God's Will and though there are those who wish to thwart God's Will and twist the mandate of this organization to their own ends that they may comply with an intellectual goal and understanding of this spiritual work, oh, how in error they are. How they have closed their eyes to Truth and feel justified in so many ways to expound upon their own personal views and speculations as to the flow of God's Love and Healing and how it requires that simple understanding, that soulful desire of a soul imbued with God's Love.
 
@@ -72,7 +68,7 @@ To be humble and loving, to be clear and strong in your faith is what is require
 
 So my friends, do not lose heart. Do not be discouraged. Do not assume that all is lost or there is nothing to gain for there is still before you a great opportunity, an open door, a possibility that God's Will will manifest in this great house and will draw in many, many souls who feel compelled, who are in need, who can support and contribute to this work.
 
-You will see. You will see, my beloved brothers and sisters. Yes, much work to be done and you follow in good faith and you trust in your God's Will and God reaches to you and in this partnership, in this mutual understanding. So much will be accomplished because you put aside your willful human natures and made a choice to follow your soul's desire, which understands God's Will. You will manifest this in ever purer Light as you grow in this Love, as you grow within your souls, as you continue to commit to the flow of God's Love and Will.
+You will see. You will see, my beloved brothers and sisters. Yes, much work to be done and you follow in good faith and you trust in your God's Will and God reaches to you and in this partnership, in this mutual understanding. So much will be accomplished because you put aside your wilful human natures and made a choice to follow your soul's desire, which understands God's Will. You will manifest this in ever purer Light as you grow in this Love, as you grow within your souls, as you continue to commit to the flow of God's Love and Will.
 
 My friends, I am joyful. I see the possibilities. I understand now far more clearly God's Will and I support your efforts wholeheartedly with love, with my prayers and my keen desire, which originates from my soul, that you be in that place, that you work, that you open further doors, that you take up the reins and guide this place to greater service far beyond what you can imagine at this time, far beyond …. the unfolding of a wondrous journey. The unfolding of the transformation of this world in accordance to God's plan for the salvation of mankind. You are a part of this. You will be a necessary link in this great chain of events that will unfold in surprising and dynamic ways, and the world will turn and listen to what you have to say, for you will speak for the Heavenly Father. You will speak the Truth. You will bring manifestations affirming and confirming these Truths and others will join you in this great effort that the world may be transformed.
 

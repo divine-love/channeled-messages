@@ -12,7 +12,7 @@ location:
 gathering: ""
 message_type: ["Teaching"]
 description: >
-  Matthew calls the prayer circle to recognise the vast spiritual deprivation
+  Matthew calls the prayer circle to recognize the vast spiritual deprivation
   of humanity and their own call to service, urging them to live the truth of
   God's Love with each breath and declare it boldly to a world of souls who do
   not even know they have a soul.
@@ -53,10 +53,10 @@ collections:
   - "Awakening Humanity"
   - "Service & Mission"
   - "The Saints & Apostles Speak"
-last_edited: 2026-10-29
+last_edited: 2026-12-28
 ---
 
-I am Matthew. Yes, you see with your material eyes and know with your material mind many of the inequities and darkness within the world. But I tell you what you see is merely a shadow of what is your world. Millions upon millions of souls are lost in your world, beloveds, and are unable to grasp the Truth that God loves them, that their souls may come to know God. They do not even know that they have a soul. They do not understand what a soul is, the capacities and beauty of the soul, this most holy of gifts given to humanity, to all your brothers and sisters in this world and the next. This great blessing filled with so much potential and ability to come to know God is almost universally ignored by many in your cultures. The pursuit of the material, the fear of not having enough, the desire for ever more of the material benefits of this world become the focus of most. This leads to a great detriment of the soul. A terrible longing is within each soul, beloveds. A longing to be released from the constrictions of the mind that they may come to know their true purpose and ability to be with God. The darkness continues, the ignorance and the accumulation of so many lost souls in your world who are unable to grasp these simple truths that you know and practice.
+I am Matthew. Yes, you see with your material eyes and know with your material mind many of the inequities and darkness within the world. But I tell you what you see is merely a shadow of what is your world. Millions upon millions of souls are lost in your world, beloveds, and are unable to grasp the Truth that God loves them, that their souls may come to know God. They do not even know that they have a soul. They do not understand what a soul is, the capacities and beauty of the soul, this most holy of gifts given to humanity, to all your brothers and sisters in this world and the next. This great blessing filled with so much potential and ability to come to know God is almost universally ignored by many in your cultures. The pursuit of the material, the fear of not having enough, the desire for ever more of the material benefits of this world become the focus of most. This leads to a great detriment of the soul. A terrible longing is within each soul, beloveds. A longing to be released from the constrictions of the mind that they may come to know their true purpose and ability to be with God. The darkness continues, the ignorance and the accumulation of so many lost souls in your world who are unable to grasp these simple truths that you know and practise.
 
 Beloveds, can you not see that you are each needed to teach these truths, to show the way so that all the beauty and wonderment of the soul may be released from their prisons and given the key that will unlock this door? Yes, many will not hear you. Many cannot fathom what you speak of no matter how simple your words, how direct is your message. Often many fear God and many do not know or believe in the existence of God. So they walk alone in the world with the idea that they are indeed alone and that their life and existence in your world is the only thing that does exist. All the beauty and the wonderment, the awarenesses and revelations, the comfort and the joy that can come with the awakened soul is unknown and ignored by so many.
 

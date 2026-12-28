@@ -113,7 +113,7 @@
   to others, to many places in the world, to many peoples, many who are
   connected to each one, many who are in need";
   2019-02-06-af-francis-of-assisi states the argument strongly without
-  developing it, "Prayer can change conditions. Prayer can change the behavior
+  developing it, "Prayer can change conditions. Prayer can change the behaviour
   of those who violate and are in ignorance and error."
   Witnesses, prayer for one person. 2016-09-03-af-mary aims
   intercession at one named person with protection rather than awakening as

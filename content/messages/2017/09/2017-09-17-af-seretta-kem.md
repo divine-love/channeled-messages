@@ -29,7 +29,7 @@ secondary_subjects:
   - "Supporting One Another"
 people: []
 spirits: []
-keywords: ["distance", "pooling", "spiritual resources", "harmony", "many gifts", "commitment", "expectations", "willful desires", "apprentice", "travel", "groups of three", "support from home", "missions", "India", "trepidation", "skepticism", "every means for success", "discipline", "deep listening", "restrictions", "foundation"]
+keywords: ["distance", "pooling", "spiritual resources", "harmony", "many gifts", "commitment", "expectations", "wilful desires", "apprentice", "travel", "groups of three", "support from home", "missions", "India", "trepidation", "skepticism", "every means for success", "discipline", "deep listening", "restrictions", "foundation"]
 questions:
   - "Can a Direct Voice circle include people who are far away?"
   - "Why does a spiritual group need harmony to develop its gifts?"
@@ -60,7 +60,7 @@ door: >
   You are praying for one gift. God is working on many, and the greatest of
   them is the Love that makes the rest possible.
 collections: ["Service & Mission", "Prism of the Soul"]
-last_edited: 2026-12-10
+last_edited: 2026-12-28
 ---
 God bless you, beloved souls. I greet you, my daughter (L), who has come to share in this blessing and prayer.
 
@@ -72,7 +72,7 @@ So your venture has many possibilities and benefits. Yes, you focus on one thing
 
 So do not limit your expectations, beloved souls, but allow freely for God to have His hand within this work, to listen intently and with Love. Dear Heavenly Father, allow whatever is manifested to do so unrestricted and without limitations, with Love and trust and faith.
 
-Now when you are at that place where you will travel in this world, bringing these gifts forward, touching many souls as God's channels [of] His Love, you must give over your expectations and willful desires to God. Allow His plan to manifest through each one of you, and do not hold back. Joyfully move forward and trust in joyful recognition that you are doing God's work in this world and you are assisting the angels that you continue to grow as an apprentice in the work of an angel.
+Now when you are at that place where you will travel in this world, bringing these gifts forward, touching many souls as God's channels [of] His Love, you must give over your expectations and wilful desires to God. Allow His plan to manifest through each one of you, and do not hold back. Joyfully move forward and trust in joyful recognition that you are doing God's work in this world and you are assisting the angels that you continue to grow as an apprentice in the work of an angel.
 
 So you will travel together in groups [of] no less than three. This does not mean you will all travel as one body; this may be so on occasions. But you also have your obligations in this world and at times this restricts your travel but it will not restrict your connections with one another. The support will be offered from those who remain in their homes and their places, where they live but still the Love and support and energetic assistance will continue to flow through them to those who are upon a mission. There will be many missions, my brothers and sisters, you will be guided. You already recognize one which is your travel to India. We are happy to see that this instrument has now accepted this invitation and is building his desire to go and serve. This is how it will often happen, my brothers and sisters, you will not know the exact purpose of your effort other than to merely be a channel of Love and be guided with each day. This does indeed take strength and a spiritual maturity that does not restrict the Will of God and the execution of His plan in this world. It does indeed take a special strength, a strong faith and a loving acceptance of the Will of God and you, my beloveds, have come to this place. So you put before God your first test saying, "I am willing to come together and to work together for this Direct Voice." I know that some of you have trepidations, even skepticism as to the success of this venture. I tell you now that you have every means for success. But of course, you must put aside your doubts, your trepidation, and wholeheartedly devote yourself to this venture. As you do so, you learn a great lesson, a wondrous opportunity to observe your own spiritual power and gifts to trust in the work of the angels and to acknowledge that God has a plan for you, each one and collectively.
 
@@ -80,7 +80,7 @@ This does not mean that all will be easy, for it will not. It requires concentra
 
 Seek harmony in all things, my beloveds, and know that we continue to work together to develop the conditions necessary for the expression of Direct Voice in this plane, that it will be done in such a way that the highest spirits and the Celestial angels will bring forth much information and manifestations for all to see and to hear.
 
-May you continue to grow in the Love and to put the pursuit of God's Love above all things. Even this venture is subordinate to our efforts to receive the Divine Love for without this foundation, none of these efforts will come to fruition. With the gift of the Father's Love, so much is possible. You begin to have a glimpse of what can be, this is merely a glimpse, for there is so much more to see and know and to express with the beauty and glory of your own soul in harmony with God, in harmony and Love with your brothers and sisters. So it goes, beloved souls, so it goes, one step at a time as you continue to learn and grow and become stronger, become less reliant upon the human condition and more reliant upon God. It is this letting go and this trust in God that will bring you to that place of the fulfillment of your purpose and a flourishing of your true self.
+May you continue to grow in the Love and to put the pursuit of God's Love above all things. Even this venture is subordinate to our efforts to receive the Divine Love for without this foundation, none of these efforts will come to fruition. With the gift of the Father's Love, so much is possible. You begin to have a glimpse of what can be, this is merely a glimpse, for there is so much more to see and know and to express with the beauty and glory of your own soul in harmony with God, in harmony and Love with your brothers and sisters. So it goes, beloved souls, so it goes, one step at a time as you continue to learn and grow and become stronger, become less reliant upon the human condition and more reliant upon God. It is this letting go and this trust in God that will bring you to that place of the fulfilment of your purpose and a flourishing of your true self.
 
 God bless you, beloved souls, in all your efforts and all your prayers, in all your attempts to love, to love yourself, to love each other and to love those in this world. In this God is with you, in this Light blossoms forth and you are touched deeply as you continue to love. So you continue to allow love to flow into yourself and so it goes. For all eternity this love will continue to blossom within, to grow and expand on your journey to at-onement, to that ecstatic, blissful, awesome communion with God.
 

@@ -43,20 +43,18 @@ related_messages:
   - 2019-01-29-af-augustine
 audio_url: ""
 canonical_url: ""
-notes: >
-  Received after the circle's return to Gibsons from travels in England,
-  Germany and Serbia; the square-bracketed note to that effect is in the
-  source transcript.
+notes: ""
 essential_teachings: []
 language: en
 excerpt: >
-  Open your souls. Drink in these living waters. Allow yourselves to be
-  fully immersed in this great Love.
+  Open your souls. Drink in these living waters. Allow yourselves to be fully
+  immersed in this great Love and know that great peace that passes all
+  understanding.
 door: >
   You cannot see the plan you are already standing inside of. That is not a
   sign it is missing.
 collections: ["Service & Mission"]
-last_edited: 2026-10-29
+last_edited: 2026-12-28
 ---
 
 It is Confucius. I see my little birds have come back to roost. [Return from England, Germany and Serbia] How pleased we are with their efforts. They have completed yet another journey, bringing the Light of God’s Love wherever they went and many souls were touched by their efforts and their prayers and their conversations with so many. Each day was a dedication to this work and we are pleased with their efforts.

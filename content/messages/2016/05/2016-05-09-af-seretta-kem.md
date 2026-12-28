@@ -54,10 +54,10 @@ door: >
   A handful of people praying together is not a small thing. It is a door the
   angels come through.
 collections: ["Awakening Humanity", "Service & Mission"]
-last_edited: 2026-11-02
+last_edited: 2026-12-28
 ---
 
-There is much that we can accomplish with this group as it is if you wish to commit to sitting in circle in prayer, seeking for the highest as you do, for God’s Love and His blessing. And as you do so and are open to the energies, the currents and waves of Light, the blessings that come, we may utilise this group to help others in the world, to even change the conditions of this world, as we do with other groups around the world. And there is much work to be done, beloved souls, as you make these efforts in prayer together and as you connect with others in the world, as you all share your mutual desires for God’s Blessings and to be used as instruments and channels of Light and Love and healing for this world.
+There is much that we can accomplish with this group as it is if you wish to commit to sitting in circle in prayer, seeking for the highest as you do, for God’s Love and His blessing. And as you do so and are open to the energies, the currents and waves of Light, the blessings that come, we may utilize this group to help others in the world, to even change the conditions of this world, as we do with other groups around the world. And there is much work to be done, beloved souls, as you make these efforts in prayer together and as you connect with others in the world, as you all share your mutual desires for God’s Blessings and to be used as instruments and channels of Light and Love and healing for this world.
 
 With these aspirations, with these longings from your souls and with these efforts to come together, you can be used many ways, many ways that you are not aware of, that you cannot see or feel or touch. But I tell you, my friends, God can use you in deep and profound ways to help your fellow man, to change the conditions in this world, to bring greater Light, to help influence souls who are to come and assist you and to gather with you. It can bring relief from pain, and influence the leaders of this world to help bring positive change and inspire many souls to focus and apply themselves to these ends. As God’s Hands Touch many and bring the influence of Light and Love to many, it shows the way to bring change and healing and harmony to this world, which is indeed in desperate need of all of these blessings.
 

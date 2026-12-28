@@ -47,7 +47,7 @@ excerpt: >
 door: >
   You think sleep is rest. John the Beloved knows better: your soul has been busy all night.
 collections: ["The Saints & Apostles Speak"]
-last_edited: 2026-10-29
+last_edited: 2026-12-28
 ---
 
 God bless you, I am John the Beloved. Yes, you wonder about the flight of your souls as you sleep at night. Where do you go? Who do you talk to? Do you have purpose and mission during these times of sleep? God utilizes His instruments in many ways. When you are in this state of sleep, the mind is more relaxed and able to release its control, therefore there are more possibilities, flexibility in the movement of the soul in your world and in ours. For the veil between the two is very thin indeed.
@@ -64,7 +64,7 @@ There is not a day that is wasted, beloved souls. There is always some time spen
 
 This instrument through which I speak has been used many times even though he is not aware to teach the message of Divine Love to many souls. He may also be surprised to learn that he has been used as an instrument to speak through for the celestial angels in these circumstances.
 
-You see, there are many layers and surprises, possibilities, creative expressions of your spiritual work that may be accomplished in the sleep state. Each of you is engaged in this. This has been part of your development and training as you have come together in these Circles of Light. For some, it has been many years. As you sit in these circles, so we prepare you and acclimatize you to these tasks at hand. Each time you are within this state of sleep, we experiment and you practice in your ability to travel and connect on this Earth plane and other planes of spirit.
+You see, there are many layers and surprises, possibilities, creative expressions of your spiritual work that may be accomplished in the sleep state. Each of you is engaged in this. This has been part of your development and training as you have come together in these Circles of Light. For some, it has been many years. As you sit in these circles, so we prepare you and acclimatize you to these tasks at hand. Each time you are within this state of sleep, we experiment and you practise in your ability to travel and connect on this Earth plane and other planes of spirit.
 
 As I've said, these are very precious and intense times in which you are being used as God's instruments in the world. This does not tire you, beloved souls, or take any effort in the physical respect from you. The spirit bond enlivened by the Divine Love is vital. As you learn and grow in this Love, and we in spirit educate and train you and prepare you for this particular avenue of service, so you are enriched by this experience, you continue to grow the light within you by serving in this way. Yet, all the while, your mind may know nothing of this. You may have a sense, an inkling of these activities but in truth, there is very little awareness that is conscious. Now this may change as time progresses and you progress within your souls as these particular awarenesses grow within you and your soul perceptions increase.
 

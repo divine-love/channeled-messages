@@ -12,7 +12,7 @@ location:
 gathering: ""
 message_type: ["Guidance"]
 description: >
-  Alec Gaunt encourages the group to embrace and pray for all who serve as God's instruments of Light in the world, regardless of whether their beliefs align with those of the circle. He teaches that the soul's expression always matters more than the mind's understanding, and calls those gathered to release the fear and willfulness that restrict love from flowing freely through them into the world.
+  Alec Gaunt encourages the group to embrace and pray for all who serve as God's instruments of Light in the world, regardless of whether their beliefs align with those of the circle. He teaches that the soul's expression always matters more than the mind's understanding, and calls those gathered to release the fear and wilfulness that restrict love from flowing freely through them into the world.
 primary_subjects: "Releasing Judgment"
 secondary_subjects:
   - "Surrender to God's Will"
@@ -26,7 +26,7 @@ questions:
   - "Can God work through people who have very different beliefs from my own?"
   - "How do I stop judging others whose spiritual path looks different from mine?"
   - "What is the difference between the soul's expression and the mind's understanding?"
-  - "How does fear and willfulness block love from flowing through me to others?"
+  - "How does fear and wilfulness block love from flowing through me to others?"
   - "What does it mean to walk boldly into the future in the flow of God's Love?"
   - "How do I pray effectively for people I care about who are suffering?"
   - "Why does humility matter so much for being a channel of God's Love?"
@@ -49,7 +49,7 @@ last_edited: 2026-12-28
 
 I'm so pleased to see you come together in this way for prayer and I want to assure you that an angel is with those precious souls you are praying for. Indeed, your support of the soul who has suffered much, but has overcome much and has dedicated his life to help others in their suffering, in their struggles and who is in need of your prayers and your support, your love, we will bring blessings to him.
 
-There are many in the world who are putting themselves forward to bring Light, to be a channel of healing and Love, and though they may not subscribe to your beliefs and understandings, they are nonetheless God's instruments of Light. It is for you, my beloveds, to be loving, embracing, supportive, prayerful, encouraging to those around you who are indeed upon that path of service in this world, and you will meet many such as this beautiful soul. Though their life experiences may be different, their understandings not similar and the expression of their beings in the world may be unfamiliar to you and what you are aware of, my beloveds, yet does not God work through many instruments? Are there not many opportunities from places and situations where God may act through an individual, a soul who desires this and has something to give, a gift, to others? And I am pleased to see within your minds you are not placing barriers or judgements, you are not fearful, withdrawn or withholding to those who are in these unique and different situations and capacities in the world.
+There are many in the world who are putting themselves forward to bring Light, to be a channel of healing and Love, and though they may not subscribe to your beliefs and understandings, they are nonetheless God's instruments of Light. It is for you, my beloveds, to be loving, embracing, supportive, prayerful, encouraging to those around you who are indeed upon that path of service in this world, and you will meet many such as this beautiful soul. Though their life experiences may be different, their understandings not similar and the expression of their beings in the world may be unfamiliar to you and what you are aware of, my beloveds, yet does not God work through many instruments? Are there not many opportunities from places and situations where God may act through an individual, a soul who desires this and has something to give, a gift, to others? And I am pleased to see within your minds you are not placing barriers or judgments, you are not fearful, withdrawn or withholding to those who are in these unique and different situations and capacities in the world.
 
 I would encourage you to continue upon your path of loving and embracing, accepting and supporting. This is God's Will, for God will require many instruments, in many different ways, upon many different paths to accomplish the salvation of mankind. Though the words may be different, the concepts of the mind foreign to you, the flow that comes through the soul is very familiar and is what is important and is what you should focus on, because the understandings of the mind do not truly bring forth God's Will as you well know. It is the expression of the soul, it is in following that which is within you, deeply embedded within you, my beloveds, which will be in harmony with God's Will and it is not for you to say that another is not also attuned within their souls to do God's Will, allowing that Love to flow, that healing to flow, that peace and wisdom to flow to others.
 

@@ -19,7 +19,7 @@ description: >
   called redemption is the transforming blessing of the Father's Love
   entering the soul, and every child is worthy of it, in this world and the
   next. It comes by choice and desire alone. He closes by asking the world
-  to release its error, anger, judgement and fear, and to be changed from
+  to release its error, anger, judgment and fear, and to be changed from
   within.
 primary_subjects: "Receiving the Divine Love through Prayer"
 secondary_subjects:
@@ -29,7 +29,7 @@ secondary_subjects:
   - "Redemption of Humanity"
 people: []
 spirits: ["jesus"]
-keywords: ["Bishop of Hippo", "church error", "simple truth", "capacity to know God", "redemption", "Holy Spirit", "Divine Essence", "free will", "choice", "transformation", "burdens released", "ocean of Love", "cloak and armor", "belief into faith", "faith into action", "changing the world"]
+keywords: ["Bishop of Hippo", "church error", "simple truth", "capacity to know God", "redemption", "Holy Spirit", "Divine Essence", "free will", "choice", "transformation", "burdens released", "ocean of Love", "cloak and armour", "belief into faith", "faith into action", "changing the world"]
 questions:
   - "Do I need a church or a priest to know God?"
   - "Why does religion make God so complicated?"
@@ -58,7 +58,7 @@ door: >
   The man who helped write the doctrine has come back to say the truth was
   always simple, and always within your reach.
 collections: ["Letters from History", "The Saints & Apostles Speak"]
-last_edited: 2026-10-29
+last_edited: 2026-12-28
 ---
 
 I am Augustine, I was once Bishop of Hippo when I walked this Earth and I am responsible for establishing many of the tenets of your churches. Unfortunately, this does not give me a great deal of satisfaction, for much of what I established and the teachings of the church was incorrect and when I ventured into spirit I realized my great error and now I come back to all of the souls in this world who are willing to listen to teach the truth, the simple truth.
@@ -71,6 +71,6 @@ It is but a decision and a desire to receive this. God gives you the choice. God
 
 God has much to give to every soul who is willing to be saved, and this blessing of Divine Love is unlimited. It goes on for all eternity. So, beautiful souls, it is a choice, it rests with you and your choice, it rests with your efforts to be open, to pray to God whenever you are able and ask to be blessed in this way and if you so desire this. If you so choose this you will change your life. This is inevitable, for a soul touched by God in this way is never the same, it changes, it opens, it desires more and more and it shall receive with each prayer, and each longing. Within this great blessing you will be relieved of your burdens, your fears and the great cares of your life. You will be freed from all that besets you now and burdens you.
 
-There is a great ocean of Love which you may bathe within if you but remove your cloak and your armor and come to God as a child filled with longing to be home with your Heavenly Father in this great and beautiful Truth. I am Augustine and I am happy to be with you, to pray with you, to tell you this wonderful story that is true, powerful, transformative. I hope that within your souls you listen, hear my words, understand the power of these Truths of which I speak.
+There is a great ocean of Love which you may bathe within if you but remove your cloak and your armour and come to God as a child filled with longing to be home with your Heavenly Father in this great and beautiful Truth. I am Augustine and I am happy to be with you, to pray with you, to tell you this wonderful story that is true, powerful, transformative. I hope that within your souls you listen, hear my words, understand the power of these Truths of which I speak.
 
-It is important that your world start to change, to turn towards Love, to be brave enough, to release the error, the anger, the judgements, the fear and walk in love. What else, I ask you, what else will change this world? It is love. It is love. Love yourselves, love each other, love your brothers and your sisters, and see the world in this way. There is far too much bitterness and hatred and misunderstanding. It is time to cure the problems of this world by going to God, seeking Truth from the source, and applying this to your lives, and allowing His Love to transform you from within. Beloved souls, be at peace and know that God is with you now, in these moments. Open your souls, feel your longing to know God, to be with God, to know this Love. God bless you, beloved souls, I am Augustine and I love you.
+It is important that your world start to change, to turn towards Love, to be brave enough, to release the error, the anger, the judgments, the fear and walk in love. What else, I ask you, what else will change this world? It is love. It is love. Love yourselves, love each other, love your brothers and your sisters, and see the world in this way. There is far too much bitterness and hatred and misunderstanding. It is time to cure the problems of this world by going to God, seeking Truth from the source, and applying this to your lives, and allowing His Love to transform you from within. Beloved souls, be at peace and know that God is with you now, in these moments. Open your souls, feel your longing to know God, to be with God, to know this Love. God bless you, beloved souls, I am Augustine and I love you.

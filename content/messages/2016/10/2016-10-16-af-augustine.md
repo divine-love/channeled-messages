@@ -56,7 +56,7 @@ door: >
   Most of what you call your own thinking was put there by someone else, and
   you have been making your decisions out of it.
 collections: ["Mind & Soul", "Prism of the Soul", "The Saints & Apostles Speak"]
-last_edited: 2026-08-25
+last_edited: 2026-12-28
 ---
 
 My students, it is your teacher Augustine. I see that you begin to distinguish between the awareness of your mind and the awareness of your soul, that as God places his Love within your souls, bringing about the great awakening of your perceptions and consciousness that lie within, you see that there is a difference in how you perceive life, the world around you and the world within you and the great Creator.
@@ -75,7 +75,7 @@ It is God’s great, merciful, loving care for each soul who desires truth and w
 
 Be open to whatever God desires to give you, for there is a great ocean of knowledge, of truth, of Love and Light that awaits each one of you and we who are with you find great joy when each of you opens a little more to truth, to understanding and to enact upon this in loving ways.
 
-Yes, beloved souls, you begin to see that the shadowy world of your material consciousness does not bring fulfillment to the soul. It is the opening, enlivening and awakening of your souls that will bring you joy, that will bring truth and clarity, that will open your eyes and allow you to navigate this world. This will assist you in avoiding the pitfalls and encourage you towards the Light as God brings His wisdom, His guidance, His Love into you and you listen with greater clarity and greater faith.
+Yes, beloved souls, you begin to see that the shadowy world of your material consciousness does not bring fulfilment to the soul. It is the opening, enlivening and awakening of your souls that will bring you joy, that will bring truth and clarity, that will open your eyes and allow you to navigate this world. This will assist you in avoiding the pitfalls and encourage you towards the Light as God brings His wisdom, His guidance, His Love into you and you listen with greater clarity and greater faith.
 
 Beloved souls, the journey continues, the truth continues to pour within you, changes continue to happen within you, shifting of consciousness, the nurturing of your soul awareness, the cleansing and clearing of your material mind so that these two consciousnesses may work together in tandem and in harmony. As you release the error and adopt the truth in all ways within you, your souls are much further ahead than you realize and indeed your minds struggle to catch up to this wondrous growth within and you will undoubtedly continue in this struggle to understand for many years to come. But I tell you, that each time you move a little forward in your understanding you come closer and closer to the truth and this is a beautiful, beautiful process which brings us joy to witness and brings you joy to experience, continues thus, and shall continue thus.
 

@@ -56,7 +56,7 @@ excerpt: >
 door: >
   Every time you pray for someone far away, the light between you grows stronger.
 collections: ["The Saints & Apostles Speak", "Awakening Humanity"]
-last_edited: 2026-11-02
+last_edited: 2026-12-28
 ---
 
 Beautiful souls, it is your teacher Augustine here. How important it is for you to pray and connect with those groups from around the world who are themselves praying for the Father’s Love, praying together in circles of light. For in this effort that is coordinated amongst you there comes a mutual benefit and a benefit to we who serve in God’s desire to bless all of you.
@@ -65,7 +65,7 @@ It is important to build these bonds of love, to forge this network of light amo
 
 The dear daughter that you pray for in your little group is hungry and eager for what God has to give. Though those who are a part of her circle often do not see things as she sees them, they do not have the same vocabulary and understanding; they are open souls nonetheless. They come together because they feel the blessings of God’s Love together. This is what is important. All else becomes irrelevant when there is a soul bond amongst this group.
 
-Minds can change, understandings evolve, true awareness emerges with a touch of God’s Love. So I would encourage you to encourage them to continue to pray and be a part of this wondrous network that is growing and expanding in the world. Each of you here has a role to play, as do others in helping to knit this network together, bringing all the fabrics into this wondrous tapestry. God has entrusted you with this job, this role. You are continuing to fulfill this role in loving ways, beloved souls. Continue in your prayers and in your desires to be with others, to pray with others, to travel in order to forge those connections, to expand out to those souls who are waiting to be a part of this beautiful wondrous light.
+Minds can change, understandings evolve, true awareness emerges with a touch of God’s Love. So I would encourage you to encourage them to continue to pray and be a part of this wondrous network that is growing and expanding in the world. Each of you here has a role to play, as do others in helping to knit this network together, bringing all the fabrics into this wondrous tapestry. God has entrusted you with this job, this role. You are continuing to fulfil this role in loving ways, beloved souls. Continue in your prayers and in your desires to be with others, to pray with others, to travel in order to forge those connections, to expand out to those souls who are waiting to be a part of this beautiful wondrous light.
 
 Beloveds, do not despair because you do not recognize what it is that you are doing, the role you are playing for your Heavenly Father. For each of you is a valuable channel in this world and you are doing God’s Will and there are times when you are confused and do not see clearly what is to come. This is only because the clouds of the human condition and your own mental machinations obscure your vision. Instead of relying upon the steadiness and strength of your soul, which is anchored with God, you are putting more credence into your own thinking and imagination. This is human I know; you go back and forth and back and forth from that sense of security within your soul to the confusion and eagerness to know which comes with your mind. In time this will not be so, the pendulum will swing less and less until you are indeed firmly with your soul perceptions, understanding and knowing.
 

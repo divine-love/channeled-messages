@@ -58,9 +58,9 @@ door: >
   What seems ordinary here would look like paradise to many. Go and see, and
   let the Love you carry speak more powerfully than your words.
 collections: ["Letters from History", "Service & Mission"]
-last_edited: 2026-12-06
+last_edited: 2026-12-28
 ---
-I am Yogananda. I have come to reinforce my guidance that I gave some time ago about traveling in my homeland of India.
+I am Yogananda. I have come to reinforce my guidance that I gave some time ago about travelling in my homeland of India.
 
 You see, you live in a very sheltered place, a country that has vast spaces where its population more or less is well fed and cared for. You have great freedoms here, material benefits. You are able to travel and be with one another in harmony. To many of those in my country, this situation in which you live would seem like paradise. When you travel to my country, you will have the opportunity to learn and perceive the vast differences and inequalities of humanity in this world.
 

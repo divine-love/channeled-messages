@@ -14,7 +14,7 @@ message_type: ["Teaching"]
 description: >
   Joseph Smith speaks from the Celestial Heavens, acknowledging that while angels
   did support his Earth life work in founding the Mormon Church, the institution
-  has since become too infected by the will of man. He reflects on how organised
+  has since become too infected by the will of man. He reflects on how organized
   religion in general allows human ambition and error to usurp God's Will, and
   teaches that a true church is simply a community of souls seeking Light and
   fellowship together. He calls all who seek truth to walk the path of Divine
@@ -28,11 +28,11 @@ secondary_subjects:
   - "Spirit Testimony & Personal Story"
 people: []
 spirits: []
-keywords: ["Joseph Smith", "Mormon Church", "organised religion", "human condition", "will of man", "falsehoods", "Divine Love", "true church", "fellowship", "error", "truth", "angels", "Celestial Heavens", "harbingers", "power", "religious institution"]
+keywords: ["Joseph Smith", "Mormon Church", "organized religion", "human condition", "will of man", "falsehoods", "Divine Love", "true church", "fellowship", "error", "truth", "angels", "Celestial Heavens", "harbingers", "power", "religious institution"]
 questions:
   - "Can the founder of a religion be in the Celestial Heavens even if his church went wrong?"
-  - "Why do organised religions drift away from the original truth they were founded on?"
-  - "Can I follow God's Truth while remaining within an organised religion?"
+  - "Why do organized religions drift away from the original truth they were founded on?"
+  - "Can I follow God's Truth while remaining within an organized religion?"
   - "What is a true church in God's eyes?"
   - "How does the will of man usurp the Will of God in religious institutions?"
   - "How do I challenge error in my faith community with love and integrity?"
@@ -68,7 +68,7 @@ And so it is with many religions that are organized in the world. The will of ma
 
 Each soul has its challenges in the world. Some move independently and are not concerned about community, some seek community and long for that fellowship and are willing to abdicate their desire to seek truth in a clear way and adopt that which they are told to be truth. Yet I see amongst you a great Light and a desire for Truth. You not only seek this within yourselves but you seek it together and this is a true church, a church of Love, a community in fellowship that seeks Light and true understanding. And many of you realize that true understanding comes from the enlightenment of the soul and the enlightenment of the soul comes from the inflowing of the Father's Divine Essence. Igniting the faculties within you which will give you the insight that you require to truly understand truth, to walk in truth, and to be truth within your lives and your consciousness.
 
-To be a channel of God's Love in the world is the highest of callings. And this does not require labels or positions within any church. It requires each individual to make this choice, to Love another, to walk in Love, to love yourselves, and to love God. And to do these simple tasks, to fulfill this soul desire, to be in this harmony with God's Laws of Love is all that you are required to do, my beloved brothers and sisters. And I sought to develop a church based on Love and truth and in many ways I am saddened with the outcomes of this effort. But I see many lights within it and true soul desires for truth and Love. And so it is in any church and organization. There are those who truly understand and those who stumble blindly within their ignorant, willful, mindful desire. And this desire often is for power and recognition.
+To be a channel of God's Love in the world is the highest of callings. And this does not require labels or positions within any church. It requires each individual to make this choice, to Love another, to walk in Love, to love yourselves, and to love God. And to do these simple tasks, to fulfil this soul desire, to be in this harmony with God's Laws of Love is all that you are required to do, my beloved brothers and sisters. And I sought to develop a church based on Love and truth and in many ways I am saddened with the outcomes of this effort. But I see many lights within it and true soul desires for truth and Love. And so it is in any church and organization. There are those who truly understand and those who stumble blindly within their ignorant, wilful, mindful desire. And this desire often is for power and recognition.
 
 The source of the great fall of mankind is to be powerful, to not acknowledge the power of God, and to realize that we are all God's children moving in a world of His creation, seeking the harmony to be within this creation in a way that is of Light and beauty and Grace. Walk that Path, my beloved brothers and sisters, and you will show many in this world what it is to be a true child of God. It is in your being and in your loving service to God that your great message will be felt and many will be drawn to you because of your trueness, your Light, and your Love.
 

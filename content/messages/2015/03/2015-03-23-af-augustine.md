@@ -16,7 +16,7 @@ description: >
   the building where the circle is gathered will one day be filled with seekers
   raising hosannas to God. He assures those present that guidance will come
   concerning this place when the time is right, and encourages them to continue
-  in their efforts toward the fulfillment of God's Will and purpose.
+  in their efforts toward the fulfilment of God's Will and purpose.
 primary_subjects: "Divine Plan & Timing"
 secondary_subjects:
   - "Future World Events"
@@ -24,11 +24,11 @@ secondary_subjects:
   - "Confidence in the Path"
 people: []
 spirits: []
-keywords: ["New York", "building", "hosannas", "prophecy", "guidance", "fulfillment", "God's will", "short measure", "full measure"]
+keywords: ["New York", "building", "hosannas", "prophecy", "guidance", "fulfilment", "God's will", "short measure", "full measure"]
 questions:
   - "Can God really fill a place with seekers through His plan?"
   - "How do I trust a prophetic promise when I cannot see how it will happen?"
-  - "What does it mean to work toward the fulfillment of God's Will?"
+  - "What does it mean to work toward the fulfilment of God's Will?"
 related_messages:
   - 2015-03-23-af-john-the-beloved
   - 2016-08-27-af-jesus
@@ -45,6 +45,6 @@ door: >
   A promise can be true long before you can see how it will come. Keep going,
   and the way will be shown when the time is right.
 collections: ["The Saints & Apostles Speak"]
-last_edited: 2026-12-08
+last_edited: 2026-12-28
 ---
 ...And they will fill this building and the hosannas will rise to God. Guidance will be given concerning this place when the time is right. Continue in your efforts, work towards this fulfilling of God's will and purpose. You will find your way, my beloveds. This will come in short measure and in full measure. God bless you and keep you within the flow of His Love. I am Augustine and I love you, God bless you.

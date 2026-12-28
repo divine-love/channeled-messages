@@ -52,7 +52,7 @@ door: >
   Where you wake up in the next world is being settled by the choices you are
   making in this one.
 collections: ["Service & Mission", "Letters from History"]
-last_edited: 2026-07-20
+last_edited: 2026-12-28
 ---
 
 Beloved souls, I am Padgett, James Padgett. How wonderful it is to be blessed by the master, to have the presence of Jesus in your midst. What a gift and this gift can come to many if they but pray in the right way, if they but create the conditions for this to be. And I applaud you, my friends, for your souls must have a deep longing, you must have a deep commitment for this to be possible.
@@ -69,7 +69,7 @@ Every choice that you make, every action that you take, every thought that you h
 
 So what you do here, my beloved souls, what you are opening up to in this little circle has great ramifications for you, many benefits, and the core truth is that you must begin with understanding the power of God’s Love, this great blessing that comes as you ask for its inflowing from God. With this one Truth many things will fall into place for you and transform your being and your life in wonderful and unanticipated ways, and you will walk a Path taken by few but a Path that is wondrous indeed.
 
-When Love informs all that you do and all that you are and infuses every aspect of your life, you will know a deep joy, a deep joy and a fulfillment within that cannot and will not be shaken, but will grow and grow until all of life is filled with joy and Love and you love yourselves and your Creator and all your brothers and sisters with a powerful Love, a Love that will heal and comfort and bring deep peace to many.
+When Love informs all that you do and all that you are and infuses every aspect of your life, you will know a deep joy, a deep joy and a fulfilment within that cannot and will not be shaken, but will grow and grow until all of life is filled with joy and Love and you love yourselves and your Creator and all your brothers and sisters with a powerful Love, a Love that will heal and comfort and bring deep peace to many.
 
 Yes indeed, the master Jesus taught this way of Love and he put into words his teachings and these words are contained within these books of messages of which I speak and I would encourage you to read these passages and see whether they inspire you to walk upon this Path and seek this Truth and come to know God in this way.
 

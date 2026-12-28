@@ -100,7 +100,7 @@
   the soul. But the mind continues in its habits and patterns," with telling
   the two apart "certainly halfway to healing these conditions," and letting
   go of what lives only in the mind a choice, "merely a decision that you
-  will not continue to harbor these feelings anymore."
+  will not continue to harbour these feelings anymore."
   Toward integration, which leads into the Chrysalis section.
   2016-01-04-af-confucius, the soul let into the mind until "there may be
   nothing between your mind and your soul," a merging that comes in "glimpses,
@@ -215,7 +215,7 @@
   Governance:
   2015-01-05-af-andrew, the soul allowing the cleansing while the mind
   "resists and wishes to have control over these stray emotions and confusing
-  feelings within"; 2016-03-30-af-augustine, humility as the willful side yielding to the soul;
+  feelings within"; 2016-03-30-af-augustine, humility as the wilful side yielding to the soul;
   2016-10-24-af-confucius, the agency axis restated; 2016-12-05-af-augustine,
   the soul taking "ascendency over your mind" and the mind beginning "to
   acquiesce to your soul"; 2017-01-15-af-peter, "a mind that bows to the
@@ -312,7 +312,7 @@
   2017-06-23-af-seretta-kem, the soul bright while the mind holds the old, "it
   is not your souls, for your souls, each one, burns bright in Love. No, my
   beloveds, it is your material mind"; 2017-07-06-af-seretta-kem, "You are in
-  the Light and your minds do not recognise this often";
+  the Light and your minds do not recognize this often";
   2017-10-27-af-martin-luther, "your souls continue to shine with this Love
   while your minds stubbornly persist in having control";
   2018-05-12-af-luke, a candidate for promotion, which
@@ -331,7 +331,7 @@
   their souls";
   2017-10-21-af-seretta-kem, the mind's hunger met along with the soul's,
   "your minds are as thirsty as your souls and we understand," with revelation
-  "succoring the mind and the soul"; 2017-10-30-af-gandhi, parts of the self
+  "succouring the mind and the soul"; 2017-10-30-af-gandhi, parts of the self
   still out of step, "do not assume that all the parts of your mind and your
   soul are in alignment with this. For there are still parts within you that
   are not";

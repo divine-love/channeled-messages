@@ -23,8 +23,8 @@
   intensify," with the hostile half described, "a desire to snuff out your
   Light, a reaction of suspicion, of fear and anger from those who are not
   close to God... they look to see your flaws," and the defence given as
-  non-reaction, "Do not react in the way of anger to anger, judgement to
-  judgement, fear to fear." The scaling law makes hostility a sign of growth
+  non-reaction, "Do not react in the way of anger to anger, judgment to
+  judgment, fear to fear." The scaling law makes hostility a sign of growth
   rather than of error, which is a good reason the wide reading is right,
   since a narrow targeting version of the thread cannot say it.
   2017-06-12-af-seretta-kem puts the whole danger in the seeker's openings,
@@ -87,7 +87,7 @@
   Fences. Against `sensitive-souls-redemptive`, whose claim is that the
   indwelling Love is passive protection and sensitivity a strength: this thread
   is about what opposes and how it is met, not about who the sensitive soul is.
-  Against `judgment-to-love`, which is about what judgement does to the soul
+  Against `judgment-to-love`, which is about what judgment does to the soul
   that judges and to the soul that consents: 2016-09-15-af-augustine holds
   roles in both and they rest on different halves of the message, as does its
   `bell-toll-instrumentality` Elaboration.

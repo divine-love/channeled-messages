@@ -4,7 +4,7 @@
   the soul owes the announcement.
   Foundation, anchor: 2016-02-02-af-jesus. God's Will comes "as a seed of a
   thought, a small inkling within you and it grows as His Love nurtures this
-  seed," and the soul is to "listen, to grasp, to honor" it and "act upon this
+  seed," and the soul is to "listen, to grasp, to honour" it and "act upon this
   in loving faith." The whole argument stands in this one message, which is
   why it anchors on its own.
   Elaborations. 2016-12-12-af-augustine gives why guidance comes unclear and

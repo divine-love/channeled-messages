@@ -37,7 +37,7 @@ questions:
   - "Can negative conditions permanently damage my soul's progress?"
   - "How do I love and accept souls who carry difficult or dark conditions?"
   - "What is the law of attraction and how does it work spiritually?"
-  - "How do I neutralise negative conditions through prayer?"
+  - "How do I neutralize negative conditions through prayer?"
   - "Is spiritual sensitivity a gift or a burden?"
   - "How do I allow others to walk their own path without feeling responsible for them?"
 related_messages:
@@ -56,7 +56,7 @@ excerpt: >
 collections: ["Prism of the Soul"]
 door: >
   Sensitivity is a sign of growth, not vulnerability, and the Love within you is stronger than anything you encounter outside.
-last_edited: 2026-12-25
+last_edited: 2026-12-28
 ---
 
 Thank you for coming, for you were called. And your discussion of the morning was very good indeed, sharing your concerns and your perceptions, your ideas and your aspirations. This is good. It is good to reveal your inner thoughts and ideas, to bring forth what it is that is broiling about within your mind, your souls.
@@ -67,7 +67,7 @@ Yes, I know this is what you desire in many ways and there is nothing untoward i
 
 Then there are times when you must reach out to others. This world has many, many conditions, variations, thoughts, energies, beliefs, religions, cultures. You cannot go out your door and be immune to these conditions and energies completely. No, my beloveds, you will encounter and you will come in close proximity to many of these conditions in the world. Where there is an influence, a mark is made with these encounters, and the more sensitive you are as you open and progress in the Divine Love, as your souls grow, as you change and come into more of an equilibrium between your souls and your mind, you obtain certain sensitivities. You perceive these various conditions and you are aware how there is to some degree an effect upon your condition. This is inevitable, my beloveds, that you will be affected by those conditions that are not of Love, that are not of Divine Love.
 
-This does not mean that you are diverted from the Divine Path. This does not mean that you are assaulted by these conditions. No, my beloveds, it just means that you are aware and in your spiritual maturity you know how these conditions, if they do affect you, can be neutralised with prayer. And for those thoughts that are negative and not of the highest, you are responsible for your own thoughts, my beloveds. And though they may, to some degree, be influenced by outside sources, this does not mean that you are a victim of these things. No, my beloveds, you are responsible and you must take measures to protect yourself and discipline yourself within your minds regarding your thoughts.
+This does not mean that you are diverted from the Divine Path. This does not mean that you are assaulted by these conditions. No, my beloveds, it just means that you are aware and in your spiritual maturity you know how these conditions, if they do affect you, can be neutralized with prayer. And for those thoughts that are negative and not of the highest, you are responsible for your own thoughts, my beloveds. And though they may, to some degree, be influenced by outside sources, this does not mean that you are a victim of these things. No, my beloveds, you are responsible and you must take measures to protect yourself and discipline yourself within your minds regarding your thoughts.
 
 Thoughts do indeed attract and bring like energies close. This is a Law and this Law comes into effect whether you are aware of it or not. You must be cognizant of its effects and its workings. As you are close to God, so your thoughts are elevated and your motives, your aspirations, your actions are all influenced by the power of the Love residing within your soul. How powerful is this Love, how healing is this Love, how beautiful is this Love that resides within you, my beloveds.
 

@@ -45,7 +45,7 @@ related_messages:
 audio_url: ""
 canonical_url: ""
 notes: >
-  Comma removed after "judgements" in the sentence beginning "All of these emotions and thoughts and judgements can be turned into opportunities."
+  Comma removed after "judgments" in the sentence beginning "All of these emotions and thoughts and judgments can be turned into opportunities."
 essential_teachings: []
 language: en
 excerpt: >
@@ -54,7 +54,7 @@ collections: []
 door: >
   Each time you make this effort, the struggle for something higher, you feel a
   little more joy within your souls.
-last_edited: 2026-12-09
+last_edited: 2026-12-28
 ---
 
 God Bless you. I am Confucius. Each of you has been called to do this work, to further God's Will in this world, to work together, to pray together, to be as God intended you to be, my beloveds, in harmony, in strength, in Love and in purpose. Each of you has a gift and many gifts to contribute to the greater whole of your work. Each of you has a role to play, my beloveds. And indeed, as this instrument has indicated, each of you are able to receive your guidance. Have faith and trust in this, my beloveds. For God speaks to each one of you, and it is for you to listen and to be in harmony with your souls, to allow the consciousness of your souls to truly be a part of you.
@@ -67,10 +67,10 @@ Indeed your journeys are incremental and you walk a bit and grow a little more, 
 
 But each time you make this effort, the struggle for something higher, you feel a little more joy within your souls, you come to understand a little more of God's Truth and Love. You liberate yourselves from the yoke of the human condition and you become a little more immune from it, and stronger.
 
-So you are gifted to one another as loving support, and at times you feel the frictions of your differences, and at times you are frustrated, and at times you are hurt. But God brings you into harmony, my beloveds. All of these emotions and thoughts and judgements can be turned into opportunities to grow, to learn, to accept and to be tolerant of one another is this not manifestations of Love? To seek, to be loving channels for one another? And for many in the world whom you encounter every day and for those who are connected to you in many different ways around this world. As you grow, so does the Light grow within you, and so do you impede this flow in lesser ways as you grow and accept the Love within you, the power of Love, the purpose of Love, the manifestation of Love.
+So you are gifted to one another as loving support, and at times you feel the frictions of your differences, and at times you are frustrated, and at times you are hurt. But God brings you into harmony, my beloveds. All of these emotions and thoughts and judgments can be turned into opportunities to grow, to learn, to accept and to be tolerant of one another is this not manifestations of Love? To seek, to be loving channels for one another? And for many in the world whom you encounter every day and for those who are connected to you in many different ways around this world. As you grow, so does the Light grow within you, and so do you impede this flow in lesser ways as you grow and accept the Love within you, the power of Love, the purpose of Love, the manifestation of Love.
 
 Continue to grow, my beloveds, to walk this Path, in earnestness, in a deep desire to be in harmony with God's Will and for His Love to be a constant inflowing into your souls. And in these prayers and desires, and efforts amongst you, you will create a great Light, a Light that will change the world, my beloveds. How we in spirit long for you to reach that place of harmony, of true and wondrous manifestations of Love through you and about you as God brings the power of His Love into your life, into your world.
 
 This is your invitation, my beloveds. This invitation brings great possibilities and numerous challenges, but indeed as you encounter the blessings upon the way you will truly know that this has been and will be a wondrous journey. And every step you take brings great rewards.
 
-Beloved children, speak your truths, express the deep longings within you and honor one another in loving acceptance and you will be lifted into the Light as God puts His hand upon you and raises you up, my beloveds, to that place of harmony. You are loved and you are beautiful and you are blessed. Walk the Path Divine, walk with your head held high and the sure knowledge that God loves you, my beloveds. Be at peace, and I love you. I love you dearly, beloveds. God bless you.
+Beloved children, speak your truths, express the deep longings within you and honour one another in loving acceptance and you will be lifted into the Light as God puts His hand upon you and raises you up, my beloveds, to that place of harmony. You are loved and you are beautiful and you are blessed. Walk the Path Divine, walk with your head held high and the sure knowledge that God loves you, my beloveds. Be at peace, and I love you. I love you dearly, beloveds. God bless you.

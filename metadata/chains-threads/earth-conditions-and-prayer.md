@@ -56,7 +56,7 @@
   often gets covered again by the human condition";
   2017-01-16-af-keea-atta-kem, the field met on going out, "You cannot go out
   your door and be immune to these conditions and energies completely,"
-  neutralised with prayer, in the thread's weather image, "these clouds will
+  neutralized with prayer, in the thread's weather image, "these clouds will
   move on and the sun returns"; 2017-03-09-af-aekarius, outside conditions
   "changed or neutralized by the power of the Light within you," with
   another's condition reaching the seeker only "if you allow this";
@@ -103,7 +103,7 @@
   2014-07-26-af-augustine makes it the standing alliance itself. Settle the
   registry wording once at build rather than thread by thread.
   2017-01-16-af-keea-atta-kem holds two of these at once, prayer that
-  neutralises what has touched the seeker and the Love within as standing
+  neutralizes what has touched the seeker and the Love within as standing
   protection, "With the blessing of God's Love, you have a great deal of
   immunity and protections from these conditions." 2017-09-16-af-martin-luther
   widens the remedy to growth in the Love itself, the soul "changed and remade

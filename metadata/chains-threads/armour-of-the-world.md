@@ -15,12 +15,12 @@
   join into this condition will you feel that way";
   2016-09-10-af-augustine has it as unworthiness before God, "There is a great
   ocean of Love which you may bathe within if you but remove your cloak and
-  your armor and come to God as a child filled with longing to be home with
+  your armour and come to God as a child filled with longing to be home with
   your Heavenly Father"; 2016-09-12-af-jerome has it as accumulated pain,
   named and handed over, which gives a full account of what the clothing is
-  made of, "It is hard for mankind to put aside their armor, their error,
+  made of, "It is hard for mankind to put aside their armour, their error,
   their anger, and their mistrust," and in the prayer, "this is my cloak of
-  pain, this is the armor which I don in order to navigate this life and I
+  pain, this is the armour which I don in order to navigate this life and I
   wish that you would take it all." In the Jerome instance the clothing is
   surrendered to God rather than simply removed. 2017-10-26-af-matthew has it
   as the guard over the soul's tender places, hurt by the world and protected
@@ -37,7 +37,7 @@
   down to walk in the Light, "Release your cloak of pain, of fear, of
   reticence and doubt and walk boldly into the Light."
   2016-07-10-af-augustine has the longing for God come out where
-  the armour cracks, "an opening, a crack in the armor where the fears fall
+  the armour cracks, "an opening, a crack in the armour where the fears fall
   away."
   2016-10-15-af-confucius carries the water half of the cluster
   rather than the clothing, "Open your souls. Drink in these living waters.
@@ -54,7 +54,7 @@
   rather than exchanged.
   2017-01-30-af-augustine has the armour as protectiveness "that keeps them
   safe," with the Love entering while it is still worn, "God must find a crack
-  in your armor, a place where His Love can flow and reach your soul."
+  in your armour, a place where His Love can flow and reach your soul."
   2017-03-27-af-james gives the exchange in words to one man, "you are
   shedding those old ways and soon you will see clearly the new ways that
   will dawn as new garments upon you."
@@ -69,7 +69,7 @@
   2017-11-02-af-seretta-kem, "You continue to shed those old cloaks of
   understanding and feeling."
   2017-12-12-af-seretta-kem has the armour as what seals the soul off from
-  God, with God still finding a way in, "these encrustations are like an armor
+  God, with God still finding a way in, "these encrustations are like an armour
   protecting the soul and sealing off the soul from God. Yet God may find a
   way through this seemingly impenetrable condition of encrustations."
   Fences. Against `fear-of-full-immersion`, which is the fence that resolves

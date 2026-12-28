@@ -155,8 +155,8 @@
   "Do not put the cart before the horse, beloveds."
   Witnesses. 2017-06-05-af-stephen, the medium and those around him being
   made ready, "we are preparing this instrument and those who are associated
-  with him for the gift of direct voice"; 2017-06-24-af-confucius, the
-  purpose waiting on the people, "You cannot fulfill a high spiritual purpose
+  with him for the gift of Direct Voice"; 2017-06-24-af-confucius, the
+  purpose waiting on the people, "You cannot fulfil a high spiritual purpose
   if you are not in a spiritual condition that will facilitate these
   expressions of love"; 2017-07-06-af-seretta-kem, the Love first, "Remember
   that prayer is the foundation for this effort"; 2017-07-22-af-seretta-kem,

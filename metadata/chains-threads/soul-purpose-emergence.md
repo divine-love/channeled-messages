@@ -14,7 +14,7 @@
   entrusting step with its reason attached, "each task is unique as is each
   soul present here... especially formulated to suit your specific gifts and
   abilities and personality... for He does not give you that which is too
-  difficult for you to fulfill"; the negative case, "you cannot ignore this...
+  difficult for you to fulfil"; the negative case, "you cannot ignore this...
   it will bring inner strife. For in ignoring your purpose, you are denying a
   part of yourself"; the Love as the agent of the surfacing, "as the Love
   flows into your soul, as your faculties of the soul become enlivened... this
@@ -152,7 +152,7 @@
   2017-06-06-af-seretta-kem, the choice made "even before you incarnated,"
   felt now as a calling, "you feel the calling, you feel like you are meant
   to do something important," and chosen again now, "you have now chosen to
-  utilise your gifts."
+  utilize your gifts."
   2017-06-23-af-seretta-kem, the soul already decided and the mind still to
   accept it, "your souls have already chosen. It is time for your minds to
   accept the great desires of your soul."
@@ -202,7 +202,7 @@
   prayer to your Heavenly Father, to know what you are meant to do in this
   world," where the other members have the purpose surfacing unasked; and the
   purpose directed outward, a task "to work on behalf of mankind," where the
-  thread otherwise treats it as self-realisation. Separately, the statements
+  thread otherwise treats it as self-realization. Separately, the statements
   from the Frankfurt gathering do not bear on the Foundation choice: each
   states one step of the argument in passing inside a message about something
   else, where the Foundation carries the whole shape, and the embedded-purpose

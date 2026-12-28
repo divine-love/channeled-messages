@@ -39,7 +39,7 @@
   expression of Love and knowledge that will draw many souls";
   2017-10-30-af-gandhi says what all will understand even where the Love is
   not taken in, "all will understand your message of Truth and Light
-  regarding the behavior of mortals in this world," and how it must be
+  regarding the behaviour of mortals in this world," and how it must be
   brought, "with such forcefulness and yet Love, such humility and yet
   strength, such clarity and yet simplicity so that all will understand,"
   with his own life as the pattern, "I continued upon my journey undeterred
@@ -51,7 +51,7 @@
   persistence, "to not give up ever but to carry on."
   Objection removed, that the speaker will be judged, anchor:
   2017-09-17-af-helen-padgett gives the fear that held James Padgett back,
-  "He found that he was reticent, fearful of judgement," and clears it for
+  "He found that he was reticent, fearful of judgment," and clears it for
   the circle's own time, "In your times you are not, because the world is
   more open to your thinking," with "a great hunger for true spirituality," so
   they "will bravely go into the world and bring your truth, unworried about

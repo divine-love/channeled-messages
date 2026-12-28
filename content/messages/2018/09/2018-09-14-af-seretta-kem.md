@@ -31,7 +31,7 @@ questions:
   - "How does Divine Love go deeper than psychic or spiritual phenomena?"
   - "How do I hold my head high in a world that values dramatic spiritual gifts over quiet love?"
   - "What is the true purpose of life according to God?"
-  - "How do seeds of truth get planted in people without them fully realising it?"
+  - "How do seeds of truth get planted in people without them fully realizing it?"
   - "How does my presence in a room affect people without me saying a word?"
   - "Why does the world need to be awakened to the purpose of life, not just its continuance?"
   - "How do I stay humble and grounded when surrounded by impressive spiritual gifts?"

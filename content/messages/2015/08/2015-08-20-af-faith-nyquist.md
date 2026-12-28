@@ -1,6 +1,6 @@
 ---
 message_id: 2015-08-20-af-faith-nyquist
-title: "Encouragement to Establish Centers of Light"
+title: "Encouragement to Establish Centres of Light"
 date: 2015-08-20
 spirit_id: faith-nyquist
 spirit_name: Faith Nyquist
@@ -58,7 +58,7 @@ door: >
   souls are ready to flood in.
 collections:
   - "Service & Mission"
-last_edited: 2026-12-09
+last_edited: 2026-12-28
 ---
 
 Beloveds, I am Faith and I come to speak to you on the subject of creating Centres of Light in the world. I walked this Earth not too long ago and I did my Father's bidding. My life was dedicated to following the Father's Will in this world and He took me on a great and beautiful journey of Love. I did not however understand as you do the power of God's Love, though I knew of God's Love and I was within His care and Light.

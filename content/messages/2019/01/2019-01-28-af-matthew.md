@@ -26,7 +26,7 @@ questions:
   - "How likely is it to meet your soul mate in your Earth life?"
   - "What challenges come with soul mates meeting on Earth?"
   - "How do I know if someone is truly my soul mate?"
-  - "Why do soul mates sometimes fail to recognise each other or work together?"
+  - "Why do soul mates sometimes fail to recognize each other or work together?"
   - "Can I have a deeply fulfilling life without meeting my soul mate on Earth?"
   - "What does it take for soul mates to successfully unite and work together in the material world?"
   - "Is one soul mate often more spiritually developed than the other?"
@@ -44,7 +44,7 @@ excerpt: >
 door: >
   Half a soul finding its other half on Earth: rare, difficult, and when it happens, unlike anything else.
 collections: ["The Saints & Apostles Speak"]
-last_edited: 2026-12-09
+last_edited: 2026-12-28
 ---
 
 It is indeed a great boon to the mortals of Earth who are able to work together with their soul mate in harmony and purposefully. This gift is desired by many, but accomplished by few. For the many avenues that a soul takes upon this world often does not bring a unity and a synchronicity amongst those who are soul mates for their life experiences are so different. And yet the souls are drawn together are they not, drawn in love? If the differences can be overcome, if there is a willingness an openness and an opportunity to be together while on Earth, then this is indeed a great blessing and a powerful union that may bring powerful blessings and gifts.

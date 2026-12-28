@@ -16,7 +16,7 @@ description: >
   unique gift to those who will gather at the coming retreat, a gift of inspiration,
   clarity, and truth drawn from their own experience on the Divine Path. He calls
   each soul to ask what they have to give, to begin expressing their unique gifts
-  with confidence, and to recognise that in gifting others they will discover their
+  with confidence, and to recognize that in gifting others they will discover their
   own true selves more fully.
 primary_subjects: "Unique Soul Gifts"
 secondary_subjects:
@@ -50,7 +50,7 @@ excerpt: >
 collections: ["The Saints & Apostles Speak"]
 door: >
   What do I have to give to others that is uniquely from me and my experience upon the Divine Path?
-last_edited: 2026-10-29
+last_edited: 2026-12-28
 ---
 
 Each of you is being prepared, and in this preparation, and as you continue to beseech your Heavenly Father to receive His Love in these coming months before you gather the souls together, you will each be able to give those whom you have gathered a gift, a gift that is uniquely from you to them, a gift of inspiration, of clarity, of truth all in the flow of God's Love. When you are in your prayers and when you come together think of this, my beloveds, what do I have to give to the others that is uniquely from me and my experience upon the Divine Path? What are my gifts? What is my voice to express God's Truth in loving and profound ways? And how can I demonstrate to others my journey, my walk upon this Path that will give comfort and Love and acceptance to those whom I am embracing as they come together under one roof?

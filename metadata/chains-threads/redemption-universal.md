@@ -73,6 +73,6 @@
   this one is about whether any soul is excluded from arriving at all. Against
   `soul-expiation`: that thread is the cleansing itself; this one is
   reachability. Against `divine-love-without-knowing`: that thread is
-  reception without recognising it; this one is reception after refusing it.
+  reception without recognizing it; this one is reception after refusing it.
   What is awaited: a message that argues that hell is not eternal and that the
   dark spheres are a condition and not a sentence.

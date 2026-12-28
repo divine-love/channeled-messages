@@ -45,7 +45,7 @@ excerpt: >
 door: >
   Augustine admits what few guides will: even from the highest vantage, the future is not a fixed map. Trust your compass. Walk in the light. God's plan will not fail.
 collections: ["Awakening Humanity", "The Saints & Apostles Speak"]
-last_edited: 2026-10-29
+last_edited: 2026-12-28
 ---
 
 It is your teacher Augustine. May the Father's Love continue to pour into your souls in ever greater abundance igniting the gifts and perceptions within so that you may be able to discern Truth at all times, know God's Will and guidance at all times, be in the flow of God's Will at all times. This is our desire for you, beloved souls, to know from that place deep within you all aspects and guided invitations and knowings that will inform your day as you seek to be the Father's instruments of Love in your world.
@@ -84,7 +84,7 @@ I wish for you to be assured and confident, to be at peace and know that all is 
 
 Yes, my beloveds, God has blessed you deeply. You are truly loved. You walk upon the high road seeking for all that is of the highest. In this, you are precious and beloved souls in your world. God will assure your future in Light. This is what you must focus upon. Yes, when you feel guided to step forward to make plans and within your heart there is not a warning, a sense of apprehension, then I would encourage you to make your plans, to assume that all is well in God's Will and Universe.
 
-Though we cannot, nor can anyone, guarantee the fulfillment of your intentions, it is indeed important that you trust in your guidance. In all likelihood, your guidance will be fulfilled and your efforts will bring light. Do not hold yourself back with feelings of doubt and fear, wondering whether you are safe, wondering whether you are being led down the garden path, as you say, and are wrong in your assumptions. Every effort that you make in Light with the intention to serve God, to serve humanity will bring some measure of blessings. Even when your plans go awry, there are opportunities to learn and grow, to awaken yet greater parts of yourself, and strengthen your wisdom and your resolve.
+Though we cannot, nor can anyone, guarantee the fulfilment of your intentions, it is indeed important that you trust in your guidance. In all likelihood, your guidance will be fulfilled and your efforts will bring light. Do not hold yourself back with feelings of doubt and fear, wondering whether you are safe, wondering whether you are being led down the garden path, as you say, and are wrong in your assumptions. Every effort that you make in Light with the intention to serve God, to serve humanity will bring some measure of blessings. Even when your plans go awry, there are opportunities to learn and grow, to awaken yet greater parts of yourself, and strengthen your wisdom and your resolve.
 
 So, my beloved souls, I will end my dissertation in hopes that you have been uplifted and assured that all that is within the flow and Will of God will be realized in God's time, in God's way. For you, beloveds, to listen and walk with the knowledge and truth and sense of harmony that comes with each drop of guidance, each desire to serve, each effort to be in the love, the flow of God's Love.
 

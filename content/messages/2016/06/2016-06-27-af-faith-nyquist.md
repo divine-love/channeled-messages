@@ -42,19 +42,17 @@ related_messages: []
 audio_url: ""
 canonical_url: ""
 notes: >
-  Faith's father-in-law, referred to at the opening ("my father-in-law is very pleased"),
-  is Brother Mandus (Mandus Nyquist); Brother Mandus channelled a message to the same
-  circle the same day, 2016-06-27-af-brother-mandus.
+  The "father-in-law" Faith speaks of is Brother Mandus, who spoke to the same
+  circle that day (2016-06-27-af-brother-mandus).
 essential_teachings: []
 language: en
 excerpt: >
-  It is not just what you say, my beloveds, it is what you are and how you are
-  in the world.
+  Every breath when you are in God's Grace is an act of love.
 door: >
   Stop asking others what your purpose is. The one thing only you can do, God
   planted in you to find.
 collections: ["Service & Mission"]
-last_edited: 2026-07-22
+last_edited: 2026-12-28
 ---
 
 Yes, my father-in-law is very pleased that you continue to persevere under difficult conditions which try to thwart your efforts to work in this homeland, in this place, so in need of your presence to bring God’s presence, for God can come more powerfully through a soul who is attuned to God. And this you must demonstrate when you all walk through this threshold and pray together. Prepare yourselves for what is to come, for the efforts you make in those far off lands is very important at this time and will lead to other events unfolding, events that will usher greater opportunities for all of you to do God’s work. So I urge you not to take your efforts lightly. I urge you to redouble your prayers and to focus on doing God’s Will, to put aside your concerns, to be strong and humble in faith, to walk with assurity that God guides your steps to be that bright and beautiful channel of Love.

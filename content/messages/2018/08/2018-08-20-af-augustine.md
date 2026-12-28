@@ -53,12 +53,12 @@ notes: ""
 essential_teachings: ["Core Teaching"]
 language: en
 excerpt: >
-  Pray with faith and joy. For it is in this opening and joyful acknowledgment
+  Pray with faith and joy. For it is in this opening and joyful acknowledgement
   of God that the power required to heal your world will come.
 collections: ["Awakening Humanity", "The Saints & Apostles Speak"]
 door: >
-  Pray with faith and joy. For it is in this opening and joyful acknowledgment of God that the power required to heal your world will come
-last_edited: 2026-11-22
+  Pray with faith and joy. For it is in this opening and joyful acknowledgement of God that the power required to heal your world will come
+last_edited: 2026-12-28
 ---
 
 I am Augustine, your teacher. Indeed, you see the outward manifestations of man's condition, a result of humanity's lack of love for their planet, for themselves, for one another. For when love is present, there is harmony and when the human condition intensifies as it has, and the viewpoint, perspective, of most in your world is that of the material, and a great desire for the accumulation of wealth with no concern for the effects upon your earth and upon your brothers and sisters, there comes outward manifestations of the disharmony that exists in your world.
@@ -73,7 +73,7 @@ I do not wish to discourage you in this regard, I wish to encourage you. For God
 
 You must pray fervently my beloved, beautiful students, for the inflow of the great Divine Love of God. For without this gift, you are weak and incapable of being used as a channel, an instrument for change and love in the world. It is your prayers beloveds, most of all your prayers, that will help and assist God in making these changes and bringing the balance and harmony back to your world.
 
-Do not pray out of fear. Do not pray out of guilt. Pray with faith and joy. For it is in this opening and joyful acknowledgment of God, receiving His Essence within, that the power required to heal your world will come to each soul who sets himself a task of prayer, who puts above all else the necessity to be in alignment with God and to receive the great blessings of His soul.
+Do not pray out of fear. Do not pray out of guilt. Pray with faith and joy. For it is in this opening and joyful acknowledgement of God, receiving His Essence within, that the power required to heal your world will come to each soul who sets himself a task of prayer, who puts above all else the necessity to be in alignment with God and to receive the great blessings of His soul.
 
 When all these changes and adjustments come to pass, peace again will come to this world. Who will be a part of those who are wise enough, attuned enough, strong enough to lead their brothers and sisters to the wisdom that is required, to the knowledge that exists but is unknown, to the strength and tenacity to rebuild in light and harmony? Who is willing? It will not be those who are in power at this time. For, this illusion will be swept away. Those who have lived a life that is filled with God and truth and love, will be protected by God's Hand, shown the way forward, given what is required to survive and to flourish in the dawning awakening and healing of this world. Yes, what you see before you in these earthly changes, merely foreshadows what is to come.
 

@@ -49,10 +49,10 @@ excerpt: >
 door: >
   The loneliness you feel is a signpost pointing toward the Love that ends it.
 collections: ["Two Paths"]
-last_edited: 2026-12-25
+last_edited: 2026-12-28
 ---
 
-God bless you, beloved souls, Confucius has come to see you and pray with you this day. Yes, my daughter (B), I did indeed call you to this group, for your soul longed to be a part of this beloved circle and to come to know more fully the Father's Love within you and to receive ever more of this blessing. Welcome all of you travelers who have come some distance to be together in love. Dear and beloved group, welcome. Indeed your souls long to be together in this way in light, in this beloved light of God's touch.
+God bless you, beloved souls, Confucius has come to see you and pray with you this day. Yes, my daughter (B), I did indeed call you to this group, for your soul longed to be a part of this beloved circle and to come to know more fully the Father's Love within you and to receive ever more of this blessing. Welcome all of you travellers who have come some distance to be together in love. Dear and beloved group, welcome. Indeed your souls long to be together in this way in light, in this beloved light of God's touch.
 
 My beloveds, you speak of opening the heart. Do you know what this means? It is the soul, beloveds. It is your soul that opens to God's Love, the Divine Essence, this beautiful gift from God, this part of Divinity that is gifted to you for the asking. And I urge you, my beloveds, to pray for the inflowing of God's Divine Essence, to pray for this gift, that you may come to know the wonderment, the beauty, the power that comes with this opening within you, the touch of God, that beloved touch that changes you, my beloveds. It will change you for all eternity. Yes, you speak of opening the heart, to feel love for one another. Indeed this is an important aspect of being together but it does indeed go deeper, my beloveds. It goes to your very essence, your very core, your soul. It is opening your soul to God which is the purpose and the focus of these prayers together. And as you journey a little further you will come to know this, and see this for what it is. This gift is the highest gift that can be given to a mortal or a spirit, this gift of Love that shall transform you and bring you at-one with your Creator.
 

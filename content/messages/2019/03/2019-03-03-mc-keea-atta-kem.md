@@ -58,7 +58,7 @@ excerpt: >
 door: >
   The pain is not the enemy. It is your soul asking you to look at something you have been unwilling to see.
 collections: []
-last_edited: 2026-12-27
+last_edited: 2026-12-28
 ---
 
 Beloved souls, I am Keea, Keea Atta Kem and I join you in your time of prayer, in your Circle of Light. Beloved son, what a heart-felt and soul-felt prayer you shared to open this circle. God bless you for speaking from your soul.
@@ -83,6 +83,6 @@ Do not fear your true selves, my friends. Embrace the truth of who you are, the 
 
 I would encourage you to make that a regular practice, for this will help to harmonize and bring together these two places within you. Often, soul and mind can feel vastly separate from one another, but they are given to work in harmony together. This requires your discipline. This requires you to make an effort to create a loving environment within you, where there is a resonance and a language of love that exists between these two parts of you. Do not allow your mind to suppress the essence of your soul. Your soul is very gentle and ever patient. As it grows in this Love and this Light, the voice of your soul will also grow in strength. But if you feel it is not an easy task for you to hear the voice of your soul, use your mind in a most loving way and invite your soul to share its wisdom and its guidance.
 
-You have a most profound counselor within you. Befriend your soul, my beloveds, and may deep healing, great peace and love, unity and harmony all be yours by these efforts that you discipline yourself to take.
+You have a most profound counsellor within you. Befriend your soul, my beloveds, and may deep healing, great peace and love, unity and harmony all be yours by these efforts that you discipline yourself to take.
 
 I am Keea Atta Kem. You are all very dear to me. My love is with you and I send a healing blessing to each one of you as you sit in prayer receiving the Essence of God's Love into your souls. God bless you, beloveds. My love is with you. I am Keea.

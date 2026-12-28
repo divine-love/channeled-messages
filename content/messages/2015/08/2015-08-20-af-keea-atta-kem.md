@@ -35,7 +35,7 @@ questions:
   - "What is holy communion with God?"
   - "How does God's Love heal my wounds?"
   - "How do I release the pain and error that holds me captive?"
-  - "What does it feel like to be centered in the soul?"
+  - "What does it feel like to be centred in the soul?"
   - "How do I know God's Will rather than my own?"
   - "What is the peace that passes all understanding?"
   - "How do I go from living in my mind to living in my soul?"
@@ -55,10 +55,10 @@ door: >
   The place where God meets you is already within you. Go there again and
   again, until it becomes home.
 collections: ["Mind & Soul"]
-last_edited: 2026-12-27
+last_edited: 2026-12-28
 ---
 
-God bless you, I am Keea Atta Kem. Yes, my beloveds, when you walk the Earth you can bring change and Love but you must be with God in this, you must follow His Will and put aside your will, for your will impedes the Love, it is part of the human condition that impedes the Love. And the only way you can know God's Will is to be centered within your soul, to understand His desires. The power of His Love is to be within that place that is your soul and many of you struggle to reside there, to know this place well and to know God's Will, His still voice guiding you, His warm Touch healing you and loving you. And as you go again and again to that sacred and beautiful place within you, you cause, with your efforts and God's Touch, a deep and abiding shift within you, a releasing of all of your wounds, and all that is in error, and all that holds you tightly in the confines of your mind and your pain. It will fall away, it will fall away, my beloveds, because it must, because of the power of God's Love to transform you and heal you, because God wants you to be free and to be in joy.
+God bless you, I am Keea Atta Kem. Yes, my beloveds, when you walk the Earth you can bring change and Love but you must be with God in this, you must follow His Will and put aside your will, for your will impedes the Love, it is part of the human condition that impedes the Love. And the only way you can know God's Will is to be centred within your soul, to understand His desires. The power of His Love is to be within that place that is your soul and many of you struggle to reside there, to know this place well and to know God's Will, His still voice guiding you, His warm Touch healing you and loving you. And as you go again and again to that sacred and beautiful place within you, you cause, with your efforts and God's Touch, a deep and abiding shift within you, a releasing of all of your wounds, and all that is in error, and all that holds you tightly in the confines of your mind and your pain. It will fall away, it will fall away, my beloveds, because it must, because of the power of God's Love to transform you and heal you, because God wants you to be free and to be in joy.
 
 My beloved, beautiful souls, come to know God in this way, trust in this journey within yourselves, pray for God to bring you to the sacred place within you where you and He will meet in loving communion and let the world, the troubles of the world, the conditions of the world fall away that you may be in holy communion, in loving rapport with your God. Feel this peace that passes all understanding, know this Love that is not like any other love. It is Divine; it is of God. Accept this Love within you and allow it to heal your soul, heal your hurts, heal your body, heal your spirit, and bring all into harmony and alignment and balance that your consciousness may truly be from that place of soul, that your perceptions and your awareness and your wisdom may come from that place of the soul.
 

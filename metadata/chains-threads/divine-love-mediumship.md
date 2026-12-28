@@ -58,7 +58,7 @@
   guides in his wisdom," with humility as the condition of genuine
   communication.
   Testimony. 2019-01-30-af-jesus grounds the thread experientially: no medium
-  is one hundred percent accurate, the harmonisation of mind and soul bears
+  is one hundred percent accurate, the harmonization of mind and soul bears
   directly on the quality of a celestial message, and excessive mental
   expectation draws eager higher spirits mistaken for Celestials. It also
   speaks to the instrument, and to how a channel is designated by soul

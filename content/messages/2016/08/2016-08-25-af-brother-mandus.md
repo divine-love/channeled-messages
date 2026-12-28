@@ -57,10 +57,10 @@ door: >
   Confronting a closed mind only closes it further. You are asked to embrace it
   instead.
 collections: ["Letters from History"]
-last_edited: 2026-12-09
+last_edited: 2026-12-28
 ---
 
-God bless you, beautiful souls. I am Brother Mandus and I see that you carry your banner of truth. Each one of you comes here to bring the truth, the truth of Love and how Love redeems the soul, and how Love is the greatest power of all. And this truth you bring with your presence and the grace that flows all about you and through you. And this is what you carry, into my house and you are welcomed, heartily welcomed, into my home for I wish that my home be a place of Light, of Love, a place of healing, a place where all who enter the door are embraced with love, are cared for and are respected. That was always my philosophy and I wish for this attitude and this demeanor and this flow of Love to continue within this place.
+God bless you, beautiful souls. I am Brother Mandus and I see that you carry your banner of truth. Each one of you comes here to bring the truth, the truth of Love and how Love redeems the soul, and how Love is the greatest power of all. And this truth you bring with your presence and the grace that flows all about you and through you. And this is what you carry, into my house and you are welcomed, heartily welcomed, into my home for I wish that my home be a place of Light, of Love, a place of healing, a place where all who enter the door are embraced with love, are cared for and are respected. That was always my philosophy and I wish for this attitude and this demeanour and this flow of Love to continue within this place.
 
 And yes, we are pleased, all of us in the Celestial Kingdom who are a part of this venture are very pleased that you have made your efforts to come these distances, to be a part of this, to stand for this truth of God's Love. And you must stand firm, gently but firm. And allow God to work through each one of you, for each one of you here has a special gift and some ability to contribute to what is meant to be accomplished at this time together. I do not say that you will be aware of what it is that is accomplished at this time or how you play your part, but it shall flow through you. You will be inspired and I promise you that an angel will be with you at all times and will bring their comfort and their protection for you.
 

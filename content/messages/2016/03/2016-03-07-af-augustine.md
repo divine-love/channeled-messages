@@ -14,7 +14,7 @@ message_type: ["Teaching"]
 description: >
   Augustine teaches that sensitive souls, who find the world a difficult and
   painful place, progress swiftly in spirit and are the saving grace of this
-  world, for they refuse the darkness of judgement, fear, and anger and choose
+  world, for they refuse the darkness of judgment, fear, and anger and choose
   love, compassion, and truth. He assures these tender-hearted seekers that they
   have chosen this path over mediocrity, that God's Hand is firmly upon them so
   the world cannot harm them, and that their very example will turn heads and sow
@@ -34,7 +34,7 @@ questions:
   - "Why do gentle, sensitive people often struggle so much in this world?"
   - "How can my sensitivity actually help heal the world?"
   - "How do I stop being hurt by the cruelty I see around me?"
-  - "How do I choose love over judgement, fear, and anger?"
+  - "How do I choose love over judgment, fear, and anger?"
   - "How does my example influence people without my even trying?"
   - "How does God protect those who walk in the Light?"
 related_messages: []
@@ -49,7 +49,7 @@ door: >
 collections: ["Awakening Humanity", "Service & Mission", "The Saints & Apostles Speak"]
 essential_teachings: []
 notes: ""
-last_edited: 2026-10-29
+last_edited: 2026-12-28
 ---
 
 God bless you. Yes, your dear brother has made great progress in the world of spirit and this is often so for these gentle souls who find it so difficult to be in the world. When they do enter the world of spirit their progression is swift for this is more to their liking and in harmony with their being. These are sensitivities that each of you carry, my beloveds and I know you struggle, you find the world a difficult place, but we in spirit and God's Touch upon you make it easier does it not? It allows you to cope and to progress in this world. And as you deal with these difficult conditions you become stronger and the channel of Love becomes clearer as you beseech God to carry you forth through the darkness into Light.

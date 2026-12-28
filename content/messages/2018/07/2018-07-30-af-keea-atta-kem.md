@@ -59,7 +59,7 @@ excerpt: >
 collections: []
 door: >
   Prayer is your vehicle. Prayer opens the door. Prayer is the language of the soul
-last_edited: 2026-11-19
+last_edited: 2026-12-28
 ---
 
 I wish to speak upon the subject of prayer for prayer is the mainstay of those who walk this Divine Path. It is the vehicle that brings the blessings and the touch from God to your souls. It is the outpouring of your heart and your soul to God in earnest longing and desire to be at-one with your Creator.
@@ -74,7 +74,7 @@ In order to come to know your souls, my beloveds, you must be comfortable with p
 
 Truly knowing God requires your efforts, your experimentation, your faith and the true desires of your soul. This is expressed in prayer, all of these elements are a part of prayer. Prayer need not be complicated or long. It is not so much the words of a prayer that are important, but the feelings and longings that come with it as this truly reaches God.
 
-Yes, God awaits your prayers. God longs for your prayers. God longs for this relationship to unfold not only within your soul but within your minds, that you may truly know His presence and existence in a conscious way. So much awaits your longing prayers, beloved souls. So much can come from a moment of true prayer, pushing aside all the distractions and conditions of this world and reaching out to God, open to His touch and blessing upon you. Nothing can stop you from this relationship, other than your own willful desire to be distant from God.
+Yes, God awaits your prayers. God longs for your prayers. God longs for this relationship to unfold not only within your soul but within your minds, that you may truly know His presence and existence in a conscious way. So much awaits your longing prayers, beloved souls. So much can come from a moment of true prayer, pushing aside all the distractions and conditions of this world and reaching out to God, open to His touch and blessing upon you. Nothing can stop you from this relationship, other than your own wilful desire to be distant from God.
 
 So many in your world do not know God and are content with the superficial life that does not include the knowing of one's own soul and the knowing of God. This is indeed a sad state of affairs, my friends. So much can come in great benefits and blessings to humanity if they but open the door to receive, to be awakened, to know God. Yet God is far away from those who busy their minds and place barriers to their hearts and yet they feel a longing, a deep longing within them and often their response is fear and sadness. Rather than exploring this longing, this empty place within them, they turn away and make greater distractions so that they may not face what is, in essence, an invitation from God to have a relationship with Him. The soul continues to long and will continue until it finds this relationship that makes a soul complete and brings harmony within.
 

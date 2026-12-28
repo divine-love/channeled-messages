@@ -46,7 +46,7 @@ excerpt: >
 door: >
   Prayer is not preparation for the revolution of the soul. It is the revolution.
 collections: ["Mind & Soul", "Two Paths"]
-last_edited: 2026-06-26
+last_edited: 2026-12-28
 ---
 
 God bless you, I am Michael. Yes, we are coming closer to that time where the circle of light may be activated and those souls who are drawn may be inspired by your words and prayers, by your love and acceptance. It is important that you stress prayer and prayer for the Father's Love to heal and replenish the soul. So few in your world know about their soul, understand this great jewel of your being that is truly yourselves, and to understand this is the most important truth you may learn. How God has created you, these beautiful aspects of your own being. Though for many, the mind is revered, is seen as the most powerful part of each human being, and in this world it is true for man has made it true. Humanity has created such reverence of the mind and that part of you that is more of God has been ignored. With this great focus upon the mind, much disharmony, sin, error, lack of love has proliferated in your world.
@@ -61,7 +61,7 @@ This is accomplished through love, awakened by love, the Essence of God in-flowi
 
 This sparks the change, the revolution of the soul to something different, in greater harmony and alignment with God. It does not start with words. It starts with a prayer. It starts with a desire for change, for healing, for peace within. So many in your world engage so thoroughly in materialism and the material aspects of life, do not see with clear eyes and faith the possibilities that come with this relationship with God. Until humanity can come to a realization of God's presence and being in the universe, they continue upon a path that may, for some, accentuate the good and moral aspects of the individual, the sort of love that we call the natural love but nothing more. There is still a key component that is missing and that is the acknowledgement of the soul and its relationship with God.
 
-This acknowledgement is often considered a weakness by those in your world who need nothing but their own resources to find their way in life. And oh how their lives could be so much easier if they but acknowledge the power of God to bring enlightenment and strength, love and peace within. The wisdom that comes from the soul imbued with the Father's Love can guide an individual upon a path that is of greater harmony, greater fulfillment, even material abundance given the wisdom of the soul awakened by love.
+This acknowledgement is often considered a weakness by those in your world who need nothing but their own resources to find their way in life. And oh how their lives could be so much easier if they but acknowledge the power of God to bring enlightenment and strength, love and peace within. The wisdom that comes from the soul imbued with the Father's Love can guide an individual upon a path that is of greater harmony, greater fulfilment, even material abundance given the wisdom of the soul awakened by love.
 
 My friends, you have found the secret. You have lived by this for many years and you have experienced a life that is beautiful, deeply rewarding, filled with love, though you have not experienced the life that is free from challenges. For you cannot live in this world without these conditions pushing against you. You have found a way to achieve the solutions that bring greater harmony to you however.
 

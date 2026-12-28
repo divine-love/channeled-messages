@@ -12,7 +12,7 @@ location:
 gathering: ""
 message_type: ["Teaching"]
 description: >
-  Confucius reflects on the willfulness of mortals, whose great powers of free
+  Confucius reflects on the wilfulness of mortals, whose great powers of free
   will and creative thought, exerted without love or wisdom, burden the world.
   He teaches that the way forward is to let the soul inform the mind, taming the
   human craving for power and acknowledgement while still loving every aspect of
@@ -27,13 +27,13 @@ secondary_subjects:
   - "Receiving the Divine Love through Prayer"
 people: []
 spirits: []
-keywords: ["willfulness", "mind versus soul", "free will", "creative thought", "power", "acknowledgement", "soul precedence", "self-love", "instruments of change", "prayer", "yoke", "humility", "surrender", "purpose"]
+keywords: ["wilfulness", "mind versus soul", "free will", "creative thought", "power", "acknowledgement", "soul precedence", "self-love", "instruments of change", "prayer", "yoke", "humility", "surrender", "purpose"]
 questions:
   - "Why is the human will such a powerful and difficult force?"
   - "How does my craving for recognition get in the way spiritually?"
   - "How do I let my soul guide my mind instead of the other way around?"
   - "Can I really change the world, or is that God's work?"
-  - "How do I tame my willfulness without rejecting myself?"
+  - "How do I tame my wilfulness without rejecting myself?"
   - "Why is it important to love every part of who I am?"
   - "How do I become a clear instrument of God's change in the world?"
   - "How does prayer strengthen the soul over the mind?"
@@ -50,12 +50,12 @@ door: >
 collections: ["Mind & Soul"]
 essential_teachings: []
 notes: ""
-last_edited: 2026-10-29
+last_edited: 2026-12-28
 ---
 
-God bless you, my beloveds, Confucius is with you. (Chuckles)  Ah, the power of your minds, my beloveds. Mortals are such a willful lot are they not? For they are imbued with much power, the power of free will, the power of creative thought, the power to do as they will in this world. The results of this powerful influence upon this world, as the willful mortals continue to exert themselves, often without love or wisdom, creates such a condition in this world, a burden upon this beautiful world. And it is for you, my beloveds, to show another way, the way the soul informs the mind, for the soul brings forth the expression of the individual in this world in harmony with God's Will.
+God bless you, my beloveds, Confucius is with you. (Chuckles)  Ah, the power of your minds, my beloveds. Mortals are such a wilful lot are they not? For they are imbued with much power, the power of free will, the power of creative thought, the power to do as they will in this world. The results of this powerful influence upon this world, as the wilful mortals continue to exert themselves, often without love or wisdom, creates such a condition in this world, a burden upon this beautiful world. And it is for you, my beloveds, to show another way, the way the soul informs the mind, for the soul brings forth the expression of the individual in this world in harmony with God's Will.
 
-Yes, you are challenged with this and each day is a test in this and you struggle so, I know, my beloveds, you struggle so with this issue for you are mortal and you continue to be burdened by the yoke which all mortals have created in this life, this world. It is the yoke of a desire to be powerful, to be acknowledged, to be loved, and you seek this from one another, this acknowledgement. You desire to gather together in powerful ways where you may change the world. Yet it is not you, my beloveds, that can change the world; it is God, and you must accept this. God will change the world and He will do so through you, if you so desire. But you must tame that part of you, so willful, so human.
+Yes, you are challenged with this and each day is a test in this and you struggle so, I know, my beloveds, you struggle so with this issue for you are mortal and you continue to be burdened by the yoke which all mortals have created in this life, this world. It is the yoke of a desire to be powerful, to be acknowledged, to be loved, and you seek this from one another, this acknowledgement. You desire to gather together in powerful ways where you may change the world. Yet it is not you, my beloveds, that can change the world; it is God, and you must accept this. God will change the world and He will do so through you, if you so desire. But you must tame that part of you, so wilful, so human.
 
 This does not mean you should not love yourselves and acknowledge every aspect of who you are, for God gave you this great blessing of your being and your life in this world, but you must strengthen your souls in Love continuously so that your soul may take precedence within your beings as it is meant to be. And in this way, you will truly be God's instruments of change in this world, for as God blesses and guides you through your soul and you are aware of this with each breath, then there will be no mysteries of what you must do, only a clear path, a path well lit and well understood.
 

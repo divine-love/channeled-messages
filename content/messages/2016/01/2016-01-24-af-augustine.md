@@ -53,7 +53,7 @@ door: >
 collections: ["Mind & Soul", "The Saints & Apostles Speak"]
 essential_teachings: []
 notes: ""
-last_edited: 2026-11-18
+last_edited: 2026-12-28
 ---
 
 I am your teacher Augustine. God bless you, my children. It is important to know the desire of your soul, for the desire of your soul may be quite different from the desires of your mind. And often you are in conflict when these two sets of desires do not match.
@@ -70,6 +70,6 @@ So much depends upon your effort to put aside these human conditions and to acce
 
 Beloveds, continue in your prayers. Seek the Heavenly Father with all your heart. Do not allow that which resides in you and in all of humanity, to thwart your efforts to be with God, but to ask God to remove these conditions, to help you to be strong and disciplined, to help you to pray with earnestness and true soul longing, that you may reach God who longs for you to be with Him, who longs for this connection. Just as you long to be with Him, He longs to be with you, the communing of souls, His great soul and your soul, beautiful, precious, that longs so deeply and craves the Father's Love.
 
-Beloveds, be in this flow of Love. Be with God. Love yourselves and rise above the conditions of this world to a place of joy, fulfillment, true soul awareness, true Love Divine. Beloveds, be with God for God is with you.
+Beloveds, be in this flow of Love. Be with God. Love yourselves and rise above the conditions of this world to a place of joy, fulfilment, true soul awareness, true Love Divine. Beloveds, be with God for God is with you.
 
 God bless you, your teacher Augustine loves you and is with you in your prayers, in your efforts and all the angels support you in this and pray with you and help you to clear away these conditions that hamper your prayers and stunt your longings. God bless you, I love you. God bless you.

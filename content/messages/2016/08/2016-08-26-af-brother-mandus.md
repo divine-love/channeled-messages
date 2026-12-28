@@ -60,7 +60,7 @@ door: >
   Your esoteric understanding falls at the feet of the person who walked in
   hurting. A simple hello goes further.
 collections: ["Letters from History", "Service & Mission"]
-last_edited: 2026-12-11
+last_edited: 2026-12-28
 ---
 
 Brother Mandus here. How humbling it is for me to follow the presence of the master in your midst. And it is my wish that the Master Jesus may walk within this place freely and his truths may be taught freely within this building for they are the truths of love and liberation, of exploring and expanding of the soul, of expressing gratitude by bringing healing and peace and comfort to the lost souls in this world. And this is my wish, for this house was dedicated to God and it is to be used in God's service, to whomever may come through this door that a blessing will be given, a greeting, an embrace, that there be respect, that there be humility for the servants of God who come to minister upon the people.
@@ -71,7 +71,7 @@ How blessed you all are to know the Touch of God, to know this fellowship, to be
 
 A goal is set when you receive God's Love, and that is, that your life and your beings may be filled with Love and nothing else but Love.
 
-I found in my life that when I loved and when I gave and when I dedicated myself to service that these were the greatest times in my life, the happiest times, the most productive times, and the most blessed times. It was in service, it was in giving of myself wholly and freely to others that I found my great joy and fulfillment of my soul. And every person has a purpose, everyone has gifts, everyone can be used by God to bless others, to serve others. And this is my encouragement to you, my brethren, to walk that path of service, to be a channel of Love for others, to explore within yourselves those great potentials, the potentials of your soul that are awakened by love and as you journey in this way through your life, oh what can come, what treasures and riches you will accumulate within you, and all about you from these acts of love in the world, by embracing all.
+I found in my life that when I loved and when I gave and when I dedicated myself to service that these were the greatest times in my life, the happiest times, the most productive times, and the most blessed times. It was in service, it was in giving of myself wholly and freely to others that I found my great joy and fulfilment of my soul. And every person has a purpose, everyone has gifts, everyone can be used by God to bless others, to serve others. And this is my encouragement to you, my brethren, to walk that path of service, to be a channel of Love for others, to explore within yourselves those great potentials, the potentials of your soul that are awakened by love and as you journey in this way through your life, oh what can come, what treasures and riches you will accumulate within you, and all about you from these acts of love in the world, by embracing all.
 
 I encourage you all, I encourage you all to express love in the world. Be courageous, be strong, be humble, be generous, and do not fear the consequences but embrace the opportunities that service brings in this world, and the blessings that being a channel of Love will bring within your souls. For as you give love so you shall receive love. As you allow that love to flow, so a part of that love is retained within you, accumulating within your soul, bringing enlightenment, true knowledge and understanding.
 

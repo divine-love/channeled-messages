@@ -53,7 +53,7 @@ last_edited: 2026-12-28
 
 I am Confucius, and I carry the burden of the men [laughter].
 
-Willful creatures they are but indeed within their souls they carry a great desire to do God's work, to grow in the Love and this gives me great hope. Yes, every soul has a great potential within them to carry the Truth of God and to manifest His Blessings in the world. And when a soul is in alignment with God and His Love, such great miracles, wondrous blessings will manifest. And for the men this brings a quality and power that is great and effective.
+Wilful creatures they are but indeed within their souls they carry a great desire to do God's work, to grow in the Love and this gives me great hope. Yes, every soul has a great potential within them to carry the Truth of God and to manifest His Blessings in the world. And when a soul is in alignment with God and His Love, such great miracles, wondrous blessings will manifest. And for the men this brings a quality and power that is great and effective.
 
 Each of you have been called by God to manifest your unique and powerful qualities of Love and healing and Truth in the world. And you know this deep within yourselves my brothers, what it is that you carry, that flame of Truth within your souls, which God has stoked and nurtured and added to, through your openness and desire for Him to do so within you. You carry a flame and with this flame comes great responsibility. Do not immerse yourselves in the waters of the human condition which will indeed dampen this flame, instead God's Living Waters will fuel this flame. For His Living Waters of Love are the very essence of this great Light and flame.
 

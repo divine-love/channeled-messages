@@ -44,7 +44,7 @@ excerpt: >
 door: >
   Pray for the Portals of Light. Travel to them. God will provide everything else.
 collections: ["Service & Mission", "The Saints & Apostles Speak"]
-last_edited: 2026-10-29
+last_edited: 2026-12-28
 ---
 
 God bless you, it is your teacher Augustine. It is good that you pray for these Portals of Light, beloved souls. Just as the dear soul (M) has been guided to pray, so we guide you and whoever is willing to pray for the empowerment of these portals, to bring light to this world. These mechanisms of light, channels from God to bring healing and love and blessings to many are important. They are crucial in these vast plans to heal your world and all within it. And so, when you have an opportunity to be present in a place where one of these portals exist, it is important that you focus your prayers for the highest, to seek to be an instrument that sustains these places.
@@ -55,7 +55,7 @@ You concern yourself with material resources and the limitations you have to mov
 
 All those who are willing to step beyond their safe and regimented lives to exert themselves, inspired and guided by the Will of God, will be blessed mightily and be provided for in every way. Those who will support you will be blessed as well. Their efforts done in love and with the clear understanding of the purpose and importance of working for the betterment of mankind will indeed be inspired and blessed as you are inspired and blessed, beloved souls.
 
-There is much to do and the laborers are few, my friends, few indeed but it is growing. These beautiful souls are awakening, coming to see their purpose, coming to establish themselves in the world as a channel of love, seeking for the highest, seeking to serve God in love, seeking to serve humanity. You will find yourselves in the company of many beautiful souls who are of like mind, who are indeed attuned to God's Will. This can only grow as you grow in light and the Law of Attraction draws those to you and God's plan establishes openings and possibilities of connection. Continue to be open to this as you are indeed and be of good faith and clear in your purpose and desire to serve. All will come in good time.
+There is much to do and the labourers are few, my friends, few indeed but it is growing. These beautiful souls are awakening, coming to see their purpose, coming to establish themselves in the world as a channel of love, seeking for the highest, seeking to serve God in love, seeking to serve humanity. You will find yourselves in the company of many beautiful souls who are of like mind, who are indeed attuned to God's Will. This can only grow as you grow in light and the Law of Attraction draws those to you and God's plan establishes openings and possibilities of connection. Continue to be open to this as you are indeed and be of good faith and clear in your purpose and desire to serve. All will come in good time.
 
 God will bless you each and every day, beloved souls, as you continue to dedicate your lives to the awakening of mankind, the awakening of your souls, the healing of this world, the transformation of the reality that humanity has created and must be transformed into that which is in harmony with God's creation. There is much to do indeed, beloveds. Continue in your efforts and you know full well that I am with you and many others.
 

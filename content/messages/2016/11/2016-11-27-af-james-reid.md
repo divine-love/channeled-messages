@@ -43,20 +43,16 @@ related_messages:
   - 2016-09-07-af-confucius
 audio_url: ""
 canonical_url: ""
-notes: >
-  James Reid addresses a living friend, Geoff, as his staunch supporter. He
-  states that the medium lowered a barrier allowing spirits who are not yet
-  Celestial Angels to speak.
+notes: ""
 essential_teachings: ["Spirit Biography"]
 language: en
 excerpt: >
-  The world will be saved by love, not by facts, not by information that is
-  not of this world.
+  For the world will be saved by love, not by facts…
 door: >
   Ask of every new idea only this: does it increase the love in my life? The
   rest is clutter.
 collections: ["Mind & Soul"]
-last_edited: 2026-10-29
+last_edited: 2026-12-28
 ---
 
 My friends, it is James, James Reid.

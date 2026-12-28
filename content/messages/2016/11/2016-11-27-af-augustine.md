@@ -14,7 +14,7 @@ message_type: ["Guidance"]
 description: >
   Augustine tells the travelling circle they will meet many kindred spirits,
   souls awakened and in the light who do not share their understanding of the
-  mechanisms of Divine Love, and that both sides will recognise the common
+  mechanisms of Divine Love, and that both sides will recognize the common
   light between them. He names what makes a person a powerful channel, a clear
   understanding of the truth, an acknowledgement of the gift, and a desire to
   share it, and says the sharing happens not only in words but in a smile, a
@@ -29,7 +29,7 @@ people: []
 spirits: []
 keywords: ["kindred spirits", "souls in the light", "law of attraction", "common spiritual light", "powerful channel", "a smile, a look, a touch", "bell toll of truth", "completing the connection", "pearls beyond price", "Circles of Truth", "laying down resistance", "travel"]
 questions:
-  - "How do I recognise a fellow seeker who uses different words than I do?"
+  - "How do I recognize a fellow seeker who uses different words than I do?"
   - "Do people need the right doctrine to be in the light?"
   - "What makes someone a powerful channel of God's Love?"
   - "How do I share the truth without arguing about it?"
@@ -54,7 +54,7 @@ excerpt: >
 door: >
   The truth is carried in a smile and a gaze as surely as in a sentence.
 collections: ["The Saints & Apostles Speak", "Service & Mission"]
-last_edited: 2026-12-10
+last_edited: 2026-12-28
 ---
 
 It is your teacher Augustine.
@@ -67,7 +67,7 @@ And what is it that makes you, my beloveds, a powerful channel of God’s love? 
 
 Receive the guidance that is waiting to be given to you so that you may continue to serve God as His messenger of this precious and beloved truth, whose power has the capability to change the world. You see, my beloveds, you have a great responsibility, a powerful opportunity, a blessed gift of service to spread this truth of God’s Love wherever you go and this is done not just in words but in a smile, a look, a gaze of love, a touch, an embrace. To be with others who hunger and are eager for the blessing of this Love and to connect in many different ways. You bring the bell toll of truth and this bell is heard within the souls whom you are with and excites a desire and brings an opening door.
 
-And you, my beloveds, must simply be in harmony with God and attuned to His Love, a channel thereof, so that you may complete the connection between God and the soul whom you gaze upon. And in this will come the fulfillment of your purpose and the unfoldment of your beautiful, shining soul in all its glory, all its potential, all its beauty.
+And you, my beloveds, must simply be in harmony with God and attuned to His Love, a channel thereof, so that you may complete the connection between God and the soul whom you gaze upon. And in this will come the fulfilment of your purpose and the unfoldment of your beautiful, shining soul in all its glory, all its potential, all its beauty.
 
 Yes, my beloveds, seek ye God’s Love, the Kingdom, and all shall come unto you and in this way, many will come to you seeking, as you place before them pearls beyond price, the truth of God’s Love. Beloved souls, continue in your great efforts, your prayers, your desire, your travels, your gatherings with others, Circles of Light, Circles of Truth, Circles of Love.
 

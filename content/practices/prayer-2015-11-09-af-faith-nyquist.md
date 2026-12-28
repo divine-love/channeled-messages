@@ -13,7 +13,7 @@ secondary_subjects:
   - "Prayer & Devotion"
 description: >
   A prayer Faith Nyquist offers to God within the message "Persist in Your
-  Faith in Bringing about Centers of Light in the World". It asks God to bless
+  Faith in Bringing about Centres of Light in the World". It asks God to bless
   and protect those who wish to be channels of His Love, to give them His
   peace, and to help them let go of all that is not in harmony with His Love.
 language: en

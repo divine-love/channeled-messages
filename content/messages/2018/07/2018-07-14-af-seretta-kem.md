@@ -61,7 +61,7 @@ excerpt: >
 collections: ["Healing Path"]
 door: >
   One day you will be as grateful for the hardest times as for the joyful ones, because that is where the Love went deepest.
-last_edited: 2026-11-14
+last_edited: 2026-12-28
 ---
 
 I was very pleased to be able to speak to you through the instrument who sits in this circle, the dear soul who has a deep desire to serve God and utilize her gifts for the benefit of others.
@@ -76,7 +76,7 @@ This is because you are all mortals living in this human existence of yours so s
 
 So, there are times when you feel deep peace and others where you feel distressed, knowing that something within is ready to come forth and be released. You cannot predict this, beloved souls. At one moment you may feel great joy and another, a searing insight, a painful recognition of something within you that is not in harmony with God. This is the journey of soul awakening beloveds, letting go of all that is not in harmony, being uplifted by the blessing of Holy Love from God.
 
-When you look back upon your lives beloveds, you will feel as much gratitude for these difficult times as you will for those times of joy. For, it is in these difficult times, the greatest progress is made, the most Love is infilled into your soul, enlivening and enlightening the dark crevices within. This is the fulfillment of God's promise to you and your soul's desire towards God. The awakening of your soul, piece by piece, the healing of all those conditions that are not of Love.
+When you look back upon your lives beloveds, you will feel as much gratitude for these difficult times as you will for those times of joy. For, it is in these difficult times, the greatest progress is made, the most Love is infilled into your soul, enlivening and enlightening the dark crevices within. This is the fulfilment of God's promise to you and your soul's desire towards God. The awakening of your soul, piece by piece, the healing of all those conditions that are not of Love.
 
 You walk this Divine Path beloved souls and you must come to expect those times of expiation and healing. For you must walk towards light and harmony, peace and truth, all the while releasing the error and the dark conditions of your soul, finding that ultimate freedom of becoming a soul reborn in Love. This new birth of the soul is the ultimate gift from God, the highest possible gift that you may receive and in this new birth comes pain, sometimes heartache and deep remorse. As you move along in this process of awakening these things are replaced by joy and love, by upliftment and peace, a peace that passes all understanding, a joy that is not reliant upon some condition from without you but a condition within that is steady and sure and continues to grow. You build the light within through your efforts both in prayer and releasing the darkness, in pursuing truth and releasing the error, in giving yourself to God and releasing the human condition that dictates that you must be all-powerful and self-reliant. Instead, with humility you come to God and open yourselves with that sweet longing and desire to be held, to be loved, to be made whole in the Divine Essence.
 

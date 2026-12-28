@@ -36,7 +36,7 @@
   about the first parents declining the gift and what followed; this thread
   takes contentment as the reason a gift is declined, wherever it happens.
   2017-08-13-af-augustine and 2017-09-11-af-augustine mark the edge: they
-  speak of "that grayness, that place of mediocrity" in the familiar and of
+  speak of "that greyness, that place of mediocrity" in the familiar and of
   "greyness and mediocrity" under daily concerns, where a soul is dimmed
   rather than content. Set aside: 2016-11-28-af-moses and
   2017-10-25-af-yogananda, where plenty is a gift that calls for giving or

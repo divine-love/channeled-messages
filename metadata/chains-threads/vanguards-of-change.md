@@ -30,7 +30,7 @@
   you as a channel to touch others," and gives the time together a purpose
   beyond itself, "to replenish and to heal, to strengthen and to teach."
   2017-09-17-af-seretta-kem says how the going will be done: expectations
-  handed to God, "you must give over your expectations and willful desires to
+  handed to God, "you must give over your expectations and wilful desires to
   God," not everyone going every time, with those who stay still part of it,
   "the Love and support and energetic assistance will continue to flow
   through them to those who are upon a mission," and the purpose often not

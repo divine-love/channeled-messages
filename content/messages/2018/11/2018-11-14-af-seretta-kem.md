@@ -58,10 +58,10 @@ door: >
   seeds whose fruit you may never see but others will taste.
 collections:
   - "Service & Mission"
-last_edited: 2026-10-29
+last_edited: 2026-12-28
 ---
 
-I am very pleased to see the three of you together at this time and I wish to inform you that we do indeed have an agenda, a purpose to fulfill, while you are together. Primarily we wish to create within this place a node of light that will be used in this part of the world as your beloved brother continues in his prayer vigil and efforts here. So, with the three of you together, there is a possibility of being successful with this venture of creating a portal and Centre of Light here that will be useful in the future. You will be surprised what may come through your efforts, what is possible with your prayers, what can be accomplished through your dedications and ministrations together.
+I am very pleased to see the three of you together at this time and I wish to inform you that we do indeed have an agenda, a purpose to fulfil, while you are together. Primarily we wish to create within this place a node of light that will be used in this part of the world as your beloved brother continues in his prayer vigil and efforts here. So, with the three of you together, there is a possibility of being successful with this venture of creating a portal and Centre of Light here that will be useful in the future. You will be surprised what may come through your efforts, what is possible with your prayers, what can be accomplished through your dedications and ministrations together.
 
 Always remember that you are surrounded by many spirits, many who are in need of assistance and loving ministrations to assist their soul growth. So when we create a Centre of Light, we not only do so for those on the Earth plane but for those in spirit as well. Many, many souls benefit and there are many layers and dimensions to this work. So do not assess your efforts from merely the mind's perception of what is plainly before you. Recognize that there are many other aspects to what you do and how you are being utilized by God as His servants of light. This often requires a certain humility and an acceptance of what may seem on the surface a very modest effort, but in fact, your efforts plant many seeds and many beginnings and possibilities that will come to fruition in the future.
 

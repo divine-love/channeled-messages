@@ -8,7 +8,7 @@ Status, 2026-12-28: the notes settled with the curator are done (listed at the e
 |Action|Notes|What happens|
 |---|---|---|
 |Keep|30|The note stays as it is, for readers|
-|Rewrite|74|The note stays for readers, in shorter, plainer words|
+|Rewrite|43|The note stays for readers, in shorter, plainer words|
 |Move|8|What the note says goes into a field or a spirit or medium file, and the note goes|
 |Cut|119|Already recorded elsewhere, or not needed|
 
@@ -57,132 +57,6 @@ All settled 2026-12-28. The answers are in the messages, and the list is under D
 ## 3. Rewrite
 
 Old note, then the new note a reader would see.
-
-**2016-01-18-af-mary**, Mary Will Be with You in Your Prayers  
-Old: Partial transcription with several inaudible gaps marked by ellipses; text preserved as received. Given during a visit to pray with a particular soul.  
-New: Given during a visit to pray with a particular soul. The recording has gaps where words could not be heard; they are marked with ellipses.
-
-**2016-03-27-af-seretta-kem**, Mediumship, Communication and Rapport  
-Old: Seretta Kem opens by noting that this message fulfils a promise to return and reiterate his teaching on mediumship.  
-New: Seretta Kem returns, as he promised in 2016-03-16-af-seretta-kem, to repeat his teaching on mediumship.
-
-**2016-03-29-af-james**, The Gift of Life  
-Old: Message delivered in the context of a bereavement in the circle — a woman ('her') had recently passed. James is James the Apostle (brother of John the Beloved, son of Zebedee) — see spirits/james.yml.  
-New: Given soon after the death of a woman close to the circle, the "her" of the message.
-
-**2016-03-30-af-alec-gaunt**, Welcome New Friends  
-Old: Delivered to welcome newcomers present in the circle.  
-New: Given to welcome newcomers to the circle.
-
-**2016-03-30-af-confucius**, Greetings to Beginners in Circle  
-Old: Delivered to greet beginners present in the West Vancouver circle.  
-New: Given to greet beginners in the West Vancouver circle.
-
-**2016-03-31-af-judas**, The Purpose of Divine Love  
-Old: Judas speaks of the book bearing his name, "Judas of Kerioth," received from 2001 onward through an anonymous medium and published via new-birth.net (not through Al Fike); the medium Al Fike reads it. He discloses the motive behind his betrayal of Jesus: a naive belief that Jesus would overthrow the oppressors and become an earthly king. The first parents who rejected the gift are Aman and Amon (Adam and Eve).  
-New: The book Judas speaks of is Judas of Kerioth, received through another medium and published at new-birth.net.  
-Also: The motive and the names of the first parents are already in the judas and aman spirit files.
-
-**2016-04-04-af-augustine**, God Provides for Those Who Serve  
-Old: The reference to "the high road of which our master speaks" refers to Jesus.  
-New: "Our master" is Jesus.
-
-**2016-04-04-af-keea-atta-kem**, The Prism of Our Souls  
-Old: Keea atta Kem opens as 'Keea' — source text had 'Kea' which is a typo, corrected throughout. She addresses three individuals by initial only (J., H., and A. — the last being Al Fike, the instrument). Personal messages have been retained as received; names withheld per convention.  
-New: Keea Atta Kem speaks to three people by initial; "A." is the medium, Al Fike.
-
-**2016-04-05-af-gandhi**, Talk on Compassion and Service  
-Old: Gandhi was drawn to the circle by a conversation about feeding the poor. He reflects extensively on his own Earth life and methods — see significance flags.  
-New: Gandhi came because the circle had been talking about feeding the poor.
-
-**2016-04-12-af-moses**, Lesson on the Falsity of the Vicarious Atonement and the Unsure Nature of Written Truth  
-Old: Same circle as 2016-04-12-af-augustine. Moses opens by addressing a specific individual ('my daughter') whose prayer he commends.  
-New: Moses opens by speaking to one woman, whose prayer he praises.
-
-**2016-05-02-af-andrew**, Two Paths Towards Love and Purification  
-Old: Andrew opens by referencing Mary, who had just spoken in the same circle. Mary added to spirits field accordingly.  
-New: Andrew speaks right after Mary, who had just spoken to the circle.
-
-**2016-06-04-af-marjorie-fike**, Your Loved Ones Live On in Spirit  
-Old: Personal message. Marjorie Fike relays messages from the recipient's mother and brother, both in spirit, and speaks to the recipient as her aunt. The recipient's name has been redacted from the body as [name-removed], at the curator's direction, this being an unpublished personal message. The message opens mid-recording and the leading ellipsis is preserved as received.  
-New: A personal message. Marjorie Fike passes on words from the recipient's mother and brother in spirit, and speaks to the recipient as her aunt. The recording begins partway through the message.
-
-**2016-06-27-af-brother-mandus**, You Will Fulfill Your Mandate to Be a Channel of Love at My Home  
-Old: Brother Mandus addresses the circle with particular focus on one woman ('my daughter') who has been serving at the World Healing Centre in Blackpool, England — his organisation. His surname Nyquist may connect him to Faith Nyquist; to be confirmed if addressed in future messages. Message opens mid-sentence ('…. to receive the benediction') suggesting the recording began partway through.  
-New: Brother Mandus speaks especially to one woman serving at the World Healing Centre in Blackpool, England, which he founded. The recording begins partway through the message.
-
-**2016-06-27-af-faith-nyquist**, You Are a Harbinger of Love  
-Old: Faith's father-in-law, referred to at the opening ("my father-in-law is very pleased"), is Brother Mandus (Mandus Nyquist); Brother Mandus channelled a message to the same circle the same day, 2016-06-27-af-brother-mandus.  
-New: The "father-in-law" Faith speaks of is Brother Mandus, who spoke to the same circle that day (2016-06-27-af-brother-mandus).
-
-**2016-07-25-af-seretta-kem**, Power of Prayers Multiplied in Healing Circles  
-Old: The recording was truncated at the start; the opening identification "[I am Seretta Kem]" was supplied by the transcriber.  
-New: The recording begins partway through the message. The opening "[I am Seretta Kem]" was added by the transcriber.
-
-**2016-08-15-af-alec-gaunt**, The Reluctance to Step Fully into the Light  
-Old: Opens by addressing two members of the circle, described only as "my two charges", on the anniversary of their marriage; neither is named in the message.  
-New: Alec opens by speaking to two members of the circle, "my two charges", on their wedding anniversary.
-
-**2016-08-28-af-faith-nyquist**, Pray for the World Healing Centre  
-Old: Faith greets by name two friends still living at the time of the message, Anne and Timothy, saying of Anne that she is with her often.  
-New: Anne and Timothy, whom Faith greets, were friends of hers still living when the message was given.
-
-**2016-08-29-af-faith-nyquist**, This Place Has a Role to Play  
-Old: The message addresses a specific and then unresolved situation concerning the building, its trustees, and those with authority to make decisions about it. None of the individuals is named.  
-New: Faith speaks to a situation, unresolved at the time, about the building, its trustees and who could decide its future.
-
-**2016-09-02-af-augustine**, Natural Love and Divine Love  
-Old: Occasioned by a conversation among those present following a visit from someone who had expressed his own beliefs about Divine Love; the visitor is not named.  
-New: Given after those present had talked over a visit from someone who held his own beliefs about Divine Love.
-
-**2016-09-03-af-mary**, Love Brings Resolution to Disturbances  
-Old: The message begins without self-identification and responds to a situation already known to those present, concerning a person referred to only as "the daughter"; no name appears in the source.  
-New: Mary speaks to a situation those present already knew, about a person called only "the daughter".
-
-**2016-09-09-af-francis-of-assisi**, Nurture Your Soul  
-Old: The message is addressed throughout to one man, called only "my son" and "my brother"; no name appears in the source.  
-New: Francis speaks throughout to one man.
-
-**2016-10-15-af-confucius**, There Is a Purpose for You  
-Old: Received after the circle's return to Gibsons from travels in England, Germany and Serbia; the square-bracketed note to that effect is in the source transcript.  
-New: Received after the circle came home to Gibsons from travels in England, Germany and Serbia.
-
-**2016-11-27-af-james-reid**, The Value of Knowing Your Souls  
-Old: James Reid addresses a living friend, Geoff, as his staunch supporter. He states that the medium lowered a barrier allowing spirits who are not yet Celestial Angels to speak.  
-New: James Reid speaks to Geoff, a living friend and his staunch supporter. He says the medium had lowered a barrier so that spirits not yet Celestial could speak.
-
-**2016-11-28-af-goldie**, Why Complicate Life?  
-Old: Goldie addresses a pastor whose room the circle had prayed in; he is not named in the message. A passage lost to background noise is marked with an editorial insertion in square brackets; the transcriber's "(noise)" marker in the closing line is preserved as transcribed.  
-New: Goldie speaks to the pastor whose room the circle had prayed in.  
-Also: The bracket and "(noise)" lines are covered by the site-wide bracket line.
-
-**2016-11-29-af-care**, The Budding Potentials of Our Souls  
-Old: Care addresses her mate, her soulmate Rev. Jimbeau Walsh, in the opening paragraph; the transcriber's note there identifies him as J.W.  
-New: Care opens by speaking to her soulmate, Rev. Jimbeau Walsh.
-
-**2016-11-29-af-judas**, Put Aside the Goals and Ambitions of Your Mind  
-Old: Judas refers to an outing the circle made to a rocky point and to the conversations there, including the women's, about leadership and direction for the Divine Love family and movement.  
-New: Judas speaks of the circle's outing to a rocky point, and of the talks there, the women's among them, about leadership for the Divine Love family.
-
-**2016-12-01-af-tahlia**, Sowing Seeds of Truth  
-Old: Tahlia's special bond is with a circle member who comes from the same place Tahlia came from; the message does not name the place.  
-New: Tahlia's bond is with a member of the circle who comes from the place she came from.
-
-**2016-12-02-af-augustine**, Turn to the Soul Rather than the Mind  
-Old: Received the day before the circle attended a service at a place of worship that the message does not name.  
-New: Given the day before the circle went to a service at a place of worship.
-
-**2016-12-05-af-augustine**, Talks of the Challenges That Come with Soul Growth  
-Old: The source header describes the spirit as Augustine "In a strong voice," and his opening line refers to it.  
-New: Augustine spoke in a strong voice, as his opening line says.
-
-**2016-12-05-af-care**, If You Could See Your Own Lights  
-Old: Care speaks of her soulmate, Rev. Jimbeau Walsh, as "my dear, beloved Jim whom I am close to always".  
-New: "Jim" is Rev. Jimbeau Walsh, Care's soulmate.
-
-**2016-12-21-af-jesus**, I Come to Take Your Burdens  
-Old: Received in the Christmas season; "this time" in the message refers to it.  
-New: "This time" is the Christmas season.
 
 **2017-02-12-af-augustine**, The Power of Simultaneous Prayer Creates a Lattice of Light  
 Old: Praying simultaneously with Gemma's group in Swansea, Wales.  
@@ -392,7 +266,7 @@ The note goes. The reason is given so you can catch any you would keep.
 - **2015-03-28-af-jesus**: the location field shows it. Old: Delivered in New York, NY.
 - **2015-03-29-af-mary**: the location field shows it. Old: Delivered in New York, NY.
 - **2015-03-29-af-seretta-kem**: the spirit file already has it; the location field shows it. Old: Seretta Kem identifies himself as having lived in Egypt many generations ago when the culture was at its peak, confirms he walks the Divine Path and inhabits the Celestial Kingdom. Delivered in New York, NY.
-- **2015-05-03-af-confucius**: a correction to the text or title; GitHub's history keeps it. Old: Comma removed after "judgements" in the sentence beginning "All of these emotions and thoughts and judgements can be turned into opportunities."
+- **2015-05-03-af-confucius**: a correction to the text or title; GitHub's history keeps it. Old: Comma removed after "judgments" in the sentence beginning "All of these emotions and thoughts and judgments can be turned into opportunities."
 - **2015-05-04-af-augustine**: same day or same gathering; dates and the gathering field show it. Old: Received on the same day as the Andrew message 2015-05-04-af-andrew.
 - **2015-05-04-af-seretta-kem**: same day or same gathering; dates and the gathering field show it. Old: Closing blessing of an evening gathering, received on the same day as the Andrew and Augustine messages.
 - **2015-05-18-af-augustine-2**: an order claim. Old: Second Augustine message received on this date.
@@ -451,7 +325,7 @@ The note goes. The reason is given so you can catch any you would keep.
 - **2016-09-09-af-andrew**: the location field shows it (Belgrade, Serbia); the message itself says it. Old: Andrew opens by characterizing the condition of the country the circle is meeting in, "a nation without trust", and returns to it as "generations of mistrust".
 - **2016-09-10-af-andrew**: an inference; the message itself says it. Old: Andrew refers to "this connection that you made this night", placing the message at the close of an evening circle.
 - **2016-09-10-af-augustine**: the spirit file already has it. Old: Augustine identifies himself as the former Bishop of Hippo and as responsible for establishing many of the tenets of the churches.
-- **2016-09-11-af-francis-of-assisi**: the spirit file already has it. Old: Francis speaks of the beginning of his own ministry, when he was shunned and thought unsound of mind, and of persisting in intense prayer rather than attending to the judgements of others.
+- **2016-09-11-af-francis-of-assisi**: the spirit file already has it. Old: Francis speaks of the beginning of his own ministry, when he was shunned and thought unsound of mind, and of persisting in intense prayer rather than attending to the judgments of others.
 - **2016-09-12-af-jerome**: the spirit file already has it. Old: Jerome states that he was martyred many years ago, that he is now an inhabitant of the Celestial Kingdom, and that he walked the streets with his truth during his Earth life. A prayer is given for the seeker to say.
 - **2016-11-27-af-james-reid-2**: same day or same gathering; dates and the gathering field show it. Old: Received the same day as 2016-11-27-af-james-reid.
 - **2016-11-28-af-moses**: the spirit file already has it. Old: Moses states that he was charged by God to bring together the Jews, his people, and that there was strife within that family much larger than the circle's own, which they nonetheless overcame.
@@ -604,6 +478,40 @@ The 2015 notes, with their excerpts and doors, also 2026-12-28:
 - **2015-12-27-af-confucius**
 
 The closing day of the August 2015 retreat is not known, so no note names one.
+
+The 2016 notes, with their excerpts and doors, also 2026-12-28:
+
+- **2016-01-18-af-mary**
+- **2016-03-27-af-seretta-kem**
+- **2016-03-29-af-james**, note cut
+- **2016-03-30-af-alec-gaunt**, note cut
+- **2016-03-30-af-confucius**, note cut
+- **2016-03-31-af-judas**
+- **2016-04-04-af-augustine**
+- **2016-04-04-af-keea-atta-kem**, note cut
+- **2016-04-05-af-gandhi**, note cut
+- **2016-04-12-af-moses**, note cut
+- **2016-05-02-af-andrew**
+- **2016-06-04-af-marjorie-fike**
+- **2016-06-27-af-brother-mandus**
+- **2016-06-27-af-faith-nyquist**
+- **2016-07-25-af-seretta-kem**
+- **2016-08-15-af-alec-gaunt**, note cut
+- **2016-08-28-af-faith-nyquist**, note cut
+- **2016-08-29-af-faith-nyquist**
+- **2016-09-02-af-augustine**, note cut
+- **2016-09-03-af-mary**, note cut
+- **2016-09-09-af-francis-of-assisi**, note cut
+- **2016-10-15-af-confucius**, note cut
+- **2016-11-27-af-james-reid**, note cut
+- **2016-11-28-af-goldie**, note cut
+- **2016-11-29-af-care**
+- **2016-11-29-af-judas**, note cut
+- **2016-12-01-af-tahlia**, note cut
+- **2016-12-02-af-augustine**, note cut
+- **2016-12-05-af-augustine**
+- **2016-12-05-af-care**
+- **2016-12-21-af-jesus**
 
 Found already done: 2015-01-05-af-mary, 2015-03-23-af-goldie and 2018-06-04-af-augustine.
 

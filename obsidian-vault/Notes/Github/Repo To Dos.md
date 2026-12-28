@@ -8,10 +8,10 @@ Message notes don't appear on website
 
 The rule (2026-12-28, now in `schema.md`): the spirit's own words, copied exactly from one unbroken passage. Choose whole sentences where possible; where a sentence is cut, put an ellipsis (…) at the cut end. The full lists are in the project doc `claude/excerpt-review.md`.
 
-- [ ] Go through the other excerpts in the repo and bring each to the rule: 294 messages on 2026-12-28.
-    - 163 where only the punctuation or capitals differ from the message
-    - 30 with the exact words, but a sentence cut without an ellipsis
-    - 82 that reword the message
+- [ ] Go through the other excerpts in the repo and bring each to the rule: 275 messages on 2026-12-28.
+    - 149 where only the punctuation or capitals differ from the message
+    - 27 with the exact words, but a sentence cut without an ellipsis
+    - 80 that reword the message
     - 19 that join separate passages
 - [ ] Give an excerpt to the 54 messages that have none.
 - [ ] When those are done, add a check to `validate_messages.py` that each excerpt is the message's exact words.
@@ -89,7 +89,7 @@ The rule (2026-12-28, now in `schema.md`): the spirit's own words, copied exactl
 - 2015-08-17-af-isaiah | The Power of the Love Bonds Shared by Those Who Pray for God's Love Together | August 2015 Gibsons Retreat
 - 2015-08-17-af-john-the-beloved | Drink Deep These Living Waters | August 2015 Gibsons Retreat
 - 2015-08-17-af-seretta-kem | A Special Blessing to Those at the Gibsons Retreat | August 2015 Gibsons Retreat
-- 2015-08-18-af-augustine | The Road Less Traveled: Guidance for the Journey | August 2015 Gibsons Retreat
+- 2015-08-18-af-augustine | The Road Less Travelled: Guidance for the Journey | August 2015 Gibsons Retreat
 - 2015-08-19-af-augustine | We Embark on a Journey to Change the World | August 2015 Gibsons Retreat
 - 2015-08-19-af-jesus | Jesus Comes to Open and Bless a Retreat Gathering | August 2015 Gibsons Retreat
 - 2015-08-19-af-seretta-kem | Some Comments on What the Angels Are Doing to Facilitate Our Soul Growth | August 2015 Gibsons Retreat
@@ -208,7 +208,7 @@ The rule (2026-12-28, now in `schema.md`): the spirit's own words, copied exactl
 - 2016-04-27-af-alec-gaunt | The Law of Change
 - 2016-05-11-af-jesus | Walk with Me in This Light
 - 2016-06-13-af-james | Breaking Free of the Shell Around Your Soul
-- 2016-06-27-af-brother-mandus | You Will Fulfill Your Mandate to Be a Channel of Love at My Home
+- 2016-06-27-af-brother-mandus | You Will Fulfil Your Mandate to Be a Channel of Love at My Home
 - 2016-07-04-af-francis-of-assisi | Love Is the True Currency of Life
 - 2016-07-09-af-confucius | The Awakened Soul
 - 2016-07-10-af-augustine | Nurturing the Mind or the Soul: It's a Choice

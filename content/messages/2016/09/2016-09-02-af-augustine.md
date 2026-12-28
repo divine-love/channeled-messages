@@ -18,8 +18,8 @@ description: >
   manifestation, not to be denied or treated as inferior; Divine Love has its
   own quality, substance, and texture, known only to a soul that yearns and
   opens for it. He explains why the two are so hard to tell apart when a life
-  is already rich in natural love and in the mind's attributes, and says a soul
-  may possess the gift unknowingly until it comes to conscious awareness.
+  is already rich in natural love and in the mind's attributes, and says a
+  soul may possess the gift unknowingly until it comes to conscious awareness.
 primary_subjects: "Natural Love & Human Development"
 secondary_subjects:
   - "Receiving the Divine Love through Prayer"
@@ -43,23 +43,20 @@ related_messages:
   - 2017-07-12-af-seretta-kem
 audio_url: ""
 canonical_url: ""
-notes: >
-  Occasioned by a conversation among those present following a visit from
-  someone who had expressed his own beliefs about Divine Love; the visitor is
-  not named.
+notes: ""
 essential_teachings: ["Core Teaching"]
 language: en
 excerpt: >
-  There are no true words to explain, to transfer to you the experience of
-  this Touch.
+  It is for you, you individually, to come to know, to acknowledge, to
+  consciously feel this wondrous blessing.
 door: >
   You may be carrying the gift already and not know it, because nobody ever
   told you how it differs from ordinary love.
 collections: ["Two Paths", "The Saints & Apostles Speak"]
-last_edited: 2026-11-20
+last_edited: 2026-12-28
 ---
 
-I am Augustine, your teacher, I was once the Bishop of Hippo many, many years ago and I have spent many centuries in the world of Spirit and I now reside within the Celestial Heavens, for my soul has been redeemed by the Father’s Love.
+I am Augustine, your teacher, I was once the Bishop of Hippo many, many years ago and I have spent many centuries in the world of spirit and I now reside within the Celestial Heavens, for my soul has been redeemed by the Father’s Love.
 
 Precious souls, you have had an important conversation amongst yourselves brought upon by the visitation of a beautiful soul who has expressed his beliefs about Divine Love. This soul does have Divine Love within him, yet he does not clearly understand the differences between what resides within his soul and the understandings of the love that is of the natural kind, the human love.
 
@@ -69,15 +66,15 @@ The Divine Love has a quality, a substance, a certain texture of experience with
 
 And for you, my beloved souls, who are familiar with the natural love and your life experience is rich with this love and coupled with that is the experience of the mind and all of its attributes, so it is difficult to delineate between the mind, the natural love, and soul experiencing the Divine Love.
 
-For the beginner this is a difficult dilemma, for they feel the yearnings of their souls for this experience, they reach out like a child to its parent, “Love me” but this reaching is from your soul to God. Love me, bring your love into me, help me to know that I am truly loved and you are truly there touching me with your Love.
+For the beginner this is a difficult dilemma, for they feel the yearnings of their souls for this experience, they reach out like a child to its parent, “Love me” but this reaching is from your soul to God. Love me, bring Your Love into me, help me to know that I am truly loved and You are truly there touching me with Your Love.
 
-This is a deep and profound relationship between your soul and the soul of God and often it is difficult to come to that level, that depth of knowing and experiencing for it is so different from the experience of your mind in the natural love.
+This is a deep and profound relationship between your soul and the Soul of God and often it is difficult to come to that level, that depth of knowing and experiencing for it is so different from the experience of your mind in the natural love.
 
-But in the power of your yearning and your prayers these conditions which are natural to you and inherent in your experience are able to be put aside so that you may experience something from your soul. This unique experience to know God in his Love that quality of this Love, the texture of this Love, is unique, powerful, beautiful and inexplicable for there are no true words to explain, to transfer to you the experience of this Touch. It is for you, you individually, to come to know, to acknowledge, to consciously feel this wondrous blessing.
+But in the power of your yearning and your prayers these conditions which are natural to you and inherent in your experience are able to be put aside so that you may experience something from your soul. This unique experience to know God in His Love that quality of this Love, the texture of this Love, is unique, powerful, beautiful and inexplicable for there are no true words to explain, to transfer to you the experience of this touch. It is for you, you individually, to come to know, to acknowledge, to consciously feel this wondrous blessing.
 
 I urge you, beloved souls, those who have not truly experienced this wondrous gift, even though you may indeed possess it within your souls, but unknowingly so, that you come to a conscious awareness. When you come to God innocent as a child reaching for this gift, this Love in that place of vulnerability, of yearning, a pure soul longing, you will know this gift in a way that is undeniable, unshakable, powerful, and transformative. It is the beginning of true faith, true soul awakening, true understanding and it cannot be through another, it is only through you and your relationship with God. And God yearns for you to be touched in this way, your soul yearns to be touched by God. Make this wondrous connection, beloved souls, and you will begin your journey of truly understanding yourselves, understanding your purpose, the wonderment that is the creation of your being and the wonderment which is the existence of the Creator.
 
-Walk with us upon that path and I assure you each one will have the unfolding, glorious experience of being touched in Love, awakened in Love, to know that great peace, to feel that great excitement and joy within you, to be sure that the Heavenly Father loves you completely and that God has his hand upon you.
+Walk with us upon that path and I assure you each one will have the unfolding, glorious experience of being touched in Love, awakened in Love, to know that great peace, to feel that great excitement and joy within you, to be sure that the Heavenly Father loves you completely and that God has His Hand upon you.
 
 What more can you aspire for, my children? What more can await you than this mystical, glorious experience that is God’s Touch of Love within your souls?
 

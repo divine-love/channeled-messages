@@ -114,7 +114,7 @@
   of the individual is subverted. No, there is a sense of creating together,
   the soul of the individual with the great Soul of God."
   Witnesses. 2015-08-20-af-keea-atta-kem, God's Will known in the soul, "the
-  only way you can know God's Will is to be centered within your soul";
+  only way you can know God's Will is to be centred within your soul";
   2016-04-12-af-moses, the plan needing people who need not
   understand it; 2016-09-05-af-andrew, the willing soul as the means;
   2016-10-15-af-confucius, "though within your minds you do not see the

@@ -10,7 +10,7 @@ You do not need to be a programmer. You need patience, care with detail, and a w
 
 ## 1. The archive in one page
 
-**What it is.** A collection of channeled messages, each stored as one text file. Every file holds the message exactly as it was received, plus a block of catalogue information above it: who spoke, who received it, when, what it is about, and the questions it answers.
+**What it is.** A collection of channeled messages, each stored as one text file. Every file holds the message in the words that were received, plus a block of catalogue information above it: who spoke, who received it, when, what it is about, and the questions it answers.
 
 **Where it lives.** In a repository on GitHub called `divine-love/channeled-messages`. A repository is a folder of files with a complete history of every change ever made to it. Nothing is ever truly lost: any earlier version of any file can be brought back.
 
@@ -19,7 +19,7 @@ You do not need to be a programmer. You need patience, care with detail, and a w
 **The three things to hold onto:**
 
 1. **The repository is the source of truth.** If the website and the repository disagree, the repository is right.
-2. **The message text is never altered.** Every message was read and approved by its medium before posting. Fixing a clear typing error is allowed. Changing wording, grammar or meaning is not, without the permission of the Divine Love Sanctuary Foundation. Everything a curator writes sits around the message, never inside it.
+2. **The message text is never altered.** Every message was read and approved by its medium before posting. Fixing a clear typing error is allowed, and so is bringing its spelling and capitals to the Foundation's own style guide (section 6 of `schema/schema.md`). Changing wording, grammar or meaning is not, without the permission of the Divine Love Sanctuary Foundation. Everything a curator writes sits around the message, never inside it.
 3. **Some files you write, and some files are written for you.** Scripts build the index pages and the whole website copy from the message files. If you edit one of those built files by hand, your edit is erased the next time the script runs. Section 4 says which is which.
 
 ---
@@ -205,7 +205,7 @@ medium: Al Fike
 I am your teacher Augustine. I cannot resist this opportunity to speak to you ...
 ```
 
-The top part is the **front matter**: the catalogue information, written by the curator. The bottom part is the **message**, exactly as received.
+The top part is the **front matter**: the catalogue information, written by the curator. The bottom part is the **message**, in the words that were received.
 
 **How a message is named.** Its `message_id` is the date, the medium's initials, and the spirit's id: `2019-02-22-af-augustine` is a message from Augustine through Al Fike on 22 February 2019. The file has the same name with `.md` on the end, and sits in the folder for its year and month: `content/messages/2019/02/2019-02-22-af-augustine.md`.
 

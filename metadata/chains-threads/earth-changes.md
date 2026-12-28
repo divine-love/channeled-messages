@@ -78,7 +78,7 @@
   reading that the structural note weighs for 2016-12-21-af-alec-gaunt and
   2017-01-15-af-peter. 2017-10-29-af-james clears the belief that the changes
   are God's anger, "It is not the wrath of God. No, my beloveds, it is the
-  blessings of God coming to save humanity from their willful, blinded,
+  blessings of God coming to save humanity from their wilful, blinded,
   selfish motivations that are killing this world."
   Reframe, presumptive anchor: 2017-09-24-af-lotus-blossom turns the idea of
   salvation around, so that the Earth is part of what is saved. "When you

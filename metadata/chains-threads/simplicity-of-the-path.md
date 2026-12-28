@@ -40,7 +40,7 @@
   beautiful Touch unsatisfying to their minds, who seek more complex
   understandings," and clears it, "The simplicity of this is its power and
   beauty, for every soul has the capacity to understand this simple Truth."
-  The simple way meets the mind too, "to fulfill the curiosity of your
+  The simple way meets the mind too, "to fulfil the curiosity of your
   minds."
   Witnesses, the claim asserted. 2015-08-15-af-jesus, "merely walk in this
   simple way, this powerful way of Love";

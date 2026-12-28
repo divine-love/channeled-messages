@@ -50,8 +50,7 @@ related_messages:
 audio_url: ""
 canonical_url: ""
 notes: >
-  The reference to "the high road of which our master speaks" refers to
-  Jesus.
+  "Our master" is Jesus.
 essential_teachings: []
 language: en
 excerpt: >
@@ -60,12 +59,12 @@ excerpt: >
 door: >
   God does not send His servants out unprovided. The worry, not the money, is the barrier.
 collections: ["Service & Mission", "The Saints & Apostles Speak"]
-last_edited: 2026-12-10
+last_edited: 2026-12-28
 ---
 
 I’ve heard the conversation amongst my students regarding the support that they desire in doing God’s work. They’ve asked for guidance and I am here to give this guidance. First and foremost, when a child embarks upon a mission guided by God, all that is required is provided on every level, including a monetary level, and there should be no need for conflict or worry, a sense of guilt, or a sense that these material and spiritual aspects will not be provided, for indeed they will, and you must not put in front of you barriers to this. But it should also be noted that God’s servants must do so with humility and grace and balance.
 
-At times, when you indulge yourself in the human condition you seek more than what you need and this is not in harmony. When you express yourselves with integrity, balance, fairness, and love there is no question in terms of what you require. Yes, choices must be made, but there should be no negative response to your efforts or consequences. There should be a sense of fulfillment, satisfaction, peace knowing that God has indeed guided you along whatever particular road you take. And there is no conflict, but joy and a sense of deep gratitude that God indeed does provide for His children. He shall provide in ways that meet the requirements of each child as they progress upon their path of service. When God’s Hand is upon an action taken in guidance and a desire to serve there is always harmony.
+At times, when you indulge yourself in the human condition you seek more than what you need and this is not in harmony. When you express yourselves with integrity, balance, fairness, and love there is no question in terms of what you require. Yes, choices must be made, but there should be no negative response to your efforts or consequences. There should be a sense of fulfilment, satisfaction, peace knowing that God has indeed guided you along whatever particular road you take. And there is no conflict, but joy and a sense of deep gratitude that God indeed does provide for His children. He shall provide in ways that meet the requirements of each child as they progress upon their path of service. When God’s Hand is upon an action taken in guidance and a desire to serve there is always harmony.
 
 And though there may be negative responses from others outside of this circle of influence which you carry in your life, this is not to be paid attention to. It is merely a response to the actions taken in Light and some resist this. Some hold on to their own condition which weighs them down. Where they may indeed find healing and respite and an unburdening, they stubbornly hold on to what they carry, and because of this you are not required to have a sense of responsibility towards their choice, for each soul is responsible for what they choose, just as you are responsible for what you choose.
 

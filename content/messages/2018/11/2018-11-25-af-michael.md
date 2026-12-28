@@ -19,6 +19,7 @@ secondary_subjects:
   - "Circle of Light & Prayer Circles"
   - "Unique Soul Gifts"
   - "Spirit Guides & Angels"
+  - "Teaching the Prayer Practice"
 people: []
 spirits: []
 keywords: ["invitation", "beginners", "soul transformation", "Divine Love", "gifts", "celestial assistance", "prayer", "asking", "abundance", "circle of light"]

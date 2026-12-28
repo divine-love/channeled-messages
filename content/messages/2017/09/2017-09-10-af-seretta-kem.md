@@ -59,9 +59,9 @@ door: >
   Every soul carries a yearning for God buried under its pain. Bring your gifts
   in innocence, and you ring the bell that calls it.
 collections: ["Service & Mission", "Awakening Humanity"]
-last_edited: 2026-12-10
+last_edited: 2026-12-28
 ---
-I come at the appointed hour to speak with you and to encourage you upon your endeavors to prepare for this great gift and the coming together of each of you to create with the circle that will bring about the gift of Direct Voice. Each of you continue to prepare yourselves, to seek out times of prayer, to be in good physical condition, to walk on this earth in harmony, to think about and send love to one another so that when you come together you will be in harmony, so that the conditions will be harmonious and ideal for this effort.
+I come at the appointed hour to speak with you and to encourage you upon your endeavours to prepare for this great gift and the coming together of each of you to create with the circle that will bring about the gift of Direct Voice. Each of you continue to prepare yourselves, to seek out times of prayer, to be in good physical condition, to walk on this earth in harmony, to think about and send love to one another so that when you come together you will be in harmony, so that the conditions will be harmonious and ideal for this effort.
 
 When you come together, my beloveds, do not think there will be just one focus for this is not the case. We will be using you to forge connections with other souls around this planet, to develop great surges of healing for many who will benefit on this world and for the great benefits of communicating and making clear your intentions and your thoughts and your perceptions regarding this work. Yes, one sit per day will be devoted entirely to the development of Direct Voice. But you have many other hours in the day and other times of prayer together in which much can be accomplished. This is a great boon to us in spirit that you have dedicated your time and your efforts to be together for this period of prayer and development. It will be used to the fullest advantage in accordance to your ability to allow and to desire that these things may take place, so that it may be all within the harmony and flow of God's Will.
 

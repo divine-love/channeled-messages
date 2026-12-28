@@ -62,7 +62,7 @@ excerpt: >
 door: >
   Your unique story of Love is all you need, and your embrace will touch souls your words alone never could.
 collections: ["Service & Mission", "Letters from History"]
-last_edited: 2026-10-18
+last_edited: 2026-12-28
 ---
 
 It is James Padgett. Ah, how provocative is the Divine Love my friends? When this truth came to me I was afraid of it, afraid for my reputation. I wanted to keep it a secret, only letting in those very few that I trusted, only allowing the truth to become known to a very small degree.
@@ -81,6 +81,6 @@ So, my beloveds, and all who wish to teach these Truths, be simple, be humble an
 
 The minds of men hunger for the reality that words create but the soul hungers for Love. Which do you wish to feed, beloved friends? There will always be words, of course, but how often are words infused with love. This is what is important. This is what you are required to do, to be God's loving channels in the world wherever you go, to stand up straight and tall and say "I am a child of God and I love you because you are my brother and you are my sister and we are all children of our Creator and may His Love touch you as it has me in my life".
 
-Beloved souls, continue upon your ministries and may they always, always be in that great river of Love. There is no competition when there is Love. There is only a beautiful sense of family, of togetherness, of working together for a single purpose, for the salvation of mankind. Bless you, my beloveds, as you walk upon this Path seeking to fulfill God's Will. May this ever be your great focus, to be a channel of Love, to receive ever greater portions of Love and to express love in your lives and with this you can not be led astray, with this you will fulfill God's Will. It is always simple; it is always simple.
+Beloved souls, continue upon your ministries and may they always, always be in that great river of Love. There is no competition when there is Love. There is only a beautiful sense of family, of togetherness, of working together for a single purpose, for the salvation of mankind. Bless you, my beloveds, as you walk upon this Path seeking to fulfil God's Will. May this ever be your great focus, to be a channel of Love, to receive ever greater portions of Love and to express love in your lives and with this you can not be led astray, with this you will fulfil God's Will. It is always simple; it is always simple.
 
 God bless you, my beloved friends. I am James, James Padgett and I work with you in this great effort to bring these simple truths to mankind. I thank you for listening to my words. I love you. God bless you.

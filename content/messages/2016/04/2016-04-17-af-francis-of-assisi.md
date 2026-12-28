@@ -48,12 +48,12 @@ door: >
   Complication is a human invention. The way God made is simple, and that is
   exactly what makes it hard to accept.
 collections: ["The Saints & Apostles Speak"]
-last_edited: 2026-08-07
+last_edited: 2026-12-28
 ---
 
 May God’s great Love infill your souls and bring you ever closer to the great fountainhead of Love, the source of Light, the great river of Love.
 
-Spring is here, my beloveds, the springtime of your souls, invigorated and open just as the flowers emerge from the earth and open their blossoms to the warmth of the sun. So you, my beloveds, shall open to the warmth of God’s Love, this great steady Light, brighter than anything in the universe, radiating towards you, ever waiting for you to open to its gentle and warm touch. Open yourselves, beloved souls, and walk in this Light, drinking in what is offered, allowing this Touch to go deep, to find its mark within your soul and to cleanse all that which burdens you, to heal your infirmities, your fears, your angers, your judgments and to release your cloak and don new garments, bright in color, beautiful to behold, declaring that you are a child of God.
+Spring is here, my beloveds, the springtime of your souls, invigorated and open just as the flowers emerge from the earth and open their blossoms to the warmth of the sun. So you, my beloveds, shall open to the warmth of God’s Love, this great steady Light, brighter than anything in the universe, radiating towards you, ever waiting for you to open to its gentle and warm touch. Open yourselves, beloved souls, and walk in this Light, drinking in what is offered, allowing this Touch to go deep, to find its mark within your soul and to cleanse all that which burdens you, to heal your infirmities, your fears, your angers, your judgments and to release your cloak and don new garments, bright in colour, beautiful to behold, declaring that you are a child of God.
 
 My daughter, I have been with you often in this garden as you pray and contemplate and draw to you the loving energies that God provides and so it is with this instrument as he luxuriates in the beauty that he and God have created together and all of you who spend time in this beauty, who allow yourselves the luxury to repose and replenish in this place, this place touched by God, this place beautiful and created in Love. Beloved souls, seek beauty, seek love, seek to be a channel of Love in your lives. Choose this and God will always be near. Choose to serve God in whatever ways God places before you, these wondrous opportunities, and you will be greatly rewarded by allowing the Heavenly Father to Touch others through you, to be in that flow, that river of His perfect Will and Love.
 

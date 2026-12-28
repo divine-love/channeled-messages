@@ -44,28 +44,27 @@ related_messages:
 audio_url: ""
 canonical_url: ""
 notes: >
-  The message addresses a specific and then unresolved situation concerning
-  the building, its trustees, and those with authority to make decisions
-  about it. None of the individuals is named.
+  The building Faith speaks of is the World Healing Centre in Blackpool,
+  England.
 essential_teachings: ["Prophecy"]
 language: en
 excerpt: >
   You have sat in prayer for many years. Some of you know it is time to put
-  prayer into action.
+  prayer into action…
 door: >
   Years of prayer have brought you to a door standing open. The last barrier
   left is the one you are still holding.
 collections: ["Service & Mission"]
-last_edited: 2026-12-09
+last_edited: 2026-12-28
 ---
 
 God bless you, I am Faith. Yes, you have come to a critical juncture in your efforts to bring God’s Will into my home and you are somewhat anxious because you, like us, see the window of opportunity that is laid before you and you wonder when to act and how to act. What are the barriers in your way?
 
 And those that are a part of this, who reside within the building and have authority to make decisions are in various states of anxiety, concern and some are hopeful, even naive. And yes, part, a component of your efforts, requires a consideration of the material and I say that when you approach some of the trustees there will be a clearer understanding of how to proceed. Some advice will be given by the one who professes not to have any faith and there will be a solution, a solution where the resistance and the error will fall away and the true souls committed to God’s Will, will champion your cause and we would indeed advise that you act soon, for things are coming to a head and that very symbol of the breakthrough will come very quickly.
 
-For you all see, all the parties see, that the writing is on the wall. There is a great crisis within this place and God is moving his hand upon each soul involved in this interplay, helping to bring a resolution, influencing and showing through inspiration and insight what is necessary. What will unfold will not be as difficult as you can imagine. You must not approach this with anxiety or fear but with faith and a clarity that says I am doing God’s Will and that as well you must use your gifts and abilities to play your part in order that change must come smoothly and in harmony, the rhythm of which is respectful to all parties, not a pressuring of those who are resistant but a presentation that makes good sense, is loving and respectful and will acknowledge the past and honor the present and accelerate the work and Light that will come in the future.
+For you all see, all the parties see, that the writing is on the wall. There is a great crisis within this place and God is moving his hand upon each soul involved in this interplay, helping to bring a resolution, influencing and showing through inspiration and insight what is necessary. What will unfold will not be as difficult as you can imagine. You must not approach this with anxiety or fear but with faith and a clarity that says I am doing God’s Will and that as well you must use your gifts and abilities to play your part in order that change must come smoothly and in harmony, the rhythm of which is respectful to all parties, not a pressuring of those who are resistant but a presentation that makes good sense, is loving and respectful and will acknowledge the past and honour the present and accelerate the work and Light that will come in the future.
 
-Names are not important for this organization. If this is an issue that is difficult to maneuver about, be gentle and kind; do not press your points; allow dignity and be joyful, beloved souls, that God is working so beautifully and powerfully in this arena and that each one of you feels the import of what is to take place that you are willing and flexible and are able to follow your guidance.
+Names are not important for this organization. If this is an issue that is difficult to manoeuvre about, be gentle and kind; do not press your points; allow dignity and be joyful, beloved souls, that God is working so beautifully and powerfully in this arena and that each one of you feels the import of what is to take place that you are willing and flexible and are able to follow your guidance.
 
 I say do not hesitate but walk with respect and love. Allow the other party to air their grievances, to put forth their ideas so that you may negotiate and come to an equitable solution, for when God moves in this way all needs are met, harmony ensues, love underbinds all actions.
 

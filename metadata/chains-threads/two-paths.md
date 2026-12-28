@@ -135,7 +135,7 @@
   soul progresses through spheres rather than returning; this one uses the
   spheres to mark how far each road reaches. Against
   `divine-love-without-knowing`: that thread is about receiving the Love
-  without recognising it; this one is about a choice made knowingly.
+  without recognizing it; this one is about a choice made knowingly.
   What is awaited: the sphere-numbering question raised at
   2016-11-27-af-james-reid, a Divine Love seeker placing himself in the fifth
   sphere and inviting the circle to join him there, a Divine Love communicator

@@ -16,7 +16,7 @@
   And the mechanism is named, "Continue, my beloveds, in your prayers for the
   Father's Love... this is the key to opening the door to the soul."
   Elaborations. 2016-07-10-af-augustine says why people put this off and
-  what helps them go: the soul holds "many places and corners harboring deep
+  what helps them go: the soul holds "many places and corners harbouring deep
   pain," and "to confront your true selves, to be in that place of
   vulnerability is not easy," so the seeker asks God to come too, "Hold my
   hand through this journey."

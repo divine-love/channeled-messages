@@ -49,8 +49,7 @@ related_messages:
 audio_url: ""
 canonical_url: ""
 notes: >
-  The source header describes the spirit as Augustine "In a strong voice," and
-  his opening line refers to it.
+  Augustine spoke in a strong voice.
 essential_teachings: []
 language: en
 excerpt: >
@@ -59,7 +58,7 @@ excerpt: >
 door: >
   The circle is the easy part. God can only use you out among those who need you.
 collections: ["The Saints & Apostles Speak", "Mind & Soul", "Service & Mission", "Awakening Humanity"]
-last_edited: 2026-11-22
+last_edited: 2026-12-28
 ---
 
 I doubt you will have trouble hearing my voice today and it is good that you pray for one another to allow the healing energies and the blessings to flow freely amongst yourselves.

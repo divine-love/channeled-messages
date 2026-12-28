@@ -34,7 +34,7 @@ questions:
   - "How do I know if God is calling me to serve in another country?"
   - "Should I go on a journey of service if I feel unsure?"
   - "What does it mean to trust God's Will when I travel into the unknown?"
-  - "Why do I need other people to fulfill my calling?"
+  - "Why do I need other people to fulfil my calling?"
   - "Does God really have a plan to save mankind?"
   - "Does God use ordinary people as instruments in His plan?"
   - "What does it mean to listen to my soul instead of my mind?"
@@ -56,9 +56,9 @@ door: >
   No one is called to go alone. Each brings something the mission needs, and
   God makes of them one band of Light.
 collections: ["The Saints & Apostles Speak", "Service & Mission"]
-last_edited: 2026-12-05
+last_edited: 2026-12-28
 ---
-Your helpers have a role to play, my daughter, in this journey to a far off country. You will be instrumental in bringing the surety and clarity that is required in order to fulfill this mission. Each of you brings something that is required and together you make a powerful band of Light seekers and Truth sayers. God will use this, these many gifts, this collective power to bring Light and comfort and Truth to many. So you begin a journey that is truly one of service based on faith and trust in God's Will.
+Your helpers have a role to play, my daughter, in this journey to a far off country. You will be instrumental in bringing the surety and clarity that is required in order to fulfil this mission. Each of you brings something that is required and together you make a powerful band of Light seekers and Truth sayers. God will use this, these many gifts, this collective power to bring Light and comfort and Truth to many. So you begin a journey that is truly one of service based on faith and trust in God's Will.
 
 You will learn much from this experience and you will give much as God guides you through. There comes a new awakening with this experience, trusting more fully in the knowledge of your soul and the awareness of God's Will that comes with this knowledge and Love that resides within.
 

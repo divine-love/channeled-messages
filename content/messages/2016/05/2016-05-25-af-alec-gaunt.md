@@ -54,12 +54,12 @@ door: >
   The mind's labels change. What you are actually looking at, in anyone, is a
   soul that is either turning toward God or not.
 collections: ["Service & Mission"]
-last_edited: 2026-11-03
+last_edited: 2026-12-28
 ---
 
 God bless you, my friends, it is good to be with you in this circle of Light, to pray with you and to see all of your beautiful faces coming together to receive in this way the blessing of God’s Love.
 
-It is best not to judge; to judge those with different attitudes [and] perspectives. For the world is full of diversity, of differences and every soul has its own unique path to walk and perspective, and each soul is unique and it is best to respect these differences and honor them and be loving. And those who have different ideas, who carry with them attitudes which you would define as “Natural Pathway” beliefs, I would say look to the soul. Do not consider too seriously what it is in the mind, for these things within the mind change in time. The soul grows and expands and evolves in a different way and a soul that is receptive to God’s Love, yet in their minds has a different definition of what this is, is still a soul on the Divine Path nonetheless, and it is important to acknowledge this, to put away your biases.
+It is best not to judge; to judge those with different attitudes [and] perspectives. For the world is full of diversity, of differences and every soul has its own unique path to walk and perspective, and each soul is unique and it is best to respect these differences and honour them and be loving. And those who have different ideas, who carry with them attitudes which you would define as “Natural Pathway” beliefs, I would say look to the soul. Do not consider too seriously what it is in the mind, for these things within the mind change in time. The soul grows and expands and evolves in a different way and a soul that is receptive to God’s Love, yet in their minds has a different definition of what this is, is still a soul on the Divine Path nonetheless, and it is important to acknowledge this, to put away your biases.
 
 The world is full of misunderstandings, misconceptions, different attitudes and thoughts of the mind, so much that there is indeed much conflict in the world because many wish to have others think as they do, to believe as they do. You are well aware of all the religions in the world that are in conflict, because they wish for others to adopt their beliefs. No, my friends, it is important to be tolerant and loving, to look to the soul and acknowledge it is the soul yearning, the Light within the soul, the path of the soul that is what is important and lasting.
 

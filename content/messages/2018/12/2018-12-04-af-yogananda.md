@@ -28,7 +28,7 @@ questions:
   - "What does it mean to allow God to bring the right people to me rather than seeking them myself?"
   - "How does releasing judgment make me a more effective channel of love?"
   - "Why is it lonely to be spiritually attuned in a world that does not understand?"
-  - "How do I find joy and fulfillment in the humble, ordinary moments of service?"
+  - "How do I find joy and fulfilment in the humble, ordinary moments of service?"
   - "What is the relationship between building light within the soul and serving others effectively?"
 related_messages: []
 audio_url: ""
@@ -42,14 +42,14 @@ excerpt: >
 door: >
   Every ordinary day is full of God's work. You just have to stay open.
 collections: ["Letters from History"]
-last_edited: 2026-10-29
+last_edited: 2026-12-28
 ---
 
 I am Yogananda. You have drawn me to you with your conversations, speaking of me in loving terms. How can I resist your call? I see that you have increased your lights, my friends and your prayers and good works together. You have seen how God has guided you through these days together. His Will has been done as you have navigated through each day, desiring to be used as a channel of love, bringing light, peace, truth to those whom you speak and share some time together.
 
 My beloved brothers, you see how intention, some effort and some prayer may come together to create something beautiful. Your days have flowed and brought delights and opportunities, joy, and peace. All your needs have been met and how you have met the needs of others. This is how God intends to use His beautiful messengers. As you continue to build light within your soul, joy within your hearts, purity and the highest of intentions, so you will continue to live your life as God's beautiful instruments of peace.
 
-Your friends so in need of upliftment and love jumped with joy with your embrace and acknowledgement. It can be a lonely life for those who are spiritually attuned because they find it difficult to be with others who are not in a condition to understand or relate to their life. And yet, when God is present, no matter who you are with, there is a connection, a flow of love, acceptance and joy. Remember this, my beloved friends. Do not pick and choose who you would associate with at any given moment. Merely allow God to draw those to you whom He intends to bring close. That He may use you as His channels and instruments to touch another. With an attitude of openness and joy, releasing all judgments, you will indeed find great fulfillment in being a channel of love for another.
+Your friends so in need of upliftment and love jumped with joy with your embrace and acknowledgement. It can be a lonely life for those who are spiritually attuned because they find it difficult to be with others who are not in a condition to understand or relate to their life. And yet, when God is present, no matter who you are with, there is a connection, a flow of love, acceptance and joy. Remember this, my beloved friends. Do not pick and choose who you would associate with at any given moment. Merely allow God to draw those to you whom He intends to bring close. That He may use you as His channels and instruments to touch another. With an attitude of openness and joy, releasing all judgments, you will indeed find great fulfilment in being a channel of love for another.
 
 My beloved friends, the world needs each and all souls who can walk this path of love each and every day, bringing light each and every day, sowing joy and wisdom each and every day. This is the work of those who are children of God and at times it is very humble and simple and other times, you may find yourself speaking to many. This is God's work.
 

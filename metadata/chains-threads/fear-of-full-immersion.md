@@ -13,7 +13,7 @@
   Reframe: 2016-08-28-af-francis-of-assisi recasts the obstacle as clothing,
   worn and removable, not a condition of the soul. "I not only ask you to bend
   down and sip of these waters but to remove the clothing of your mental
-  assumptions... Release the yoke of your fears. Release the judgements of
+  assumptions... Release the yoke of your fears. Release the judgments of
   your mind and come and wade within these waters of Love. Let them carry
   you," closing "it is for each one of you, beloved souls, to release all that
   which holds you from being immersed in this wondrous Gift." It adds the
@@ -71,7 +71,7 @@
   release of that need for control and mental surety that will bring greater
   understanding";
   2017-05-11-af-jesus names vulnerability as the cost of the full opening, "In
-  this opening comes a great vulnerability and an acknowledgment of those
+  this opening comes a great vulnerability and an acknowledgement of those
   conditions within your souls that are not in harmony with God," where the
   Foundation treats vulnerability as an imagined loss and Jesus treats it as a
   real requirement, promotable if a message develops that difference;

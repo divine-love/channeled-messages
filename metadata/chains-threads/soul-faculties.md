@@ -29,7 +29,7 @@
   to much interpretation and guesswork"; 2017-08-20-af-augustine has a new
   gift open only a crack at first, "the light seems a bit overwhelming," then
   grow familiar and be used with discipline as it opens wider, "be disciplined
-  in this utilisation"; 2017-08-20-af-seretta-kem has the soul speak first in
+  in this utilization"; 2017-08-20-af-seretta-kem has the soul speak first in
   impressions, "insights, visions, thoughts," not yet clear and to be focused
   "like one would focus a lens"; 2017-09-25-af-matthew has the opening
   faculties change what a person takes as real, "I say reality is a fluid

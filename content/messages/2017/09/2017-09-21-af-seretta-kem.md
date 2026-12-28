@@ -61,7 +61,7 @@ door: >
   have yet received. Healing grows as you choose, each day, what brings you
   into harmony with God.
 collections: ["Healing Path"]
-last_edited: 2026-12-07
+last_edited: 2026-12-28
 ---
 God bless you, my beloveds. I am Seretta Kem. I wish to continue my discussion on healing, for there are many aspects of healing and the conditions around a successful healing that may be discussed at this time.
 
@@ -83,6 +83,6 @@ With these simple things, acknowledging the true power of your soul, the beauty 
 
 Choose well, my beloveds, choose Light, choose wisdom, choose to be in harmony with God's Laws, choose to love yourselves and to love all those around you. In these choices, all will indeed come into harmony and those conditions which challenge you will not be so powerful and you will be able to overcome them with ease, with joy even. This is our promise to you, my beloveds, for upon this path come many benefits and blessings. All that is required is for you to be receptive, to choose to stay within the Light, to stay within the Love of God. And there you will be mightily blessed and all of those conditions and thoughts, patterns and habits must be irrevocably changed by this Love. This is the Law of Love.
 
-So do not resist these changes, beloved souls. Give in to the Will of God. Allow His perfect Truths, His powerful Love to work the changes that are required to bring to you what you desire which is harmony, healing and joy. This is what your soul seeks, to be in the flow of God's Love each day, each day closer to God in greater harmony, stronger in Light, fulfillment within. Wisdom, wisdom, my beloveds, comes with the Love of God.
+So do not resist these changes, beloved souls. Give in to the Will of God. Allow His perfect Truths, His powerful Love to work the changes that are required to bring to you what you desire which is harmony, healing and joy. This is what your soul seeks, to be in the flow of God's Love each day, each day closer to God in greater harmony, stronger in Light, fulfilment within. Wisdom, wisdom, my beloveds, comes with the Love of God.
 
 God bless you, beloved souls. I am Seretta Kem. I thank you for this time to speak to you. Do you see, my beloveds, the power of healing that comes with God's Love? It is the greatest power in all of the universe, a well of resources and blessings that come with a simple prayer and a true faith and trust in God. God bless you, beloveds. May He keep you well as you traverse this life and guide you so that you may indeed discover your true purpose and the plan that God has for each one of you. God bless you. God bless you.

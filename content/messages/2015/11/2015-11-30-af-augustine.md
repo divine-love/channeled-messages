@@ -47,12 +47,12 @@ excerpt: >
 door: >
   God placed your purpose within you before you were born. It is still there, waiting.
 collections: ["Prism of the Soul", "The Saints & Apostles Speak"]
-last_edited: 2026-12-09
+last_edited: 2026-12-28
 ---
 
 God bless you, your teacher Augustine is with you in your morning prayers in your small gathering of Love.
 
-Beloved souls, each of you has a great purpose and it is for you at this time as you walk on this Earth, as you contemplate this walk that is your life, to come to know your purpose, beloveds, and to ask God to reveal to you what it is that He placed you upon this world to do. For each has unique gifts and abilities and a deep purpose and you play a part in the plan for the salvation of mankind and the healing of this world, a great part and important role to play and when you discover this and when this grows and blossoms within you, becomes a conscious part of yourself, you will find a deep fulfillment and joy in this acknowledgement and the manifestation of this purposeful blessing in the world. For to know your purpose, my beloveds, and to express this, brings the deepest joy as it is magnified by the Heavenly Father's Love within you. And this is a great blessing.
+Beloved souls, each of you has a great purpose and it is for you at this time as you walk on this Earth, as you contemplate this walk that is your life, to come to know your purpose, beloveds, and to ask God to reveal to you what it is that He placed you upon this world to do. For each has unique gifts and abilities and a deep purpose and you play a part in the plan for the salvation of mankind and the healing of this world, a great part and important role to play and when you discover this and when this grows and blossoms within you, becomes a conscious part of yourself, you will find a deep fulfilment and joy in this acknowledgement and the manifestation of this purposeful blessing in the world. For to know your purpose, my beloveds, and to express this, brings the deepest joy as it is magnified by the Heavenly Father's Love within you. And this is a great blessing.
 
 Although each soul in the world is blessed with a special purpose, very few come to know this and express it. And even fewer are able to express this in the flow of God's Love amplified and made pure and more powerful by this Love. So you see, my students, you have been nurtured and protected and taught and blessed and readied for this. God has put His Hand upon you in this way in the hopes that you will choose to reveal to yourselves who you truly are, what lies deep within you, that beautiful treasure, that great purpose, and that you will not turn away, you will not deny yourselves this true self, true ability, and true Gift that lies within you.
 

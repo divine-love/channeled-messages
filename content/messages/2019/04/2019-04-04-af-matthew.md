@@ -57,7 +57,7 @@ excerpt: >
 door: >
   You cling to the old fears because they are familiar, not because they are true. The soul's gentle persistence will outlast the mind's tyranny.
 collections: ["Mind & Soul", "Awakening Humanity", "The Saints & Apostles Speak"]
-last_edited: 2026-08-12
+last_edited: 2026-12-28
 ---
 
 I am Matthew. How limited is your perspective here on Earth, how difficult it is for you to go beyond your daily routines and points of view to something larger and grander. But your minds continue to see close to the ground the everyday events of your life. Yet we encourage you, beloved souls, to have a wider and deeper and higher perspective of life. This comes with the opening of your souls, the awakening to God. These faculties of the soul bring depth and truth and perspective to your experience of life.
@@ -72,7 +72,7 @@ The mind is stubborn. The mind is fearful and the mind at times is angry. These 
 
 Your challenge, my beloved friends, is to release all that is not of love, to claim your soul, to acknowledge that part of you that is powerful, beautiful, full of many surprising things, treasures, gifts, perceptions that will come to your consciousness if it is allowed, if the tyranny of the mind does not overpower the gentleness yet persistence of the soul.
 
-This is your challenge, to be concerted in your efforts, to deny the error within you in favor of truth, to be honest with yourself, to see beyond the illusions to truth, to allow the power of love to invade every part of your being and dictate your actions and your thoughts, to be strong in love, awakened in truth, close to the source of all love, feeding upon the constant flow of this, God’s Living Waters.
+This is your challenge, to be concerted in your efforts, to deny the error within you in favour of truth, to be honest with yourself, to see beyond the illusions to truth, to allow the power of love to invade every part of your being and dictate your actions and your thoughts, to be strong in love, awakened in truth, close to the source of all love, feeding upon the constant flow of this, God’s Living Waters.
 
 He wishes for you to drink deep, beloved souls, and to allow its soothing, transforming Essence to heal all parts of you, to make whole your being, that the mind and the soul are one and in harmony together, functioning as it should in the realized being that is your creation, your being, whole and alive, vibrant and dynamic, beautiful and filled with love, attuned to God, attuned to the flow of God’s Will, utilizing all that is within you for the jubilant expression of your life joyously awakened in Love.
 

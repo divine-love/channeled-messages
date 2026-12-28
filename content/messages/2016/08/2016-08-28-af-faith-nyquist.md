@@ -44,9 +44,7 @@ related_messages:
   - 2016-08-26-af-brother-mandus
 audio_url: ""
 canonical_url: ""
-notes: >
-  Faith greets by name two friends still living at the time of the message,
-  Anne and Timothy, saying of Anne that she is with her often.
+notes: ""
 essential_teachings: []
 language: en
 excerpt: >
@@ -56,7 +54,7 @@ door: >
   A centre for healing the world is only that if the world can get through the
   door.
 collections: ["Service & Mission"]
-last_edited: 2026-10-29
+last_edited: 2026-12-28
 ---
 
 I am Faith and I greet you all in this beautiful room, a sanctuary of healing and peace where God’s presence touches the hearts of all who enter its threshold. And I greet my dear friend Anne, whom I love, and am with often, and Timothy and all my old friends who are still in this world.
@@ -71,7 +69,7 @@ Please continue to walk in that Light of God’s presence, to carry that Love wh
 
 There is much work to do, my brothers and sisters, there is so much work to do. And all work starts with your intention and I say the power of your prayers to bring about God’s Will manifest here, bringing love into action, and with each action love. Open your hearts. Open your minds to the possibilities. Open your souls to God’s Love and you cannot fail in your efforts to bring healing to the world, healing to the world. This is so important. And healing cannot come to the world without your intention and commitment and faith in this process, for each channel of Light and Love in the world must walk in faith and be clear as to what it is they are engaged within. As God guides you along your path, be clear, my friends, be focused, even resolute in your efforts to be that channel of Love in the world, to be used by God in whatever capacity is available to you.
 
-Yes, there is much work to do and the time grows short and the workers few but with the power of God’s Love and God’s Will those who engage within this work will be empowered to change the world. Yes, the world needs to be set upon a different course, one in which love and respect, truth and honor, be the cornerstones of everyone’s lives. Be that, my beloved, beautiful friends. Express this in everything you do and be humble, be generous, and kind, love your brothers and sisters, seek God in all that you do, and listen to your guidance, for God has much to say to you. God will guide you. God will heal you. God will envelop you in his Love, and bring you to a place of deep and abiding joy and peace.
+Yes, there is much work to do and the time grows short and the workers few but with the power of God’s Love and God’s Will those who engage within this work will be empowered to change the world. Yes, the world needs to be set upon a different course, one in which love and respect, truth and honour, be the cornerstones of everyone’s lives. Be that, my beloved, beautiful friends. Express this in everything you do and be humble, be generous, and kind, love your brothers and sisters, seek God in all that you do, and listen to your guidance, for God has much to say to you. God will guide you. God will heal you. God will envelop you in his Love, and bring you to a place of deep and abiding joy and peace.
 
 Beloved friends, it really is so very simple and as you live this simple life all the complexities will fall away or fall into place and you will not be bothered by those conditions of the world that are so difficult. You will know love, clarity, you’ll be strong, you will know what to do and you will hear God’s song within your heart and dance to this beautiful rhythm and it will be a joyful dance, a creative dance, a dance that only you, as a unique soul, will follow. God blessed you with life and I urge you to live it fully and the best way to express yourself is in giving to others in loving ways, to walk through life in this glorious expression of who you truly are. Be true to yourselves, be true to God, and love one another.
 

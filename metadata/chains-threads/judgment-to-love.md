@@ -11,7 +11,7 @@
   perception which is a good indicator of your own soul progression," and the
   rest of the thread is built on that ground: the judged side, "When someone
   is judging you, my beloveds, say a prayer for them"; love as what makes
-  judging impossible, "When you send love how can judgement survive the
+  judging impossible, "When you send love how can judgment survive the
   infusion of love?"; and conscious choice as the method, with a first-person
   template for choosing Love in the moment.
   The Elaboration section divides into facet groups, chronological within
@@ -29,7 +29,7 @@
   effort to bring greater Light; 2016-08-25-af-brother-mandus gives the
   practical reason, that confrontation hardens the position one hoped to
   soften; 2016-09-03-af-mary measures judgment by its effect on the person
-  judged rather than the one judging, "Judgement does not bring resolution,
+  judged rather than the one judging, "Judgment does not bring resolution,
   love always does"; 2018-06-24-af-luke names the impulse to correct as the
   mind's bid for superiority, "desire to correct and to give advice as if you
   are superior," and adds what judging costs the work, that judgment shown in
@@ -42,7 +42,7 @@
   judger and finds the hostility detached from his soul condition, "their
   souls may indeed have the Love within yet their minds continue in their
   reflexive responses towards you," and states the non-reciprocation rule, "Do
-  not react in the way of anger to anger, judgement to judgement, fear to
+  not react in the way of anger to anger, judgment to judgment, fear to
   fear."
   What lies beneath the impulse. 2018-06-26-af-matthew finds the hurt
   underneath, "Beyond these feelings often lies a very deep feeling of being
@@ -94,14 +94,14 @@
   hindrance?"; 2015-06-15-af-faith-nyquist, judging others'
   behaviour as what diverts "the flow of God's Love";
   2016-01-04-af-confucius, judgment let fall before what repels, "that which
-  you find repulsive you must love and give love and allow your judgements to
+  you find repulsive you must love and give love and allow your judgments to
   fall away"; 2016-02-29-af-confucius,
   judgment named among the conditions that pull a soul from the Light;
   2016-08-26-af-brother-mandus; 2016-09-01-af-jesus, on which see the
   structural note; 2016-09-12-af-jerome, participation in a service whose
   doctrine the servant believes false, with humility redefined as that
   acceptance; 2016-11-28-af-moses, the cost as a loss rather than a diagnosis,
-  "When you push your brothers and sisters away in judgement or fear, you push
+  "When you push your brothers and sisters away in judgment or fear, you push
   God away, you push love away"; 2016-12-02-af-augustine, "rather than insist
   that another change, love them, be the Love"; 2017-01-16-af-keea-atta-kem,
   learning "to not judge those who you find different in this world" and to

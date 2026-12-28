@@ -50,7 +50,7 @@ excerpt: >
 door: >
   Two roads. One leads to the perfection of the mind. The other leads to God.
 collections: ["Two Paths", "The Saints & Apostles Speak"]
-last_edited: 2026-11-22
+last_edited: 2026-12-28
 ---
 
 God bless you, I am your teacher Augustine. God's mantle of peace has descended upon you, beloveds. Like the wings of doves spreading out, enveloping you in Light, so you are uplifted and blessed with the Grace of God upon you. The great peace that passes all understanding is with you, beloved souls. When you sense this presence of peace, know that God is near and that you are indeed enveloped in the Light of God's Presence. In this beautiful Light, open your souls, open your souls, beloveds, and drink deep of these living waters, for the Holy Spirit comes to convey God's Love and awaits your thirst for this blessing.
@@ -59,7 +59,7 @@ You walk the road less travelled, beloved souls. As your brothers and sisters co
 
 At times, do you not feel saddened that your brothers and sisters cannot experience this Holy Blessing, this sense and closeness with God? Do you not wonder at times why you have come to this blessing as you have? It is the yearnings of your soul, beloveds, the desire within you to awaken to God that has brought this blessing to you. Though your minds do not understand nor see clearly how and why, it is the strength and urgency within your souls that brings you to this gift, this awakening, and this awareness.
 
-Indeed, as you awaken and emerge from the grayness of the human condition to a place that is blessed and in greater harmony with God, you will, in time, touch many other souls. Through you God will stir and rouse the sleeping souls that they too may awaken. It is the power of the Love within you, that great beating Light that grows and brings many changes, transforming your own soul, awakening all the beautiful potentials of your soul.
+Indeed, as you awaken and emerge from the greyness of the human condition to a place that is blessed and in greater harmony with God, you will, in time, touch many other souls. Through you God will stir and rouse the sleeping souls that they too may awaken. It is the power of the Love within you, that great beating Light that grows and brings many changes, transforming your own soul, awakening all the beautiful potentials of your soul.
 
 God will guide you, beloveds. God will carry you upon a path unique and beautiful as you continue to strengthen your faith and awaken your sensibilities and put aside your doubts. So God will guide you forward to a place of deep joy and recognition that can only come through the gifts and faculties of your soul.
 

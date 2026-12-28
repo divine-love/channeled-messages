@@ -1,6 +1,6 @@
 ---
 message_id: 2015-08-18-af-augustine
-title: "The Road Less Traveled: Guidance for the Journey"
+title: "The Road Less Travelled: Guidance for the Journey"
 date: 2015-08-18
 spirit_id: augustine
 spirit_name: Augustine
@@ -25,7 +25,7 @@ secondary_subjects:
   - "Law of Attraction"
 people: []
 spirits: []
-keywords: ["road less traveled", "discipline", "soul depth", "prayer", "priorities", "eternity", "choice", "Light", "responsibility"]
+keywords: ["road less travelled", "discipline", "soul depth", "prayer", "priorities", "eternity", "choice", "Light", "responsibility"]
 questions:
   - "How do I put God first in my life without giving up everything else?"
   - "Why does spiritual truth reveal itself differently each time I return to it?"
@@ -60,7 +60,7 @@ It is your teacher Augustine. You have been given much in these past days togeth
 
 So I would encourage patience and perseverance and when there is something within these messages that you find difficult to understand, I would take them into your prayers and ask God to elaborate and you will receive the guidance you require. It may not be in words, it may be in a feeling, a vision or a sense. Do not ignore this, my beloveds. Continue in your explorations. Continue with your questioning. Continue to seek the Truth, for the Truth only truly comes from the soul's awareness, this understanding that is deep within you. If there is one outstanding message given, my beloveds, it is to plumb the depths of your souls, to truly come to know that place within you that for so many in this world is foreign and denied. Yet you have come to acknowledge and to understand this part of you, so vital, so central and so very much the true you.
 
-And we know how easy it is to be distracted from this pursuit and the more you are involved with other things in the world, the more difficult it is to come to this realization. For the mind is fueled so often by the outside forces and information and influences keeping you swimming upon the surface of your consciousness. But you must go deep, you must pray earnestly, you must listen intently. You must seek with true and pure intention. You must yearn for the Father's Love therefore causing the Laws of Attraction to take place and bring the angels by your side, who will then reinforce this journey to the soul.
+And we know how easy it is to be distracted from this pursuit and the more you are involved with other things in the world, the more difficult it is to come to this realization. For the mind is fuelled so often by the outside forces and information and influences keeping you swimming upon the surface of your consciousness. But you must go deep, you must pray earnestly, you must listen intently. You must seek with true and pure intention. You must yearn for the Father's Love therefore causing the Laws of Attraction to take place and bring the angels by your side, who will then reinforce this journey to the soul.
 
 I know we ask a lot, we ask for you to spend more time in prayer. We ask for you to spend less time in worry and concern and distraction. We ask you to be in the world but not of the world. We ask you to commune with your Heavenly Father as often as you might. This is a way of life, my beloveds, it is a way of life and a very strong and singular commitment. It does not mean that you must give up other things in your life, but it means that your priorities must be to put God first, to put the growth of your soul beyond all other pursuits. And then with this balance of priorities, all other things within your life, all other roles in your work, in your family, in what you do to live this life which is meant for you to be done, takes on a different perspective. A greater harmony infuses all of these elements. You come to know greater peace and joy and when the intransigence of the world, the difficulties which come seemingly so random and unexpected, befall you, you will be much more capable of dealing with these aspects of life without them weighing you down and pulling you away from your Heavenly Father.
 

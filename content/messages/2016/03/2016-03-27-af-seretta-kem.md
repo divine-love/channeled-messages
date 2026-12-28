@@ -9,10 +9,10 @@ location:
   city: Gibsons
   region: BC
   country: Canada
-gathering:
+gathering: ""
 message_type: ["Teaching"]
 description: >
-  Seretta Kem teaches the dynamics of mediumship, naming the laws that come into play and explaining how a truth held wordlessly in the soul is narrowed and distorted as it passes up into the material mind, so that no medium is perfect and every message is incomplete. He calls each soul to deepen the channel between soul and mind through prayer, to send love to those who speak, and to recognise that all souls, not only mediums, are continually influenced by spirit.
+  Seretta Kem teaches the dynamics of mediumship, naming the laws that come into play and explaining how a truth held wordlessly in the soul is narrowed and distorted as it passes up into the material mind, so that no medium is perfect and every message is incomplete. He calls each soul to deepen the channel between soul and mind through prayer, to send love to those who speak, and to recognize that all souls, not only mediums, are continually influenced by spirit.
 primary_subjects: "Mediumship & Developing as an Instrument"
 secondary_subjects:
   - "Law of Communication & Rapport"
@@ -45,15 +45,16 @@ related_messages:
 audio_url: ""
 canonical_url: ""
 notes: >
-  Seretta Kem opens by noting that this message fulfils a promise to return and reiterate his teaching on mediumship.
+  Seretta Kem made his promise to return in 2016-03-16-af-seretta-kem.
 essential_teachings: ["Core Teaching"]
 language: en
 excerpt: >
-  There are no perfect mediums in this world. Each one influences what is brought through.
+  And there are no perfect mediums in this world. Each one influences what is
+  brought through…
 door: >
   What your soul knows wordlessly must squeeze up through a narrow, cluttered channel to reach your mind. This is why no message arrives whole.
 collections: ["Healing Path"]
-last_edited: 2026-11-30
+last_edited: 2026-12-28
 ---
 
 God bless you, my brothers and sisters, it is your servant and brother Seretta Kem, and I promised you that I would return to reiterate this message regarding mediumship.
@@ -66,7 +67,7 @@ And so in the case of mediumship, what may begin as a pure understanding within 
 
 And so it is for each one of you. To understand the Truth of God you must enter that passage, that flow that connects your mind with your soul and brings this information, this experience, to a conscious level. This is done through prayer and what you call meditation. This is done through searching your soul, to release those conditions within your mind, to having a trust, a faith and the assurance that what lies beyond your mental imaginations is something greater, fuller, richer, more aligned with Truth, and less aligned with the human condition.
 
-And it is the power of God's Love within your souls, my beloveds, that draws you there, pulls you deeper and allows that consciousness to become recognised and understood. And when this is accomplished, and an angel is in rapport with a medium or with any of you, certain information and experiences flood your consciousness, you become inspired if you will, you become in tune with what is happening within your soul. The knowledge and truth that God brings into your soul through the inflow of His Love, for this is the Essence of God, and imbued within the Essence of God is the Truth of God's creation, existence, Laws, and all aspects of the universe come with this great gift of Love.
+And it is the power of God's Love within your souls, my beloveds, that draws you there, pulls you deeper and allows that consciousness to become recognized and understood. And when this is accomplished, and an angel is in rapport with a medium or with any of you, certain information and experiences flood your consciousness, you become inspired if you will, you become in tune with what is happening within your soul. The knowledge and truth that God brings into your soul through the inflow of His Love, for this is the Essence of God, and imbued within the Essence of God is the Truth of God's creation, existence, Laws, and all aspects of the universe come with this great gift of Love.
 
 So, in many ways, the understanding of the soul is far greater, is far richer, deeper, resources laid up within the soul than the mind. As the medium progresses, as each soul progresses, this information is released, it drifts into the consciousness of the mortal, until that flood becomes so powerful, so complete that the mind capitulates and allows this greater, deeper consciousness to inhabit all aspects of the mortal. When this is fully embraced, when the soul is cleansed completely from all its sin and error and the encrustations, the mortal becomes redeemed, an angel, at one with God. And that resonance, that great awakening is complete. And yet it does not end there. Just as God is infinite and immortal, just as the universe is infinite, so the awarenesses, the understandings, the embracing of God in all His great and wondrous power of Love goes on for all eternity. I know this is hard for you to comprehend in this limited plane that you exist upon, but it is so, it is a Truth.
 

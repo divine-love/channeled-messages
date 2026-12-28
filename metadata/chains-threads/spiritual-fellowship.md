@@ -66,7 +66,7 @@
   are told to be truth." Fellowship is therefore necessary and also the thing
   most likely to cost you the truth, depending on what it is founded on.
   2016-11-28-af-moses names what stops a fellowship forming at all, "when you
-  are bogged down in judgement, in fear, in assumptions, this cannot happen.
+  are bogged down in judgment, in fear, in assumptions, this cannot happen.
   You will have pockets, several here, several there but not unity, not true
   brotherhood and sisterhood," states what is required, "you are required to
   give each a choice in a loving way, to open the door in a loving way and say
@@ -132,7 +132,7 @@
   strength, for wisdom, guidance, support and fellowship";
   2017-09-15-af-matthew, the ones who travel with her giving what she needs
   for the work, "You will be instrumental in bringing the surety and clarity
-  that is required in order to fulfill this mission";
+  that is required in order to fulfil this mission";
   2017-09-24-af-seretta-kem, each one's gift needed by the whole, "each one
   of you carries a power and a gift that complements the whole";
   2017-09-27-af-samuel, the gifts serving one another, "what you have to give

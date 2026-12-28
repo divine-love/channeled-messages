@@ -399,7 +399,7 @@ The following conventions have been established through the curation process and
 
 ### Text Handling
 
-- **Never alter message text** without explicit permission from the archive curator.
+- **Never alter message text** without explicit permission from the archive curator. Bringing a message to the DLSF style guide (below) is the one standing permission, and every change is still shown to her.
 - **Spacing artifacts** (double spaces, space before punctuation): fix silently.
 - **Clear typos** (e.g., "yolk" for "yoke", "froth" for "forth"): fix silently.
 - **Grammar errors**: flag but do not auto-fix without permission.
@@ -411,6 +411,45 @@ The following conventions have been established through the curation process and
 - **Personal names in the body**, names that appear in the published text of a message are preserved exactly as published. The `[name-removed]` token applies only to unpublished transcripts and to names already blanked out of the source; it is never used to redact a name that the public source prints openly.
 - **Personal sections**, portions of a message addressed to one individual are bracketed as `[Personal to Name] ... [End Personal]`.
 - **Standard spellings and terms**, "at-onement" is always hyphenated with a lowercase a (except at the start of a sentence); "earth plane" (never "earth plain"); "Law of Attraction" and other named spiritual Laws are capitalized; "Keea Atta Kem" is always three capitalized words.
+
+### The DLSF Style Guide
+
+The transcribing team of the Divine Love Sanctuary Foundation (DLSF) works from a style guide. Every message received through the Foundation follows it here. A message that came another way, such as 1963-12-26-ds-mary, stays as it was published.
+
+The curator's own writing (descriptions, doors, questions, notes, threads) uses the same spelling and capitals, so a page does not say one thing at the top and another below. Titles stay in title case.
+
+**Canadian spelling**
+
+- centre, fibre, theatre, meagre (not -er)
+- colour, honour, favour, behaviour, neighbour, harbour, armour (not -or)
+- judgment, with no e after the g; but acknowledgement and abridgement, with one
+- fulfil, fulfilment, wilful, wilfulness
+- travelling, travelled, cancelled, fuelled, levelled, marvellous (two l's); jewelry
+- grey, greyness; catalogue, dialogue; cheque; tonne
+- defence and licence as nouns; license as a verb
+- realize, recognize, utilize (-ize)
+
+**Capitals**
+
+- Any word for God: Creator, Source, Father, He, Him, His, You, Your, Thy. Not "being", and not "it" or "its".
+- What belongs to God, when it comes straight after a word for God: God's Love, His Will, Your Presence, the Father's Touch, God's Hand, His Essence, God's Light, God's Truth, His Soul. Words between do not change this: "God's great Love", with a small "great".
+- **Love** also keeps its capital wherever it clearly means God's Love, as in "this Love" or "filled with the Love", because the capital tells it apart from natural love (curator's ruling, 2026-12-28).
+- Divine Love, Divine Path (and Path Divine), Divine Hand, Holy Communion, Living Waters.
+- Earth, Heaven, Celestial Heavens, Celestial Kingdom, and the spheres by name (Sixth Sphere).
+- Named Laws: Law of Love, Laws of Creation, Law of Rapport.
+- Circle of Light, Centre of Light, Portal of Light, Lattice of Light, Direct Voice.
+- Master, when it means Jesus.
+
+**No capital**
+
+- What God does or gives: blessing, gift, peace, mercy, healing, plan, grace, creation, universe, breath.
+- God's laws, unless the Law is named.
+- light, truth, touch, path and the rest, when they do not come straight after a word for God: "a place of light", "walk this path".
+- angel, spirit, soul, natural love, natural love path.
+
+**Left out here.** The guide lets a transcriber take out "beloved" where it is used too often, and drop or join sentences that begin with "And". Those choices need the recording, so they are not made in the archive.
+
+**Everything that quotes the message changes with it.** When a word in a message is corrected, correct it in the same commit in its excerpt, its practice file, its log entry and the rosters.
 
 ### Notes Field
 
@@ -494,7 +533,8 @@ When a spirit gives a prayer within a message, the prayer may also be kept as it
 - **File name and ID.** Save the file as `prayer-{source_message}.md`, for example `prayer-2016-09-04-af-john-the-beloved.md`. The `practice_id` is always the file name without `.md`. If one message gives two prayers, the second is `prayer-{source_message}-2.md`.
 - **Fields.** Use the fields in `content/templates/prayer-template.md`, and only those. `medium` and `date_received` match the source message. `spirit_id` is the spirit who gives the prayer. Subjects come from `metadata/subjects.yml`, as for messages.
 - **Title.** Taken from the prayer's own words, in title case, for example "Father, I Need You".
-- **Prayer text.** Copied exactly as it appears in the message, without the italics and quotation marks that surround it there. Spellings stay as received (for example "armor"). If the prayer ends mid-sentence in the message, a final full stop may be supplied. Any other words the curator adds go in square brackets, for example "[I will]", and the notes say why.
+- **Prayer text.** Copied exactly as it appears in the message, without the italics and quotation marks that surround it there. Spelling and capitals match the message. If the prayer ends mid-sentence in the message, a final full stop may be supplied. Any other words the curator adds go in square brackets, for example "[I will]", and the notes say why.
+- **The subject on the message.** Give the message the subject "Teaching the Prayer Practice" when it teaches people how to pray, or gives them a prayer to use as a main part of its guidance. A single line said in passing, or a spirit's own prayer over the group, does not need it: the practice file is enough.
 - **Notes.** Say how the prayer is introduced in the message, what it is given in the context of, and any punctuation supplied or words added.
 - **Footer.** After the prayer, a line with three hyphens, then: `*Given by {spirit_name} through {medium}, {Month D, YYYY}. The full message is at [{message_id}](../messages/YYYY/MM/{message_id}.md).*`
 

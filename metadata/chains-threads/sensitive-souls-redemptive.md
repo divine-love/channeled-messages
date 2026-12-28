@@ -5,7 +5,7 @@
   Foundation, anchor: 2016-03-07-af-augustine. The sensitive soul who feels
   the cruelty of the world acutely and struggles to be in it is the saving
   grace of this world, progresses swiftly in spirit, refuses the darkness of
-  judgement and fear, and serves as the redemptive example whose very presence
+  judgment and fear, and serves as the redemptive example whose very presence
   turns heads and sows seeds of Love, "Your example will turn heads, will
   bring curiosity."
   Objection-removed: 2017-01-16-af-keea-atta-kem clears the fear that blocks
