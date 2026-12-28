@@ -1,5 +1,5 @@
 SPIRITS DIGEST
-Generated 2026-12-12 from spirits/*.yml (64 files). Read-only reference for biography cross-checks;
+Generated 2026-12-28 from spirits/*.yml (65 files). Read-only reference for biography cross-checks;
 the individual spirit files remain canonical.
 
 ========================================================================
@@ -56,7 +56,7 @@ notes: >
   have not spoken through this instrument before. I am an inhabitant of the
   Celestial Kingdom and I was once an astrologer and an astronomer very long
   days ago in the kingdom which you describe as Phoenicia." Of his people's
-  beliefs he says, "We worshiped idols, we gave God many names and many
+  beliefs he says, "We worshipped idols, we gave God many names and many
   personalities," and of himself, "this old astrologer has come to new
   understandings as he has grown in the Love of God."
   In 2017-05-21-af-aekarius he gives his name as Icarious, "I am Icarious."
@@ -217,7 +217,7 @@ notes: >
 
   From 2016-09-02-af-augustine, the duration and the ground of his present
   condition, stated together: "I have spent many centuries in the world of
-  Spirit and I now reside within the Celestial Heavens, for my soul has been
+  spirit and I now reside within the Celestial Heavens, for my soul has been
   redeemed by the Father's Love."
 
 ========================================================================
@@ -282,7 +282,7 @@ notes: >
   that my home be a place of Light, of Love, a place of healing, a place where
   all who enter the door are embraced with love, are cared for and are
   respected. That was always my philosophy and I wish for this attitude and
-  this demeanor and this flow of Love to continue within this place." The same
+  this demeanour and this flow of Love to continue within this place." The same
   message refers to "the great portal of Light within the sanctuary" as an
   established subject of discussion, and asks a visiting circle to help bring
   it forth more powerfully: "The intensity of this Light will bring many
@@ -295,7 +295,7 @@ notes: >
   service that these were the greatest times in my life, the happiest times,
   the most productive times, and the most blessed times. It was in service, it
   was in giving of myself wholly and freely to others that I found my great
-  joy and fulfillment of my soul."
+  joy and fulfilment of my soul."
 
 
   The same message extends his standard to what may be taught in the building:
@@ -328,7 +328,7 @@ FILE: spirits/care.yml
 ========================================================================
 spirit_id: care
 spirit_name: "Care"
-spirit_aliases: []
+spirit_aliases: ["Care Walsh"]
 spirit_description: >
   Care is the soulmate of medium Rev. Jimbeau Walsh, speaking from the world
   of spirit. She joins the circle in its prayers, prays daily for each of
@@ -349,6 +349,11 @@ notes: >
   In 2016-12-05-af-care she names him herself, "my dear, beloved Jim whom I
   am close to always."
 
+
+  In 2025-12-22-jw-care she speaks through Rev. Jimbeau Walsh himself, and
+  thanks her beloved "for taking this message and for staying close all
+  these years."
+
 ========================================================================
 FILE: spirits/confucius.yml
 ========================================================================
@@ -364,6 +369,20 @@ notes: >
   In 2017-06-24-af-confucius he says he is part of the circle's Direct Voice
   work, "I, too, am involved in this effort and I will help to bring healing
   and to mix chemicals, to tend to each one of you."
+
+========================================================================
+FILE: spirits/eileen-caddy.yml
+========================================================================
+spirit_id: eileen-caddy
+spirit_name: "Eileen Caddy"
+spirit_aliases: ["Eileen"]
+spirit_description: >
+  Eileen Caddy (1917 to 2006) was a spiritual teacher and author who founded
+  the Findhorn community in the north of Scotland with her husband Peter Caddy
+  and Dorothy Maclean. The community grew around the guidance she received in
+  prayer each day, which was published in books such as God Spoke to Me and
+  Opening Doors Within.
+notes: ""
 
 ========================================================================
 FILE: spirits/elijah.yml
@@ -490,7 +509,7 @@ notes: >
   own words, a rejection the file did not previously carry: "when I began my
   ministry I was shunned. Many turned away from me thinking me not right
   within my mind, but I persisted and I prayed intensely and I sought out God
-  and did not pay much attention to the judgements of others who did not
+  and did not pay much attention to the judgments of others who did not
   understand and could not understand the true longings of my soul."
 
 ========================================================================
@@ -507,7 +526,7 @@ spirit_description: >
   one step at a time and accepting the responsibility he carried to bring
   change to his country and be an example for all peoples. By his own account,
   he fulfilled his purpose and destiny in the world, and on passing into spirit
-  his joy and sense of fulfillment overflowed in deep gratitude to God. He
+  his joy and sense of fulfilment overflowed in deep gratitude to God. He
   continues to grow in the Light and Love of God, and now inhabits the
   Celestial Kingdom. In the Divine Love messages he speaks as a passionate
   encourager of those working to bring spiritual awakening, compassion, and
@@ -662,7 +681,7 @@ notes: >
   In 2017-09-17-af-helen-padgett his wife Helen says he "was shy and reserved
   when it came to this venture of bringing forth the Truths to mankind. He did
   not know how to proceed. He found that he was reticent, fearful of
-  judgement."
+  judgment."
 
 
   In 2017-09-17-af-james-padgett he agrees with her: when he performed his
@@ -773,7 +792,7 @@ spirit_description: >
   By prior agreement with God he incarnated as a complete and singular soul
   rather than as half of a soul pair, which is the condition of every other
   soul. He has no soulmate and feels no lack in this, since his love for all
-  of humanity and his union with God are complete fulfillment. Mary
+  of humanity and his union with God are complete fulfilment. Mary
   Magdalene was not his soulmate.
 
 
@@ -902,7 +921,7 @@ spirit_description: >
   the Celestial Heavens, acknowledging that angels did indeed influence and
   support his Earth life work, but that he now sees how his church has become
   infected by the human condition and the will of man. He affirms the Truth of
-  Divine Love as the highest path and encourages those within organised religion
+  Divine Love as the highest path and encourages those within organized religion
   to be examples of Love and Truth from within.
 notes: >
   Key biographical message: 2015-06-15-af-joseph-smith (identifies himself as
@@ -930,7 +949,7 @@ notes: >
   children with her, correcting the aged and impotent portrait of tradition.
   He understood Jeshu's soul only to a small degree when Pilate delivered the
   body to him for burial, first felt himself cursed for having such a son,
-  then wept bitterly on realising the worthiness of his son's soul and the
+  then wept bitterly on realizing the worthiness of his son's soul and the
   sacrifice he had made; after the crucifixion he departed from home on
   preaching missions, to calm his anguished heart and to proclaim what his
   son had given his life for.
@@ -1319,7 +1338,7 @@ spirit_description: >
   it was Jesus who directed her gaze toward God and changed her life through
   his teaching. She was never his wife, lover, or soulmate. Now an inhabitant
   of the Celestial Kingdom, she continues to follow his teachings and lives in
-  great joy and fulfillment in the brightness of the Father's Love.
+  great joy and fulfilment in the brightness of the Father's Love.
 notes: >
   Key biographical message: 2019-01-29-af-mary-magdalene (Mary Magdalene Is
   Not Jesus' Soulmate). Mary confirms she was a devoted follower and
@@ -1459,7 +1478,7 @@ notes: >
   In 2016-04-12-af-moses he speaks of the religion of his Earth life in the
   first person plural: "In our Jewish culture and religion, shedding of blood
   was a common attempt to appease God"; "we feared God and in many ways we
-  blamed God for our mishaps"; "even when we practiced in the old days this
+  blamed God for our mishaps"; "even when we practised in the old days this
   sacrifice, it had no effect in our world"; and "We, the Jews, took great
   import upon the written word." In the same message he calls Jesus "our
   brother Jesus, a Jew, and a prophet, and the Messiah", and says of the
@@ -1589,14 +1608,14 @@ spirit_description: >
   about four thousand years ago, at the height of that civilisation, when
   Egypt was a great nation with a beautiful culture that revered the Creator.
   He speaks of a great curiosity, and of many years of study spent, with great
-  fulfillment, in understanding the intricacies of God's creation.
+  fulfilment, in understanding the intricacies of God's creation.
 
 
   Now an inhabitant of the Celestial Kingdom, he continues as a healer, in
   spirit and, when he can be used as God's channel, in this world. He works
   with those who desire to develop their spiritual gifts and who walk the path
   of Divine Love, and he describes his work in the language of his old trade:
-  mixing chemicals and energies in the spirit world to help souls realise what
+  mixing chemicals and energies in the spirit world to help souls realize what
   lies within them. During prayer gatherings he performs intricate chemical
   transferences between souls, creating deep bonds between them and opening
   avenues of soul to soul communication.
@@ -1669,7 +1688,7 @@ notes: >
 
   In 2017-10-21-af-seretta-kem he speaks of his own love of learning: "I too
   have a great curiosity and studied for many, many years with great
-  fulfillment in understanding the intricacies of God’s creation."
+  fulfilment in understanding the intricacies of God’s creation."
 
 
   Further messages on his central subjects include 2016-04-13-af-seretta-kem,
@@ -1764,9 +1783,9 @@ spirit_description: >
 notes: >
   Referenced by Yogananda in 2019-04-01-jw-yogananda as his beloved teacher,
   already established in Divine Love in the spirit world, whose reunion with
-  Yogananda aided his progress through the spheres. Also referenced, though
-  not by name, in 2019-01-28-af-yogananda (a "[Sri ?]" notation in the
-  source, understood to be this teacher).
+  Yogananda aided his progress through the spheres. In
+  2019-01-28-af-yogananda, Yogananda says of him, without his name, "He was a
+  great man and still is a beautiful spirit of light."
 
 ========================================================================
 FILE: spirits/stephen.yml
@@ -1784,7 +1803,7 @@ spirit_description: >
   God brings to the soul and to prepare for service in the world.
 notes: >
   In 2017-06-05-af-stephen he names himself, "I am Stephen, known as St.
-  Stephen while on earth," and says, "I have not spoken through this
+  Stephen while on Earth," and says, "I have not spoken through this
   instrument before."
 
 ========================================================================
@@ -1993,6 +2012,6 @@ notes: >
 
 
   He has spoken through more than one medium. Most of his messages come
-  through Al Fike; 2019-04-01-jw-yogananda and 2019-04-08-jw-yogananda were
-  received through Jimbeau Walsh.
+  through Al Fike; 2019-04-01-jw-yogananda, 2019-04-08-jw-yogananda
+  and 2020-01-07-jw-yogananda were received through Jimbeau Walsh.
 
