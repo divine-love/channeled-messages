@@ -8,7 +8,7 @@ Status, 2026-12-28: the notes settled with the curator are done (listed at the e
 |Action|Notes|What happens|
 |---|---|---|
 |Keep|30|The note stays as it is, for readers|
-|Rewrite|115|The note stays for readers, in shorter, plainer words|
+|Rewrite|113|The note stays for readers, in shorter, plainer words|
 |Move|8|What the note says goes into a field or a spirit or medium file, and the note goes|
 |Cut|119|Already recorded elsewhere, or not needed|
 
@@ -57,10 +57,6 @@ All settled 2026-12-28. The answers are in the messages, and the list is under D
 ## 3. Rewrite
 
 Old note, then the new note a reader would see.
-
-**1963-12-26-ds-mary**, Jesus' Birth and Youth  
-Old: The body's reference "(*See comment at end)" also appears in the published source, but no comment follows there; the referenced comment is not present in the published text.  
-New: The words "(*See comment at end)" are in the published source too, but no comment follows them there.
 
 **2015-03-27-af-confucius**, You Are All Members of a Family  
 Old: Delivered in New York, NY on the same day as 2015-03-27-af-andrew, to a larger and more diverse gathering. Confucius promises to return to speak again during the gathering.  
@@ -300,10 +296,6 @@ New: Given after those present had talked over a visit from someone who held his
 **2016-09-03-af-mary**, Love Brings Resolution to Disturbances  
 Old: The message begins without self-identification and responds to a situation already known to those present, concerning a person referred to only as "the daughter"; no name appears in the source.  
 New: Mary speaks to a situation those present already knew, about a person called only "the daughter".
-
-**2016-09-08-af-jesus**, You Are My Disciple Here  
-Old: The message is addressed throughout to one man, called only "my beloved brother" and "my son"; no name appears in the source. Jesus refers to "my beloved brother and sister" sent to support him, also unnamed.  
-New: Jesus speaks throughout to one man, and of a brother and sister sent to support him.
 
 **2016-09-09-af-francis-of-assisi**, Nurture Your Soul  
 Old: The message is addressed throughout to one man, called only "my son" and "my brother"; no name appears in the source.  
@@ -709,6 +701,7 @@ Changed 2026-12-28, with last_edited set to that date:
 
 Shortened or cut after her review, 2026-12-28, with last_edited set to that date:
 
+- **1963-12-26-ds-mary**, with its companion message named
 - **2015-05-18-af-isaiah**
 - **2015-08-13-af-goldie**, note cut
 - **2015-08-31-af-seretta-kem**, note cut
@@ -717,6 +710,7 @@ Shortened or cut after her review, 2026-12-28, with last_edited set to that date
 - **2016-01-16-af-jesus**
 - **2016-07-04-af-francis-of-assisi**
 - **2016-09-06-af-mary**
+- **2016-09-08-af-jesus**
 - **2016-12-07-af-augustine**
 - **2017-05-11-af-jesus**, note cut
 - **2018-05-10-af-gandhi**, note cut

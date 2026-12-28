@@ -24,9 +24,9 @@ notes: >
   calling. The prayer is quoted mid-sentence in the source and so carries no
   terminal punctuation there; a full stop is supplied here for the standalone
   text. The message body is unchanged.
-last_edited: 2026-10-29
+last_edited: 2026-12-28
 ---
-Father I am your child of Truth and Love, Father I will serve you in love, Father show me the way.
+Father I am Your child of Truth and Love, Father I will serve You in love, Father show me the way.
 
 ---
 *Given by Jesus of Nazareth through Al Fike, September 8, 2016. The full message is at [2016-09-08-af-jesus](../messages/2016/09/2016-09-08-af-jesus.md).*
