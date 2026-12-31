@@ -22,7 +22,7 @@
   to you today will be not so important tomorrow," and what they hold on to
   "will fall away." 2016-08-15-af-alec-gaunt: Alec says what the soul steps
   out of and what it steps into, "to not be in the conditions of mankind but
-  to be in the Light of God's Presence and reality." It is hard to stay
+  to be in the light of God's Presence and reality." It is hard to stay
   there, for the soul is "pulled at, partly by your own will and partly by
   the power of the human condition." The Love gives "the strength to detach
   from these earthly conditions." 2018-08-27-af-augustine: Augustine says
@@ -77,11 +77,11 @@
   not of this world, a great and mighty channel of Love";
   2016-04-14-af-john-the-beloved, the seeker's own wish to live this way,
   "to be *in* this world but not *of* the conditions that are so dark, but
-  to be in Light"; 2016-06-27-af-faith-nyquist, "You are to be something
+  to be in light"; 2016-06-27-af-faith-nyquist, "You are to be something
   else, a harbinger of Love," and still "meant to work in this world, walk
   in this world in joy and freedom"; 2016-09-09-af-andrew, living this way
   as how a person becomes a light to others, "in this way you become that
-  beacon of Light"; 2016-09-14-af-augustine, what makes it hard, the
+  beacon of light"; 2016-09-14-af-augustine, what makes it hard, the
   seeker's own habits of thought, "to fight against those old patterns that
   have worn deeply within your consciousness"; 2016-11-29-af-andrew, it
   comes a little at a time, "Bit by bit, incrementally you will rise up

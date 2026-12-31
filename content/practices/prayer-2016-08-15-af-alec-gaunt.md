@@ -29,7 +29,7 @@ notes: >
   pour His Love in and all that is meant to be released will be released.
 last_edited: 2026-12-28
 ---
-I am willing to release my pain. I am willing to stop those habits that cause me pain. I am willing to let go of my judgments. I am willing to love myself fully and I want to be your servant, dear God, each day to be your servant.
+I am willing to release my pain. I am willing to stop those habits that cause me pain. I am willing to let go of my judgments. I am willing to love myself fully and I want to be Your servant, dear God, each day to be Your servant.
 
 ---
 *Given by Alec Gaunt through Al Fike, August 15, 2016. The full message is at [2016-08-15-af-alec-gaunt](../messages/2016/08/2016-08-15-af-alec-gaunt.md).*

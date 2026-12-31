@@ -5,7 +5,7 @@
   it. The original state is given in physical detail, bodies "perfectly
   proportioned, lean and fit," minds "keen and clear," souls "untainted with
   sin," and the offer is put as a question, "We were asked if we would care to
-  receive a further gift of His Love, the essence of His soul into our hearts."
+  receive a further gift of His Love, the essence of His Soul into our hearts."
   He does not claim to understand the refusal, "The great mystery is why we
   chose not to receive this gift," but he names two causes precisely.
   Self-absorption, "we were so enamoured with our own beings that such a gift
@@ -27,12 +27,12 @@
   Foundation section: 2016-03-31-af-judas, the same refusal from outside,
   supplying the arc the thread traces and the theological frame. God placed "a
   reflection of God Himself in the form of a soul" in the first two human
-  beings, gave them free will, and then made a greater offer, "another Gift, a
-  more beautiful Gift, the Gift of His Essence. Not the mere reflection of His
-  Being, but the Essence of His Being." What defeated it was contentment, not
+  beings, gave them free will, and then made a greater offer, "another gift, a
+  more beautiful gift, the gift of His Essence. Not the mere reflection of His
+  being, but the Essence of His being." What defeated it was contentment, not
   disobedience, "it was rejected, for the happiness of those original beings
   was great and full in their existence as it was." The consequence is
-  withdrawal rather than punishment and it is temporary, "the Gift was
+  withdrawal rather than punishment and it is temporary, "the gift was
   withdrawn until another beautiful soul was incarnated into this world free
   of sin and error." No serpent, no fruit, no curse, no expulsion. The
   doctrinal weight sits on the offer being declined by souls who were doing

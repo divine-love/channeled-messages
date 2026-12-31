@@ -6,8 +6,8 @@
   organized and the daily fortress of prayer built against it, with the
   posture qualified so the practice is not fear, "there are many forces that
   conspire in many different ways, on many different levels to draw you out of
-  the Light... not in a way of fear... but in a way that you reinforce the
-  Light within yourselves."
+  the light... not in a way of fear... but in a way that you reinforce the
+  light within yourselves."
   Elaborations, the second and third of the three directions opposition comes
   from. 2016-09-14-af-augustine relocates the cause inside the seeker, "When
   you allow inner reactivity, strong negative emotions to flow freely within
@@ -18,10 +18,10 @@
   with the cause, from a fortress of prayer to discipline of thought plus
   prayer. 2016-09-15-af-augustine supplies a reason why opposition comes at
   all and a law governing it: the Light itself provokes, and both responses
-  scale together, "the power of the Light within your souls causes a response
-  and a reaction in the world, and as your Light grows so will the reaction
+  scale together, "the power of the light within your souls causes a response
+  and a reaction in the world, and as your light grows so will the reaction
   intensify," with the hostile half described, "a desire to snuff out your
-  Light, a reaction of suspicion, of fear and anger from those who are not
+  light, a reaction of suspicion, of fear and anger from those who are not
   close to God... they look to see your flaws," and the defence given as
   non-reaction, "Do not react in the way of anger to anger, judgment to
   judgment, fear to fear." The scaling law makes hostility a sign of growth

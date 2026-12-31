@@ -17,7 +17,7 @@
   is difficult, even friendship." Then the one who knows it can take the
   Love to others, "because so many feel isolated, so many feel unloved."
   Witnesses. 2016-09-12-af-jerome, the Love going into the places where a
-  person has been "alone in this pain," with God asked to "place his Love
+  person has been "alone in this pain," with God asked to "place His Love
   within your soul, infilling those dark corners"; 2017-09-12-af-augustine,
   the knowing passed on, "You must share this Truth with others that they
   too are loved, that they too are never alone".

@@ -25,7 +25,7 @@
   2016-08-29-af-faith-nyquist adds the no-sacrifice claim in an institutional
   setting, "those who are dedicating themselves to the success of this will be
   mightily blessed, they will not sacrifice but gain much, for God blesses
-  those who act on his behalf," answering the belief that serving will cost
+  those who act on His behalf," answering the belief that serving will cost
   you, with the law applied to a negotiation with trustees and an explicit
   consideration of the material; 2017-10-20-af-confucius carries the
   provision past the work to the people the servant leaves at home, "God will

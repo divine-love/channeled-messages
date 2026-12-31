@@ -28,7 +28,7 @@
   surfacing, the obvious errors expunged first and the subtle ones following,
   "other issues less recognized also emerge from you, seeking to be released
   for they cannot abide within your soul with the blessing of God's Love
-  within," with the Love as what pushes them out, "allow the love to push
+  within," with the Love as what pushes them out, "allow the Love to push
   forth all those things within that are not in harmony with God";
   2017-01-11-af-luke gives the seeker's side of that ratio, the greater
   sensitivity the Love brings making the seeker aware of their own condition

@@ -104,7 +104,7 @@
   carries developed;
   2016-04-14-af-john-the-beloved, the circle's friendship as a Light that
   draws others, "To have this friendship, this fellowship, to work together in
-  this way, creates a powerful Light";
+  this way, creates a powerful light";
   2016-12-02-af-confucius, fellowship as a need, "continue
   to bond together in love for you need one another"; 2016-12-05-af-augustine,
   the gathering as what holds the awakening in place, "you come together

@@ -12,10 +12,10 @@ location:
 gathering: ""
 message_type: ["Guidance"]
 description: >
-  Confucius welcomes a circle of souls seeking Truth and gently directs them
+  Confucius welcomes a circle of souls seeking truth and gently directs them
   inward, to plumb the depths of their own souls, teaching that it is God's Love
   that ignites a soul to awaken, and that the awakened soul has a capacity to
-  understand Truth that the mind alone simply cannot access.
+  understand truth that the mind alone simply cannot access.
 primary_subjects: "Soul Awakening"
 secondary_subjects:
   - "Knowing God"
@@ -23,11 +23,11 @@ secondary_subjects:
   - "Mind vs Soul Conflict"
 people: []
 spirits: []
-keywords: ["awakened soul", "soul awareness", "Truth", "at-onement", "longing", "prayer", "doors", "ignition", "mind", "self-love", "Circle of Light", "plumbing the depths"]
+keywords: ["awakened soul", "soul awareness", "truth", "at-onement", "longing", "prayer", "doors", "ignition", "mind", "self-love", "Circle of Light", "plumbing the depths"]
 questions:
   - "What is an awakened soul?"
   - "How does God's Love awaken the soul?"
-  - "Why can the awakened soul understand Truth in ways the mind cannot?"
+  - "Why can the awakened soul understand truth in ways the mind cannot?"
   - "How do I plumb the depths of my own soul?"
   - "How do I come to truly know myself spiritually?"
   - "What doors open when I pray for God's Love?"
@@ -45,18 +45,18 @@ notes: >
 essential_teachings: []
 language: en
 excerpt: >
-  The awakened soul has the capacity to understand Truth in ways that the mind
+  The awakened soul has the capacity to understand truth in ways that the mind
   cannot.
 collections: ["Mind & Soul"]
 door: >
-  The awakened soul understands Truth in ways the mind simply cannot.
+  The awakened soul understands truth in ways the mind simply cannot.
 last_edited: 2026-12-28
 ---
 
-God bless you, precious souls, I am Confucius and I come to bless you as you gather together in your desire to understand this Truth of Love, this redeeming Touch from God. Beloved souls, ask your questions, speak your truth, come to know your true selves, that place within you that is your soul. Plummet deep within this place, for you are drawn to this Light that shall open the doors of Truth, of true understanding and come to a place where you can truly love yourselves and all within your world.
+God bless you, precious souls, I am Confucius and I come to bless you as you gather together in your desire to understand this truth of Love, this redeeming touch from God. Beloved souls, ask your questions, speak your truth, come to know your true selves, that place within you that is your soul. Plummet deep within this place, for you are drawn to this light that shall open the doors of truth, of true understanding and come to a place where you can truly love yourselves and all within your world.
 
-God reaches to you, my beloveds. God reaches and pulls you into this Light, to His Love so that you may be strengthened and healed, that you may add to your knowledge, that you may come to know your souls, beloveds. For it is the touch of God's Essence, His Love, that ignites a soul to awaken and thus far, you understand from your minds what deeper understanding comes with the awakened soul. The awakened soul has the capacity to understand Truth in ways that the mind cannot.
+God reaches to you, my beloveds. God reaches and pulls you into this light, to His Love so that you may be strengthened and healed, that you may add to your knowledge, that you may come to know your souls, beloveds. For it is the touch of God's Essence, His Love, that ignites a soul to awaken and thus far, you understand from your minds what deeper understanding comes with the awakened soul. The awakened soul has the capacity to understand truth in ways that the mind cannot.
 
-Beloved souls, seek God, seek at-onement with the Creator and the answers shall truly and surely follow as you push aside your resistance and acknowledge the true desires of your souls and in this simple act of prayer and longing so much comes as the doors to your souls open and the doors to infinite understanding come with this Touch of Love.
+Beloved souls, seek God, seek at-onement with the Creator and the answers shall truly and surely follow as you push aside your resistance and acknowledge the true desires of your souls and in this simple act of prayer and longing so much comes as the doors to your souls open and the doors to infinite understanding come with this touch of Love.
 
-God bless you, beloved souls, and welcome to this little Circle of Light. God bless you. Confucius loves you and is by your side, precious Lights. God bless you.
+God bless you, beloved souls, and welcome to this little Circle of Light. God bless you. Confucius loves you and is by your side, precious lights. God bless you.

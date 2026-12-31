@@ -24,13 +24,13 @@
   turn "And now the time has come"; 2016-09-16-af-john-the-beloved relocates
   the footing and states the safety claim outright, "Anything that comes will
   bypass you and you will be safe. You will stand upon the rock of God's great
-  Will and lead others in this Truth," with the condition attached, that to
+  Will and lead others in this truth," with the condition attached, that to
   understand God's Will the soul must be fully awakened by the Love;
   2016-12-07-af-andrew gives the rock argument plainly, "For in any storm the
   soul that is calm, the soul that steadies those around it is the one that
   will be looked to"; 2016-12-08-af-augustine gives the readying through the
   soul's own perceptions sharpened by the angels, "you need these perceptions
-  of what I speak, you need to be able to know the will of God, to be able to
+  of what I speak, you need to be able to know the Will of God, to be able to
   perceive the support and protection and guidance that the angels will give
   you to navigate through a world that will have many difficulties and
   upheavals," the glimpse being of possibilities and of what to do in the
@@ -115,9 +115,9 @@
   at-onement specifically as the qualifying condition, more doctrinally
   precise than the thread's usual framing;
   2016-09-14-af-augustine, what the inner readying is made of, "it is time to
-  step ever further forward upon this Path, to walk with maturity, wisdom and
+  step ever further forward upon this path, to walk with maturity, wisdom and
   strength"; 2016-10-15-af-confucius, "though the storm rages around you,
-  God's love and protection, His peace and Light, surround you";
+  God's Love and protection, His peace and Light, surround you";
   2016-10-15-af-seretta-kem, the readying strand of an earth-changes message,
   carried with the fence;
   2016-12-07-af-jesus, the gathering itself as the readying, "you have been

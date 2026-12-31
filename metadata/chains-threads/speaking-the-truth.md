@@ -18,7 +18,7 @@
   "it is fear and it is a desire for recognition, these two opposite
   conditions which do inhibit the teaching of the Divine Love," and how to
   speak instead, as one's own experience rather than a claim on others, "not
-  saying, 'This is the Truth' but, 'This is my Truth'," since "it is not for
+  saying, 'This is the truth' but, 'This is my truth'," since "it is not for
   you to ensure that their interpretation is correct," and with love carrying
   it, "It matters how you say it, how Love infuses all that you say";
   2016-12-02-af-white-cloud asks for the truth spoken aloud and gently, "it is
@@ -81,7 +81,7 @@
   you must speak truth"; 2016-09-04-af-augustine gives the restraint side, "Do
   not argue with others. Be sure of the Love"; 2016-11-06-af-jesus, "Each of
   you must stand up and be counted, each must speak these truths where the
-  opportunity and God's guiding hand brings you forth in this world";
+  opportunity and God's guiding Hand brings you forth in this world";
   2016-12-08-af-augustine, "Many will seek you out for your wisdom and you
   must share your wisdom liberally and bravely";
   2016-12-21-af-alec-gaunt, the truth told when it is sought, "not to

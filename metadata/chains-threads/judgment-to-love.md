@@ -26,7 +26,7 @@
   say: 'you are wrong'," and then draws the one boundary that keeps this from
   becoming passivity, that blatant error and profound negativity must be
   confronted, since one may never enter a negative condition without making an
-  effort to bring greater Light; 2016-08-25-af-brother-mandus gives the
+  effort to bring greater light; 2016-08-25-af-brother-mandus gives the
   practical reason, that confrontation hardens the position one hoped to
   soften; 2016-09-03-af-mary measures judgment by its effect on the person
   judged rather than the one judging, "Judgment does not bring resolution,

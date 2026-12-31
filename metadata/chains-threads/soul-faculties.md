@@ -78,7 +78,7 @@
   the faculties which lay within bursting to come forth into your
   consciousness"; 2016-07-10-af-augustine, "the soul has greater faculties,
   deeper perceptions and a greater capacity to understand the universal
-  truths of the Creator";
+  Truths of the Creator";
   2016-12-05-af-keea-atta-kem, the faculties used and not only opened, "the
   faculties of your souls have been exercised and utilized";
   2016-12-08-af-augustine, the first thing an awakened soul gains, "a greater

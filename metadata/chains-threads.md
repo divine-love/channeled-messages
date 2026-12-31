@@ -229,7 +229,7 @@ message_ids already carry the dates.
 | `soul-purpose-emergence` | Each soul's unique purpose emerges through awakening rather than arriving as a revelation | God designs a unique purpose for each soul and gives the gifts to fulfil it, and the soul's commitment to it is made before birth → the invitation is deeply embedded but free will may decline it → the purpose is not grasped by the mind nor handed over in a single revelation → it surfaces as the soul awakens and its gifts become self-evident, on the natural love path as well as the Divine, with Divine Love making it clearer where it is received, and where it has already been seen the soul still grows into it → until one finds oneself already walking a path in harmony with God's Will | Unique Soul Gifts; Divine Purpose |
 | `speaking-the-truth` | The truth of God's Love must be spoken, plainly and in love | Silence before error is itself a failure, so the truth must be spoken → what holds the speaker back is fear for reputation and the desire for recognition → it is spoken best as one's own experience, plainly and in love, with calm resolution rather than argument or anger → the occasions and the words are asked of God → many will turn away and some will hear, and the cost is accepted | Teaching & Sharing the Message; Overcoming Fear & Doubt |
 | `spiritual-fellowship` | The company of other seekers is a requirement of the path, not a comfort | Fellowship holds the seeker against the pull back into the human conditions → it also supplies perception the seeker cannot reach alone, since each journey reveals what another's cannot → but fellowship sought for its own sake costs the truth, when belonging is traded for what one is told to believe → so a true church is any community that seeks Light together, with no institution, label or office required | Spiritual Community & Fellowship |
-| `the-fall` | The fall as the declining of a gift, not a transgression punished | God placed His individuated reflection in the first parents → He offered them the Essence of His Being, and offered it as a choice → content in what they already had, they declined it → the Gift was withdrawn until Jesus, a soul again free of sin and error, accepted it and brought it back → so the fall is a refusal, and the Essence remains a choice for every soul since | Free Will & Human Error; Redemption of Humanity |
+| `the-fall` | The fall as the declining of a gift, not a transgression punished | God placed His individuated reflection in the first parents → He offered them the Essence of His being, and offered it as a choice → content in what they already had, they declined it → the gift was withdrawn until Jesus, a soul again free of sin and error, accepted it and brought it back → so the fall is a refusal, and the Essence remains a choice for every soul since | Free Will & Human Error; Redemption of Humanity |
 | `the-gift-and-the-channel` | The gifts come second to the Truth and wait on those who carry them | The gifts the circle prays for, Direct Voice among them, are a means of carrying the Truth and come second to it → the work does not wait on the gift: the Truth goes out with it or without it → the gift waits on the condition of those who would carry it: a clear and loving life and an example of the Love → because the gift's power comes through souls grown in the Love, and a group without that growth cannot bring it through → so the Love comes first, and the gift follows | Direct Voice Communication; Service & Mission |
 | `two-paths` | The natural love path and the Divine Love path are distinct, and the Divine path is swifter and higher | Every soul carries wounds requiring purification → two paths exist: natural love (long, by full conscious recompense) and Divine Love (swift, by God's transforming fire) → natural love is itself a gift from God and its road leads to real harmony and joy, so the roads differ in how far they reach, not in whether the love is good → Divine Love reaches the Celestial Heavens where natural love cannot → the choice is open to all | Two Paths; natural love Path vs Divine Love Path |
 | `vanguards-of-change` | The commission to mobile service | God has commissioned these souls as vanguards and will open the doors in His timing → answering the commission requires releasing material burdens to be free to go wherever guided → the release is operational, mobility at a moment's notice, and the fears blocking it are unfounded → the world changes through changed people walking through opened doors | Preparation for Earth Mission; Service & Mission |
@@ -509,7 +509,7 @@ only stating it.
   parents, the Essence offered and declined, withdrawn, restored through
   Jesus, confirmed at Pentecost, and held open to every soul since as a free
   choice, until a time when the offer ends. Seen: 2016-03-31-af-judas, which narrates the entire sequence in one
-  message, "the Gift was withdrawn until another beautiful soul was incarnated
+  message, "the gift was withdrawn until another beautiful soul was incarnated
   into this world free of sin and error." 2017-09-12-af-martin-luther gives
   that end, "there will come a time when that possibility has ended," as
   something the circle has read, without saying when or why. The open question is whether this is
@@ -597,7 +597,7 @@ only stating it.
   Love path it can no longer fall back into darkness, while a soul without
   Divine Love can fall from however high its natural love has carried it. The
   natural side is shown at 2016-05-29-af-aman: the first parents, "perfect in
-  every way," declined "a further gift of His Love, the essence of His soul
+  every way," declined "a further gift of His Love, the essence of His Soul
   into our hearts," and "fell from grace quickly," regaining only long
   afterwards "our previous exalted state within the Sixth Sphere or natural
   Heavens." The Divine side is told to praying seekers as a promise:
@@ -826,7 +826,7 @@ only stating it.
   framing: 2016-08-15-af-jesus (with the incremental arc),
   2016-09-02-af-confucius, and 2016-09-03-af-james, which states both
   directions in one message, "the world will continue to darken to the point
-  that all will unravel" set against "This tiny droplet of Light will expand
+  that all will unravel" set against "This tiny droplet of light will expand
   and expand"; 2016-11-28-af-seretta-kem, with the circles' gathered prayer as
   what carries the change, "to continue the momentum of this great force of
   change that is coming to the world"; 2016-12-05-af-augustine, the
@@ -896,8 +896,8 @@ only stating it.
   greater and more complete and it never ends"); 2015-10-12-af-augustine ("shall
   come again and again and again, never ending, always expanding");
   2016-05-02-af-andrew ("there are unlimited possibilities, for God's Love,
-  this energy, this Gift is unlimited. The potential for your soul to receive
-  this Gift is unlimited"); 2016-09-01-af-seretta-kem ("the capacity to
+  this energy, this gift is unlimited. The potential for your soul to receive
+  this gift is unlimited"); 2016-09-01-af-seretta-kem ("the capacity to
   receive this Love is unlimited"); 2016-12-03-af-matthew ("this love may be
   blessed to you over and over again for all eternity");
   2019-01-21-af-augustine ("you will never receive all that can be, for God's
@@ -935,7 +935,7 @@ only stating it.
   limit on what they can receive from God. Seen: 2016-10-26-af-augustine, in a
   clause, "each and every one of you is worthy, is precious and beautiful.
   Each one of you is able to receive this gift as long as you allow this
-  Touch"; 2016-11-07-af-andrew, which builds a whole address on it, "All that
+  touch"; 2016-11-07-af-andrew, which builds a whole address on it, "All that
   inhibits this blessing from flowing into yourselves in great abundance is
   that doubt within you, that you are loved"; 2016-11-29-af-andrew, which puts
   the gate on the love that flows out through a person rather than the Love

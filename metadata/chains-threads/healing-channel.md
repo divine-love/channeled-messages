@@ -25,7 +25,7 @@
   in deep need, ask your Heavenly Father to make within you a channel of
   Love," with the result exceeding what natural love achieves;
   2016-07-25-af-seretta-kem shows the work leaving the circle, "this one great
-  beam of Light is multiplied over and over again exponentially and touches
+  beam of light is multiplied over and over again exponentially and touches
   many, many thousands in the world."
   Objection removed, that a healer must first understand how the body and its
   energies work, anchor: 2017-09-15-af-lotus-blossom tells a healer who wants

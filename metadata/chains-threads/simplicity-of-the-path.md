@@ -86,7 +86,7 @@
   Witnesses, where the complication is located. 2016-09-04-af-augustine
   forbids argument itself rather than complexity, "Do not argue with others.
   Be sure of the Love. Do not express contrary opinions, but be sure in the
-  love"; 2016-09-07-af-confucius puts it inside the seeker's own head, "Do not
+  Love"; 2016-09-07-af-confucius puts it inside the seeker's own head, "Do not
   clutter your minds with speculation and doubt and fear," naming its three
   components as speculation, doubt and fear; 2016-11-27-af-james-reid puts it
   in the seeker's accumulated spiritual information, judged from the far side

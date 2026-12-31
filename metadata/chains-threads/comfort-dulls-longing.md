@@ -15,7 +15,7 @@
   Elaborations. 2016-03-31-af-judas gives the same refusal at the beginning,
   the first parents content in a perfect life, "the happiness of those
   original beings was great and full in their existence as it was," because
-  they "did not understand the true value of this Gift"; 2017-05-11-af-jesus
+  they "did not understand the true value of this gift"; 2017-05-11-af-jesus
   carries it into the lives of seekers already on the Divine road, a circle
   whose needs are met, "You do not feel in crisis, you do not feel in crisis
   of your soul or your faith," whose longing is real but short of what the

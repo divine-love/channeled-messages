@@ -19,9 +19,9 @@ description: >
 language: en
 notes: >
   Appears in the source message as a spoken prayer offered to the circle.
-last_edited: 2026-10-29
+last_edited: 2026-12-28
 ---
-Father, fill my soul with Your Love, that Essence which You are, which You wish to give and place within my soul, a reflection of You, that in so doing you may change me and make me into a child truly claimed by You. That I may be at one with You in that flow of Your great Love, walk upon that Path which You Light for me, that Path which is Your desire and Your Will for me and that I may in turn serve you as a channel of Your Love. That I might touch others as You place Your great Light within me, Your wondrous touch upon me, that others may too feel this and know this and be enveloped by Your gracious Arms of Love.
+Father, fill my soul with Your Love, that Essence which You are, which You wish to give and place within my soul, a reflection of You, that in so doing You may change me and make me into a child truly claimed by You. That I may be at one with You in that flow of Your great Love, walk upon that path which You light for me, that path which is Your desire and Your Will for me and that I may in turn serve You as a channel of Your Love. That I might touch others as You place Your great Light within me, Your wondrous Touch upon me, that others may too feel this and know this and be enveloped by Your gracious arms of Love.
 
 ---
 *Given by John the Beloved through Al Fike, June 6, 2016. The full message is at [2016-06-06-af-john-the-beloved](../messages/2016/06/2016-06-06-af-john-the-beloved.md).*

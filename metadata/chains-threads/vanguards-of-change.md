@@ -52,7 +52,7 @@
   Objection-removed: 2016-12-10-af-james clears the belief that answering the
   call costs the people who depend on you, "This does not mean that your life
   will become chaos and those about you and who rely on you and who love you
-  will be hurt and distraught and you will sacrifice your love for the love of
+  will be hurt and distraught and you will sacrifice your love for the Love of
   God, no this is not the case," with the practice for those left uneasy,
   "for those you love who will be afraid of your choices, you must ask God to
   enfold them and care for them," and the promise that the change carries them
@@ -175,7 +175,7 @@
   handful of true souls who sought to be channels of Love," with the circle
   named as first-comers, "It is coming to mankind and you are the harbingers";
   2016-05-29-af-aman names the company itself, "You who are attempting to turn
-  this tide are brave and blessed warriors who are moving in Light given by
+  this tide are brave and blessed warriors who are moving in light given by
   God to assist you in your efforts to bring change"; 2016-12-21-af-alec-gaunt,
   "It is dependent upon you and the few others that God will use to bring
   this light and truth and change to the world"; 2017-10-02-af-tahlia, "you
@@ -205,7 +205,7 @@
   agent in the world," the commission and the opening without the release
   requirement or the mobility the thread turns on; 2016-09-08-af-jesus
   delivers the commission to one person in one named land, "I have sent you,
-  my brother, to be my disciple of Truth in this land," where this thread
+  my brother, to be my disciple of truth in this land," where this thread
   concerns a group commissioned to mobility and this is a single resident
   commissioned in place.
   Fences. Against `preparation-to-be-a-rock`: rock is stability for what comes

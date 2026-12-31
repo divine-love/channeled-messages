@@ -42,7 +42,7 @@
   the scale of one life and supplies the surrender step in a form the thread
   does not otherwise hold, the seeker's own method for serving God superseded
   from within, "the fantasies of your minds projecting how you will do God's
-  Work will be replaced by a sure knowledge of your souls," and denies the
+  work will be replaced by a sure knowledge of your souls," and denies the
   circuitous road the meaning a hearer would give it, "none of you are lost
   upon a circuitous road"; 2016-03-17-af-alec-gaunt rules human plan-making
   out absolutely, "You cannot devise a plan to save the world. This is not

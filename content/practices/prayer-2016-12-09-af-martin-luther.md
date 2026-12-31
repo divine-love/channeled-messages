@@ -21,9 +21,9 @@ notes: >
   done by saying a prayer each day." Given as the way to "sow the seeds of love
   and truth wherever you go", and followed by the assurance "and this will be
   so." A final full stop is supplied.
-last_edited: 2026-10-29
+last_edited: 2026-12-28
 ---
-Father use me as your channel of love. Use me so that you may reach out to many souls this day.
+Father use me as Your channel of love. Use me so that You may reach out to many souls this day.
 
 ---
 *Given by Martin Luther through Al Fike, December 9, 2016. The full message is at [2016-12-09-af-martin-luther](../messages/2016/12/2016-12-09-af-martin-luther.md).*

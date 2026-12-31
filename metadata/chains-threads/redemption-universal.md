@@ -44,9 +44,9 @@
   states the claim in doctrinal form, which is an argument for keeping it.
   Witnesses. 2016-04-12-af-moses, error delaying but not preventing arrival,
   "though they have been shown a false path, and possibly will walk a
-  circuitous route to Truth, they will come to God in time";
+  circuitous route to truth, they will come to God in time";
   2016-09-10-af-augustine, the universality claim asserted without the
-  machinery, "Every child is worthy of this Touch, from the very lowest to the
+  machinery, "Every child is worthy of this touch, from the very lowest to the
   highest"; 2017-03-30-af-jesus, the Love available "to all, no matter their
   condition, no matter their deeds upon this Earth"; 2017-07-30-af-augustine,
   every soul arriving in the end, "All souls will come to God in time, in

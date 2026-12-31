@@ -27,9 +27,9 @@ notes: >
   follows it, "Then you open a door that is powerful indeed." Standing alone,
   the prayer is completed here with "[I will]"; the square brackets mark words
   added by the curator. The message body is unchanged.
-last_edited: 2026-10-29
+last_edited: 2026-12-28
 ---
-God, you are the one who is all powerful. In my prayer and love for you I accept that you will bring these gifts and blessings to others and if in my own small way, I can be an instrument for this, if I can assist you in this, if I can bring my own gifts into play for you as a dedication of love towards you and a dedication of love towards my brothers and sisters [I will].
+God, You are the one who is all powerful. In my prayer and love for You I accept that You will bring these gifts and blessings to others and if in my own small way, I can be an instrument for this, if I can assist You in this, if I can bring my own gifts into play for You as a dedication of love towards You and a dedication of love towards my brothers and sisters [I will].
 
 ---
 *Given by Seretta Kem through Al Fike, September 1, 2016. The full message is at [2016-09-01-af-seretta-kem](../messages/2016/09/2016-09-01-af-seretta-kem.md).*

@@ -22,13 +22,13 @@
   what makes codification futile in the first place. Truth is not a fixed
   object to be transmitted but something perceived, "Truth is not altogether
   absolute. It is perceived by each individual soul, and although the
-  foundation of Truth can be universal, the perception of Truth is not
+  foundation of truth can be universal, the perception of truth is not
   necessarily so," from which follow the tolerance of difference, "though
   their truth, their understanding, their perspective may be slightly
   different from yours, it is no less valid," and the verdict, "to try and
-  standardize Truth with words in a book is a fruitless effort." He includes
+  standardize truth with words in a book is a fruitless effort." He includes
   his own kind in the limitation, "we, who have tread this road for thousands
-  of years, continue to evolve in our understanding of Truth," and describes
+  of years, continue to evolve in our understanding of truth," and describes
   how truth actually arrives, soul first and mind second, incrementally, it
   "will emerge from your souls, find lodgment within your minds, and will
   incrementally develop and unfold and evolve." Expected to be load-bearing at
@@ -38,7 +38,7 @@
   denies it, "the word is not sacred. No, words are words," relocates the
   sacredness, "What is sacred is your belief and connection, your rapport with
   your Heavenly Father," and then preserves the conduit rather than discarding
-  it, "to bring a suggestion of Truth in the written word, for that is merely
+  it, "to bring a suggestion of truth in the written word, for that is merely
   all that it is, is a productive action." That last clause is what makes the
   message a member here and not only of `religious-error`.
   Witnesses. 2015-06-15-af-joseph-smith locates the authority in the soul's own

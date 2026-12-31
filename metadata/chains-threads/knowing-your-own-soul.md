@@ -4,7 +4,7 @@
   why knowing it and knowing God are one movement.
   Foundation, anchor: 2016-02-15-af-augustine states the gap, the claim and
   the measure in one message. The gap, "it is not easy for you to know your
-  souls - a powerful and subtle Gift from God that brings you life. For you
+  souls - a powerful and subtle gift from God that brings you life. For you
   know your minds so well, this well-trodden place which you value and nurture
   and revere." The claim, which is also the title and the excerpt, "you must
   forge that path to your souls, for in doing so you forge a path to God." The
@@ -91,7 +91,7 @@
   purpose; 2016-03-29-af-james gives the value claim, "To know your souls, to
   know who you truly are is the greatest of gifts to yourself";
   2016-09-16-af-john-the-beloved lists the knowing as a requirement inside a
-  commission, "to truly know your souls, to truly know God's soul," set among
+  commission, "to truly know your souls, to truly know God's Soul," set among
   the other duties the ministry asks, which places it in a list without
   arguing it;
   2016-11-27-af-james-reid titles the claim and adds a shared frame, that

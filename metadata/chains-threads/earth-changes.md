@@ -59,7 +59,7 @@
   Elaborations, what the changes do to people. 2016-09-06-af-mary names the
   effect as the reason prepared souls are wanted, "Mankind is on the verge of
   great change as this world is transformed, as God places His Hand upon this
-  planet to bring change and healing and balance. And he desires that his
+  planet to bring change and healing and balance. And He desires that His
   emissaries of Love will help ease the fears and the confusion that will
   ensue from these changes." Explicit that the Hand is God's and the intended
   end is balance, as the Foundation also has it. 2017-10-24-af-seretta-kem
@@ -105,7 +105,7 @@
   changing," with the Earth to be "healed and brought back into balance";
   2016-12-08-af-augustine, the cause and the limit together, humanity having
   "ignored the laws of God's creation," and yet "This is not to say that there
-  will be a collapse," for "God in His Mercy will give all an opportunity to
+  will be a collapse," for "God in His mercy will give all an opportunity to
   rebuild in a more harmonious way";
   2017-01-15-af-peter, the cause as humanity's collective will and its
   "desire for the material above all else," the remedy placed outside human
@@ -134,7 +134,7 @@
   Structural note: the registry says the changes are a cleansing, not a
   punishment, and 2016-12-21-af-alec-gaunt words them close to one, "a harsh
   lesson is coming to the world," with "consequences for those who are
-  resolutely blind and deaf to the truth of Creation." The ground it gives is
+  resolutely blind and deaf to the truth of creation." The ground it gives is
   law, "with each choice comes consequence," and it calls the outcome "a
   blessing," so the two fit if the lesson is the working of the law rather
   than a sentence. 2017-01-15-af-peter has the same shape, "Now humanity will

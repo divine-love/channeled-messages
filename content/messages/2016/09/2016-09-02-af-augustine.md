@@ -78,4 +78,4 @@ Walk with us upon that path and I assure you each one will have the unfolding, g
 
 What more can you aspire for, my children? What more can await you than this mystical, glorious experience that is God’s Touch of Love within your souls?
 
-God bless you, beloved souls. God bless you and may God envelop you. I am Augustine and I know the Touch of God’s Love and I know of what I speak, and I will join you in your experience of Love. God bless you and I love you. God bless you.
+God bless you, beloved souls. God bless you and may God envelop you. I am Augustine and I know the touch of God’s Love and I know of what I speak, and I will join you in your experience of Love. God bless you and I love you. God bless you.

@@ -24,7 +24,7 @@
   argument but example and exposure to the experience, "at least half of that
   teaching is through your example"; 2016-04-12-af-andrew names the
   perceptible carrier, joy, "They feel the outward expression of Love through
-  your joy and they are drawn to this Light"; 2016-11-27-af-augustine locates
+  your joy and they are drawn to this light"; 2016-11-27-af-augustine locates
   the transmission in ordinary contact, "not just in words but in a smile, a
   look, a gaze of love, a touch, an embrace," then shifts what the person
   carrying it is doing, making them the completion of a circuit rather than
@@ -54,7 +54,7 @@
   around, the seeker also the signal's recipient, "listen to that chime
   within you that draws you to be awake"; 2016-09-15-af-augustine denies that
   the Light is selectively attractive, since it provokes according to what it
-  lands on and both responses scale together, "as your Light grows so will
+  lands on and both responses scale together, "as your light grows so will
   the reaction intensify"; 2016-08-15-af-jesus carries the thread past the
   toll to the encounter that follows, the drawn soul unable to name what
   moves in it and the seeker's work being to name it, "You must take their
@@ -62,7 +62,7 @@
   Objection removed, anchor: 2016-04-14-af-john-the-beloved answers the worry
   that one's part is too small to matter. The changes "may seem too subtle to
   acknowledge yet like the butterfly that flutters its wings and in some place
-  creates the hurricane, so it is, these tiny flutters of Light will create
+  creates the hurricane, so it is, these tiny flutters of light will create
   change in time," so "Be not discouraged, but encouraged," and the reach
   grows with the Love, all one does and is "will be magnified over and over
   again as you grow in this Love."

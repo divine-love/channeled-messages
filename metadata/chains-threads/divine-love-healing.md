@@ -18,9 +18,9 @@
   its own terms, the one blessing which "cannot be given from one to another,"
   then develops where the Foundation does not go. It affirms the other healing
   modalities as real and usable and places Divine Love among them without
-  demoting them, "This Gift enhances all other gifts"; it grounds the primacy
+  demoting them, "This gift enhances all other gifts"; it grounds the primacy
   in eternality, "what else in the universe of God's creation is eternal?
-  Nothing, my beloveds, only this Touch"; and it instructs practitioners to
+  Nothing, my beloveds, only this touch"; and it instructs practitioners to
   "Add this to your understanding."
   Objection removed, that the promise fails when healing does not come,
   anchor: 2017-09-21-af-seretta-kem keeps the claim, "We have said that Divine
@@ -43,13 +43,13 @@
   are permanent."
   Witnesses, the comparison asserted without development.
   2016-07-25-af-seretta-kem carries it in a single closing sentence, "that
-  great Healing Touch of Love is the most powerful healing of all and the
+  great healing touch of Love is the most powerful healing of all and the
   greatest change agent in the universe"; 2016-08-25-af-confucius has it in a
   weak form, "the healing of Divine Love is a special blessing for all";
   2016-08-26-af-augustine, "Love is the highest gift.
   Love is the greatest gift. Love is the most healing gift that can be given,"
   with a caveat, the sentence says Love and the context supplies God's Love
-  and "that Divine Grace," so the reading is contextual and it is struck if
+  and "that Divine grace," so the reading is contextual and it is struck if
   the roster is kept to explicit Divine Love claims.
   Witness, a second ground for the primacy. 2016-11-21-af-confucius rests it
   on what the Love is made of rather than on its eternality, "it is the

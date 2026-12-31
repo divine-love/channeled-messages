@@ -16,7 +16,7 @@
   assumptions... Release the yoke of your fears. Release the judgments of
   your mind and come and wade within these waters of Love. Let them carry
   you," closing "it is for each one of you, beloved souls, to release all that
-  which holds you from being immersed in this wondrous Gift." It adds the
+  which holds you from being immersed in this wondrous gift." It adds the
   half-measure the Foundation lacked, sipping from the bank, which is the name
   for what stands between reluctance and immersion. Reframe rather than
   Objection-removed because no contrary belief is cleared; the obstacle is

@@ -20,9 +20,9 @@ notes: >
   Appears in the source message in italics, introduced with "Are you willing
   to say". Given in the context of urging that even a brief moment alone with
   God is a powerful statement in a world that has turned away.
-last_edited: 2026-12-09
+last_edited: 2026-12-28
 ---
-Father, I need you. I need your Love. I need you to help me rise above these conditions, my own condition and all that is around me to something higher, to something more true and real. I need to be nourished in my soul by your great Essence.
+Father, I need You. I need Your Love. I need You to help me rise above these conditions, my own condition and all that is around me to something higher, to something more true and real. I need to be nourished in my soul by Your great Essence.
 
 ---
 *Given by John the Beloved through Al Fike, September 4, 2016. The full message is at [2016-09-04-af-john-the-beloved](../messages/2016/09/2016-09-04-af-john-the-beloved.md).*

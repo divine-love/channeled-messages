@@ -50,7 +50,7 @@
   2016-12-09-af-martin-luther, the Love received and credited to other things,
   "They have received it because their longings of the soul have reached God
   and the Holy Spirit has responded and they have experienced that moment of
-  the touch of God but most often they credit it to other things";
+  the Touch of God but most often they credit it to other things";
   2017-05-11-af-jesus, the thirst that does not know itself,
   "They don't even know their own thirst, they don't know where to turn";
   2017-05-13-af-yogananda, the Love carried in another tradition's words,

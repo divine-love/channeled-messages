@@ -21,7 +21,7 @@
   made of, "It is hard for mankind to put aside their armour, their error,
   their anger, and their mistrust," and in the prayer, "this is my cloak of
   pain, this is the armour which I don in order to navigate this life and I
-  wish that you would take it all." In the Jerome instance the clothing is
+  wish that You would take it all." In the Jerome instance the clothing is
   surrendered to God rather than simply removed. 2017-10-26-af-matthew has it
   as the guard over the soul's tender places, hurt by the world and protected
   "for a long time," set down before God and before the circle, with the
@@ -29,7 +29,7 @@
   your deepest gifts."
   Capstone: 2016-10-24-af-confucius completes the argument by making it an
   exchange rather than a removal, "As you shed your cloaks of error and don
-  your cloak of Light you become a clear and effective channel." Elsewhere the
+  your cloak of light you become a clear and effective channel." Elsewhere the
   clothing is taken off so that something can happen; this message says what
   is put on instead, which is what turns a repeated figure into an argument
   with an end.

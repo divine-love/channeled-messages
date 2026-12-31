@@ -28,12 +28,12 @@ people: []
 spirits: []
 keywords: ["Prayer for Divine Love", "objects of tenderest care", "seek love above all else", "touch of Divine Love", "known by experience", "yearning of the soul", "eternal journey", "over and over again", "transformation", "healing", "at-onement", "doors of wonderment", "a gift offered", "sincere effort", "simple"]
 questions:
-  - "What does God's love feel like?"
-  - "Why can't anyone describe God's love fully?"
-  - "Does receiving God's love ever end?"
-  - "How much time does it take to pray for God's love?"
+  - "What does God's Love feel like?"
+  - "Why can't anyone describe God's Love fully?"
+  - "Does receiving God's Love ever end?"
+  - "How much time does it take to pray for God's Love?"
   - "What happens to my soul when I pray for Divine Love?"
-  - "Is it my choice whether I receive God's love?"
+  - "Is it my choice whether I receive God's Love?"
   - "What is at-onement with God?"
   - "What does the Bible mean by 'seek ye first the kingdom of God'?"
 related_messages: []
@@ -51,7 +51,7 @@ excerpt: >
 door: >
   No one can describe it to you. You have to let it touch you.
 collections: ["The Saints & Apostles Speak"]
-last_edited: 2026-10-18
+last_edited: 2026-12-28
 ---
 
 Thank you for gathering here this day. Thank you for saying the prayer for the Father’s Love, for indeed, you all are the objects of the tenderest care and ministrations and I would ask you all to seek love above all else and to bring within your beings, your souls that touch of Divine Love.

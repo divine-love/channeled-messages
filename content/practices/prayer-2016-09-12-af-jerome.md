@@ -18,7 +18,7 @@ description: >
   in Your Struggle". Offered as the words by which a soul names its burdens,
   its cloak of pain and the armour it wears to get through life, asks God to
   take all of it and wipe it clean, and asks to walk afterwards in joy,
-  strength, Love, clarity and Light.
+  strength, Love, clarity and light.
 language: en
 notes: >
   Appears in the source message in italics, introduced with "It is for you to
@@ -29,7 +29,7 @@ notes: >
   source and is kept.
 last_edited: 2026-12-28
 ---
-Heavenly Father, these are my burdens, this is my cloak of pain, this is the armour which I don in order to navigate this life and I wish that you would take it all, wipe me clean, dear Father. Make me pure with your Love. Allow me to walk in joy, in strength, in Love, in clarity, in Light.
+Heavenly Father, these are my burdens, this is my cloak of pain, this is the armour which I don in order to navigate this life and I wish that You would take it all, wipe me clean, dear Father. Make me pure with Your Love. Allow me to walk in joy, in strength, in Love, in clarity, in light.
 
 ---
 *Given by Jerome through Al Fike, September 12, 2016. The full message is at [2016-09-12-af-jerome](../messages/2016/09/2016-09-12-af-jerome.md).*

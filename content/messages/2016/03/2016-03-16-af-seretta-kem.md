@@ -12,7 +12,7 @@ location:
 gathering:
 message_type: ["Guidance"]
 description: >
-  Seretta Kem affirms that Jesus loves each soul in the circle and holds them close, and promises to return through the instrument to bring greater knowledge. Humbled by the Light of their prayer together, he tells them they are truly beautiful souls and expresses his hope that they will one day fully accept this and learn to love themselves with great joy.
+  Seretta Kem affirms that Jesus loves each soul in the circle and holds them close, and promises to return through the instrument to bring greater knowledge. Humbled by the light of their prayer together, he tells them they are truly beautiful souls and expresses his hope that they will one day fully accept this and learn to love themselves with great joy.
 primary_subjects: "Self-Love & Acceptance"
 secondary_subjects:
   - "Reassurance & Strength"
@@ -43,4 +43,4 @@ collections: ["Healing Path"]
 last_edited: 2026-12-28
 ---
 
-Yes, our beloved brother and Master Jesus truly loves you, my beloveds, and he is close to each one of you, and you are truly a part of his flock who serve God through Love. I will attempt to reiterate this message which you were so taken with but I must do so at some time in the future. So I promise you, I will work through this instrument to bring greater knowledge to you, for it is my great joy and pleasure to do so and I, too, love you, and I am humbled by the Light that is here in this place as you pray together, such a beautiful Light. You are truly beautiful souls, each one of you, and I hope that someday you can truly accept this, how beautiful you are, and to love yourselves fully with great joy and true knowledge that you are loved, that you carry love, that you are beautiful, truly beautiful. God bless you, beloved, beautiful souls. Your servant Seretta Kem is always by your side. God bless you.
+Yes, our beloved brother and Master Jesus truly loves you, my beloveds, and he is close to each one of you, and you are truly a part of his flock who serve God through Love. I will attempt to reiterate this message which you were so taken with but I must do so at some time in the future. So I promise you, I will work through this instrument to bring greater knowledge to you, for it is my great joy and pleasure to do so and I, too, love you, and I am humbled by the light that is here in this place as you pray together, such a beautiful light. You are truly beautiful souls, each one of you, and I hope that someday you can truly accept this, how beautiful you are, and to love yourselves fully with great joy and true knowledge that you are loved, that you carry love, that you are beautiful, truly beautiful. God bless you, beloved, beautiful souls. Your servant Seretta Kem is always by your side. God bless you.

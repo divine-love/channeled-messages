@@ -27,7 +27,7 @@ receive His Divine Love, at any time. You can do it right now.
 >
 > **If you are hurting**
 >
-> *"Father, I need you. I need your Love. I need you to help me rise above these conditions, my own condition and all that is around me to something higher, to something more true and real. I need to be nourished in my soul by your great Essence."*
+> *"Father, I need You. I need Your Love. I need You to help me rise above these conditions, my own condition and all that is around me to something higher, to something more true and real. I need to be nourished in my soul by Your great Essence."*
 >
 > From @spirit[John the Beloved], in @message[2016-09-04-af-john-the-beloved]
 >

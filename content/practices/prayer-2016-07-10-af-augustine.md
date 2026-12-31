@@ -23,9 +23,9 @@ notes: >
   God to come with you, to say to your Heavenly Father,". Given in the context
   of teaching that the soul holds places of deep pain, and that a person needs
   strong faith to go there with God.
-last_edited: 2026-12-25
+last_edited: 2026-12-28
 ---
-Hold my hand through this journey and infuse me with Your Love so that I might with strength and clarity release these things within and allow You and me together to live in this place of communion and Light, this deep place that I will carry with me for all eternity, becoming ever brighter and more beautiful. Allowing all that is not in harmony with Your Love to fall away from me and all truth, all goodness, all joy and deep peace to replace these things that I hold so dear to myself and are not of God or love or true joy. And I will release these things and allow the benediction of Your Holy Essence to heal everything within me, to open my arms, to bring me to at-onement with You.
+Hold my hand through this journey and infuse me with Your Love so that I might with strength and clarity release these things within and allow You and me together to live in this place of communion and light, this deep place that I will carry with me for all eternity, becoming ever brighter and more beautiful. Allowing all that is not in harmony with Your Love to fall away from me and all truth, all goodness, all joy and deep peace to replace these things that I hold so dear to myself and are not of God or love or true joy. And I will release these things and allow the benediction of Your holy Essence to heal everything within me, to open my arms, to bring me to at-onement with You.
 
 ---
 *Given by Augustine through Al Fike, July 10, 2016. The full message is at [2016-07-10-af-augustine](../messages/2016/07/2016-07-10-af-augustine.md).*

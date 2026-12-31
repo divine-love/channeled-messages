@@ -55,9 +55,9 @@ door: >
   The plan you are holding for your own future is one more attachment to set
   down. God's unfolds a day at a time.
 collections: ["The Saints & Apostles Speak", "Service & Mission"]
-last_edited: 2026-10-29
+last_edited: 2026-12-28
 ---
 
 Yes, you will be needed soon in many ways, and you must not project your intentions too far into the future in a specific way but to be open and flexible realizing that God has a plan for you that unfolds with each day. You must be able to drop whatever attachments you may have to your ambitions, and material things in this world, to be that pure channel of God's Love, to walk in this world free of encumbrances, free of expectations, free of the human condition, but captured in the flow of God's Love which will take you very far, my beloved souls. So much rests upon your desire and your efforts to be in that condition of Love that is powerful, and free flowing. And as you trust in God in this way and let go of the old ways you will be astounded at what you will accomplish as God's instruments in the world, as this Love flows freely and vigorously.
 
-The time grows short, the need is great. God's Will will prevail for each one of you and there is so very much work to do. Do not let anything stand in the way. It is so important that you walk in this Light unimpeded by the human condition. God bless you, beloved souls, and may you have a Light-filled day this day as we will be with you and be open to whatever invitations come your way this day. God bless you, I am your teacher Augustine and I love you.
+The time grows short, the need is great. God's Will will prevail for each one of you and there is so very much work to do. Do not let anything stand in the way. It is so important that you walk in this light unimpeded by the human condition. God bless you, beloved souls, and may you have a light-filled day this day as we will be with you and be open to whatever invitations come your way this day. God bless you, I am your teacher Augustine and I love you.

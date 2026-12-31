@@ -45,11 +45,11 @@ excerpt: >
 door: >
   You think you need a strategy for the hard room. Faith says walk in with love and watch the walls come down.
 collections: []
-last_edited: 2026-11-27
+last_edited: 2026-12-28
 ---
 
 God bless you, this is Faith.
 
 So now you see how important it is to be humble and loving when you go to my old home - to embrace, to accept, to be gracious and gentle, for this is the most powerful way to be within those hallowed halls and it will bring results, openings and will melt the resistance and the suspicion and the fears. The simple way, this loving path is more powerful than anything. Love will melt the barriers. Release all of your judgments and your fears. Just allow God to use you in simple and powerful ways. All will be well. You need not speculate or formulate or have your own suspicions and fears, but trust in God's Will, and this will bring a powerful channel for change and love and healing to this place so in need.
 
-Thank you, my friends, for continuing to have faith, for allowing yourselves to be guided and to walk this road so different from what the vast majority of humanity follow. It is a powerful Light that you generate as you walk in this way in the world. And it will continue to have wondrous consequences and effects. You will see how things will unfold in surprising ways. God bless you, your friend Faith ever with you and has a deep and abiding love for each one of you. God bless you, beloved souls.
+Thank you, my friends, for continuing to have faith, for allowing yourselves to be guided and to walk this road so different from what the vast majority of humanity follow. It is a powerful light that you generate as you walk in this way in the world. And it will continue to have wondrous consequences and effects. You will see how things will unfold in surprising ways. God bless you, your friend Faith ever with you and has a deep and abiding love for each one of you. God bless you, beloved souls.

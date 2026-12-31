@@ -154,7 +154,7 @@
   into your consciousness"; 2016-09-16-af-john-the-beloved makes prayer the
   precondition for service rather than for the seeker's own growth, "without
   allowing God to infill your soul with His Love you cannot act as his
-  emissaries of Love and Truth," a framing that recurs in this circle's
+  emissaries of Love and truth," a framing that recurs in this circle's
   material and so is repetition rather than a new facet;
   2017-08-21-af-matthew names prayer as the means of experiencing rather than
   of asking, "This, my beloveds, is why you continue to pray and long for this

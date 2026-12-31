@@ -24,7 +24,7 @@
   Elaborations. 2016-03-29-af-james has the gifts already inherent in the soul
   lit up and drawn out by the Love, "to know who you truly are is the greatest
   of gifts to yourself and the greatest gift of all is God's Love which
-  ignites further aspects of your identity with the Gifts inherent within your
+  ignites further aspects of your identity with the gifts inherent within your
   soul," where 2019-01-29-af-augustine stresses the slow gravitation toward
   one's purpose; 2016-11-29-af-care says how quickly the purpose is revealed
   and what holds it back: the plan opens like a rose "one petal at a time,"

@@ -24,9 +24,9 @@ notes: >
   sets it against saying "this person must be blessed, that soul will be
   touched", and follows it with the promise that in this way you will not be
   caught up in your mind about what you must do.
-last_edited: 2026-10-29
+last_edited: 2026-12-28
 ---
-Father I am a channel of your love, whomever you desire to touch, to ignite this longing within the souls of others, so be it. Make me that channel for you.
+Father I am a channel of Your Love, whomever You desire to touch, to ignite this longing within the souls of others, so be it. Make me that channel for You.
 
 ---
 *Given by Andrew through Al Fike, November 26, 2016. The full message is at [2016-11-26-af-andrew](../messages/2016/11/2016-11-26-af-andrew.md).*

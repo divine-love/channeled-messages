@@ -26,9 +26,9 @@ notes: >
   every situation yourself: Judas follows it with the assurance that when you
   do this to the best of your ability and give over to God's Will, you are in
   harmony with God. A final full stop is supplied.
-last_edited: 2026-10-29
+last_edited: 2026-12-28
 ---
-Father I am here to be your channel of love, guide me, lead me through and help me to be someone who brings peace, brings love, brings truth wherever I may go.
+Father I am here to be Your channel of love, guide me, lead me through and help me to be someone who brings peace, brings love, brings truth wherever I may go.
 
 ---
 *Given by Judas of Kerioth through Al Fike, November 29, 2016. The full message is at [2016-11-29-af-judas](../messages/2016/11/2016-11-29-af-judas.md).*

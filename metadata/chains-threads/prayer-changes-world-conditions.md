@@ -4,12 +4,12 @@
   after it is offered to why mankind is the thing prayed for.
   Foundation, presumptive anchor: 2016-07-25-af-seretta-kem gives the
   mechanism step by step. Angelic healers and circles "which rise up through
-  the spheres of spirit" join the gathering; "with this comes a great Light, a
+  the spheres of spirit" join the gathering; "with this comes a great light, a
   Portal of Light, directly from God"; "amongst you within this circle is a
   great vessel, a vessel that collects these energies"; the energies "overflow
   from this vessel into various streams travelling in all directions in the
   world"; "many angels are directing and dividing this energy to various
-  places in the world"; and "this one great beam of Light is multiplied over
+  places in the world"; and "this one great beam of light is multiplied over
   and over again exponentially and touches many, many thousands in the world,
   not only the children you pray for and those loved ones and those you know,
   but many, many more," with the intended end named, that God "will place
@@ -67,10 +67,10 @@
   intention to bring change to this world by pushing back the darkness,
   beloveds, pushing back the darkness. This is done through your prayers";
   2016-07-27-af-confucius asserts the outward discharge without the mechanism
-  2016-07-25-af-seretta-kem supplies, "the world is touched with Light as you
+  2016-07-25-af-seretta-kem supplies, "the world is touched with light as you
   make these efforts to connect with God";
   2016-08-26-af-jesus asserts the outward direction without the mechanism,
-  "You must pray and be that channel of Light that will beam upon every soul";
+  "You must pray and be that channel of light that will beam upon every soul";
   2016-12-02-af-white-cloud names the whole world as what is prayed for, "This
   world needs your prayers," and traces its abuses to a lack of love, the
   target and grounding 2016-09-03-af-james develops;
@@ -96,8 +96,8 @@
   love," multiplied "exponentially" when the circle gathers, and sees the same
   spirit company at the circle, the ancestors of those prayed for "observing
   and being taught the way of God's Love";
-  2016-12-07-af-jesus, the blessing travelling along bonds, "as he blesses you
-  so he shall bless those who are connected to you"; 2016-12-10-af-andrew, the
+  2016-12-07-af-jesus, the blessing travelling along bonds, "as He blesses you
+  so He shall bless those who are connected to you"; 2016-12-10-af-andrew, the
   circle's joined prayer used "to flood this world with light, and to flood
   this world with love," with the bond between them "a sort of channel for the
   world to bring blessings through to many";

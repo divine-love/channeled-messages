@@ -56,9 +56,9 @@
   above us. But we did not understand why he was different," which names the
   pedestal as the disciples' own error and locates the beginning of the
   divinity misunderstanding among the people closest to him. He also states
-  the purpose as reopening the offer, the Gift "was offered to Him and he
+  the purpose as reopening the offer, the gift "was offered to Him and he
   accepted for he knew that this was his purpose in the world to bring this
-  Gift again to humanity." 2019-04-03-af-joseph, the earthly father, testifies
+  gift again to humanity." 2019-04-03-af-joseph, the earthly father, testifies
   that during his Earth life he did not understand his son's mission or the
   power of the Love, and proclaims Jesus as the Messiah not for the Jews only
   but for all humanity.

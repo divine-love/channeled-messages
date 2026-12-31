@@ -93,7 +93,7 @@
   summarize now." Place-attachment is resolved: portals are conferrable
   wherever committed souls pray, temporary included, and the Frankfurt silence
   is consistent with that. A negative finding worth keeping: the 2016-09
-  messages hold one faint sighting, 2016-09-03-af-james, "bring further Light
+  messages hold one faint sighting, 2016-09-03-af-james, "bring further light
   to this place," arguably not a sighting at all. The Frankfurt messages say
   almost nothing about portals, unlike the Blackpool messages before them,
   which looks like a feature of that gathering.
