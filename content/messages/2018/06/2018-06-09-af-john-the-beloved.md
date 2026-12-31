@@ -9,16 +9,15 @@ location:
   city: Gibsons
   region: BC
   country: Canada
-gathering:
+gathering: ""
 message_type: ["Teaching"]
 description: >
-  John the Beloved speaks to a gathering that includes seekers from afar,
-  teaching that just as bees seek nectar, the soul longs for God's Love to
-  sustain it. He calls those gathered to lay down the preconceptions of the
-  mind and allow God to touch the soul directly, promising that as the soul
-  awakens in Love, even the mind will be satisfied and appeased by the truths
-  that emerge. He closes with God's personal invitation to each soul: will you
-  accept My Love?
+  John the Beloved teaches that just as bees seek nectar, the soul longs for
+  God's Love to sustain it. He calls those gathered to lay down the
+  preconceptions of the mind and allow God to touch the soul directly, promising
+  that as the soul awakens in Love, even the mind will be satisfied and appeased
+  by the truths that emerge. He closes with God's personal invitation to each
+  soul: will you accept My Love?
 primary_subjects: "Receiving the Divine Love through Prayer"
 secondary_subjects:
   - "Soul Awakening"
@@ -45,19 +44,18 @@ related_messages:
   - 2019-02-18-af-augustine
 audio_url: ""
 canonical_url: "https://divinelovesanctuary.com/seek-to-know-god-through-love/"
-notes: >
-  Received in the same circle as 2018-06-09-af-matthew, addressed to a
-  gathering that includes newcomers from afar.
+notes: ""
 essential_teachings: ["Core Teaching"]
 language: en
 excerpt: >
   God places His Hand upon you and asks, "Will you accept My Love? Are you
   willing to receive this gift that I give and will continue to give in
-  abundance until your souls truly know Me? Even then, I shall continue to
-  bless you."
+  abundance until your souls truly know Me? Even then, I shall continue to bless
+  you, beloved souls."
 collections: ["The Saints & Apostles Speak"]
 door: >
-  'God places His Hand upon you and asks: Will you accept My Love? Even when your soul truly knows me, I shall continue to bless you'
+  God is asking you Himself: will you accept His Love? Even when your soul truly
+  knows Him, He will go on giving it.
 last_edited: 2026-12-31
 ---
 

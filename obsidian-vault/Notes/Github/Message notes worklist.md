@@ -8,7 +8,7 @@ Status, 2026-12-31: the notes settled with the curator are done (listed at the e
 |Action|Notes|What happens|
 |---|---|---|
 |Keep|30|The note stays as it is, for readers|
-|Rewrite|38|The note stays for readers, in shorter, plainer words|
+|Rewrite|33|The note stays for readers, in shorter, plainer words|
 |Move|8|What the note says goes into a field or a spirit or medium file, and the note goes|
 |Cut|119|Already recorded elsewhere, or not needed|
 
@@ -57,27 +57,6 @@ All settled 2026-12-28. The answers are in the messages, and the list is under D
 ## 3. Rewrite
 
 Old note, then the new note a reader would see.
-
-**2018-03-02-af-andrew**, Allow the Soul to Have Its Say  
-Old: Andrew shares the personal account of his journey from the Celestial Heavens to help Judas in the Hells after Judas passed into spirit. The term "mindal" is preserved as-is, consistent with its use in the Padgett Messages tradition to describe mind-based as opposed to soul-based perception.  
-New: "Mindal" is the Padgett Messages' word for what belongs to the mind rather than the soul.  
-Also: Move to spirits/andrew.yml, citing this message: his journey from the Celestial Heavens to help Judas in the Hells after Judas passed into spirit.
-
-**2018-04-03-af-luke**, Sins of the Parents  
-Old: Luke opens by addressing "my daughter" and reassuring her that celestial angels do not take offence or feel judged by mortals. The message was given in response to a specific question from someone in the circle about the biblical concept of sins being visited upon future generations.  
-New: Given in answer to a question from the circle about the Bible's teaching that sins are visited on later generations.
-
-**2018-05-04-af-yogananda**, A Great Journey Awaits  
-Old: Yogananda addresses one individual in the circle as "my son" and "my beloved friend," referring to the invitation to visit India given in an earlier message (2017-10-25). References to music, song, and the role of minstrel suggest this person is a musician.  
-New: Yogananda speaks to one man, of the invitation to India he gave in 2017-10-25-af-yogananda.
-
-**2018-06-09-af-john-the-beloved**, Seek to Know God Through Love  
-Old: Received in the same circle as 2018-06-09-af-matthew, addressed to a gathering that includes newcomers from afar.  
-New: Given to a gathering that included newcomers from far away.
-
-**2018-06-24-af-luke**, Seek Humility and Compassion for Self and Others  
-Old: Luke opens by addressing "dear daughter", responding to questions she has asked. The message speaks directly to the circle of seven and their interpersonal dynamics.  
-New: Luke answers questions from one woman, and speaks to the circle of seven about how they work together.
 
 **2018-06-26-af-matthew**, Release Judgment, Embrace Love  
 Old: Direct continuation of themes from 2018-06-24-af-luke, addressed to the same circle the following day.  
@@ -498,6 +477,14 @@ The 2016 notes, with their excerpts and doors, also 2026-12-28:
 - **2017-06-04-af-jesus**
 - **2017-06-08-af-augustine**
 - **2017-10-25-af-yogananda**, note cut
+
+The 2018 notes, with their excerpts and doors, 2026-12-31:
+
+- **2018-03-02-af-andrew**, with his journey to Judas added to his spirit file
+- **2018-04-03-af-luke**, note cut
+- **2018-05-04-af-yogananda**
+- **2018-06-09-af-john-the-beloved**, note cut
+- **2018-06-24-af-luke**, note cut
 
 Found already done: 2015-01-05-af-mary, 2015-03-23-af-goldie and 2018-06-04-af-augustine.
 

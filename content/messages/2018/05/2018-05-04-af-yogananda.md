@@ -36,25 +36,23 @@ questions:
   - "Can I really make a difference in the world through my gifts?"
   - "How do I see myself as a channel of God rather than just a performer or teacher?"
 related_messages:
-  - 2017-10-25-af-yogananda
   - 2017-05-13-af-yogananda
   - 2017-05-22-af-andrew
+  - 2017-10-25-af-yogananda
 audio_url: ""
 canonical_url: "https://divinelovesanctuary.com/a-great-journey-awaits/"
 notes: >
-  Yogananda addresses one individual in the circle as "my son" and "my beloved
-  friend," referring to the invitation to visit India given in an earlier message
-  (2017-10-25). References to music, song, and the role of minstrel suggest this
-  person is a musician.
+  Yogananda also speaks of the journey to India in 2017-09-15-af-yogananda and
+  2017-10-25-af-yogananda.
 essential_teachings: []
 language: en
 excerpt: >
-  Everything has led to this point. From this point many things will flow in
-  harmony. You will not have to yearn and struggle and seek to find your way,
-  for the path will open and you will see for yourself God's plan for you.
+  From this point many, many things will flow in harmony. You will not have to
+  yearn and struggle and seek to find your way in the world for the path will
+  open and you will see for yourself, God's plan for you.
 collections: ["Letters from History", "Service & Mission"]
 door: >
-  Everything has led to this point. From this point many things will flow in harmony. You will not have to struggle to find your way - the path will open
+  God has been in every part of your journey. The way ahead is about to open.
 last_edited: 2026-12-31
 ---
 
