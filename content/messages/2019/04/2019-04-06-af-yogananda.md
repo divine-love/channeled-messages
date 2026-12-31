@@ -16,8 +16,8 @@ description: >
   him, describing the simple practice of dedicated time, prayer, and openness
   through which their communication can grow, and answering a sitter's
   questions about the practicalities. He reveals his desire to rectify the
-  error in the teachings he left on paper and to bring the Truth of Divine
-  Love to the many souls who follow his path yet miss the greatest Truth, and
+  error in the teachings he left on paper and to bring the truth of Divine
+  Love to the many souls who follow his path yet miss the greatest truth, and
   he encourages the discouraged pioneers of this work: every great thing of
   light takes time, effort, persistence, and love.
 primary_subjects: "Mediumship & Developing as an Instrument"
@@ -55,9 +55,9 @@ excerpt: >
   Every great thing that is of light and beauty takes time, takes effort,
   persistence and love.
 door: >
-  The teacher whose books guided millions returns with one correction: the path he wrote down was missing its greatest Truth.
+  The teacher whose books guided millions returns with one correction: the path he wrote down was missing its greatest truth.
 collections: ["Letters from History"]
-last_edited: 2026-12-28
+last_edited: 2026-12-31
 ---
 
 I am here, Yogananda. My son, there are steps that need to be taken for us to establish rapport and communication together. You must take time, say a prayer, open yourself up to my presence. Think of me, think of my connection with you and my love for you. Allow me to come close. But most of all, take some time, dedicate some time to be with me and to try to be open to the communications that we have already experienced and will intensify. As we make this rapport together and bring this truth of my teachings and understanding of God to paper, it will be simple. Yes, like any venture in the beginning, it may not be perfect or easily obtained, but with practice and effort we will have a good working relationship.
@@ -76,9 +76,9 @@ Our intention is not to dictate through this medium, but if you wish to sit in q
 
 There is no need for a portal beloved soul. But any place within these beautiful grounds are adequate. There is a great energy here and you are well aware of this. So it is beneficial for the beginning. It will help propel things forward, but one must make a beginning, set one’s attention and intentions forth. There is no pressure to begin. There is merely an invitation to do so. I do not wish to impinge upon my brother’s free will. I only wish to offer my services with this invitation for communication so that we may accomplish something that will be beneficial for souls in your world.
 
-There are many who have read my teachings, have dedicated themselves to my truth that I have shared. Yet, there are many things missing within this prescribed way to God that I have put forth on paper. I desire to rectify the error, to encourage those who are seeking, to help to clarify the path and to bring the Truth of Divine Love in these teachings. A most powerful Truth, is it not? The highest Truth, is it not?
+There are many who have read my teachings, have dedicated themselves to my truth that I have shared. Yet, there are many things missing within this prescribed way to God that I have put forth on paper. I desire to rectify the error, to encourage those who are seeking, to help to clarify the path and to bring the truth of Divine Love in these teachings. A most powerful truth, is it not? The highest truth, is it not?
 
-So, with the many souls who have a great interest and desire to be spiritually enlightened and yet they miss the greatest Truth, the most powerful road to this. My desire is that they may come to know this and that I may be of assistance, not only to my dear friend and to all of you, but to the world. Yes, this way of communication and this effort has its drawbacks and flaws. There is no perfect way to bring these Truths to humanity, yet we all persist. Do we not make efforts, open doors, proffer possibilities toward enlightenment? This is God’s Hand on all of our lives, whether we are in the world of spirit, the Celestial Kingdom, or here in this Earth plane. The efforts, the desire to serve, the loving compassion for humanity come into play, so the Truth may be offered.
+So, with the many souls who have a great interest and desire to be spiritually enlightened and yet they miss the greatest truth, the most powerful road to this. My desire is that they may come to know this and that I may be of assistance, not only to my dear friend and to all of you, but to the world. Yes, this way of communication and this effort has its drawbacks and flaws. There is no perfect way to bring these truths to humanity, yet we all persist. Do we not make efforts, open doors, proffer possibilities toward enlightenment? This is God’s Hand on all of our lives, whether we are in the world of spirit, the Celestial Kingdom, or here in this Earth plane. The efforts, the desire to serve, the loving compassion for humanity come into play, so the truth may be offered.
 
 *Jeanne: “I am so happy for you to embark on this and I think you may already know, I look forward to assisting in the publication of your messages as a stand-alone publication. I’m very excited about the efforts you are making and I do believe that there is a great following on Earth if we can convey your teachings and your writings to the audience that knows of you and follows you already.”*
 
@@ -86,7 +86,7 @@ I am very happy for your intentions and desires, but I am also amused by your of
 
 *Jeanne: “I need some skilled help!” (Laughter)*
 
-You have all the help of the Heavens, beloved daughter, all the help of God, all that is required may be given. Do not allow a negative attitude to put barriers in the way of God’s touch upon your life and the possibilities of opening up doors that will assist you in these regards.
+You have all the help of the Heavens, beloved daughter, all the help of God, all that is required may be given. Do not allow a negative attitude to put barriers in the way of God’s Touch upon your life and the possibilities of opening up doors that will assist you in these regards.
 
 *Jeanne: “Hmmm; well thank you for that Yogananda, thank you. I’ve been humbled.”*
 
@@ -94,10 +94,10 @@ We are all humble, are we not? God’s Love brings humility and with faith, we h
 
 *Jeanne: “Yes, yes.”*
 
-Indeed, do we not all desire that the world will know of this great Truth and that their souls may be opened in Love and express love in their lives and all that they do in the world? Yet, you see that the world has a blind eye to Truth and does not express the desire of their souls. Rather, their minds continue to insist upon a certain path and way in the world. Yet, God offers Truth in every way, through many instruments, through each soul who is of the Light. Yes, when these beautiful souls, souls such as yourselves, continue to make efforts in the world to bring this Truth and see how few truly know and listen to your words, it is humbling. It makes for, at times, frustration and difficulties.
+Indeed, do we not all desire that the world will know of this great truth and that their souls may be opened in Love and express love in their lives and all that they do in the world? Yet, you see that the world has a blind eye to truth and does not express the desire of their souls. Rather, their minds continue to insist upon a certain path and way in the world. Yet, God offers truth in every way, through many instruments, through each soul who is of the light. Yes, when these beautiful souls, souls such as yourselves, continue to make efforts in the world to bring this truth and see how few truly know and listen to your words, it is humbling. It makes for, at times, frustration and difficulties.
 
 My beloved friends, do not give up in your efforts, but continue to forge ahead for God will bless you mightily. His plan will manifest through you and through many. You lay the groundwork. You are the brave souls who pioneer in the world. Though you are unrecognized by so many, God knows your efforts. We know your efforts. We continue to support you in any way that we might. So, my beloveds, do not become disillusioned. Every great thing that is of light and beauty takes time, takes effort, persistence and love.
 
-You will find your way. You will find your way and know that no matter what may happen in your world, that you have made an effort. You have expressed the Truth in your life. This is a worthy expression of your soul. God will bless you with every turn and breath, every way and means that is possible. You will be blessed and know the joy of the heart that is filled with Love from God.
+You will find your way. You will find your way and know that no matter what may happen in your world, that you have made an effort. You have expressed the truth in your life. This is a worthy expression of your soul. God will bless you with every turn and breath, every way and means that is possible. You will be blessed and know the joy of the heart that is filled with Love from God.
 
 I will give my good-byes for now. God bless you beloved souls, God bless you. I am close. I am close. God bless you.

@@ -28,7 +28,7 @@ secondary_subjects:
   - "Law of Activation"
 people: []
 spirits: []
-keywords: ["presence of God", "feelings", "longing", "heartbreak", "loneliness", "sadness", "sad songs", "tears", "expiation", "open heart", "natural love", "enlightenment", "distractions", "inflowing", "rose", "lotus"]
+keywords: ["Presence of God", "feelings", "longing", "heartbreak", "loneliness", "sadness", "sad songs", "tears", "expiation", "open heart", "natural love", "enlightenment", "distractions", "inflowing", "rose", "lotus"]
 questions:
   - "How do I feel the Presence of God?"
   - "Why can't I feel God when I pray?"
@@ -57,7 +57,7 @@ door: >
   The heartbreak you have been trying to close may be the very place where Love
   comes in.
 collections: ["Mind & Soul"]
-last_edited: 2026-12-27
+last_edited: 2026-12-31
 ---
 
 This is Eileen Caddy. How does one feel the Presence of God? The key word here being “feel”. You can imagine songs of heartbreak touching your heart, making you cry, or a sad story. There is an expiation of sorts that happens when one allows their feelings to overwhelm them, to cry or to expiate that sadness, when one allows the loneliness or the hurt, sadness, heartbreak to break open the heart and open to love. This is why people tend to love sad stories and sad songs because even in the natural love, it puts them in touch with their feelings. Once the feelings are there, when you allow the longings of the soul to connect with God, the inflowing of His Love occurs.

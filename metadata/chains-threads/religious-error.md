@@ -67,7 +67,7 @@
   of reincarnation on Earth." 2019-04-06-af-yogananda makes the correction an
   ongoing project rather than a retrospective confession, planning to correct
   his own published books, "I desire to rectify the error... and to bring the
-  Truth of Divine Love in these teachings."
+  truth of Divine Love in these teachings."
   Witnesses. 2016-09-02-af-jesus, the worship-misdirection facet;
   2016-09-10-af-augustine, the corrected term given positive content;
   2017-09-19-af-samuel, the need for structured religion denied, "is there any

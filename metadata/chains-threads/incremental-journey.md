@@ -52,7 +52,7 @@
   sudden, unexpected discoveries of oneself";
   2019-04-05-af-augustine extends the claim to the apprehension of truth
   itself, in the thread's own word, "It is a long journey, beloveds, to the
-  Truth. It is incremental. It is something that builds in understanding,"
+  truth. It is incremental. It is something that builds in understanding,"
   God's Truth simple in essence yet long to implement, with patience asked for
   self and others while the foundation of truth is built in the soul.
   Objection-removed: 2016-09-18-af-jesus refuses the expectation of a dramatic

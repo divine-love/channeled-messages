@@ -75,7 +75,7 @@
   Objection removed, that a person must feel close to God to reach Him,
   anchor: 2025-12-22-jw-care. Care clears the belief that a person who feels
   cut off from God is far from Him and cannot reach Him. Feeling far away is
-  not being far away, for "there is not a hair's breadth between His love
+  not being far away, for "there is not a hair's breadth between His Love
   and your soul." When a person feels "separated, unable to connect," it is
   "the emotion that clouds your perception." So they need not wait until
   they feel close to God. She tells them to "utilize your will" and gives

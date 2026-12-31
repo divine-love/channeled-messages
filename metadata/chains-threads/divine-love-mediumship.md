@@ -38,7 +38,7 @@
   developed over many years" and then the widening, "do not underestimate your
   own ability to communicate with us"; 2019-04-05-af-augustine turns
   discernment into a teachable test, that a message not of love and not naming
-  the Divine Love as the source of Truth is not from a Celestial, with the
+  the Divine Love as the source of truth is not from a Celestial, with the
   kernel doctrine that distortion may blur a genuine message but never empty
   it, and verification located in the soul; 2019-04-01-jw-yogananda gives the
   rapport from the spirit's side, naming why he comes to this particular

@@ -26,7 +26,7 @@ keywords: ["Centre of Light", "church", "commitment", "shelter", "world changes"
 questions:
   - "How does a small, humble spiritual community become part of God's great plan for the world?"
   - "What does it mean to commit to building a Centre of Light?"
-  - "How will places of spiritual Light serve as shelters during difficult world changes?"
+  - "How will places of spiritual light serve as shelters during difficult world changes?"
   - "How do seemingly small choices open doors to much larger opportunities for service?"
   - "How does the Law of Free Will determine how much of God's plan can unfold through us?"
   - "How do I know when God is calling me to commit to a particular place or community?"
@@ -50,7 +50,7 @@ excerpt: >
 door: >
   A small church. Humble participants. And beneath it, something tremendous already germinating.
 collections: ["Service & Mission", "Awakening Humanity", "The Saints & Apostles Speak"]
-last_edited: 2026-12-28
+last_edited: 2026-12-31
 ---
 
 I am your teacher Augustine. The pace of change in your world is quickening, beloved souls and the pace of change within your own lives is following suit, quickening as well. Many blessings are coming to you, each one of you, in order to bolster your efforts to serve humanity and to adjust to the coming times, the shifts and changes that are manifesting in your world.
@@ -73,6 +73,6 @@ All the wilful places within each heart will be expunged and a new beginning wil
 
 How these choices come unbidden and in surprising ways, but indeed God's plan is beautiful, is it not? God's Wisdom is perfect. God's Love is endless. You will all find your ways and is this is not a great gift that you have each other in loving support, in prayerful support of your efforts, in actions done in love, sharing your insights and wisdom, proclaiming truth in simple and unambiguous ways, recognizing the power of love to change all, to heal all, to awaken all for this is within in you?
 
-You embark upon a great journey, beloved souls, a great journey that will bring joyous and wonderful blessings. You will see what great blessings God has for you. You will come to know in deeper ways what is truly within you as God draws out your gifts, your light, and utilizes His instruments in your world. God bless you, beloved souls, and keep you in His light, protection, and care. Continue to pray earnestly to receive His gift of Love and in this gift of Love, many other gifts are a part of His great blessing upon your soul.
+You embark upon a great journey, beloved souls, a great journey that will bring joyous and wonderful blessings. You will see what great blessings God has for you. You will come to know in deeper ways what is truly within you as God draws out your gifts, your light, and utilizes His instruments in your world. God bless you, beloved souls, and keep you in His Light, protection, and care. Continue to pray earnestly to receive His gift of Love and in this gift of Love, many other gifts are a part of His great blessing upon your soul.
 
 God bless you, beloved souls. Your teacher Augustine is with you, loves you, continues to teach you and support you, always, beloveds, always. God bless you.

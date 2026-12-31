@@ -14,16 +14,16 @@ secondary_subjects:
 description: >
   A prayer given by Care within the message "There Is Not a Hair's Breadth".
   It is for a person who feels lost and overwhelmed and cannot feel God's
-  love, and it asks Him to bring His Love into their soul all the same.
+  Love, and it asks Him to bring His Love into their soul all the same.
 language: en
 notes: >
   Appears in the source message in quotation marks, introduced with "utilize
   your will". Given in the context of teaching that God is near even when a
   person feels separated from Him, and that strong emotion can cloud their
   perception.
-last_edited: 2026-12-27
+last_edited: 2026-12-31
 ---
-Dear God, I am lost at the moment. Dear God, I am bereft of the feeling of Your love. I am overwhelmed with my circumstances in my life. I cannot seem to get past these barriers. I ask that You will bring Your love into my soul in this moment, that Your most Holy Spirit may come and deliver it into my soul, transforming me, freeing me, healing me, in the wondrous gift of Your love.
+Dear God, I am lost at the moment. Dear God, I am bereft of the feeling of Your Love. I am overwhelmed with my circumstances in my life. I cannot seem to get past these barriers. I ask that You will bring Your Love into my soul in this moment, that Your most Holy Spirit may come and deliver it into my soul, transforming me, freeing me, healing me, in the wondrous gift of Your Love.
 
 ---
 *Given by Care through Jimbeau Walsh, December 22, 2025. The full message is at [2025-12-22-jw-care](../messages/2025/12/2025-12-22-jw-care.md).*

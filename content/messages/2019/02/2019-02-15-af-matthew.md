@@ -47,7 +47,7 @@ excerpt: >
 door: >
   You keep praying for the fire to fall all at once. Matthew was there when it did, and still tells you to trust the slow climb.
 collections: ["The Saints & Apostles Speak"]
-last_edited: 2026-06-29
+last_edited: 2026-12-31
 ---
 
 I am Matthew. I am happy that you have heeded our call and come together in prayer. And indeed you have many questions. You wonder about many things, for your minds continue to seek answers. I would urge you, beloved souls, to go within your soul for the answers to your questions for that is where the truth lies, as we have told you many times. The truth lies within your soul and your relationship with your Heavenly Father.
@@ -58,7 +58,7 @@ Yes, for many of you on this Earth plane who dedicate yourself to this service o
 
 You continue to slough off these burdens and to truly accept your relationship with yourself and with God, in the awakening of your souls. This continues. It continues at a steady pace upward, climbing ever upward, light brightening brighter, a sense of self that expands and comes clear, a knowing of God that is powerful, that ignites the deep faith within you.
 
-There is much to be joyful for, beloved souls, so many blessings. So much has been put aside that would, if you had not followed this path, have burdened you for a very long time. Into spirit, you would have gone, carrying these terrible loads of pain. And yet you feel how God has healed and uplifted you and carried you in light. You know that you are well on your way. Listen to your souls, beloveds. Listen to the beating of your souls, as it beats out the truth, the truth of love, the Truth of God's Love for you. Listen to the beating of your souls and know that you are truly blessed.
+There is much to be joyful for, beloved souls, so many blessings. So much has been put aside that would, if you had not followed this path, have burdened you for a very long time. Into spirit, you would have gone, carrying these terrible loads of pain. And yet you feel how God has healed and uplifted you and carried you in light. You know that you are well on your way. Listen to your souls, beloveds. Listen to the beating of your souls, as it beats out the truth, the truth of love, the truth of God's Love for you. Listen to the beating of your souls and know that you are truly blessed.
 
 May your yearnings continue to be expressed and that you may feel them deeply for this is the soul yearning for God. This is the soul yearning for peace and harmony and love. Listen to the beatings of your soul as it reaches forth to God, the Creator of all, for the benediction and healing that comes with His Love. It is always there for you, beloved souls. May you always be receptive to its inflowing, allowing its beautiful upwelling of light to embrace your soul and your minds, so that you may truly be in harmony with God and close with your Creator.
 

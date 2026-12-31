@@ -820,8 +820,8 @@ only stating it.
   and truth that is coming together and coalescing into a beautiful movement
   that shall indeed push back the darkness"); 2018-10-24-af-seretta-kem
   ("nodes of deep darkness... surrounded and neutralized by your efforts");
-  2019-02-04-af-jesus ("two powerful currents... beachheads of Light... nodes
-  of Light expand and grow"; the seeker carries "a powerful antidote to the
+  2019-02-04-af-jesus ("two powerful currents... beachheads of light... nodes
+  of light expand and grow"; the seeker carries "a powerful antidote to the
   darkness"). Light against darkness at world scale, without the contest
   framing: 2016-08-15-af-jesus (with the incremental arc),
   2016-09-02-af-confucius, and 2016-09-03-af-james, which states both

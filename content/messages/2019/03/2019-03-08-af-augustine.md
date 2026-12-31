@@ -33,7 +33,7 @@ questions:
   - "What happens to my soul when I gather with others in prayer?"
   - "What does the Bible mean by the peace that passes all understanding?"
   - "How does spending time in prayer with others change me?"
-  - "What does it mean to carry a flame of God's light within me?"
+  - "What does it mean to carry a flame of God's Light within me?"
   - "How can praying for one another awaken the gifts within us?"
   - "How do I stay awake and present during times of spiritual fellowship?"
   - "Can gathering with others in faith bring healing to the body?"
@@ -51,7 +51,7 @@ excerpt: >
 door: >
   The warmth in the room is not the room. It is the flame you carry, and God is asking you to feed it.
 collections: ["The Saints & Apostles Speak"]
-last_edited: 2026-10-29
+last_edited: 2026-12-31
 ---
 
 Yes, there will be many blessings and healings. This time that you spend together, love will flow, light will cascade down from the heavenly realms. Peace flows. The peace that passes all understanding will come as God touches your souls, beloveds. His Love will enter your soul, uplifting and bringing joy, all manner of blessings, beloveds.

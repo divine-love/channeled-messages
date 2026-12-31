@@ -27,7 +27,7 @@
   They can bring it to God just as it is, "Express your heart. Be
   transparent with God, for God knows already what is your sorrow and what
   are your troubles." Then God answers, "The response of God's Love will
-  wash over you and will bring a crack of Light into your soul and upon the
+  wash over you and will bring a crack of light into your soul and upon the
   situation." He lifts them up because "God longs for you to be in a state
   of joy." 2020-01-24-jw-eileen-caddy: Eileen says how a person can let the
   hurt open them. They let themselves feel it, so that "the loneliness or

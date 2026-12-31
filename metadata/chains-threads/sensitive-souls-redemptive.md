@@ -45,8 +45,8 @@
   understandings of the soul, who take on this invitation from God to be a
   channel for the truth";
   2019-01-21-af-augustine carries the sorrow facet pastorally, "do you not
-  feel saddened that your brothers and sisters cannot experience this Holy
-  Blessing."
+  feel saddened that your brothers and sisters cannot experience this holy
+  blessing."
   Fences. Against `opposition-to-the-light-worker`: that thread is the
   opposition a soul's Light provokes and the response to it, including the
   daily fortress of prayer under targeting; this one is the sensitive soul's

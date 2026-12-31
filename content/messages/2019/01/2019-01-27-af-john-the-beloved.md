@@ -47,7 +47,7 @@ excerpt: >
 door: >
   You think sleep is rest. John the Beloved knows better: your soul has been busy all night.
 collections: ["The Saints & Apostles Speak"]
-last_edited: 2026-12-28
+last_edited: 2026-12-31
 ---
 
 God bless you, I am John the Beloved. Yes, you wonder about the flight of your souls as you sleep at night. Where do you go? Who do you talk to? Do you have purpose and mission during these times of sleep? God utilizes His instruments in many ways. When you are in this state of sleep, the mind is more relaxed and able to release its control, therefore there are more possibilities, flexibility in the movement of the soul in your world and in ours. For the veil between the two is very thin indeed.
@@ -112,4 +112,4 @@ J: I would love a lesson, more talk, on the chambers of our souls and soul awake
 
 Yes, this is a different subject and we will try to make the arrangements to speak of this matter, though we have spoken many, many times of these things. It is difficult to describe what the soul is. You desire to bring things to a physical understanding, an image, something material in nature in order to know and relate to these truths. As for the soul, this is very difficult indeed, as there are no words nor any concepts that are accurate in order to describe the very nature of the soul. But we will attempt to assist you in this journey of further awakening and knowing of these matters.
 
-But for now, I will say, God bless you, beloved souls. May you continue to search and seek for Truth, for the highest, for the greatest of blessings, that God's Love may continue to pour into your souls, this ever, never-ending blessing that continues to nourish and awaken and bring to you great insight and Truth, that this Love. That this Love may embrace you and bring you deep peace and joy, wisdom and Truth. May God bless you. I am John and my love is with you. God bless you.
+But for now, I will say, God bless you, beloved souls. May you continue to search and seek for truth, for the highest, for the greatest of blessings, that God's Love may continue to pour into your souls, this ever, never-ending blessing that continues to nourish and awaken and bring to you great insight and truth, that this Love. That this Love may embrace you and bring you deep peace and joy, wisdom and truth. May God bless you. I am John and my love is with you. God bless you.

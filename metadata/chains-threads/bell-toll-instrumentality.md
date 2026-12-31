@@ -48,7 +48,7 @@
   layers of mental condition and disbelief and emotional pain and suffering,"
   with the bell rung by gifts brought "in innocence and faith";
   2019-02-04-af-jesus scales it to the collective,
-  "God establishes beachheads of Light in a darkened world," nodes expanding as
+  "God establishes beachheads of light in a darkened world," nodes expanding as
   the seeker empowers them.
   Where the one-way picture breaks. 2016-08-02-af-augustine turns the bell
   around, the seeker also the signal's recipient, "listen to that chime

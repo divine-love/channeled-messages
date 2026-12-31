@@ -33,7 +33,7 @@ questions:
   - "What deeper faculties and potentials does Divine Love unlock that natural love cannot?"
   - "How do I overcome doubt and strengthen my faith on the Divine Love path?"
   - "Why is humanity's next step the awakening of soul wisdom rather than further intellectual development?"
-  - "What does it mean that God's Grace is the birthright of every soul?"
+  - "What does it mean that God's grace is the birthright of every soul?"
 related_messages:
   - 2016-05-02-af-andrew
   - 2017-06-28-af-augustine
@@ -50,16 +50,16 @@ excerpt: >
 door: >
   Two roads. One leads to the perfection of the mind. The other leads to God.
 collections: ["Two Paths", "The Saints & Apostles Speak"]
-last_edited: 2026-12-28
+last_edited: 2026-12-31
 ---
 
-God bless you, I am your teacher Augustine. God's mantle of peace has descended upon you, beloveds. Like the wings of doves spreading out, enveloping you in Light, so you are uplifted and blessed with the Grace of God upon you. The great peace that passes all understanding is with you, beloved souls. When you sense this presence of peace, know that God is near and that you are indeed enveloped in the Light of God's Presence. In this beautiful Light, open your souls, open your souls, beloveds, and drink deep of these Living Waters, for the Holy Spirit comes to convey God's Love and awaits your thirst for this blessing.
+God bless you, I am your teacher Augustine. God's mantle of peace has descended upon you, beloveds. Like the wings of doves spreading out, enveloping you in light, so you are uplifted and blessed with the grace of God upon you. The great peace that passes all understanding is with you, beloved souls. When you sense this presence of peace, know that God is near and that you are indeed enveloped in the light of God's Presence. In this beautiful light, open your souls, open your souls, beloveds, and drink deep of these Living Waters, for the Holy Spirit comes to convey God's Love and awaits your thirst for this blessing.
 
-You walk the road less travelled, beloved souls. As your brothers and sisters continue to sleep and seek elsewhere for their sustenance, you come to the Source, to the Fountainhead of Love. You seek this nourishment for your souls that you may awaken with the blessed waters of God's Essence, infilling and awakening those chambers within. Your souls expand and come alive, awakened in Love. In this way you come to know the hidden treasures of your soul, come to be in the Grace of God, and recognize God's Presence with you.
+You walk the road less travelled, beloved souls. As your brothers and sisters continue to sleep and seek elsewhere for their sustenance, you come to the Source, to the fountainhead of Love. You seek this nourishment for your souls that you may awaken with the blessed waters of God's Essence, infilling and awakening those chambers within. Your souls expand and come alive, awakened in Love. In this way you come to know the hidden treasures of your soul, come to be in the grace of God, and recognize God's Presence with you.
 
-At times, do you not feel saddened that your brothers and sisters cannot experience this Holy Blessing, this sense and closeness with God? Do you not wonder at times why you have come to this blessing as you have? It is the yearnings of your soul, beloveds, the desire within you to awaken to God that has brought this blessing to you. Though your minds do not understand nor see clearly how and why, it is the strength and urgency within your souls that brings you to this gift, this awakening, and this awareness.
+At times, do you not feel saddened that your brothers and sisters cannot experience this holy blessing, this sense and closeness with God? Do you not wonder at times why you have come to this blessing as you have? It is the yearnings of your soul, beloveds, the desire within you to awaken to God that has brought this blessing to you. Though your minds do not understand nor see clearly how and why, it is the strength and urgency within your souls that brings you to this gift, this awakening, and this awareness.
 
-Indeed, as you awaken and emerge from the greyness of the human condition to a place that is blessed and in greater harmony with God, you will, in time, touch many other souls. Through you God will stir and rouse the sleeping souls that they too may awaken. It is the power of the Love within you, that great beating Light that grows and brings many changes, transforming your own soul, awakening all the beautiful potentials of your soul.
+Indeed, as you awaken and emerge from the greyness of the human condition to a place that is blessed and in greater harmony with God, you will, in time, touch many other souls. Through you God will stir and rouse the sleeping souls that they too may awaken. It is the power of the Love within you, that great beating light that grows and brings many changes, transforming your own soul, awakening all the beautiful potentials of your soul.
 
 God will guide you, beloveds. God will carry you upon a path unique and beautiful as you continue to strengthen your faith and awaken your sensibilities and put aside your doubts. So God will guide you forward to a place of deep joy and recognition that can only come through the gifts and faculties of your soul.
 
@@ -69,7 +69,7 @@ Yet, not everyone will ascribe to this journey, for God gives everyone free will
 
 Those who will lead humanity out of this darkness will have the power and blessings of the Father's Love within them, for this is a higher road, a powerful perspective, and a way of being that is the result of the transformation that comes with the blessing of Divine Love. For those who are willing, who are strong enough, who are of great faith and acknowledge this truth, there is a great work ahead. Much work awaits each soul who is willing to be guided by God, but first you must be awakened. You must continue to pray for this gift and allow it its measure of healing and transformation within you. In this way, the steps that must come will come as a natural outpouring of your soul's wisdom and knowledge as it is attuned to God.
 
-There is nothing to stop you, beloveds. For when you are in God's Grace as you are, no negative forces or conditions in this world will be able to circumvent your efforts to be channels and instruments of God. This Grace and Peace is yours, beloveds. It is the birthright of every child, every soul. It is given freely and flows with such great abundance that you will never receive all that can be, for God's blessings are infinite as is the awakening of your soul and at-onement with God.
+There is nothing to stop you, beloveds. For when you are in God's grace as you are, no negative forces or conditions in this world will be able to circumvent your efforts to be channels and instruments of God. This grace and peace is yours, beloveds. It is the birthright of every child, every soul. It is given freely and flows with such great abundance that you will never receive all that can be, for God's blessings are infinite as is the awakening of your soul and at-onement with God.
 
 Walk this path, beloveds. Walk with deep faith. Trust in what God wishes for you in your lives and what can be as a result of this awakening within. May God continue to bless you, beloveds, keep you in His Light, embrace you always, and bring you to that place of true awakening.
 

@@ -52,7 +52,7 @@ Beloved children, you must walk in this world as a channel of Love to pour out t
 
 God uses you in this way, beloved souls. Remember this in your busy world that all those you walk by may be blessed. Pray for this and allow this to flow through you. Have love and compassion for all of your brothers and sisters. Spread love and light to all those you meet. It may be a gaze, a touch. It may be many things but with the intention of the soul ignited in love to be God's instruments of light, a channel of Love in the world, the possibilities and opportunities are limitless.
 
-One must walk in faith, be within that highest condition of love and intention, and all else will flow and be orchestrated by your Heavenly Father. Do not limit yourself, beloved souls, but allow the light within you to glow and brighten with each day, and thus, you will fulfil God's Desire to be His children of love and light.
+One must walk in faith, be within that highest condition of love and intention, and all else will flow and be orchestrated by your Heavenly Father. Do not limit yourself, beloved souls, but allow the light within you to glow and brighten with each day, and thus, you will fulfil God's desire to be His children of love and light.
 
 This you are, beloved souls, each one of you has a light within and you carry a great truth within you. Allow this to be expressed in the world and in this way you will be a part of God's plan for the salvation of mankind. You and many more, these lights continue to brighten, whose beautiful souls continue to awaken, whose gifts will indeed flow and be expressed in light.
 

@@ -57,7 +57,7 @@ excerpt: >
 door: >
   You cling to the old fears because they are familiar, not because they are true. The soul's gentle persistence will outlast the mind's tyranny.
 collections: ["Mind & Soul", "Awakening Humanity", "The Saints & Apostles Speak"]
-last_edited: 2026-12-28
+last_edited: 2026-12-31
 ---
 
 I am Matthew. How limited is your perspective here on Earth, how difficult it is for you to go beyond your daily routines and points of view to something larger and grander. But your minds continue to see close to the ground the everyday events of your life. Yet we encourage you, beloved souls, to have a wider and deeper and higher perspective of life. This comes with the opening of your souls, the awakening to God. These faculties of the soul bring depth and truth and perspective to your experience of life.
@@ -74,11 +74,11 @@ Your challenge, my beloved friends, is to release all that is not of love, to cl
 
 This is your challenge, to be concerted in your efforts, to deny the error within you in favour of truth, to be honest with yourself, to see beyond the illusions to truth, to allow the power of love to invade every part of your being and dictate your actions and your thoughts, to be strong in love, awakened in truth, close to the source of all love, feeding upon the constant flow of this, God’s Living Waters.
 
-He wishes for you to drink deep, beloved souls, and to allow its soothing, transforming Essence to heal all parts of you, to make whole your being, that the mind and the soul are one and in harmony together, functioning as it should in the realized being that is your creation, your being, whole and alive, vibrant and dynamic, beautiful and filled with love, attuned to God, attuned to the flow of God’s Will, utilizing all that is within you for the jubilant expression of your life joyously awakened in Love.
+He wishes for you to drink deep, beloved souls, and to allow its soothing, transforming essence to heal all parts of you, to make whole your being, that the mind and the soul are one and in harmony together, functioning as it should in the realized being that is your creation, your being, whole and alive, vibrant and dynamic, beautiful and filled with love, attuned to God, attuned to the flow of God’s Will, utilizing all that is within you for the jubilant expression of your life joyously awakened in Love.
 
 This is not only your challenge, beloved souls, but the challenge for humanity, to awaken these new and wondrous parts of your being. For how else may change come into this world but with the change of each soul awakened in love, truly awakened and attuned to the truth of God’s creation, what is meant for each individual soul? So, as in life, you take two steps forward and one back. You try something new and then retreat to the old. But each time you make that effort, beloved souls, you reinforce truth. You do indeed listen to God’s Will which compels you forward, which continues to awaken new perspectives, new avenues, new expressions.
 
-Yes, there are parts of you that are fearful, parts that are skeptical, parts that are resistant. But the power of love continues to melt these aspects that are still alive within your being, transforming them to something different and more in harmony with God’s Laws.
+Yes, there are parts of you that are fearful, parts that are skeptical, parts that are resistant. But the power of love continues to melt these aspects that are still alive within your being, transforming them to something different and more in harmony with God’s laws.
 
 Beloved souls, you are blessed with a life, you are blessed with the possibilities of life. Do not waste the opportunities that lay before you. Allow yourself to be awakened. Allow yourself love. Beloved souls, may God bless you on that journey and awaken you more fully, bringing you the strength, perspective, the gentle compassion, the awakened understanding, the humility, and the grace that will carry you forward, forever.
 

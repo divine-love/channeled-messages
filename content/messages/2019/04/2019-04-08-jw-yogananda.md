@@ -55,7 +55,7 @@ excerpt: >
 door: >
   The grief is real, but it is yours, not theirs. They have gone toward the light, and they have not gone far.
 collections: ["Letters from History"]
-last_edited: 2026-12-28
+last_edited: 2026-12-31
 ---
 
 I am Yogananda. I come with God’s Love for all.
@@ -64,6 +64,6 @@ I wish to remind you that the Master said “there are many mansions in my Fathe
 
 So yes, work with them, remember them, hold them close to your heart. They are not going anywhere. They are not leaving your heart. They shall always be with you. But the responsibility now is yours and the choices you make, these are yours. You have free will. The Heavenly Father wishes to be at one with you and should you ask, it will be so, this you know.
 
-The smile that comes to your face and the joy to your heart when you feel His love beaming in your soul, this is an eternal smile and it will outlast all the others. The ups and downs of this world, the concerns of this material plane are but a mere shadow of the realms of light where you are all destined to go. So I say, feel joy, sing God’s praises, share with one another in happiness and joy for the loved ones that have gone on to these realms and do not be sad. You are loved and you love them and God loves all. We are all embraced in His great Love.
+The smile that comes to your face and the joy to your heart when you feel His Love beaming in your soul, this is an eternal smile and it will outlast all the others. The ups and downs of this world, the concerns of this material plane are but a mere shadow of the realms of light where you are all destined to go. So I say, feel joy, sing God’s praises, share with one another in happiness and joy for the loved ones that have gone on to these realms and do not be sad. You are loved and you love them and God loves all. We are all embraced in His great Love.
 
 God bless you. I love you. I am Yogananda. I love you.

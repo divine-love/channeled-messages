@@ -44,7 +44,7 @@ excerpt: >
 door: >
   The world's disagreements are a function of the mind. When the changes come, it is the soul that will know how to respond.
 collections: ["Awakening Humanity", "Two Paths", "The Saints & Apostles Speak"]
-last_edited: 2026-12-28
+last_edited: 2026-12-31
 ---
 
 May God bless you. I am Augustine, your teacher. This dear and beloved soul is a member of the Celestial Kingdom and a wonderful teacher and healer and we are pleased that he has come to help clarify your questions.
@@ -63,6 +63,6 @@ There is a great plan, beloved souls. There is a great plan for the awakening of
 
 This is like nothing you have ever experienced, beloved souls. It cannot be constructed in your mind and made real in your minds. It must come from the soul awakening and understanding of these matters. In this way, the wisdom of your soul and the guidance from God combined with your desire to serve humanity in love will guide your way and will bring you to that place of peace.
 
-Many blessings are coming, beloved souls. You continue to yearn for the answers, for the awakenings, for the manifestations, for all the blessings from God. God knows your thoughts and desires and your motivations and He will guide you in accordance to your choices and ability to walk forward in Love, Light and peace. Much will come. Much will be bestowed upon you, beloved souls, as so few truly understand the reasons for what is coming and accept this and are willing to walk in the direction of change without fear, without confusion, without resistance. Be your souls, beloveds. Walk in the light of your own souls and in this way, God will inform every step and guide every day.
+Many blessings are coming, beloved souls. You continue to yearn for the answers, for the awakenings, for the manifestations, for all the blessings from God. God knows your thoughts and desires and your motivations and He will guide you in accordance to your choices and ability to walk forward in Love, light and peace. Much will come. Much will be bestowed upon you, beloved souls, as so few truly understand the reasons for what is coming and accept this and are willing to walk in the direction of change without fear, without confusion, without resistance. Be your souls, beloveds. Walk in the light of your own souls and in this way, God will inform every step and guide every day.
 
 God bless you, beloved souls. I am your teacher Augustine and I appreciate your curiosities, your questions, expressing the desires of your soul. God will answer all in time, beloved souls, and we will furnish whatever answers we may at this time to support you on your journey of soul awakening. God bless you. God bless you, beautiful, beautiful souls. My love is with you. Augustine loves you. God loves you.

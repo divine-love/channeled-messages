@@ -13,7 +13,7 @@
   portal is sustained with prayer and desire." Weight, "These portals are not
   conferred lightly." Ignition, "the beginnings of each of these portals were
   ignited by the Master Jesus as a gift to you all." Proliferation, "It is
-  God's will that this particular and unique blessing may proliferate in your
+  God's Will that this particular and unique blessing may proliferate in your
   world helping to elevate the conditions." And the temporary clause, "At
   times these portals may be temporarily established... not as strong or wide
   in scope or ability, but indeed they do help to sustain the light within a
