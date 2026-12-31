@@ -454,7 +454,7 @@ The curator's own writing (descriptions, doors, questions, notes, threads) uses 
 
 ### Notes Field
 
-A message's `notes` hold only what brings a reader deeper understanding of the message. The site shows them on the message's page, under the byline, and turns each message_id in them into a link with that message's title, so write them as plain sentences for readers. Leave the field blank (`notes: ""`) when nothing meets that test.
+A message's `notes` hold only what brings a reader deeper understanding of the message. The site shows them on the message's page, under the excerpt and just before the message, and turns each message_id in them into a link with that message's title, so write them as plain sentences for readers. Leave the field blank (`notes: ""`) when nothing meets that test.
 
 What notes may hold, when it helps the reader understand the message:
 - The setting, where the fields cannot carry it: a church or other venue where the message was received (with `gathering: ""`), or the Direct Voice setting of a sitting held during a retreat.
