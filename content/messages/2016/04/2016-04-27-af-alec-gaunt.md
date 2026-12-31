@@ -48,11 +48,11 @@ language: en
 excerpt: >
   For when you resist, then comes the pain, but as you go with the flow of
   change which in your hearts and in your souls you know it is right, then there
-  will be no pain but a rejoicing for what will come
+  will be no pain but a rejoicing for what will come…
 collections: []
 door: >
   Change itself is the path, not an obstacle to it.
-last_edited: 2026-12-28
+last_edited: 2026-12-31
 ---
 
 May the Divine Love find a deep inflowing to your souls, my friends, and may you continue to come together in these Circles of Light, of prayer for Love. How important they are in this world and how few there are in this world that pray for the Father's Love in such a direct way. Connecting with God in this way brings powerful light and all that comes with this Love and light, brings powerful change within you, beloved souls, and brings the opportunity for we in spirit to come close to all of you, those who are just beginning upon this path and those who are my old friends. Yes, we have journeyed a great distance, praying together, working together, allowing God's Will to manifest through us, each one of us working His Will into our lives and us learning to allow His Will to manifest unimpeded, allowing His Love to change us.

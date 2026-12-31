@@ -9,7 +9,7 @@ location:
   city: Gibsons
   region: BC
   country: Canada
-gathering:
+gathering: ""
 message_type: ["Guidance"]
 description: >
   Augustine teaches that simply walking through the world with a soul ignited in love is enough to bless and awaken longing in the souls of all who are encountered, even without a word being spoken. He calls those gathered to walk in faith and high intention, trusting that God will orchestrate all that flows through them as they move through their daily lives.
@@ -37,7 +37,8 @@ notes: ""
 essential_teachings: []
 language: en
 excerpt: >
-  You may not exchange words, but in your efforts as you walk, many things will flow and touch the souls who you encounter in your life. Your presence, your light can do this and be a blessing for many.
+  You may not exchange words, but in your efforts as you walk, many things will
+  flow and touch the souls who you encounter in your life.
 door: >
   Everyone you walk past today can be blessed. No words required.
 collections: ["Service & Mission", "The Saints & Apostles Speak"]

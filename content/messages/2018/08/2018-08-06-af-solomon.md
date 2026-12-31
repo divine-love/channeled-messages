@@ -50,7 +50,8 @@ notes: ""
 essential_teachings: []
 language: en
 excerpt: >
-  Seek ye the Kingdom of Heaven and all things shall come unto you. It is a truth.
+  For seek ye the Kingdom of Heaven and all things shall come unto you my son.
+  It is a truth.
 collections: ["Mind & Soul", "The Saints & Apostles Speak"]
 door: >
   Give yourself up to your faith and trust in God and all things shall be delivered unto you, all answers, all knowings, all seeings, all understanding

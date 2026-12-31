@@ -49,7 +49,7 @@ language: en
 excerpt: >
   And I tell you, that it is this Love from God that was the key to my life, the
   power to my spirituality, the great opening to my relationship with my
-  Heavenly Father
+  Heavenly Father…
 door: >
   The man who spoke to the birds did not begin holy. He began wealthy, restless, and hungry for something he could not name.
 collections: ["Letters from History", "The Saints & Apostles Speak"]

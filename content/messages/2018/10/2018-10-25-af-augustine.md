@@ -52,7 +52,8 @@ language: en
 excerpt: >
   Beloved souls, the true reality is within you, within your soul and your
   relationship with God. This can be trusted. It is consistent. It is powerful
-  and it will change your perceptions
+  and it will change your perceptions, your ideas about yourself and your ideas
+  about the world.
 door: >
   Draw your line, beloved souls, your line against darkness and error, your line
   against self-hatred. I am a child of God and I shall live accordingly.

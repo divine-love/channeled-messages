@@ -51,8 +51,8 @@ essential_teachings: []
 language: en
 excerpt: >
   There is no need for belief of the mind. There is no need for knowledge of
-  books. There is no need for ritual. There is only a need of prayer and
-  longing of the soul
+  books. There is no need for ritual. There is only a need of prayer and longing
+  of the soul, that deep desire to connect with your Creator.
 door: >
   The differences between people lie on the surface. Love goes deeper, and the
   barriers fall.

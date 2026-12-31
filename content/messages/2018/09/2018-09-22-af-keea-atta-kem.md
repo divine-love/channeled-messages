@@ -9,7 +9,7 @@ location:
   city: Gibsons
   region: BC
   country: Canada
-gathering:
+gathering: ""
 message_type: ["Guidance"]
 description: >
   Keea Atta Kem teaches that no soul can navigate the material world's distractions
@@ -49,8 +49,8 @@ notes: ""
 essential_teachings: []
 language: en
 excerpt: >
-  None of you can do this alone. Ask for us. Ask for the angels to assist you.
-  Ask for God to continue to open your soul that you may be awakened in love.
+  Ask for us. Ask for the angels to assist you. Ask for God to continue to open
+  your soul that you may be awakened in love.
 collections: []
 door: >
   None of you can do this alone. Ask for us. Ask for the angels to assist you. Ask for God to continue to open your soul that you may be awakened in love

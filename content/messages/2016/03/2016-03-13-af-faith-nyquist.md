@@ -43,7 +43,7 @@ audio_url: ""
 canonical_url: ""
 language: en
 excerpt: >
-  God's Will will manifest. It may take a circuitous route but it will be done
+  …God's Will will manifest. It may take a circuitous route but it will be done
   in this world as it is in Heaven, it will be done.
 door: >
   No one may ever thank you or even notice. God sees the flame you keep burning, and that is the whole point.

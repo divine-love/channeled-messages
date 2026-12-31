@@ -43,9 +43,9 @@ notes: ""
 essential_teachings: []
 language: en
 excerpt: >
-  For never before has there been an opportunity to communicate in this way,
-  in a consistent and powerful way available to every soul who wishes to see
-  and to listen
+  For never before has there been an opportunity to communicate in this way, in
+  a consistent and powerful way available to every soul who wishes to see and to
+  listen…
 door: >
   What a few people are willing to do together, in love and faith, can open
   a door for the whole world.

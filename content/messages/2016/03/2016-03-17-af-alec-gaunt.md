@@ -9,7 +9,7 @@ location:
   city: Selah
   region: WA
   country: United States of America
-gathering:
+gathering: ""
 message_type: ["Teaching"]
 description: >
   Alec Gaunt teaches the circle that the most powerful tool for reaching others is not the arguments of the mind but the experience of Divine Love itself, conveyed through their own example and through Circles of Light. He calls them to teach from the flow of the soul rather than from constructed mental structures, draws on his own Earth life to warn against letting ego and ambition obstruct God's Will, and describes the long work of clearing the channel between soul and mind until a great breakthrough of light comes.
@@ -43,7 +43,8 @@ notes: ""
 essential_teachings: []
 language: en
 excerpt: >
-  You must be the examples, my friends. You must forge the path and as you do so you will show others how to walk that path.
+  You must be the examples, my friends. You must be the examples. You must forge
+  the path and as you do so you will show others how to walk that path…
 door: >
   You cannot argue anyone into the truth. You can only let them watch you live it.
 collections: ["Service & Mission"]

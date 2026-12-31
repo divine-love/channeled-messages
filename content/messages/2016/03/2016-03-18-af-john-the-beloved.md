@@ -49,7 +49,8 @@ language: en
 excerpt: >
   You and God are bonded for all eternity, my beloveds. And you shall continue
   to serve Him in ever greater, deeper and more wondrous ways as you become
-  closer to Him
+  closer to Him, as your soul resonates more deeply and fully with His Love and
+  His Will.
 collections: ["Service & Mission", "The Saints & Apostles Speak"]
 door: >
   You and God are bonded for all eternity and you shall continue to serve Him in

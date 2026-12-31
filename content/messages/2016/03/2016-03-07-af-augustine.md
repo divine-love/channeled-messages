@@ -42,8 +42,7 @@ audio_url: ""
 canonical_url: ""
 language: en
 excerpt: >
-  It is the sensitive souls who are the saving grace in this world. Who will
-  open their eyes? Who will be the examples?
+  And yet it is the sensitive souls who are the saving grace in this world.
 door: >
   The sensitivity that makes the world so hard to bear is not a weakness to fix. It is the very thing that makes you a saviour.
 collections: ["Awakening Humanity", "Service & Mission", "The Saints & Apostles Speak"]

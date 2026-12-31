@@ -9,7 +9,7 @@ location:
   city: Gibsons
   region: BC
   country: Canada
-gathering:
+gathering: ""
 message_type: ["Teaching"]
 description: >
   Keea Atta Kem delivers a comprehensive teaching on prayer as the primary vehicle
@@ -54,8 +54,8 @@ notes: ""
 essential_teachings: ["Core Teaching"]
 language: en
 excerpt: >
-  Prayer is the language of the soul. May your life be a prayer and may your life
-  be full and rich.
+  Prayer is your vehicle. Prayer opens the door. Prayer is the language of the
+  soul.
 collections: []
 door: >
   Prayer is your vehicle. Prayer opens the door. Prayer is the language of the soul

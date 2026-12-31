@@ -55,8 +55,8 @@ notes: ""
 essential_teachings: ["Core Teaching"]
 language: en
 excerpt: >
-  The time for silence is over, beloved souls. Silence in the presence of error
-  is an acceptance of error.
+  Silence can speak many words and silence in the right place may speak volumes
+  of truth, while silence in the presence of error is an acceptance of error.
 collections: ["The Saints & Apostles Speak"]
 door: >
   Silence in the presence of error is an acceptance of error

@@ -50,12 +50,14 @@ essential_teachings: ["Core Teaching"]
 language: en
 excerpt: >
   There will be glimpses, flickerings, times when you are aware of this merging
-  of awarenesses
+  of awarenesses and as you continue to allow this, as this consciousness
+  becomes more embedded within your normal and usual perceptions, it will become
+  stronger.
 collections: ["Mind & Soul"]
 door: >
   As the soul and the mind come together, the eyes open to God's beauty and to
   the world's darkness too, and the Love within holds you steady.
-last_edited: 2026-12-28
+last_edited: 2026-12-31
 ---
 
 Every moment, every effort you make is an opportunity to learn and to grow within your souls, and your sincere desire to increase the channel of healing and Love in this world is beautiful to behold, my beloveds.

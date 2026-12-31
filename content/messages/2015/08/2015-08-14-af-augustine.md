@@ -46,10 +46,10 @@ notes: >
 essential_teachings: ["Core Teaching"]
 language: en
 excerpt: >
+  …the mind of your soul which is being nurtured and developed and ignited by
+  the Love of God will find its rightful place within your consciousness.
   Instead of guessing you will know, instead of speculation there will be
-  clarity and understanding and wisdom. The mind of your soul which is being
-  nurtured and developed and ignited by the Love of God will find its
-  rightful place within your consciousness.
+  clarity and understanding and wisdom…
 door: >
   The soul mind knows without guessing and sees without speculation; the
   only thing keeping you from it is the habit of listening to the louder

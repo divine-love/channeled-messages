@@ -37,13 +37,13 @@ notes: ""
 essential_teachings: []
 language: en
 excerpt: >
-  You cannot see the events forthcoming, but we are able to see what is indeed
-  coming over the horizon and it is not helpful for us to give you all of this
-  information
+  When the time comes you will know what to do, my children. You cannot see the
+  events forthcoming, but we are able to see what is indeed coming over the
+  horizon…
 door: >
   God withholds the future not to hide it, but to keep your choices free.
 collections: ["The Saints & Apostles Speak"]
-last_edited: 2026-12-28
+last_edited: 2026-12-31
 ---
 
 God bless you. When the time comes you will know what to do, my children. You cannot see the events forthcoming, but we are able to see what is indeed coming over the horizon and it is not helpful for us to give you all of this information because it would influence your thinking and decisions in ways that are not in harmony with the flow of God's plan and Will for you. For with your limited perceptions you are not able to make those choices which would be of the most benefit and assistance towards the goals of bringing greater light and truth to mankind.

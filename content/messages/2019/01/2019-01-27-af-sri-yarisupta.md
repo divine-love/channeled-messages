@@ -31,7 +31,8 @@ notes: ""
 essential_teachings: []
 language: en
 excerpt: >
-  Names are not particularly important in this realm of light. We know each other by our presence.
+  …we know each other by our presence. Names are not particularly important in
+  this realm of light.
 door: >
   In the realms of light, names dissolve. What remains is simply the presence of a friend.
 collections: []

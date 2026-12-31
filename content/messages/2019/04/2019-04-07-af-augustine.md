@@ -50,7 +50,7 @@ essential_teachings: []
 language: en
 excerpt: >
   For each of you has within you a myriad of gifts, many possibilities of
-  expression of these gifts that you are not yet aware of
+  expression of these gifts that you are not yet aware of…
 door: >
   The gifts are already in you. It is your mind, demanding to understand them first, that keeps them hidden.
 collections: ["Prism of the Soul", "The Saints & Apostles Speak"]

@@ -9,7 +9,7 @@ location:
   city: Phoenix
   region: AZ
   country: United States of America
-gathering:
+gathering: ""
 message_type: ["Guidance"]
 description: >
   Confucius cautions the circle about the spiritual risks of moving among those
@@ -46,8 +46,8 @@ notes: ""
 essential_teachings: []
 language: en
 excerpt: >
-  We will be with you, beloveds. Keep us with you in your consciousness and
-  prayers and you will be protected.
+  Remember, we are always here to support and uphold you, beloveds. Keep us with
+  you in your consciousness and prayers and you will be protected.
 collections: []
 door: >
   You are my little birds and I keep you in my nest of love, beloveds

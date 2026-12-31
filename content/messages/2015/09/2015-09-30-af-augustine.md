@@ -39,7 +39,8 @@ essential_teachings: []
 collections: ["Service & Mission", "Awakening Humanity", "The Saints & Apostles Speak"]
 language: en
 excerpt: >
-  You each hold the key that will save many souls from anguish and pain, darkness and suffering. Shout your joy, my beloveds, and say, I know what it is you long for.
+  Remember this, my beloveds. You each hold the key that will save many souls
+  from anguish and pain, darkness and suffering.
 door: >
   Keep your arms open. The world is going to need these places of refuge.
 last_edited: 2026-12-31

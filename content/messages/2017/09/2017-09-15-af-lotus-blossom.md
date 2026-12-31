@@ -56,8 +56,8 @@ notes: ""
 essential_teachings: ["Divine Healing"]
 language: en
 excerpt: >
-  I tell you, my beloved daughter, God pours His healing through you. You
-  could know nothing at all and still be a powerful healer in this world
+  I tell you, my beloved daughter, God pours His healing through you. You could
+  know nothing at all and still be a powerful healer in this world…
 door: >
   There is a whole universe within one body, and the mind would study all of
   it before daring to heal. God asks only for a soul that knows Him, and

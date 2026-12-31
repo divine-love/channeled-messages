@@ -54,7 +54,7 @@ essential_teachings: []
 language: en
 excerpt: >
   Do you not realize that you are indeed upon the path that you are meant to
-  walk
+  walk…
 door: >
   You may feel you have no calling. You may already be living it, in ways you
   cannot yet see.

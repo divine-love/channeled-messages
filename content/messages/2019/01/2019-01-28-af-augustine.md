@@ -9,7 +9,7 @@ location:
   city: Gibsons
   region: BC
   country: Canada
-gathering:
+gathering: ""
 message_type: ["Teaching"]
 description: >
   Augustine addresses the group's desire for clear predictions about world events, honestly explaining why specific prophecy is difficult: the conditions of the world are erratic, the veil between the worlds distorts what is conveyed, and time itself is experienced differently in spirit. He calls those gathered to trust their inner compass, make plans without fear when guidance is clear, and be assured that God's plan for the salvation of mankind will not fail.
@@ -41,7 +41,9 @@ notes: ""
 essential_teachings: []
 language: en
 excerpt: >
-  We cannot steer the ship for you, beloveds. This is your responsibility. It is a gift from God that you have within you a compass that will guide you through.
+  …we cannot steer the ship for you, beloveds. This is your responsibility and
+  it is a gift from God that you have within you a compass that will guide you
+  through…
 door: >
   Augustine admits what few guides will: even from the highest vantage, the future is not a fixed map. Trust your compass. Walk in the light. God's plan will not fail.
 collections: ["Awakening Humanity", "The Saints & Apostles Speak"]

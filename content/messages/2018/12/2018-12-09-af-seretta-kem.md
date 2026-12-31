@@ -39,13 +39,13 @@ notes: ""
 essential_teachings: []
 language: en
 excerpt: >
-  more petals of the great flower of your soul spread forth showing ever
+  …more petals of the great flower of your soul spread forth showing ever
   greater beauty and symmetry that is your soul, a flower unique and perfect
   that is your soul.
 door: >
   Petal by petal, chamber by chamber, the flower of your soul is coming to light.
 collections: ["Healing Path"]
-last_edited: 2026-12-28
+last_edited: 2026-12-31
 ---
 
 This is Seretta Kem. Yes, you have all been engaged in many travels and activities, prayers, communications, efforts to continue to weave together this great Lattice of Light in your world. And we have been guiding you upon this path, this effort to bring many together with a sense of connection and family, of love and acknowledgement for none need be alone or feel that they are struggling alone in your world in this climate of harshness and inability to love. My children, beloved friends, beloved souls, all are part of God's great blanket enveloping you all, this blanket of light pulling you together bringing comfort and strength in your connections and love of one another.

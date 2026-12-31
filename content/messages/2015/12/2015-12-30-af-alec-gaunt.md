@@ -36,8 +36,7 @@ notes: ""
 essential_teachings: []
 language: en
 excerpt: >
-  There is so much work awaiting you and many doors will open for you, doors
-  that you had not anticipated will be surprising
+  There is so much work awaiting you and many doors will open for you…
 door: >
   Surprises, challenges, and deeper communion with God. The year ahead has all three.
 collections: []

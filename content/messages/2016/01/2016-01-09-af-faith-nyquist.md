@@ -42,14 +42,15 @@ audio_url: ""
 canonical_url: ""
 language: en
 excerpt: >
-  There is no need for impressive structures, organizations swelling with
-  membership and grand ideas. It is only a commitment and a reaching to God.
+  Yes, there is no need for impressive structures, organizations swelling with
+  membership and grand ideas. No, my beloveds, it is only a commitment and a
+  reaching to God…
 door: >
   The work of God needs no grand structures. It needs only your willingness to
   let go and reach.
 collections: ["Service & Mission", "Mind & Soul"]
 notes: ""
-last_edited: 2026-12-28
+last_edited: 2026-12-31
 ---
 
 Thank you for the appreciation of my picture. I must say I look a little different now in the world of spirit. I think you would approve of my appearance, for the Love within my soul has changed me a great deal, and the joy that I feel with this gift of the Father's Love radiates through every part of my being.
