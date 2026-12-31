@@ -19,7 +19,7 @@
   Witnesses. 2016-09-12-af-jerome, the Love going into the places where a
   person has been "alone in this pain," with God asked to "place His Love
   within your soul, infilling those dark corners"; 2017-09-12-af-augustine,
-  the knowing passed on, "You must share this Truth with others that they
+  the knowing passed on, "You must share this truth with others that they
   too are loved, that they too are never alone".
   Fences. Many messages tell the seekers that they are never alone. That
   promise by itself does not belong here; a message has to say that the

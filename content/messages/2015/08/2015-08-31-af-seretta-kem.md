@@ -27,7 +27,7 @@ secondary_subjects:
   - "Teaching the Prayer Practice"
 people: []
 spirits: []
-keywords: ["winds of change", "world changes", "service", "channel of love", "faith", "healing", "physical body", "soul over body", "God's Will", "protection", "angels", "beacon", "lost souls", "teaching"]
+keywords: ["winds of change", "world changes", "service", "channel of Love", "faith", "healing", "physical body", "soul over body", "God's Will", "protection", "angels", "beacon", "lost souls", "teaching"]
 questions:
   - "How does God's Love affect the physical body?"
   - "Can the soul override physical pain or illness?"
@@ -50,7 +50,7 @@ excerpt: >
   beacon in the world.
 door: >
   The world's need for souls in service is urgent, and you already have what it takes.
-last_edited: 2026-12-28
+last_edited: 2026-12-31
 ---
 
 It is Seretta Kem. Though this instrument is in pain, we are still able to communicate, for when Love envelopes you, the material conditions dissipate and the physical is not important at this time. This is a good lesson, my beloveds, how the physical body can be influenced by the Love of the soul and the touch of the angels and God's healing upon all aspects of your being.

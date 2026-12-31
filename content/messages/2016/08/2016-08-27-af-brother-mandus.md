@@ -29,7 +29,7 @@ secondary_subjects:
   - "Death & Transition to Spirit"
 people: []
 spirits: []
-keywords: ["soul", "material mind", "consciousness", "science and the soul", "linear thinking", "pure energy", "reflection of God", "Essence of God", "Holy Spirit", "thought layer", "dark clouds", "human condition", "channel of love", "natural love", "Divine Love", "spheres of spirit", "peace that passes all understanding"]
+keywords: ["soul", "material mind", "consciousness", "science and the soul", "linear thinking", "pure energy", "reflection of God", "Essence of God", "Holy Spirit", "thought layer", "dark clouds", "human condition", "channel of Love", "natural love", "Divine Love", "spheres of spirit", "peace that passes all understanding"]
 questions:
   - "Is the soul just something the brain produces?"
   - "Can science explain what the soul actually is?"
@@ -55,7 +55,7 @@ door: >
   The soul cannot awaken itself. What wakes it has to come from outside, and it
   has to be asked for.
 collections: ["Letters from History", "Mind & Soul"]
-last_edited: 2026-12-28
+last_edited: 2026-12-31
 ---
 
 God bless you, my friends. It is your brother Mandus. I am somewhat bemused by this scientific philosopher fellow who attempts to explain the soul through scientific means and he does make a valiant attempt but he misses the vital point, the point that I believe that most of you within this room, and possibly all of you within this room intuitively know; that the mind and the soul are two distinct aspects of your beings. And in this world many, many individuals seek to feed their minds, seek to perceive the world from this perspective, and seek to reinforce this perspective continually in their searches for truth. And there are those who are compelled intuitively, reflexively to be centred within their souls, a different place, a different mechanism, a different way of perception, and understanding, gathering of knowledge, and truth.

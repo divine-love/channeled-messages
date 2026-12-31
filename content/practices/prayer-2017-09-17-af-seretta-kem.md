@@ -20,10 +20,10 @@ description: >
 language: en
 notes: >
   Spoken by Seretta Kem for the circle, straight after he asks them not to
-  limit their expectations but to "allow freely for God to have His hand
+  limit their expectations but to "allow freely for God to have His Hand
   within this work." Given in the context of the circle's work toward Direct
   Voice.
-last_edited: 2026-12-06
+last_edited: 2026-12-31
 ---
 Dear Heavenly Father, allow whatever is manifested to do so unrestricted and without limitations, with Love and trust and faith.
 

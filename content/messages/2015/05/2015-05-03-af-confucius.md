@@ -24,7 +24,7 @@ secondary_subjects:
   - "Supporting One Another"
 people: []
 spirits: []
-keywords: ["incremental growth", "spiritual journey", "ups and downs", "soul harmony", "fellowship", "friction", "tolerance", "acceptance", "channel of love", "prayer", "God's Will", "Divine Path", "yoke", "human condition"]
+keywords: ["incremental growth", "spiritual journey", "ups and downs", "soul harmony", "fellowship", "friction", "tolerance", "acceptance", "channel of Love", "prayer", "God's Will", "Divine Path", "yoke", "human condition"]
 questions:
   - "Why does spiritual growth feel so slow and uneven?"
   - "Is it normal to have setbacks on the spiritual path?"
@@ -54,7 +54,7 @@ collections: []
 door: >
   Each time you make this effort, the struggle for something higher, you feel a
   little more joy within your souls.
-last_edited: 2026-12-28
+last_edited: 2026-12-31
 ---
 
 God bless you. I am Confucius. Each of you has been called to do this work, to further God's Will in this world, to work together, to pray together, to be as God intended you to be, my beloveds, in harmony, in strength, in Love and in purpose. Each of you has a gift and many gifts to contribute to the greater whole of your work. Each of you has a role to play, my beloveds. And indeed, as this instrument has indicated, each of you are able to receive your guidance. Have faith and trust in this, my beloveds. For God speaks to each one of you, and it is for you to listen and to be in harmony with your souls, to allow the consciousness of your souls to truly be a part of you.

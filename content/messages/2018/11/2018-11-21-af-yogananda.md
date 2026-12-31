@@ -24,7 +24,7 @@ secondary_subjects:
   - "Soul Awakening"
 people: []
 spirits: []
-keywords: ["mind", "soul", "judgment", "discipline", "alignment", "channel of love", "light", "transformation", "Direct Voice"]
+keywords: ["mind", "soul", "judgment", "discipline", "alignment", "channel of Love", "light", "transformation", "Direct Voice"]
 questions:
   - "Why is it so hard to change my thought patterns even when I pray?"
   - "Does prayer alone change the mind or do I have to make effort too?"
@@ -32,7 +32,7 @@ questions:
   - "How do I integrate my soul's wisdom with my everyday thinking?"
   - "What does it mean to be truly responsible for my thoughts?"
   - "How do I stop judging others when it feels automatic?"
-  - "What is the connection between mental discipline and being a channel of love?"
+  - "What is the connection between mental discipline and being a channel of Love?"
   - "What happened at Pentecost and can that kind of transformation happen today?"
   - "How do I know if my spiritual growth is genuine or just a facade?"
   - "Why do spiritual leaders need to be especially careful about their thoughts and words?"
@@ -56,7 +56,7 @@ door: >
 collections:
   - "Mind & Soul"
   - "Letters from History"
-last_edited: 2026-12-28
+last_edited: 2026-12-31
 ---
 
 I am Yogananda. I promise I would come and I am here. And I have been with you for the morning and I find you all quite amusing, how so much of your conversation is so mundane and yet you carry such a bright soul. Yes, this is the way of your world. The mind continues to play out those issues and ideas that are not relevant to a mature soul. Yet, with this gift of Divine Love, your souls grow and mature and are resplendant in wisdom and love. I find this rather ironic but it is as it is. It is how you are in the world my dear brothers and how all who live in your world continue to sustain the illusions, the incomplete understandings, the desires and the ideas of the material plane.
@@ -77,7 +77,7 @@ As these conditions are dealt with and dissipate, then your relationship with Go
 
 All of this is predicated upon your time and effort to be in harmony with God's Laws of Love. We do not judge you, my friends. We have a deep love for you. It is not common for us to prescribe in your daily expressions of life, but I say to you, my beloved friends, that it is important that you make efforts to correct your mental patterns so to be truly in harmony.
 
-From the soles of your feet to the top of your head, all must be in harmony. In this way, your demeanour and expression of the world will draw in many. You will have a certain charisma. You will eminate a light. You will bring with you a condition of love that others will feel readily and be drawn to and will listen to your words. For when one is a teacher and a leader, every gesture, every moment, every word, every part of you is thoroughly watched and observed. For it is the way of this world of yours to find the flaws so that they may discredit your words of truth. And so, if you are truly serious about being that channel of love and truth that is a burning desire within your hearts, then you must make efforts each day so that you may incrementally come to that place of alignment between the mind and the soul, the thoughts and the expressions of the mind and the condition and light of the soul.
+From the soles of your feet to the top of your head, all must be in harmony. In this way, your demeanour and expression of the world will draw in many. You will have a certain charisma. You will eminate a light. You will bring with you a condition of love that others will feel readily and be drawn to and will listen to your words. For when one is a teacher and a leader, every gesture, every moment, every word, every part of you is thoroughly watched and observed. For it is the way of this world of yours to find the flaws so that they may discredit your words of truth. And so, if you are truly serious about being that channel of Love and truth that is a burning desire within your hearts, then you must make efforts each day so that you may incrementally come to that place of alignment between the mind and the soul, the thoughts and the expressions of the mind and the condition and light of the soul.
 
 These concepts are not new. This has been taught in many different ways. At times, your brothers and sisters who have travelled this path are somewhat remiss in taking responsibility for these matters. They naively believe that in praying for this Love that all will take care of itself. There will be some deep healing in some future time that will change everything including the thoughtful patterns of the mind. I say to you my friends, that in theory this is possible, for some have been radically transformed by a prayer. Such it was with the apostles at Pentecost and can be, but I say to you, why wait? Why allow yourself to drift and not take advantage of the time and place to put your step forward in spiritual growth and maturity.
 

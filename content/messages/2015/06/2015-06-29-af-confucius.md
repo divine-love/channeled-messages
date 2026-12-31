@@ -26,7 +26,7 @@ secondary_subjects:
   - "Prayer & Devotion"
 people: []
 spirits: []
-keywords: ["calm before the storm", "Earth changes", "preparation", "prayer", "cleansing", "expiation", "attachments", "raiments of light", "channel of love", "God's purpose", "storm", "acceleration", "commitment", "faith", "trust", "doors opening"]
+keywords: ["calm before the storm", "Earth changes", "preparation", "prayer", "cleansing", "expiation", "attachments", "raiments of light", "channel of Love", "God's purpose", "storm", "acceleration", "commitment", "faith", "trust", "doors opening"]
 questions:
   - "How do I spiritually prepare for difficult times ahead?"
   - "What does it mean to be clothed in the raiments of light?"
@@ -56,7 +56,7 @@ excerpt: >
 collections: ["Awakening Humanity"]
 door: >
   You are entering the calm before the storm. When you enter the storm you must be clothed in the raiments of light and strong in your relationship with your Heavenly Father
-last_edited: 2026-12-28
+last_edited: 2026-12-31
 ---
 
 Beloveds, it is Confucius. My precious and beautiful souls, such a blessing it is for you to come together in this way to receive the Father's Love. And through the turmoil of this world and the challenges that you face you have each other to rely upon in prayer together, in loving outreach to one another and to support one another in Love, a blessing from God, my beloveds, a blessing from God.

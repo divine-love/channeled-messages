@@ -24,7 +24,7 @@ secondary_subjects:
   - "Being a Channel of Love"
 people: []
 spirits: []
-keywords: ["gathering", "retreat", "fellowship", "soul awakening", "waves of love", "healing", "purpose", "channel of love"]
+keywords: ["gathering", "retreat", "fellowship", "soul awakening", "waves of love", "healing", "purpose", "channel of Love"]
 questions:
   - "What happens spiritually when a group of souls gathers to pray together?"
   - "How does God use retreats and gatherings for spiritual growth?"
@@ -49,7 +49,7 @@ door: >
   God has a purpose waiting for each one of them.
 collections:
   - "The Saints & Apostles Speak"
-last_edited: 2026-12-28
+last_edited: 2026-12-31
 ---
 
 Beloved souls, I am John. Soon you will be coming together and gathering the souls under the wings of Love and care, and you each have a purpose in this, a role to play, something to give to your brothers and sisters who long for Love and who walk the Divine Path seeking understanding, a confirmation that they are indeed walking the Path Divine seeking the Father's Love. And it is for each of you, my beloveds, the strong and beautiful souls that you are to affirm for your brothers and sisters that you are all indeed walking upon this path together, that though you may reside in distant places the bonds of Love that you create with this wonderful gathering will draw the precious souls together in prayer, in thought, and in deeds. For God has much for each of you to do and each who come within this larger circle. There is purpose, there is a plan and within this circle each soul will be ignited in awareness at what their place is within this flow of Love in the world, to know God's Will, which is to heal this world to bring greater Love, greater light, balance and harmony to this precious planet, His wondrous creation. And you, my beloved souls, shall play your part and shall know what you must do to fulfil God's purpose for you.

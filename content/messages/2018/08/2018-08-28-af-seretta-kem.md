@@ -26,7 +26,7 @@ secondary_subjects:
   - "Law of Love"
 people: []
 spirits: []
-keywords: ["soul gifts", "natural gifts", "Divine Love", "mediumship", "healing", "spiritualism", "elevation", "Pentecost", "Holy Spirit", "drop by drop", "Laws of Love", "at-onement", "channel of love", "chemicals and energies", "Egypt", "healer", "chemist"]
+keywords: ["soul gifts", "natural gifts", "Divine Love", "mediumship", "healing", "spiritualism", "elevation", "Pentecost", "Holy Spirit", "drop by drop", "Laws of Love", "at-onement", "channel of Love", "chemicals and energies", "Egypt", "healer", "chemist"]
 questions:
   - "What is the difference between natural spiritual gifts and gifts elevated by Divine Love?"
   - "Can I develop mediumship or healing gifts without Divine Love?"
@@ -57,14 +57,14 @@ excerpt: >
 collections: []
 door: >
   Seek God above all else and your gifts will flourish in this one desire for the highest
-last_edited: 2026-12-28
+last_edited: 2026-12-31
 ---
 
 I am Seretta Kem. Some of you know me well while others do not know me. I lived in Egypt many thousands of years ago. I am a healer and a chemist. I work with those mortals who desire to develop their gifts and who also subscribe to the way of Divine Love. I am an inhabitant of the Celestial Kingdom and I, along with many others who live in these beautiful realms, come to assist mortals in their spiritual growth and soul awakening.
 
 You are fortunate to be in this beautiful Centre of Light, which we have built, along with those on the Earth plane who have prayed for this, to create a refuge from the conditions of the material world so that you may be in an uplifted environment, a condition of light. Indeed you all feel this upliftment, these conditions that have been built, and you benefit by this. Remember that the very foundation of all that we do and all that you may do, is your commitment to receive the gift of the Holy Essence of God into your souls. Without this foundation within you, all that we speak of, all that you may aspire to, cannot be. For all is predicated upon building this light within your souls.
 
-Yes there are many in the world who practise spiritualism, mediumship, healing, who teach their own version of truth and who have a certain power and ability to communicate with spirits and to bring forth healing energies of the Earth plane. In the case of your endeavours and aspirations, you seek for the highest. Thus, you must follow the laws pertaining to being in the company of angels and to be a channel of love in the world. Love that is not created by the natural love in which all humanity exists, but the Love of God that must be given by your prayers and desire to receive.
+Yes there are many in the world who practise spiritualism, mediumship, healing, who teach their own version of truth and who have a certain power and ability to communicate with spirits and to bring forth healing energies of the Earth plane. In the case of your endeavours and aspirations, you seek for the highest. Thus, you must follow the laws pertaining to being in the company of angels and to be a channel of Love in the world. Love that is not created by the natural love in which all humanity exists, but the Love of God that must be given by your prayers and desire to receive.
 
 Beloved souls, without your clear expectations and desires to reach for the highest, to receive this great gift that is available to all, then what you may create and build within you is not of the highest. Though beautiful in its own right and may bless many in its own way, it does not have this direct touch from God. It is merely the operations of the material universe put into action, creating certain conditions and benefits from this desire to bless others as a channel, a conduit for these energies that are available in the universe. Many find this pursuit to be satisfactory and wish to go no further than to perfect their gifts in this way.
 
@@ -78,6 +78,6 @@ God's Love is not parsed out by the Holy Spirit. What you receive is dependent u
 
 Many of you here know of these gifts that I speak of, and some do not. Yet you are all together in prayer and a desire to know and to learn, to reach beyond your human condition to something more divine and uplifting. You may help one another in this. Let your light shine, be loving to one another, uplift one another, support one another and God surely will use each one of you to be a channel of His Love for one another, to bring greater blessings and understandings. This is how God works in the world, beloveds.
 
-Each of you wishes within your soul to be a channel of love, an instrument of blessings. You wish to use your gifts in this way. These gifts come forth through your expression of love. It must be the very foundation of all that you do. The more powerful the love within you and the clear expression of it, the greater the outcomes in your service and expression of your gifts. It is simple. God's universe flows and operates on simple but profound laws. If one follows these laws, understands the process, there will be success in many ways and dimensions. So again we encourage you to open your souls to the inflowing of God's Love. Seek God above all else and your gifts will flourish in this one desire for the highest.
+Each of you wishes within your soul to be a channel of Love, an instrument of blessings. You wish to use your gifts in this way. These gifts come forth through your expression of love. It must be the very foundation of all that you do. The more powerful the love within you and the clear expression of it, the greater the outcomes in your service and expression of your gifts. It is simple. God's universe flows and operates on simple but profound laws. If one follows these laws, understands the process, there will be success in many ways and dimensions. So again we encourage you to open your souls to the inflowing of God's Love. Seek God above all else and your gifts will flourish in this one desire for the highest.
 
 God bless you beloveds, I am Seretta Kem. I am with you as you pray as you are together. We mix chemicals and energies amongst you to help you to realize these gifts that are within you, potentials waiting to be realized. You may feel different sensations and energies. You may perceive lights, colours, many things. This is our work. Though you may not perceive in detail what we do, you may have a glimpse, a sense of our efforts. May God bless you with deep insight and deep knowings of the soul so that you may unravel the mysteries of the universe, that you may know the wonderment of Love. God bless you, beloveds, and keep you in His care. My love is with you. I am Seretta Kem. God bless you.

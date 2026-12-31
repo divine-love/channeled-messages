@@ -24,7 +24,7 @@ secondary_subjects:
   - "Law of Desire"
 people: []
 spirits: []
-keywords: ["intention", "power of intention", "fellowship", "butterfly effect", "darkness", "light", "channel of love", "prayer", "teaching", "change", "harmony", "soul intentions", "mind", "God's Will", "Law of Attraction"]
+keywords: ["intention", "power of intention", "fellowship", "butterfly effect", "darkness", "light", "channel of Love", "prayer", "teaching", "change", "harmony", "soul intentions", "mind", "God's Will", "Law of Attraction"]
 questions:
   - "How do my intentions affect my spiritual life and service?"
   - "Can small acts of love really change the world?"
@@ -56,7 +56,7 @@ collections: ["The Saints & Apostles Speak"]
 door: >
   Like the butterfly that flutters its wings and creates the hurricane, these
   tiny flutters of light will create change.
-last_edited: 2026-12-28
+last_edited: 2026-12-31
 ---
 
 God bless you, I am John the Beloved.

@@ -58,7 +58,7 @@
   your door and be immune to these conditions and energies completely,"
   neutralized with prayer, in the thread's weather image, "these clouds will
   move on and the sun returns"; 2017-03-09-af-aekarius, outside conditions
-  "changed or neutralized by the power of the Light within you," with
+  "changed or neutralized by the power of the light within you," with
   another's condition reaching the seeker only "if you allow this";
   2017-05-25-af-seretta-kem, daily prayer clearing what the day leaves behind,
   "God may bless you and cleanse you of many conditions that you may have
@@ -85,7 +85,7 @@
   the seeker, "very little here encourages what it is that you seek to do,"
   met by staying near the angels, "You must be close to the angels, to the
   higher spirits who will carry you and protect you and enshroud you in
-  Light"; 2018-06-04-af-augustine, a waking soul feeling the world more, "a
+  light"; 2018-06-04-af-augustine, a waking soul feeling the world more, "a
   greater sensitivity and awareness of these conditions in the world and how
   they press upon you";
   2018-06-18-af-matthew; 2018-08-27-af-augustine, the world "infused with

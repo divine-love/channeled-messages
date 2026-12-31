@@ -21,7 +21,7 @@ secondary_subjects:
   - "Soul Awakening"
 people: []
 spirits: []
-keywords: ["world changes", "darkness", "prayer", "channels of love", "year ahead", "Earth changes", "inhumanity", "soul awakening", "God's plan", "hope"]
+keywords: ["world changes", "darkness", "prayer", "channels of Love", "year ahead", "Earth changes", "inhumanity", "soul awakening", "God's plan", "hope"]
 questions:
   - "How do I stay spiritually strong when the state of the world feels overwhelming?"
   - "Why does God allow darkness and suffering to continue in the world?"
@@ -47,7 +47,7 @@ excerpt: >
 door: >
   The darkness is rising to the surface to be healed. Your light will be part of what makes that possible.
 collections: ["Awakening Humanity"]
-last_edited: 2026-12-28
+last_edited: 2026-12-31
 ---
 
 Yes, the conditions of your world are changing and for some of you, you feel the dampening of what one would expect to be joyous spirits in celebration of the Master's birth. Yet, so many now do not feel any joy or recognition of this time of acknowledgement and this saddens us to see that the world continues to be blinded and wilfully removed from their own spiritual nature.

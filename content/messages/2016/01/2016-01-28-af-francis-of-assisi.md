@@ -28,7 +28,7 @@ secondary_subjects:
 people: []
 spirits:
   - jesus
-keywords: ["Celestial Heavens", "at-onement", "channel of love", "nature", "animals", "renunciation", "material world", "humble life", "bell toll", "Holy Spirit", "eternal", "simple request", "no churches", "no dogma", "transformation"]
+keywords: ["Celestial Heavens", "at-onement", "channel of Love", "nature", "animals", "renunciation", "material world", "humble life", "bell toll", "Holy Spirit", "eternal", "simple request", "no churches", "no dogma", "transformation"]
 questions:
   - "How did Francis of Assisi find God's Love?"
   - "What are the Celestial Heavens like?"
@@ -59,7 +59,7 @@ notes: >
   animals and plants, and walking to many places reaching out to many souls in a
   humble life. He names Jesus as head of the Celestial Heavens. Transcription
   artifact corrected silently: "to each one., eEach" to "to each one. Each".
-last_edited: 2026-12-28
+last_edited: 2026-12-31
 ---
 
 God bless you and I am with you because you have requested my presence, because you prayed to know the truth, because within your hearts you know that you love God and within my heart, I love God. And there are many in the Celestial Heavens, all within the Celestial Heavens, who love God, for those who reside there are close to God, are seeking to be close to God through knowing Him and receiving His Essence of Love.

@@ -25,7 +25,7 @@ secondary_subjects:
   - "Global Spiritual Work"
 people: []
 spirits: []
-keywords: ["truth", "simplicity", "authenticity", "outreach", "humility", "patience", "soul", "channel of love"]
+keywords: ["truth", "simplicity", "authenticity", "outreach", "humility", "patience", "soul", "channel of Love"]
 questions:
   - "How do I share my spiritual beliefs with people who think differently?"
   - "What is the most effective way to bring spiritual truth to others?"
@@ -54,7 +54,7 @@ door: >
   and let God do the rest.
 collections:
   - "Service & Mission"
-last_edited: 2026-12-28
+last_edited: 2026-12-31
 ---
 
 God bless you my friends, my name is Michael and I am guiding the two dear souls whom you will meet. I am an inhabitant of the Celestial Kingdom, another angel amongst many who work with you all on Earth. You have been invited in earnest to speak to those dear souls who will gather and be a part of your Circle of Light. We are busy arranging and urging others to come to be a part of this circle and we are very pleased that you have taken up this call.

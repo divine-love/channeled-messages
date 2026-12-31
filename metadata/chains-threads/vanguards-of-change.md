@@ -121,7 +121,7 @@
   "God is recruiting each and every soul who is willing to step forward in
   this way," with "This is not a time to hide away from humanity";
   2017-09-12-af-confucius, "many doors will open, many opportunities to speak
-  and to love, to bring Light and Peace";
+  and to love, to bring light and peace";
   2017-09-13-af-keea-atta-kem, the circle guided to scientists, leaders and
   "those who have influence in this world," "You will be guided to these
   individuals"; 2017-09-17-af-helen-padgett, "You will walk through many
@@ -138,7 +138,7 @@
   2017-10-21-af-mary, the going done humbly, "God will ensure that you are in
   the places you are meant to be with the souls who await you";
   2017-11-02-af-jesus, the circle used "in many ways upon many journeys in
-  this world," as "a purveyor of His Plan for the salvation of mankind," once
+  this world," as "a purveyor of His plan for the salvation of mankind," once
   they "unburden yourselves, so you may fly freely";
   2018-06-18-af-matthew carries the vanguard title as its door, "You are the
   vanguards seeking to move forward... into a new dawn of Love and Truth that
@@ -180,7 +180,7 @@
   "It is dependent upon you and the few others that God will use to bring
   this light and truth and change to the world"; 2017-10-02-af-tahlia, "you
   are amongst the few who are being prepared, who walk with that great torch
-  of Truth."
+  of truth."
   Witnesses, the regathering. 2016-08-26-af-jesus has God, who "continues to use
   you and bring you together in groupings for specific purposes in the
   world... in ways and means that may seem impossible to you at this time."
@@ -188,7 +188,7 @@
   message whose spine is the salvation plan; it could be promoted at build.
   2017-09-27-af-samuel, others led to join the circle with gifts of their own,
   "you will be led to many other souls who will join with you with their
-  special gifts," for "This also is God's Plan." 2017-09-27-af-joseph, those
+  special gifts," for "This also is God's plan." 2017-09-27-af-joseph, those
   still unknown who will come and be drawn in to pray, "There are many who
   are coming whom you do not know at this time, but will continue to make
   themselves known to you." 2017-10-04-af-matthew, "many of you will be

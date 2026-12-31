@@ -60,7 +60,7 @@ excerpt: >
 collections: ["The Saints & Apostles Speak"]
 door: >
   Silence in the presence of error is an acceptance of error
-last_edited: 2026-12-28
+last_edited: 2026-12-31
 ---
 
 You have been discussing ways in which to communicate with your brothers and sisters, those who do not understand nor have experience the blessing of the Divine Love. You will meet many in your time on Earth who may not know your experience or understand your way of prayer. I say to you, beloved souls, ask to be guided when you are reaching out to another or another reaches out to you. We will assist you and inspire within you the words to be spoken. For this to happen, you must have a loving appreciation of each soul, an understanding of their condition and state of mind. With your soul perceptions, this is possible, to truly receive insight into another in a way that increases your own sense of love and compassion for another.
@@ -91,6 +91,6 @@ I have been speaking to you for many years now. I have been guiding and helping 
 
 I am with you, my beloved, beloved friends. I continue to watch every little step towards light, to urge you forward beloveds, to help you to understand where you are going, to help you to see within yourself all the true understanding that lies within you, within your soul, the wisdom that emerges from those deep places. It continues. We are joyed by your progress, your efforts to love, your desire to serve, your prayers beseeching God to bless you within your soul, beloveds.
 
-May the heavenly Father continue to touch your soul deeply, igniting those dark chambers within. That the warmth of the light of His Love may create such a sense of joy and knowing and loving that these changes which I speak of may be as real and palpable as you feel your own fleshy body, that all may be united in love.
+May the Heavenly Father continue to touch your soul deeply, igniting those dark chambers within. That the warmth of the light of His Love may create such a sense of joy and knowing and loving that these changes which I speak of may be as real and palpable as you feel your own fleshy body, that all may be united in love.
 
 God bless you, beloveds. Your teacher Augustine loves you. God bless you.

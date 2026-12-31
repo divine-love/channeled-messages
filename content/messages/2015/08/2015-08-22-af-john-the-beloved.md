@@ -21,7 +21,7 @@ primary_subjects: "Soul Awakening"
 secondary_subjects: ["Receiving the Divine Love through Prayer", "At-onement", "Unique Soul Gifts"]
 people: []
 spirits: []
-keywords: ["enlightenment", "soul gifts", "blessing", "prayer", "at-onement", "consciousness", "faith", "channel of love", "healing", "world", "grace", "angels", "opening", "new beginning"]
+keywords: ["enlightenment", "soul gifts", "blessing", "prayer", "at-onement", "consciousness", "faith", "channel of Love", "healing", "world", "grace", "angels", "opening", "new beginning"]
 questions:
   - "How do I pray for greater enlightenment?"
   - "Can God open new parts of my soul that have been closed?"
@@ -41,7 +41,7 @@ essential_teachings: []
 door: >
   Prayer is not a petition to a distant God. It is communion with One who is already present
 collections: ["The Saints & Apostles Speak"]
-last_edited: 2026-12-28
+last_edited: 2026-12-31
 ---
 
 Beloveds, the world cries out for healing and peace, and God has given you great blessings, my beloveds. He has given you a gift this day and some have felt it deeply while others have felt something. But I tell you, each of you has been blessed mightily within your souls and given a gift that is meant to be a part of your efforts in this world, to help heal this world. And each gift is unique, is something that you require, is something that will assist you in your spiritual journey, in your efforts to be a channel of Love in this world. And you will find yourselves changing within your awareness, your thinking, and what you do. And what is important to you at this time will be in alignment with the Will of your Heavenly Father.

@@ -40,12 +40,12 @@ essential_teachings: []
 language: en
 excerpt: >
   Give over your time to allow the workings of the angels and the blessings of
-  God to assist you in your soul growth and to be used as a channel of love in
+  God to assist you in your soul growth and to be used as a channel of Love in
   this world
 door: >
   Stop. Rest. Pray. It is the most productive thing you can do right now.
 collections: ["The Saints & Apostles Speak"]
-last_edited: 2026-12-28
+last_edited: 2026-12-31
 ---
 
 May I suggest an agenda for tomorrow? Since the two of you have indeed had a powerful healing and treatment, I would suggest that you take a day to absorb and integrate this blessing from the dear soul. I would further suggest that you take time to pray three times tomorrow and if this day is restful in between these sessions then you are assured to receive some of the messages that you are anticipating. To take time for this work and these efforts will bring the fruits of your labours.
@@ -56,11 +56,11 @@ Here we are building the conditions and a portal making this a Centre of Light i
 
 The world is in great need of light, of comfort, healing and love. Yes, you are drawn to see these parts of the world that intrigue and inspire you, to travel about entertaining your minds and your desires to be with others, to be a part of the flow of life. I do not disparage this at all but, I wish to suggest that the rhythm and timing must be adjusted so that you give time for the spiritual work that is happening in this location. Yes, I will assure that you will experience and see many things while you are together and many blessings are meant to come to each one of you, beloved brothers. Do not be anxious. Do not worry nor concern yourself with this flow of activity. As long as you are attuned to the knowings and desires of your soul and this way all will work together in harmony and flow in love.
 
-This is a precious opportunity, beloved souls, a time that is rare and especially blessed amongst you. Give over your time to allow the workings of the angels and the blessings of God to assist you in your soul growth and to be used as a channel of love in this world for much can be accomplished as you sit in prayer, as you are together in uplifting conversation and loving ministrations to one another. This flow is easily recognized. It is not complicated. It merely needs your attention and your understanding of what is required.
+This is a precious opportunity, beloved souls, a time that is rare and especially blessed amongst you. Give over your time to allow the workings of the angels and the blessings of God to assist you in your soul growth and to be used as a channel of Love in this world for much can be accomplished as you sit in prayer, as you are together in uplifting conversation and loving ministrations to one another. This flow is easily recognized. It is not complicated. It merely needs your attention and your understanding of what is required.
 
 Blessed and beloved brothers, you are embraced by God. Your souls awaken in this great blessing of His love. Our intention and desire is to assist you in your conscious awakening that you may know your soul and know God in deeper ways, that you understand the power of love, the power of love to awaken your soul and awaken the many gifts and faculties that are within your soul.
 
-Your time on this Earth is not long compared to the flow of your life for all eternity and we beseech you to make the most of this time for here in the world there are many opportunities and many blessings available to you so that you may progress and grow quickly in your souls and that you may be used effectively as a channel of truth and love, comfort and peace for many.
+Your time on this Earth is not long compared to the flow of your life for all eternity and we beseech you to make the most of this time for here in the world there are many opportunities and many blessings available to you so that you may progress and grow quickly in your souls and that you may be used effectively as a channel of truth and Love, comfort and peace for many.
 
 God's plan continues to unfold. His blessings continue to pour upon you. You determine the timing, the intensity, and the extent of these blessings and this work. It hinges upon your efforts, your prayers, and your desires. I know that each one of you have a great desire to serve and to grow in love. Continue to awaken to this soul desire and express it with a fervency and dedication that will bring many blessings forth and awakenings and works of love.
 

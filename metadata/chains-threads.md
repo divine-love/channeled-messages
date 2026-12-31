@@ -8,7 +8,7 @@ description: >
   file per thread. Companion to chains-log.md, which holds the rules for the
   chronological per-message evidence. This layer is NOT generated and NOT a
   schema. Nothing here is final.
-last_updated: 2026-12-28
+last_updated: 2026-12-31
 status: working notes only, do not generate from this file
 companion: chains-log.md
 ---
@@ -287,7 +287,7 @@ only stating it.
   procedure and gives the reason for each part: do not confront, because
   "confronting her will not create the effect that you wish but will entrench
   her in her belief"; raise the conditions instead, "if you are channels of
-  love, acceptance, humility and prayer you will assist us in keeping the
+  Love, acceptance, humility and prayer you will assist us in keeping the
   conditions at a higher level"; pray for the person by name and for
   protection around her; and the summary claim, "Judgment does not bring
   resolution, love always does." 2017-10-18-af-goldie touches differing
@@ -699,15 +699,15 @@ only stating it.
   it on disagreement in the circle: a truth is not settled by pressing it on
   another, "For this is not how God works within the soul," but by the soul's
   own answer to God; 2017-09-19-af-samuel gives why people lean on others,
-  "it is the way of mankind to ascribe these gifts of Truth to an individual
+  "it is the way of mankind to ascribe these gifts of truth to an individual
   rather than to ascribe it to God," and the remedy, "You do not seek the
-  Truth from another. You seek the Truth from God"; 2017-09-23-af-faith-nyquist
+  truth from another. You seek the truth from God"; 2017-09-23-af-faith-nyquist
   gives why the test must be the soul's own, since a spiritual truth cannot be
   checked by others' agreement, "an experience with God is intimate and
   personal"; 2017-10-14-af-keea-atta-kem, the spirits only pointing the way,
   "We can only point the way and suggest what is beneficial and at times what
-  is true," with the test left to the seeker, "To test the Truth, to seek the
-  Truth, to know the Truth"; 2018-08-06-af-solomon, "must test the truth in
+  is true," with the test left to the seeker, "To test the truth, to seek the
+  truth, to know the truth"; 2018-08-06-af-solomon, "must test the truth in
   their own way"; 2018-08-27-af-augustine, "Be steadfast with that truth
   that you know from the core of your being";
   2018-10-23-af-andrew, "So you must discern for yourselves, beloved souls,
@@ -737,7 +737,7 @@ only stating it.
   has the mind lead and the soul left in the dark, "When the mind has
   dominance, the desires of the mind and the desires of the flesh are all
   that is attended to. Often the condition of that soul, in that being, is in
-  a place that is not of Light," and says how the soul's longing gets buried,
+  a place that is not of light," and says how the soul's longing gets buried,
   but not that the soul is starved of the Love. 2017-09-26-af-augustine has
   the soul's own knowing buried while the mind leads, "For this consciousness
   is buried deep within the soul," with the mind carrying the soul "into many
@@ -768,7 +768,7 @@ only stating it.
   people rather than the supply of an undertaking, so it is not taken as the
   case that settles the question. 2017-05-19-af-laila tells a new circle
   everything it needs to do, "All you need to do is listen and walk day by day
-  with a desire to be a channel of love," and in the same message says God will
+  with a desire to be a channel of Love," and in the same message says God will
   bring the people, "God will guide those souls who are earnest." Both halves
   are here, but she only says them, and what God gives here is people for a
   circle, not what a piece of work needs, so this message does not settle the
@@ -776,7 +776,7 @@ only stating it.
   world, "A simple prayer, a simple desire, a willingness to be open, to be
   blessed is all that is required." 2017-06-04-af-jesus puts both halves in
   one sentence, "All that is required in your life will come to you" and
-  "every soul must seek Light," but he only says them, and what comes is what
+  "every soul must seek light," but he only says them, and what comes is what
   a life needs, not what a piece of work needs, so this message does not
   settle the question either. 2017-06-06-af-seretta-kem has both halves for a
   piece of work, the Direct Voice project: what the people must do, "Your
@@ -835,7 +835,7 @@ only stating it.
   the circle "creating a beachhead of light in the darkness";
   2017-07-30-af-seretta-kem, the parched lands of the world "flooded with Love";
   and 2017-09-13-af-keea-atta-kem, angels, spirits of Light and willing souls
-  gathering into one force, "all of these forces of Light and harmony are
+  gathering into one force, "all of these forces of light and harmony are
   coming together to salvage and reclaim humanity".
   Mint when a message develops the two-currents framing rather than restating
   it.
@@ -848,7 +848,7 @@ only stating it.
   "it is for you to discover your commonalities of understanding," without
   saying the differences make the Truth fuller. 2017-05-13-af-yogananda, the differences as God's design, "This is how God
   created us all, is it not, with these differences? When we bring them
-  together, we create Truth, beautiful Truth." 2017-08-16-af-confucius calls
+  together, we create truth, beautiful truth." 2017-08-16-af-confucius calls
   the differences "superficial" and still asks that they be loved,
   "appreciate the differences, appreciate the variety of life." 2018-08-01-af-andrew develops
   it from the Celestial Heavens, where those who led "various religions in the

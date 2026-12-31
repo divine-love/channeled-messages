@@ -25,7 +25,7 @@ secondary_subjects:
   - "Prayer & Devotion"
 people: []
 spirits: []
-keywords: ["Earth changes", "imbalance", "harmony", "prayer", "light", "darkness", "service", "awakening", "humanity", "suffering", "wisdom", "God's plan", "channel of love", "salvation of mankind", "truth", "integrity"]
+keywords: ["Earth changes", "imbalance", "harmony", "prayer", "light", "darkness", "service", "awakening", "humanity", "suffering", "wisdom", "God's plan", "channel of Love", "salvation of mankind", "truth", "integrity"]
 questions:
   - "What is causing the imbalance in the world today?"
   - "How do I help heal the world when I feel so small?"
@@ -36,7 +36,7 @@ questions:
   - "How do I pray for people who are lost or suffering?"
   - "Why do so many people prefer illusions over truth?"
   - "How does God plan to bring the world back into harmony?"
-  - "What does it mean to walk as a channel of love in a troubled world?"
+  - "What does it mean to walk as a channel of Love in a troubled world?"
   - "How do I maintain my light when the world feels overwhelming?"
 related_messages:
   - 2015-08-17-af-jesus
@@ -54,7 +54,7 @@ excerpt: >
 collections: ["Awakening Humanity"]
 door: >
   No matter what situation you are in in your life, it is the light that you carry and the light that builds within you that will have the greatest effect
-last_edited: 2026-12-28
+last_edited: 2026-12-31
 ---
 
 Yes, you can see plainly the changes that are happening in your world, how the Earth is imbalanced and needs to come back into balance, back into harmony with the rhythms and cycles that God has created in your world. These conditions will unfortunately intensify, as so many blindly ignore the warnings and the manifestations that have come because humanity has not lived in this world with a sense of love, kindness, respect, wisdom. Beloved souls, God compels you and every soul in this world, to seek to uplift your thinking and to uplift your souls in love. That you may walk the world in peace and harmony, in wisdom and love. What greater thing can you do at this time than to do this; to pray and be close to God, to seek to be in harmony within yourself and at harmony with the world.
@@ -71,7 +71,7 @@ There is so much work to do my beloved souls. So much that needs to be done to a
 
 God will guide you, beloved souls. Within your awakened soul, you will hear and know the Will of God. Within your awakened souls, you will see the road clearly, the road to service, the road towards healing of many and the reclamation of this beloved planet. Yes, there is an endless flow of wisdom that comes from God. As your soul is magnified with His Essence, that wisdom may come to you and may illuminate you and show you the way.
 
-This you must teach, beloved souls. These simple truths, the power of love, the power of God's Love to awaken humanity. For the world needs this Truth more than ever. The suffering continues to multiply, darkness, confusion, pain and violence and all the conditions of the world that conspire to bring greater destruction to this world. The world needs you, beloved souls. The world needs all who are willing to live in the light, to speak the truth, to walk as a channel of love. Though your walk may be gentle and quiet, it is the light that you carry that pushes back the darkness.
+This you must teach, beloved souls. These simple truths, the power of love, the power of God's Love to awaken humanity. For the world needs this Truth more than ever. The suffering continues to multiply, darkness, confusion, pain and violence and all the conditions of the world that conspire to bring greater destruction to this world. The world needs you, beloved souls. The world needs all who are willing to live in the light, to speak the truth, to walk as a channel of Love. Though your walk may be gentle and quiet, it is the light that you carry that pushes back the darkness.
 
 Remember this, beloved souls: no matter what situation you are in in your life, it is your efforts in prayer, your desire to serve, your continued awakening that brings change to this world. Though your overt actions in service are important, remember it is the light that you carry and the light that builds within you that will have the greatest effect and will inform your journey and your service in this world. So, earnest prayer will bring you to that place where you may truly be an instrument of change and light in the world.
 

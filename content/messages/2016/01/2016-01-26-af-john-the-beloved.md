@@ -26,7 +26,7 @@ secondary_subjects:
 people: []
 spirits:
   - jesus
-keywords: ["do not falter", "purpose", "unique gifts", "God's Will", "instrument for change", "channel of love", "world transition", "discernment", "soul faculties", "material worry", "guidance", "angels", "fulfilment", "salvation of mankind"]
+keywords: ["do not falter", "purpose", "unique gifts", "God's Will", "instrument for change", "channel of Love", "world transition", "discernment", "soul faculties", "material worry", "guidance", "angels", "fulfilment", "salvation of mankind"]
 questions:
   - "How do I discover my unique purpose in life?"
   - "How do I stop worrying about money while following a spiritual path?"
@@ -49,7 +49,7 @@ collections: ["Service & Mission", "The Saints & Apostles Speak"]
 essential_teachings: []
 notes: >
   John the Beloved names Jesus as leading the way.
-last_edited: 2026-12-28
+last_edited: 2026-12-31
 ---
 
 God bless you, I am John, known as John the Beloved.

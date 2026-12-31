@@ -26,7 +26,7 @@ secondary_subjects:
   - "Faith & Trust"
 people: []
 spirits: []
-keywords: ["angels", "ask for help", "spiritual attunement", "material world", "distractions", "Divine Love", "river of love", "calling upon angels", "soul awakening", "materialism", "balance", "darkness", "hope", "channel of love", "at-onement", "communion"]
+keywords: ["angels", "ask for help", "spiritual attunement", "material world", "distractions", "Divine Love", "river of love", "calling upon angels", "soul awakening", "materialism", "balance", "darkness", "hope", "channel of Love", "at-onement", "communion"]
 questions:
   - "Can I ask angels for help in my daily spiritual life?"
   - "How do angels assist me in prayer and soul attunement?"
@@ -54,7 +54,7 @@ excerpt: >
 collections: []
 door: >
   None of you can do this alone. Ask for us. Ask for the angels to assist you. Ask for God to continue to open your soul that you may be awakened in love
-last_edited: 2026-10-29
+last_edited: 2026-12-31
 ---
 
 God bless you, I am Keea Atta Kem. Along with your prayers to God, you may call upon us to help you in your efforts to be more spiritually attuned and in a state of higher light and consciousness. As you receive the Divine Love of God, so these conditions that are around you from the world often hamper your efforts in prayers, clouding your desires, distracting you from God. Beloveds, we are here. We wish to assist you in your efforts to be in the light, to adjust your thinking, to adjust your desires and motivations so that you may be in the flow of God's Love, that you may be immersed in this river of Love and feel and know these blessings as real, substantial and beneficial. None of you can do this alone. You must seek the help and assistance that is available to you and which God brings to you so that you may overcome the barriers and the difficulties that are associated with opening your own souls, knowing your own souls in this world that is so materially engaged and difficult to navigate.
@@ -67,7 +67,7 @@ Beloveds, is this what you want for your world, a world of such deprivation, a w
 
 Be strong my beloveds. Seek the Creator. Seek the Source of all love and seek to be in alignment with God's Will and Truth and you will find a journey awaits you that is wondrous, beautiful, powerful and transformative. The power of love, beloveds, awaits your acceptance and the practice of prayer, the journey of awakening, the opening of your souls and the journey towards at-onement with God. All souls seek this, yet few are strong enough in this world to answer this call and be in the flow of His Love.
 
-Beloveds, be strong. Be of great faith and be aligned with God and you will have all the support and guidance and strength required to move in the world as channels of love, instruments of change, souls imbued with great wisdom and understanding of the truth of your existence, the power of God's blessings, the flow of His Love in you and through you. You are needed, beloveds. You are sorrowfully needed in a darkened world.
+Beloveds, be strong. Be of great faith and be aligned with God and you will have all the support and guidance and strength required to move in the world as channels of Love, instruments of change, souls imbued with great wisdom and understanding of the truth of your existence, the power of God's blessings, the flow of His Love in you and through you. You are needed, beloveds. You are sorrowfully needed in a darkened world.
 
 May you hear God's call and answer this call through your prayers, the awakening of the desire of your soul and find your way to this place of communion, of receiving, awakening, knowing and being in the flow of God's Love.
 

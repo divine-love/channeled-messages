@@ -12,9 +12,9 @@ location:
 gathering: ""
 message_type: ["Guidance"]
 description: >
-  A short message in which Confucius tells the circle that the Breath of God
+  A short message in which Confucius tells the circle that the breath of God
   is upon them, and asks them to open to God's healing Touch, in which fear,
-  pain and error dissipate. As His Love flows into their souls, its Light
+  pain and error dissipate. As His Love flows into their souls, its light
   flows out to their loved ones, and all those connected to them are touched
   by their prayers together.
 primary_subjects: "Receiving the Divine Love through Prayer"
@@ -24,7 +24,7 @@ secondary_subjects:
   - "Healing Through Prayer"
 people: []
 spirits: []
-keywords: ["Breath of God", "God's Touch", "healing Love", "fear and pain dissipate", "peace", "communion", "soul opens and flowers", "loved ones", "those connected to you", "Circle of Light", "bonded in Love", "drink deep"]
+keywords: ["breath of God", "God's Touch", "healing Love", "fear and pain dissipate", "peace", "communion", "soul opens and flowers", "loved ones", "those connected to you", "Circle of Light", "bonded in Love", "drink deep"]
 questions:
   - "What does it feel like when God touches my soul?"
   - "Can God's Love take away my fear and pain?"
@@ -41,18 +41,18 @@ notes: ""
 essential_teachings: []
 language: en
 excerpt: >
-  His Love flows into your souls and you are gifted, gifted with this Touch and
-  this Light flows out to your loved ones.
+  His Love flows into your souls and you are gifted, gifted with this touch and
+  this light flows out to your loved ones.
 door: >
   When God touches you, the people you love are touched too.
 collections: ["Healing Path"]
-last_edited: 2026-11-02
+last_edited: 2026-12-31
 ---
 
 Beloved ones, this is Confucius.
 
-The Breath of God is upon you, beloveds. The Breath of God upholds you and carries you into the Light. Open yourselves to God’s Touch, to receive His Healing Love, to bring the peace and the wonderment and the joy that comes with this Deep Touch within your souls, beloveds. Where all fear and pain, all error, dissipates with this Touch of Love.
+The breath of God is upon you, beloveds. The breath of God upholds you and carries you into the light. Open yourselves to God’s Touch, to receive His healing Love, to bring the peace and the wonderment and the joy that comes with this deep touch within your souls, beloveds. Where all fear and pain, all error, dissipates with this touch of Love.
 
-Open yourselves, beloveds. Be uplifted. Be at peace. For God desires for each of His children to know the comfort of His Touch, the power of His Love, the Grace that comes with this communion as your soul opens and flowers to this Great Light and Touch.
+Open yourselves, beloveds. Be uplifted. Be at peace. For God desires for each of His children to know the comfort of His Touch, the power of His Love, the grace that comes with this communion as your soul opens and flowers to this great light and touch.
 
-His Blessings are with you, beloveds. His Love flows into your souls and you are gifted, gifted with this Touch and this Light flows out to your loved ones. All those connected to you are touched by your prayers and efforts together in this Circle of Light. You are bonded together in Love. Drink deep this Great Blessing. Be at peace. God bless you.
+His blessings are with you, beloveds. His Love flows into your souls and you are gifted, gifted with this touch and this light flows out to your loved ones. All those connected to you are touched by your prayers and efforts together in this Circle of Light. You are bonded together in Love. Drink deep this great blessing. Be at peace. God bless you.

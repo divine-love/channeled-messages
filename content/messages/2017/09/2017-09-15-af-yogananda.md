@@ -58,7 +58,7 @@ door: >
   What seems ordinary here would look like paradise to many. Go and see, and
   let the Love you carry speak more powerfully than your words.
 collections: ["Letters from History", "Service & Mission"]
-last_edited: 2026-12-28
+last_edited: 2026-12-31
 ---
 I am Yogananda. I have come to reinforce my guidance that I gave some time ago about travelling in my homeland of India.
 
@@ -66,7 +66,7 @@ You see, you live in a very sheltered place, a country that has vast spaces wher
 
 How blessed you are, my friends, to live as you do. You are doubly blessed because you understand the science of the soul and how the blessings of God can change you, heal you and bring you great joy, where many in my country continue to struggle just to have their material needs met. Yes, there are those who are quite spiritual indeed, but are somewhat restricted by their beliefs and the old traditions of an old culture, whereas in this place you live a very new culture that allows for many differences and possibilities and experimentations. I learned much when I came to this continent and saw the newness of the world that was being created by your brothers and sisters. How I longed to bring that fresh awakening to my brothers and sisters.
 
-So I have urged you to travel to India to bring this awakening, to be a channel of God's Love and Will in the world and for you, too, to see from a different perspective what life is like in other parts of this world, and to learn and grow and have compassion, to know the power of Love wherever you are, to bring teachings and give some manifestation, to show to others, not so much through your words which may indeed be spoken and may indeed be beautiful, but more powerfully through the Love that you express and how you touch another soul with your Love and your acceptance, to be that channel of Love that God has created within your precious soul, to walk in this world, a world that is so different from where you now reside, and to walk with faith and the strength that is required to navigate these conditions.
+So I have urged you to travel to India to bring this awakening, to be a channel of God's Love and Will in the world and for you, too, to see from a different perspective what life is like in other parts of this world, and to learn and grow and have compassion, to know the power of Love wherever you are, to bring teachings and give some manifestation, to show to others, not so much through your words which may indeed be spoken and may indeed be beautiful, but more powerfully through the Love that you express and how you touch another soul with your love and your acceptance, to be that channel of Love that God has created within your precious soul, to walk in this world, a world that is so different from where you now reside, and to walk with faith and the strength that is required to navigate these conditions.
 
 I too was challenged when I came to America, a world so very different from mine and God sustained me. I came to talk of Love, the power of Love, the power of the ancient wisdoms that I had learned. Many benefited from what I had to give and to teach. Now I ask you my friends to give and to teach to those in my country who can benefit from your fresh eyes, your beautiful smiles and your loving attentions upon the humble citizens of my country.
 

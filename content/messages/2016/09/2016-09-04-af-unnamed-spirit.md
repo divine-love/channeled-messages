@@ -24,7 +24,7 @@ secondary_subjects:
   - "Reassurance & Strength"
 people: []
 spirits: ["jesus"]
-keywords: ["blessing", "benediction", "new found light", "eyes of love", "channel of love", "joy", "going out into the world", "seeing others", "peace"]
+keywords: ["blessing", "benediction", "new found light", "eyes of love", "channel of Love", "joy", "going out into the world", "seeing others", "peace"]
 questions:
   - "How do I hold on to what I felt at a retreat once I go home?"
   - "What does it mean to see people with eyes of love?"
@@ -45,7 +45,7 @@ excerpt: >
 door: >
   You have found something of great value. Now look at everyone you meet with it.
 collections: []
-last_edited: 2026-12-28
+last_edited: 2026-12-31
 ---
 
 The Master has blessed each one. Go in peace, my beloveds, and bring this new found light into your lives. See all you meet with eyes of love. Embrace all as a channel of His Love and be filled with joy that you have found, you have found something that is of great, great value and a benefit to your life. God bless you, beloved souls.

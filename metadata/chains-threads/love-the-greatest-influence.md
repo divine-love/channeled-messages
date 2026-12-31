@@ -18,7 +18,7 @@
   outranks them all, "It is Love that is the great influence, far greater than
   anything else, far more powerful in its effects." The others are changed by
   it, "the influence of those outside conditions is changed or neutralized by
-  the power of the Light within you."
+  the power of the light within you."
   Witnesses. 2017-01-16-af-keea-atta-kem, the Love within shaping a life and
   guarding it, "your motives, your aspirations, your actions are all
   influenced by the power of the Love residing within your soul," with

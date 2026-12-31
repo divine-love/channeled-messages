@@ -24,7 +24,7 @@ secondary_subjects:
   - "Teaching the Prayer Practice"
 people: []
 spirits: []
-keywords: ["retreat", "preparation", "trust", "God's Will", "obedience", "faith", "angels", "banquet", "blessing", "abundance", "humility", "at-onement", "surrender", "channel of love"]
+keywords: ["retreat", "preparation", "trust", "God's Will", "obedience", "faith", "angels", "banquet", "blessing", "abundance", "humility", "at-onement", "surrender", "channel of Love"]
 questions:
   - "How do I trust God when I am organizing something important?"
   - "How do I let go of my expectations and trust God's plan?"
@@ -48,7 +48,7 @@ door: >
   What God prepares for a gathering of souls is far greater than what any one
   of them imagined.
 collections: ["The Saints & Apostles Speak"]
-last_edited: 2026-12-28
+last_edited: 2026-12-31
 ---
 
 It is Augustine, your teacher. So you have made your plans and you have looked at all the details, mulled over the scenarios, the possibilities and now it is time for you to have confidence that what you have planned and how you have planned it will be executed in light and harmony. And remember that when the Father opens a door for you to do a task, blessings come on many different levels and in many different ways. And though you may be challenged by certain circumstances, that challenge is an opportunity to allow God to bring His Light and His influence of Love into that condition and situation. And in order to allow this, you must put aside your reticence and fears and have faith that God's Hand will touch all that you do as long as you do so in alignment with God's Will and Love.

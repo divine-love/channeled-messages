@@ -68,7 +68,7 @@
   they can no longer rely upon their sense of power and the exertion of their
   will," and why instruments are needed, "And what will be placed in its
   stead, my beloveds, if there are not the instruments in this world to bring
-  the Truth?"
+  the truth?"
   Objections removed. 2017-06-06-af-seretta-kem clears the belief that the
   suffering the changes bring is sent by God, "God is not cruel, my beloveds.
   God does not bring suffering to others or to you. It is humanity that
@@ -117,7 +117,7 @@
   2017-07-17-af-augustine, the fires outside the window as "a manifestation of
   a lack of Love," with the change beginning in the seeker's "own inner world
   and thus the world around you"; 2017-09-10-af-seretta-kem, the world falling
-  apart to make room for the new, "allowing this new Light, this new harmony,
+  apart to make room for the new, "allowing this new light, this new harmony,
   this new Love to blossom and heal this world"; 2017-10-02-af-tahlia, the
   world pushing back, "Mankind through its efforts to subvert this planet to
   his wishes will be awakening the giant"; 2017-10-04-af-matthew, human

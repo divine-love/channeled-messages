@@ -28,7 +28,7 @@ secondary_subjects:
   - "Cleansing & Expiation"
 people: []
 spirits: []
-keywords: ["prayer", "world healing", "intercession", "truth", "speaking truth", "division", "love", "greed", "abuse", "lack of love", "lost souls", "children", "hungry", "humility", "gentleness", "strength", "channel of love", "dignity", "liberation"]
+keywords: ["prayer", "world healing", "intercession", "truth", "speaking truth", "division", "love", "greed", "abuse", "lack of love", "lost souls", "children", "hungry", "humility", "gentleness", "strength", "channel of Love", "dignity", "liberation"]
 questions:
   - "How do I pray for a world in crisis?"
   - "How do I pray for those who are suffering in the world?"
@@ -59,7 +59,7 @@ excerpt: >
 door: >
   Love is not the soft option. It is the most powerful force in the universe.
 collections: ["Awakening Humanity"]
-last_edited: 2026-12-28
+last_edited: 2026-12-31
 ---
 
 Blessings to you brothers and sisters, I am White Cloud. I have heard your prayers for my brothers and sisters who struggled mightily in this world and for this planet that also struggles to retain its equilibrium and I tell you that those who are resisting and calling out the truth, do so because in their hearts they know the truth and there will be many more in this world who will gather together and speak the truth, and this may cause division in the world but there needs to be a voice crying for truth and love in the world. For too long the world has suffered from the abuses of man, the greed, the inability to love.

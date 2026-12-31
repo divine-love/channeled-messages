@@ -33,7 +33,7 @@
   mind's filters and the soul as the route, "it is the soul that will draw
   you to God, if you listen."
   2017-07-29-af-confucius makes knowing the soul the first step to Truth,
-  "this is the first step in coming to know Truth," because the soul is what
+  "this is the first step in coming to know truth," because the soul is what
   can know God, "For your souls have the capacity to know God in a deep and
   intimate way."
   2017-09-15-af-lotus-blossom puts knowing the soul ahead of knowing how the
@@ -104,7 +104,7 @@
   2017-05-21-af-aekarius, knowing one's own soul asked together with knowing
   its bond with God's, "God desires for you, my beloved souls, to come to know
   your own soul, and as well as this He asks that you come to know the
-  relationship between your soul and God's soul"; 2017-05-21-af-augustine, "to
+  relationship between your soul and God's Soul"; 2017-05-21-af-augustine, "to
   come to know the longings of your souls, to come to know God in this way";
   2017-07-16-af-seretta-kem asks the seekers to know "who you truly are and
   where you are going and why," and to ask for the answer, "Ask your soul,

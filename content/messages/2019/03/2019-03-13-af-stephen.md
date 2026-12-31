@@ -27,7 +27,7 @@ secondary_subjects:
   - "Faith & Trust"
 people: []
 spirits: []
-keywords: ["insight", "dreams", "portents", "visions", "preparation", "coming changes", "channels of love", "soul communication", "destiny", "God's will", "cleansing", "strengthening", "a rock", "stabilizing force", "transformation", "miracles"]
+keywords: ["insight", "dreams", "portents", "visions", "preparation", "coming changes", "channels of Love", "soul communication", "destiny", "God's will", "cleansing", "strengthening", "a rock", "stabilizing force", "transformation", "miracles"]
 questions:
   - "What do dreams and visions mean spiritually?"
   - "Is God trying to communicate with me through my dreams?"
@@ -54,12 +54,12 @@ excerpt: >
 door: >
   The dreams you are tempted to dismiss are God preparing you. When the time to act comes, you will already know.
 collections: ["The Saints & Apostles Speak"]
-last_edited: 2026-10-30
+last_edited: 2026-12-31
 ---
 
 God bless you beloved souls. I am Stephen. You know me as St. Stephen of the Bible. There are many changes coming to your world and to your lives. When you have dreams and portents of what is to come, do not dismiss this, beloved souls, but know that God is communicating to you through your soul and that in this communication comes insights, visions, and things that are to come. Though, yes, your mind may interpret these things in certain ways, there is a kernel of truth.
 
-There is a power to this gift of insight that will inform your future and inform your direction. For God is preparing each of you for the times to come. God is preparing you to step forward as his channels of love and truth in the world. Each one will play their part. Each soul will find the road on which they may trod and express their gifts and bring the truth of God through these gifts and the power of their souls imbued with love.
+There is a power to this gift of insight that will inform your future and inform your direction. For God is preparing each of you for the times to come. God is preparing you to step forward as his channels of Love and truth in the world. Each one will play their part. Each soul will find the road on which they may trod and express their gifts and bring the truth of God through these gifts and the power of their souls imbued with love.
 
 So my beloved children, know that many things are possible. Many blessings and what you may call miracles may come through you given your faith and your dedication to these truths. We who accompany you from our side of life know the potentials of your souls, see the possibilities that are laid before you, and know to some degree the future of this world. We encourage you with our influence and we bring to bear our gifts in order to assist you in this awakening of the soul. Be prepared for ever more experiences such as you have had my son [name-removed] — intense, informative, rich — in the communications from God to you.
 

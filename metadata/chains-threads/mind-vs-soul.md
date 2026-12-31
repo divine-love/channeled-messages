@@ -52,7 +52,7 @@
   soul-knowing arriving as feeling because the whole soul is engaged in it;
   2017-09-23-af-faith-nyquist, how a spiritual truth is known when the mind's
   test, agreement "by the majority," cannot reach it, "through the experience
-  and the opening of awareness of the soul, there comes a Truth that is
+  and the opening of awareness of the soul, there comes a truth that is
   unshakeable within oneself," with "no seeking of corroboration from
   another";
   2017-10-14-af-keea-atta-kem, the soul taking a truth in whole rather than
@@ -179,7 +179,7 @@
   than pass. Section member: 2017-09-15-af-aekarius, the joined person seen
   from inside, "what a dynamic being you become," with the mind working
   better for following the soul, "So the ability of the mind follows in this
-  Light and awakening," and "Nothing is lost." In date order the section reads
+  light and awakening," and "Nothing is lost." In date order the section reads
   as the promise, the expedition, then the arrival.
   Testimony. 2016-11-27-af-james-reid, the claim verified retrospectively by
   a man who spent his Earth life on the mind's side of it, with a usable test
@@ -277,7 +277,7 @@
   2017-06-28-af-augustine, "your souls know and your soul will inform your
   mind";
   2017-07-29-af-confucius, the mind's answers as speculation and the soul's
-  knowing as firm, "Truth that is solid as the ground you have your feet
+  knowing as firm, "truth that is solid as the ground you have your feet
   upon"; 2017-08-02-hm-augustine, the soul's knowing and trusting as something
   to practise daily, "It needs to be activated. It needs to be practised";
   2017-08-07-af-augustine, the soul as knowing what each one needs, "your
@@ -312,7 +312,7 @@
   2017-06-23-af-seretta-kem, the soul bright while the mind holds the old, "it
   is not your souls, for your souls, each one, burns bright in Love. No, my
   beloveds, it is your material mind"; 2017-07-06-af-seretta-kem, "You are in
-  the Light and your minds do not recognize this often";
+  the light and your minds do not recognize this often";
   2017-10-27-af-martin-luther, "your souls continue to shine with this Love
   while your minds stubbornly persist in having control";
   2018-05-12-af-luke, a candidate for promotion, which

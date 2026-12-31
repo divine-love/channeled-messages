@@ -27,7 +27,7 @@ secondary_subjects:
   - "Reassurance & Strength"
 people: []
 spirits: []
-keywords: ["keep the flame burning", "sowing seeds", "God's Will", "circuitous route", "steadfast", "humility", "channel of love", "resistance", "recognition", "perseverance", "prayer presence", "on Earth as it is in Heaven", "service"]
+keywords: ["keep the flame burning", "sowing seeds", "God's Will", "circuitous route", "steadfast", "humility", "channel of Love", "resistance", "recognition", "perseverance", "prayer presence", "on Earth as it is in Heaven", "service"]
 questions:
   - "How do I keep going when I face resistance to doing God's work?"
   - "Does it matter if no one recognizes or acknowledges my spiritual efforts?"
@@ -50,7 +50,7 @@ door: >
 notes: >
   Given in support of the circle's prayer commitment to the World Healing
   Centre (WHC), a place Faith says she lived in her Earth life.
-last_edited: 2026-12-28
+last_edited: 2026-12-31
 ---
 
 My beloved friends, thank you for continuing with your commitment to this venture to bring light to that place where I resided. Thank you that despite the barriers in place and the frustrations that you feel you have continued to listen to God's desire and Will that you support this place in prayer and love, and I am well pleased that you will venture forth to that place to pray together and that you do so gently, with humility but with a firmness and a knowing that what you do there is God's Will. Do not feel ambivalent or hesitant but go there in faith expressing your true soul's desire in God's Will that you pray in that place, that source of light, that you keep the flame burning, for that flame brings a great peace in the world and there will be those who gaze upon you and feel the strength of your commitment and feel the power of the Love that surrounds you and is within you and it will cause them to think, to pause, to wonder, and this is often how God moves in the world in these firm yet subtle ways, the flow of His Will, the flow of His Love, His blessings touch those who are in darkness, there is an awakening, a glimmer, a touch of understanding, and when these seeds are sown there is great potential to bring greater light, to bring truth and Love.

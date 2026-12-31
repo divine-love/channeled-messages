@@ -14,16 +14,16 @@ secondary_subjects:
 description: >
   A short daily prayer of dedication given by Martin Luther within the message
   "Stand Up for Truth". Offered as the words by which a soul asks God to use it
-  as a channel of love, so that He may reach many souls through it that day.
+  as a channel of Love, so that He may reach many souls through it that day.
 language: en
 notes: >
   Appears in the source message in quotation marks, introduced with "This is
   done by saying a prayer each day." Given as the way to "sow the seeds of love
   and truth wherever you go", and followed by the assurance "and this will be
   so." A final full stop is supplied.
-last_edited: 2026-12-28
+last_edited: 2026-12-31
 ---
-Father use me as Your channel of love. Use me so that You may reach out to many souls this day.
+Father use me as Your channel of Love. Use me so that You may reach out to many souls this day.
 
 ---
 *Given by Martin Luther through Al Fike, December 9, 2016. The full message is at [2016-12-09-af-martin-luther](../messages/2016/12/2016-12-09-af-martin-luther.md).*

@@ -107,7 +107,7 @@
   learning "to not judge those who you find different in this world" and to
   let each soul walk its own path;
   2017-05-13-af-yogananda, bias against another's truth, "Do not let your
-  biases get in the way of your acceptance of the Truth";
+  biases get in the way of your acceptance of the truth";
   2017-05-21-af-aekarius, judging others as a sign of not yet accepting
   oneself, "it is because you still cannot accept your own beautiful being in
   perfect love";

@@ -25,7 +25,7 @@ people: []
 spirits: []
 keywords:
   - "prayer circle"
-  - "channel of love"
+  - "channel of Love"
   - "healing"
   - "intercession"
   - "purification"
@@ -38,7 +38,7 @@ questions:
   - "How does praying together as a group benefit those outside the circle?"
   - "How can I become a channel of God's healing for others?"
   - "Can prayer help someone going through grief?"
-  - "What does it mean to be a channel of love in the world?"
+  - "What does it mean to be a channel of Love in the world?"
   - "How do I release my worries and find peace in prayer?"
 related_messages:
   - 2016-11-27-af-confucius
@@ -48,15 +48,15 @@ notes: ""
 essential_teachings: []
 language: en
 excerpt: >
-  You become a powerful channel of love and light in this world, that you pray
+  You become a powerful channel of Love and light in this world, that you pray
   together in this way.
 door: >
   When souls gather to pray, they become more than individuals: a living channel
   through which God's healing flows outward to a grieving world.
 collections: []
-last_edited: 2026-12-09
+last_edited: 2026-12-31
 ---
 
 Beloved souls, God's healing and pure waters of love wash over you at this time, that you may be cleansed of all conditions that are not of the purity and light of God's Love. He holds you close to His Bosom, beloveds. He draws you into the awakening that will open your eyes to His Presence, that will help you to release those things that burden you, that assures you that you are loved.
 
-May you continue to be awakened to God, beloved souls, and carry this light wherever you go. And this light, this blessing, pours from you, through you, from this place to many others, those you love and care for, those who are stricken in grief that you pray for, those who are in deep need. You become a powerful channel of love and light in this world, that you pray together in this way. Beloveds, beautiful souls, bask in the glory of this light, refresh your souls, and release your cares, my beloveds. God is with you. God bless you. Confucius loves you.
+May you continue to be awakened to God, beloved souls, and carry this light wherever you go. And this light, this blessing, pours from you, through you, from this place to many others, those you love and care for, those who are stricken in grief that you pray for, those who are in deep need. You become a powerful channel of Love and light in this world, that you pray together in this way. Beloveds, beautiful souls, bask in the glory of this light, refresh your souls, and release your cares, my beloveds. God is with you. God bless you. Confucius loves you.

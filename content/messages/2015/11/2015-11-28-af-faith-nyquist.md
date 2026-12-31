@@ -21,7 +21,7 @@ secondary_subjects:
   - "Being a Channel of Love"
 people: []
 spirits: []
-keywords: ["prayer", "group prayer", "soul longing", "healing", "change", "simplicity", "faith", "ocean of love", "channels of love", "world healing"]
+keywords: ["prayer", "group prayer", "soul longing", "healing", "change", "simplicity", "faith", "ocean of love", "channels of Love", "world healing"]
 questions:
   - "How does prayer actually change the world and not just the person praying?"
   - "Why is group prayer so much more powerful than praying alone?"
@@ -43,7 +43,7 @@ excerpt: >
 door: >
   No explanation needed. Just longing. Just prayer. Just an ocean of Love waiting for you.
 collections: []
-last_edited: 2026-12-28
+last_edited: 2026-12-31
 ---
 
 Friends, I am Faith and I am so happy to see so many beautiful souls gathered in one place in prayer, to see the light that is generated from your prayers and your longings from the soul. It reaches far into the world of spirit, it reaches far into your world. To have this singleness of purpose, this great longing to bring God's Love and all its power and glory into yourselves in this way brings a change in the world, a change into the conditions of this world and into the world of spirit. It is a powerful thing which has many blessings and benefits not only to you, my beloveds, but to this world and all those connected to you and all those in this world. So much can be accomplished through prayer, through reaching your Heavenly Father, through beseeching your Heavenly Father to receive His Essence within your souls.

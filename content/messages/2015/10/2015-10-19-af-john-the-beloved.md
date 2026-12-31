@@ -26,7 +26,7 @@ secondary_subjects:
   - "Lattice of Light & Global Prayer Network"
 people: []
 spirits: []
-keywords: ["instruments of God", "channel of love", "faith", "unique purpose", "honouring others", "God's garden", "chain of light", "Lattice of Light", "soul gifts", "protection", "service", "alignment", "yearnings", "cascading love"]
+keywords: ["instruments of God", "channel of Love", "faith", "unique purpose", "honouring others", "God's garden", "chain of light", "Lattice of Light", "soul gifts", "protection", "service", "alignment", "yearnings", "cascading love"]
 questions:
   - "How do I become God's instrument of Love in the world?"
   - "How does God carry me along my spiritual path?"
@@ -48,7 +48,7 @@ essential_teachings: []
 door: >
   Becoming a channel of Love is not a destination. It is a continuous unfolding.
 collections: ["The Saints & Apostles Speak"]
-last_edited: 2026-12-28
+last_edited: 2026-12-31
 ---
 
 I am John and I love you. You are enfolded by your Heavenly Father, my beloveds. He carries you in this world and He lifts you above the conditions of this world to that place of light and communion. He lights your way and He meets your every need, my beloveds, and all because you are willing to be open to Him, all because you are prayerful and longing for His Love. And this is given in abundance, this is given in a mighty flow that cascades upon you and over you, through you and within you; it cascades in mighty rivers and waters of Love sweeping you away upon the Path Divine, ever closer to His fountainhead of Love; it carries you and you are upheld.

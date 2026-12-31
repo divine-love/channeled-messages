@@ -27,7 +27,7 @@ secondary_subjects:
   - "Receiving the Divine Love through Prayer"
 people: []
 spirits: []
-keywords: ["God's Touch", "prayer", "ripples", "instruments of God", "channel of love", "loving intention", "Circle of Light", "world change", "flame of love", "guidance", "longing", "no turning back", "touching souls"]
+keywords: ["God's Touch", "prayer", "ripples", "instruments of God", "channel of Love", "loving intention", "Circle of Light", "world change", "flame of love", "guidance", "longing", "no turning back", "touching souls"]
 questions:
   - "Is God working in my life even when I cannot feel it?"
   - "How do my prayers actually change the world?"
@@ -52,7 +52,7 @@ door: >
 collections: ["Service & Mission", "The Saints & Apostles Speak"]
 essential_teachings: []
 notes: ""
-last_edited: 2026-12-28
+last_edited: 2026-12-31
 ---
 
 It is John. So you see how God works in your lives and there are times when God works in ways that are readily perceived, but God is working in your lives every moment, my beloveds. Every moment He touches your life; He leads the way into light; He opens doors, and opportunities. His invitation is always there, my beloveds, to receive His Love, to listen to His voice, to be guided, to be shown the way, and to be embraced fully by your Heavenly Father whose love for you is greater than all the love of the angels, and all the love that you perceive in the world. It is greater, a mighty force in this universe, and in your life. God's Love carries you, embraces you, and keeps you within this light of His Presence.

@@ -21,7 +21,7 @@ secondary_subjects:
   - "Redemption of Humanity"
 people: []
 spirits: []
-keywords: ["preparation", "times coming", "gifts", "soul alignment", "momentum", "revelations", "visions", "transformation", "doors opening", "channels of love"]
+keywords: ["preparation", "times coming", "gifts", "soul alignment", "momentum", "revelations", "visions", "transformation", "doors opening", "channels of Love"]
 questions:
   - "How do I prepare my soul for the work God has waiting for me?"
   - "What does it mean to step forward humbly and let momentum build from there?"
@@ -44,7 +44,7 @@ excerpt: >
 door: >
   One humble step. Then another. The momentum builds and the doors you cannot yet imagine will open.
 collections: ["Letters from History", "Awakening Humanity"]
-last_edited: 2026-12-09
+last_edited: 2026-12-31
 ---
 
 Welcome, brothers and sisters. I am Confucius. We have work to do, do we not, beloved souls? For the world is in deep need and God has great blessings to bestow upon this world. But he needs His channels of Love, His beautiful souls, children who are a part of His Grace and Love, so that this may flow into the world and bring healing, soothe the pain, and vanish the darkness in your world.

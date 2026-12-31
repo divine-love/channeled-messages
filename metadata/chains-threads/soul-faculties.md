@@ -101,11 +101,11 @@
   grows, "you feel waves of insight and emotion, of understanding and
   knowing";
   2017-08-21-af-matthew, feeling as a faculty of the soul, "a soul can feel
-  its understanding, its comprehension of a Truth"; 2017-09-11-af-leytergus,
+  its understanding, its comprehension of a truth"; 2017-09-11-af-leytergus,
   "to discover the mind of your soul"; 2017-09-15-af-aekarius, "the power of
   the soul mind has an innate ability to understand, to see clearly as the
   soul expands in Love"; 2017-09-15-af-lotus-blossom, "Your gifts will open,
-  your understanding will flourish in the Light of an awakened soul";
+  your understanding will flourish in the light of an awakened soul";
   2017-09-16-af-martin-luther, "As you become less affected, your gifts become
   stronger and they are independent of these earthly conditions";
   2017-09-18-af-augustine, "the Divine Love opens those faculties and
@@ -117,7 +117,7 @@
   faculties and gifts of your souls";
   2017-10-14-af-keea-atta-kem, truth known only with the faculty to know it,
   "One must have the faculties within, the perceptions to know and recognize
-  the Truth when it is given";
+  the truth when it is given";
   2017-10-21-af-seretta-kem, "His Love may spark these gifts and potentials to
   life"; 2017-10-31-af-augustine, the soul always speaking, "So much is
   broadcast from your soul and yet so often you miss the cues, the

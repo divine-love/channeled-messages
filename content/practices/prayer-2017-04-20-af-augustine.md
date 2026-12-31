@@ -23,9 +23,9 @@ notes: >
   your Creator and the Love of your Creator, and to say," and followed by
   "This is a great test for each one of you, my beloveds, to release your will
   to the Will of God."
-last_edited: 2026-11-02
+last_edited: 2026-12-31
 ---
-I lay down my will for your Will. I give up those constructs of the mind, ideas and dreams that I have concocted to give me a sense of security and I now embrace the Truth, I now embrace the reality of your beautiful Creation, of your ultimate and wise Will for me, the destiny that I am to walk as a child of God.
+I lay down my will for Your Will. I give up those constructs of the mind, ideas and dreams that I have concocted to give me a sense of security and I now embrace the truth, I now embrace the reality of Your beautiful creation, of Your ultimate and wise Will for me, the destiny that I am to walk as a child of God.
 
 ---
 *Given by Augustine through Al Fike, April 20, 2017. The full message is at [2017-04-20-af-augustine](../messages/2017/04/2017-04-20-af-augustine.md).*

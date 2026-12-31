@@ -30,16 +30,16 @@
   from easy, "It is very simple, my beloveds, but hard to do in a challenging
   world." 2017-09-15-af-lotus-blossom carries it into a healer's learning,
   where the hard knowledge is not thrown away but waits: she is to "start in a
-  simple way," with "the basics, the foundation of Truth, the efforts of
+  simple way," with "the basics, the foundation of truth, the efforts of
   prayer, the knowing that comes with a soul awakened," and God shows the rest
   "in good time." It shows how the complex things come right in a simple life,
   which 2016-08-28-af-faith-nyquist says without showing how.
   Objection removed, that the simple path cannot satisfy the mind, anchor:
   2017-07-30-af-augustine names the objection, that the simple touch leaves
   the mind wanting, "So many find this a simple explanation and this
-  beautiful Touch unsatisfying to their minds, who seek more complex
+  beautiful touch unsatisfying to their minds, who seek more complex
   understandings," and clears it, "The simplicity of this is its power and
-  beauty, for every soul has the capacity to understand this simple Truth."
+  beauty, for every soul has the capacity to understand this simple truth."
   The simple way meets the mind too, "to fulfil the curiosity of your
   minds."
   Witnesses, the claim asserted. 2015-08-15-af-jesus, "merely walk in this

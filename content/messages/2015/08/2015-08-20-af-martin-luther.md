@@ -24,7 +24,7 @@ secondary_subjects:
   - "Unity in Diversity"
 people: []
 spirits: []
-keywords: ["judgment", "love", "diversity", "empty basket", "filled soul", "channel of love", "darkness", "compassion", "touch", "healing", "God's laws", "choice", "flame", "replenishment"]
+keywords: ["judgment", "love", "diversity", "empty basket", "filled soul", "channel of Love", "darkness", "compassion", "touch", "healing", "God's laws", "choice", "flame", "replenishment"]
 questions:
   - "How do I love others without judging them?"
   - "Why does God ask us not to judge others?"
@@ -49,7 +49,7 @@ essential_teachings: []
 door: >
   You cannot give what you do not have. Fill yourself with Love before you try
   to fill others.
-last_edited: 2026-12-28
+last_edited: 2026-12-31
 ---
 
 God bless you, beloved souls, I am Martin Luther and I come to be with you this day to assure you that you all have within your souls a drop of the Father's Love, a touch of His Light. You have received this in your prayers together.

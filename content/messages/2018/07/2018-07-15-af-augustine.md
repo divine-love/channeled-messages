@@ -50,7 +50,7 @@ excerpt: >
 collections: ["Service & Mission", "The Saints & Apostles Speak"]
 door: >
   Any small effort you make, even in prayer, is blessed ten times over by God. This is the generosity of God's Love for you
-last_edited: 2026-12-09
+last_edited: 2026-12-31
 ---
 
 I am your teacher Augustine. All those who commit to doing this work shall receive the blessings and support of the angels. How few there are in this world, who are willing to step forward in this way. How few are prepared to engage in this great task of bringing the truth of God's Love to the world in ways and means that are clear and loving and consistent. How precious are all of you, beloved souls, who have committed your soul to seeking at-onement with God through His Love.
@@ -59,7 +59,7 @@ Any efforts that you may make to be a channel of blessings for others, to bring 
 
 Continue in these efforts beloved souls, and all who wish to serve God in this way will indeed have the blessings of angels by their side. For there is a great effort afoot to bring the conditions of change to this world, that will bring greater light and truth, love and harmony. This must be so. It is important at this time that there is a concerted effort on your part and others, to bring this truth forward.
 
-Your world is in jeopardy. Your world suffers greatly. There is such error and confusion. So much of the energies of mankind are placed upon material efforts, neglecting the balance that is needed for the spiritual to be awakened, the wisdom of your souls to govern your actions. So beloveds, you are asked to be a living example of the power of God's Love within your soul. You work diligently to try to make this a truth within you, to bring the wisdom forth, to walk in light, to be a channel of love. We walk with you as you well know. So much yet to be discovered, so much more wisdom to come forward, and greater love always, to be expressed.
+Your world is in jeopardy. Your world suffers greatly. There is such error and confusion. So much of the energies of mankind are placed upon material efforts, neglecting the balance that is needed for the spiritual to be awakened, the wisdom of your souls to govern your actions. So beloveds, you are asked to be a living example of the power of God's Love within your soul. You work diligently to try to make this a truth within you, to bring the wisdom forth, to walk in light, to be a channel of Love. We walk with you as you well know. So much yet to be discovered, so much more wisdom to come forward, and greater love always, to be expressed.
 
 It is indeed a journey of awakening that comes with each day. You are drawn together in prayer with one another, and discussions and expressions of love. God makes it possible for you to have these times of nurturing together so that you may learn from one another, and grow, and reinforce the bonds of love that are important. For it is in the power of these bonds of love that you share comes the flow, the clarity of light that nurtures you all. For as one steps forward, so you all step forward. As one awakens a little more, so do you all. For this is shared within this great bond and flow of Love.
 

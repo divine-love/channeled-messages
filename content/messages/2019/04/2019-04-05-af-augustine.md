@@ -59,7 +59,7 @@ excerpt: >
 door: >
   Your mind may argue with a message. Your soul already knows where it came from.
 collections: ["The Saints & Apostles Speak"]
-last_edited: 2026-12-28
+last_edited: 2026-12-31
 ---
 
 This instrument need not worry about the accuracy of the messages that are received through him. For the rapport that we have created with this instrument is strong. He is protected as he has wished from all influence that is not of the Celestial. So speaking through any channel, a medium, has its restrictions. For the better part, its blessings are great and there is no need to be concerned for this channel that is serving in love.
@@ -82,7 +82,7 @@ It is the interplay of the human condition amongst you that causes some constern
 
 What does it matter, one soul’s opinion of you, when God loves you so? It is merely a difference of the mind, something that is intransigent and will not last. For in time you will all unite in love and understanding and truth, and see with the clear eyes of the soul how beautiful, how beautiful is your brother your sister, God’s creation all. In your world there is such a tendency to perceive the differences and give them power, where in fact there are far more things that are in common. It is the commonalities that must be stressed, for this is the way of love. Release the differences, all that you carry within yourselves, these judgments, release them. There is no need to be so attuned to that which you find uncomfortable or difficult.
 
-Love your brothers and sisters. Love all who come upon your path. For this is your test, your gift, your blessing, to embrace all who are with you and all who pass by you and all that are in this world and share this gift of life. With a soul filled with the Father’s Love, this is not a difficult task. May you come to know this great experience of joy and love for all. This is the manifestation of this truth, to be experienced and expressed in all ways, through all conditions, pushing aside any barriers or misunderstandings. Be an example of this, beloveds, beautiful souls. Be a channel of love in the world.
+Love your brothers and sisters. Love all who come upon your path. For this is your test, your gift, your blessing, to embrace all who are with you and all who pass by you and all that are in this world and share this gift of life. With a soul filled with the Father’s Love, this is not a difficult task. May you come to know this great experience of joy and love for all. This is the manifestation of this truth, to be experienced and expressed in all ways, through all conditions, pushing aside any barriers or misunderstandings. Be an example of this, beloveds, beautiful souls. Be a channel of Love in the world.
 
 Come to understand yourself above all, to accept yourself above all, to joyfully acknowledge who you are, the beautiful soul that you are. In this way, how can you judge another when you are being of love and acceptance, joy and light? You are given the gift of life as are all who share life with you. This is a joyful thing. This is a beautiful gift. May you all revel in this wonderment that is life and may your time on Earth reflect this joyful experience.
 

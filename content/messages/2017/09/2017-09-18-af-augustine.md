@@ -31,7 +31,7 @@ spirits: []
 keywords: ["lodgment", "circle", "drink deep", "thirst of the soul", "distractions", "material conditions", "discipline", "deep desire", "communion with God", "simple prayer", "faculties of the soul", "quiet place of prayer", "peace that passes all understanding", "healing of the body", "bounty of blessings", "Presence of God"]
 questions:
   - "Why do I feel distracted when I try to pray?"
-  - "Is it difficult to feel God's presence?"
+  - "Is it difficult to feel God's Presence?"
   - "What does praying in a group add to my prayer?"
   - "How do I get past my busy mind when I pray?"
   - "What does God want to give me when I pray?"
@@ -53,7 +53,7 @@ door: >
   Finding God is not so difficult. It takes a focus, a desire, and that
   desire spoken as prayer, and all else follows.
 collections: ["The Saints & Apostles Speak", "Mind & Soul"]
-last_edited: 2026-12-06
+last_edited: 2026-12-31
 ---
 I am your teacher Augustine. May His Love find a lodgment within your souls, each one here, for His Love pours into this room at this time. I would deeply suggest that you open yourselves to receive this gift of Love. For God's Love is everywhere. When you come together in a circle such as this, you draw in intensely this beautiful gift and light and you may drink deep of these waters, quenching the thirst of your soul, beloveds.
 

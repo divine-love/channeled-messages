@@ -28,7 +28,7 @@ secondary_subjects:
   - "Spirit Guides & Angels"
 people: []
 spirits: []
-keywords: ["teaching messages", "the curious", "feed their minds", "nourish their souls", "not overtax the instrument", "patience", "swept up in God's touch", "growing within your souls", "clarity", "soul awareness of God's Will", "opportunities to serve", "truer servants of God", "disciples of the Master Jesus", "new phase of service", "leaders", "held tightly by God", "you will not fail", "a glimpse of what is coming", "beloved daughter"]
+keywords: ["teaching messages", "the curious", "feed their minds", "nourish their souls", "not overtax the instrument", "patience", "swept up in God's Touch", "growing within your souls", "clarity", "soul awareness of God's Will", "opportunities to serve", "truer servants of God", "disciples of the Master Jesus", "new phase of service", "leaders", "held tightly by God", "you will not fail", "a glimpse of what is coming", "beloved daughter"]
 questions:
   - "Why do the angels give teaching messages?"
   - "Why do some people need their minds fed before their souls?"
@@ -52,7 +52,7 @@ door: >
   Whatever comes of what you pray for, reaching for it changes you. You go on
   as a truer servant of God either way.
 collections: ["Service & Mission"]
-last_edited: 2026-12-11
+last_edited: 2026-12-31
 ---
 I am Martin Luther. We will continue in our efforts to bring messages that will teach others as you pray together outside of your Direct Voice circles. There will be messages prolific, for there are still many things which need to be addressed, to teach others. For when this gift of Direct Voice is accomplished you will garner much interest in this world and you must present to those who are curious, who have a deep desire for knowledge and truth. In many cases you must first feed their minds so that they are comfortable to nourish their souls in this way of prayer and so we will give teaching messages as you are together in prayer.
 

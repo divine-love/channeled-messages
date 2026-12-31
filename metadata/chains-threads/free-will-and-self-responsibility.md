@@ -82,7 +82,7 @@
   must be your desire"; 2017-09-20-af-keea-atta-kem, "God waits for you to
   ask, to pray and to seek and to find this communion";
   2017-09-24-af-lotus-blossom, the pain of knowing and not changing, "You will
-  suffer because you resist change and you resist God's Call to change";
+  suffer because you resist change and you resist God's call to change";
   2017-10-27-af-martin-luther, the Love's work sure and its timing the
   seeker's, "the timing of this is reliant upon your own willingness to
   capitulate so that your minds may accept";
@@ -129,12 +129,12 @@
   souls and it then becomes their choice to open their eyes and to see."
   2017-09-26-af-augustine gives the same release as the Law, "You cannot do
   for another," for "it is reliant upon the desire and choice of each
-  individual and your efforts are to teach and exemplify these Truths in your
+  individual and your efforts are to teach and exemplify these truths in your
   own life."
   2017-12-12-af-seretta-kem applies the release to sharing the Truth, "It is
   not your responsibility to ensure that they follow one route or another,
-  merely that you give them the Truth of the Father's Love and demonstrate to
-  them your own Light and understanding."
+  merely that you give them the truth of the Father's Love and demonstrate to
+  them your own light and understanding."
   Fences. Against `free-will-and-gods-plan`: that thread is God's
   orchestration of His plan across generations through willing souls; this one
   is the individual's own will as the pivot of their own healing. The

@@ -19,8 +19,8 @@
   and less until you are indeed firmly with your soul perceptions,
   understanding and knowing";
   2017-07-03-af-andrew gives the rhythm of one step, "accepting more of the
-  Truth, bringing it within you, letting it settle and then expressing this
-  Truth in your lives," and makes even the step that looks like a chasm
+  truth, bringing it within you, letting it settle and then expressing this
+  truth in your lives," and makes even the step that looks like a chasm
   "merely another step upon the road of awakening and soul growth";
   2017-07-09-af-matthew has the going back and forth between the mind and the
   soul wear a path, so the soul is easier to reach each time, "the path
@@ -103,7 +103,7 @@
   2017-08-05-hm-jesus, the new birth reached in small steps for most, "For
   most it is incremental. It is a journey, it is a process";
   2017-08-07-af-augustine, what is not yet seen coming into view bit by bit,
-  "It will come as you incrementally step into the Light";
+  "It will come as you incrementally step into the light";
   2017-08-12-hm-confucius, small changes noticed as they come, "incrementally,
   things are happening within you"; 2017-08-13-af-augustine, a step at a time
   out of the grey, "incrementally rising into the light from that grey fog of

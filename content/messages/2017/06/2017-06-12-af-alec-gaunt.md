@@ -15,7 +15,7 @@ description: >
   Alec Gaunt tells the circle that Seretta Kem now leads their development and
   the Direct Voice work, and shares his own earth-life attempt at the gift.
   Drawn to spirit through Spiritualism, he hoped to join physical manifestation
-  with the Truth of Divine Love and bring the high teachers through by Direct
+  with the truth of Divine Love and bring the high teachers through by Direct
   Voice, but he carried the work almost alone, and his group lacked the soul
   development the gift needs. This circle has much Divine Love in its souls; he
   urges them to study Seretta Kem's messages, keep praying for the Love, and
@@ -57,7 +57,7 @@ door: >
   Wanting the gift was never enough. It waits on the Love in the souls of those
   who would carry it.
 collections: ["Service & Mission"]
-last_edited: 2026-12-28
+last_edited: 2026-12-31
 ---
 
 So you have wanted to hear from your old friend, Alec? I will keep my comments short as you must now realize, Seretta Kem, who is indeed a powerful and very advanced soul, is in charge of your development at this time and of this project. I am with you. I have never left you. I continue to assist you in all of your struggles and advancements and situations in life because as you know we are bonded. I am your brother. I love you dearly. There are many angels who are in the background at this time who are very eager to assist and do so in many ways.

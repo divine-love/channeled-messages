@@ -18,7 +18,7 @@
   Love. Thus you draw to you the angels, you draw to you God's Touch"; and a
   change begins that remakes the person, "you begin a process that changes
   everything within you where your choices become easier and clearer," so
-  that "What began with desire expressed with your choice brings great Light
+  that "What began with desire expressed with your choice brings great light
   and harmony." It also shows the other side, the mind carrying the soul
   "into many experiences and conditions that are not necessarily in harmony
   with the desire of the soul."

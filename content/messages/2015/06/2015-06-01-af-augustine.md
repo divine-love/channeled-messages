@@ -23,7 +23,7 @@ secondary_subjects:
   - "Humility"
 people: []
 spirits: []
-keywords: ["ministry", "titles", "humility", "God's Will", "church", "compliance", "soul progression", "fellowship", "Divine path", "grace", "acceptance", "light", "channel of love"]
+keywords: ["ministry", "titles", "humility", "God's Will", "church", "compliance", "soul progression", "fellowship", "Divine path", "grace", "acceptance", "light", "channel of Love"]
 questions:
   - "How do I serve God within the structures of religion?"
   - "Does having a religious title make me more spiritual?"
@@ -41,7 +41,7 @@ essential_teachings: []
 door: >
   Surrender to God's Will is not defeat. It is the beginning of your true life
 collections: ["The Saints & Apostles Speak"]
-last_edited: 2026-12-28
+last_edited: 2026-12-31
 ---
 
 May His Love find a constant inflowing into your souls. I am Augustine and I have come to make comment upon the efforts of these two precious souls who endeavour to become ministers of their church. For those who see these titles as important, the doors will be opened for these precious souls who seek this title. In this world such things have gravity and importance, while in our world it is the relationship of the soul to its Creator that is of all importance. So there are times when one must comply to the conditions of humanity which demand titles and formal recognition, and I wish to encourage my two precious charges in their efforts to attain these titles.

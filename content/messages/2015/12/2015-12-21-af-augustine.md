@@ -12,7 +12,7 @@ location:
 gathering:
 message_type: ["Guidance"]
 description: >
-  Augustine speaks at Christmas time, encouraging the group to take full advantage of the season's openness in the world to be channels of love. He warns of great and surprising changes coming and calls them to hold firm to their path without compromise, letting love inform every thought, word, and action.
+  Augustine speaks at Christmas time, encouraging the group to take full advantage of the season's openness in the world to be channels of Love. He warns of great and surprising changes coming and calls them to hold firm to their path without compromise, letting love inform every thought, word, and action.
 primary_subjects: "Being a Channel of Love"
 secondary_subjects:
   - "Walking the Divine Path"
@@ -21,9 +21,9 @@ secondary_subjects:
   - "Prayer & Devotion"
 people: []
 spirits: ["jesus"]
-keywords: ["Christmas", "channels of love", "world change", "goodwill", "Jesus", "touchstone", "compromise", "truth", "light"]
+keywords: ["Christmas", "channels of Love", "world change", "goodwill", "Jesus", "touchstone", "compromise", "truth", "light"]
 questions:
-  - "How can I be a more effective channel of love during the Christmas season?"
+  - "How can I be a more effective channel of Love during the Christmas season?"
   - "What did Jesus really come to teach the world?"
   - "How do I hold to my spiritual path without compromise when the world around me is changing?"
   - "How do I let love inform every aspect of my daily life?"
@@ -40,7 +40,7 @@ excerpt: >
 door: >
   The world's heart softens at Christmas. Step in.
 collections: ["The Saints & Apostles Speak"]
-last_edited: 2026-12-28
+last_edited: 2026-12-31
 ---
 
 It is your teacher, Augustine. And you come upon a time of peace and goodwill in your world, celebrating the birth of the Master and this is a time where you, my children, may be channels of Love in great measure as many souls are receptive and open and feeling the power of this condition of Love and light in the world. Continue to be that channel of Love, beloveds, that beautiful channel of Love, to walk in the light. Continue in your prayers and efforts to reach ever higher to that place close to God in the flow of His Love, beloved souls.

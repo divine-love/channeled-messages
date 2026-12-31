@@ -164,7 +164,7 @@
   those old conditions which do you no good," looking toward "the reborn soul
   that is coming within you"; 2017-11-02-af-seretta-kem, the spirits helping
   the cleansing, "we are working with you day and night that you may slough
-  off those conditions that are not conducive to the opening of this Light
+  off those conditions that are not conducive to the opening of this light
   and gift"; 2018-05-28-af-matthew, old pain coming up as the soul opens, "all
   your emotions flood forth and this at times can be overwhelming," and God
   taking the burdens; 2018-06-04-af-augustine, the troubles inside seen and

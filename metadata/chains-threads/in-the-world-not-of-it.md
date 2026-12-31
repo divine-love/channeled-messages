@@ -32,7 +32,7 @@
   creation of God and thus you are ensnared in this reality." So the task
   has two parts that are hard to do at once, "to separate yourselves from
   the illusion, yet to continue to be a part of the flow of humanity as a
-  channel of love." Each soul finds its way "through the maze of the human
+  channel of Love." Each soul finds its way "through the maze of the human
   condition to a place of true connection with God."
   Elaborations, why among people and how it is lived.
   2016-08-11-af-alec-gaunt: Alec says what to do when a talk or a person

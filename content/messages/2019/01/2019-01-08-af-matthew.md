@@ -42,12 +42,12 @@ excerpt: >
 door: >
   The internet can be a thread in the Lattice of Light. Your online prayers are already having their effect.
 collections: ["The Saints & Apostles Speak"]
-last_edited: 2026-12-28
+last_edited: 2026-12-31
 ---
 
 I am Matthew. It is good to see that you are reaching out to one another, seeking connection and coming to build the love bond that is so important, that has its own power and ability to intersperse the light amongst you in this great network and net of light that is being built in your world. Yes, we utilize these machines (internet) and ways of communicating in order to build this great network amongst you and amongst many. It is important that you continue to feed this bond of love, to think of one another, pray for one another and allow the light to flow amongst you so that you will strengthen this Lattice of Light in the world.
 
-In the coming year there will be many challenges and many surprises. Those things that you can imagine that you will be doing in this coming year reflect the will of God at times and at times they do not. For what is of the soul is different from what is of the mind. So, it is in your capacity to understand the knowledge of your soul and the faculties of your soul that will guide you forward in your efforts to serve and to be amongst mankind as a channel of love. Each of you are part of a great plan. Each of you has a role to play. Each of you feels within your heart a sense of purpose, an awakening to new and beautiful avenues of service that will be fuelled by your gifts and the opening of your soul's faculties to serve God.
+In the coming year there will be many challenges and many surprises. Those things that you can imagine that you will be doing in this coming year reflect the will of God at times and at times they do not. For what is of the soul is different from what is of the mind. So, it is in your capacity to understand the knowledge of your soul and the faculties of your soul that will guide you forward in your efforts to serve and to be amongst mankind as a channel of Love. Each of you are part of a great plan. Each of you has a role to play. Each of you feels within your heart a sense of purpose, an awakening to new and beautiful avenues of service that will be fuelled by your gifts and the opening of your soul's faculties to serve God.
 
 Allow these things to flow, beloveds. Allow your hearts to open, your souls to awaken, your love to flow, your faith to increase, your trust in God. So to bring you to that place where you are at ease with each day and the blessings that come, the openings that are made available to that day. For when you are at peace, when you are in a place of deep faith and trust and joy God may use you powerfully and you are not restricting the flow of love or the flow of direction and intention with your minds. Rather, the joy of your souls awaken the many possibilities of God's will and intention in your lives.
 

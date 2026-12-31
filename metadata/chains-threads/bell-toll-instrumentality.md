@@ -71,7 +71,7 @@
   your life unaware," and that this is no lack, "This is not a negative
   thing," since the blessings to others come in that innocence: "Just because
   your mind is not engaged in this work does not mean your soul does not find
-  its mark as a channel of love in the world."
+  its mark as a channel of Love in the world."
   Testimony. 2016-01-28-af-francis-of-assisi offers his own Earth life as
   evidence, a soul seeking God's Love bringing a Light that "rings the bell
   and the bell tolls and the souls have a flicker of awakening and respond."

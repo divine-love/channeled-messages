@@ -26,7 +26,7 @@ secondary_subjects:
   - "Discipleship"
 people: []
 spirits: ["jesus"]
-keywords: ["fear", "ego", "recognition", "reputation", "ministry", "testimony", "speaking truth", "unique story", "embrace", "humility", "simplicity", "natural path", "Divine Path", "words", "love", "channel of love", "credibility", "mission"]
+keywords: ["fear", "ego", "recognition", "reputation", "ministry", "testimony", "speaking truth", "unique story", "embrace", "humility", "simplicity", "natural path", "Divine Path", "words", "love", "channel of Love", "credibility", "mission"]
 questions:
   - "How do I share the truth of Divine Love with others without fear?"
   - "How do I overcome my ego when sharing spiritual truth?"
@@ -62,7 +62,7 @@ excerpt: >
 door: >
   Your unique story of Love is all you need, and your embrace will touch souls your words alone never could.
 collections: ["Service & Mission", "Letters from History"]
-last_edited: 2026-12-28
+last_edited: 2026-12-31
 ---
 
 It is James Padgett. Ah, how provocative is the Divine Love my friends? When this truth came to me I was afraid of it, afraid for my reputation. I wanted to keep it a secret, only letting in those very few that I trusted, only allowing the truth to become known to a very small degree.

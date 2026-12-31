@@ -54,7 +54,7 @@ excerpt: >
 door: >
   The truth is carried in a smile and a gaze as surely as in a sentence.
 collections: ["The Saints & Apostles Speak", "Service & Mission"]
-last_edited: 2026-12-28
+last_edited: 2026-12-31
 ---
 
 It is your teacher Augustine.
@@ -63,7 +63,7 @@ Yes, you will come to meet many kindred spirits. Those whose souls are open to t
 
 Beloved souls, this experience will happen again and again for each one of you as you travel this world and connect with many kindred spirits in this light. Drawn together by the Law of Attraction, by God’s guidance and Will. You will be drawn together and there will be deep within you and deep within the others an acknowledgement of this common spiritual light and love.
 
-And what is it that makes you, my beloveds, a powerful channel of God’s Love? It is because you have a clear understanding of this truth and you acknowledge the power of this wondrous gift of Love and you have a deep desire to share this Love with others. With these motivations and inner soul conditions you create within yourselves a powerful condition of love and a channel of love and this you must nurture each and every day and you must look forward and see the opportunities that lay before you.
+And what is it that makes you, my beloveds, a powerful channel of God’s Love? It is because you have a clear understanding of this truth and you acknowledge the power of this wondrous gift of Love and you have a deep desire to share this Love with others. With these motivations and inner soul conditions you create within yourselves a powerful condition of love and a channel of Love and this you must nurture each and every day and you must look forward and see the opportunities that lay before you.
 
 Receive the guidance that is waiting to be given to you so that you may continue to serve God as His messenger of this precious and beloved truth, whose power has the capability to change the world. You see, my beloveds, you have a great responsibility, a powerful opportunity, a blessed gift of service to spread this truth of God’s Love wherever you go and this is done not just in words but in a smile, a look, a gaze of love, a touch, an embrace. To be with others who hunger and are eager for the blessing of this Love and to connect in many different ways. You bring the bell toll of truth and this bell is heard within the souls whom you are with and excites a desire and brings an opening door.
 

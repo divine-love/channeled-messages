@@ -22,7 +22,7 @@ primary_subjects: "Mind vs Soul Conflict"
 secondary_subjects: ["Knowing God", "Surrender & Trust in God", "Walking the Divine Path"]
 people: []
 spirits: []
-keywords: ["God's Will", "going within", "soul awareness", "still voice", "mind", "depth", "communion", "truth", "gifts", "channel of love", "mental illusions", "soul perception", "effort", "risk"]
+keywords: ["God's Will", "going within", "soul awareness", "still voice", "mind", "depth", "communion", "truth", "gifts", "channel of Love", "mental illusions", "soul perception", "effort", "risk"]
 questions:
   - "How do I know God's Will for my life?"
   - "How do I go within to find the answers I'm seeking?"
@@ -42,7 +42,7 @@ notes: ""
 essential_teachings: []
 door: >
   The answers you are seeking from others are already within you
-last_edited: 2026-12-28
+last_edited: 2026-12-31
 ---
 
 You have all that you require, my beloved friends, to do this work. You have that light within your souls, the Divine Essence burning away, guiding your way. You have the knowledge of the Love and the support of the angels. You have a desire to change this world, to be used in some way, to utilize your gifts, your beings, that channel of Love within you, to bring change to this world for the better, to bring healing and balance and truth. And you have each been given a gift when you attended the gathering that will assist you in this and give you more of what you require to do the Father's Will in this world.

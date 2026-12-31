@@ -23,7 +23,7 @@ secondary_subjects:
   - "Teaching & Sharing the Message"
 people: []
 spirits: []
-keywords: ["farewell", "reunion", "treasure", "sharing truth", "bonds of love", "teaching", "healing", "channel of love", "patience", "transition", "grace", "redeemed"]
+keywords: ["farewell", "reunion", "treasure", "sharing truth", "bonds of love", "teaching", "healing", "channel of Love", "patience", "transition", "grace", "redeemed"]
 questions:
   - "How do I carry and share the spiritual truths I have received?"
   - "How do I be patient with myself during spiritual transitions?"
@@ -46,7 +46,7 @@ excerpt: >
 collections: ["Service & Mission", "The Saints & Apostles Speak"]
 door: >
   Hidden within each lesson is a great door to growing your souls.
-last_edited: 2026-12-28
+last_edited: 2026-12-31
 ---
 
 God bless you, it is your teacher Augustine.

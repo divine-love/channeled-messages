@@ -32,13 +32,13 @@
   stand up, speak the truth," carried to the institutions that deplete the
   world and to prayer for those who confront them;
   2017-09-19-af-samuel gets the speaker ready before anyone asks, since a time
-  is coming when "you will be called upon to recite these Truths in clarity
-  and simplicity," by people who "hunger for these Truths." Each is to work
+  is coming when "you will be called upon to recite these truths in clarity
+  and simplicity," by people who "hunger for these truths." Each is to work
   out what they truly hold, "not that you recite the truth of others," because
   seekers first look for the Truth in a person, and "it is this surety, this
   expression of Love and knowledge that will draw many souls";
   2017-10-30-af-gandhi says what all will understand even where the Love is
-  not taken in, "all will understand your message of Truth and Light
+  not taken in, "all will understand your message of truth and light
   regarding the behaviour of mortals in this world," and how it must be
   brought, "with such forcefulness and yet Love, such humility and yet
   strength, such clarity and yet simplicity so that all will understand,"
@@ -93,11 +93,11 @@
   2017-07-30-af-seretta-kem, the circle to "stand up and declare that
   the time has come for the great flood of Love to arrive";
   2017-09-10-af-paul-of-tarsus, "It is time, my beloveds, to step forward and
-  declare the Truth and the power of Love"; 2017-09-13-af-keea-atta-kem,
-  "So it is for you, my beloveds, to speak the Truth," with what makes people
+  declare the truth and the power of Love"; 2017-09-13-af-keea-atta-kem,
+  "So it is for you, my beloveds, to speak the truth," with what makes people
   listen being the Love grown in the speaker, "as the Love grows within your
   soul, this will bring credibility"; 2017-09-17-af-james-padgett, his own
-  word again, "I was reluctant to share these Truths in an overt way," with
+  word again, "I was reluctant to share these truths in an overt way," with
   the work left to his friends; 2017-09-25-af-matthew, the Truth seen before
   it is taught, "So you must if you are to teach those who are confused";
   2017-09-26-af-augustine, what to say and how, "it is a choice that comes
@@ -138,5 +138,5 @@
   2018-11-05-af-john-wesley gives Jesus' manner as "calm resolution," without
   anger. 2016-12-21-af-alec-gaunt puts both words in one phrase, "gently and
   firmly." 2017-09-19-af-samuel says what the insistence to avoid is: giving
-  the truth "not in insistence, not in judgment that your Truth is higher or
+  the truth "not in insistence, not in judgment that your truth is higher or
   better than another's." Held as a reading to weigh at build, not as settled.

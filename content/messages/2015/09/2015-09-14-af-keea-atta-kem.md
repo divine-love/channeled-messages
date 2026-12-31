@@ -21,7 +21,7 @@ secondary_subjects:
   - "God's Protection & Care"
 people: []
 spirits: []
-keywords: ["gratitude", "open soul", "negativity", "light", "channels of love", "grace", "choice", "soul perception", "joy"]
+keywords: ["gratitude", "open soul", "negativity", "light", "channels of Love", "grace", "choice", "soul perception", "joy"]
 questions:
   - "How does gratitude open the soul to God?"
   - "Can practising gratitude actually change how I experience the world around me?"
@@ -42,7 +42,7 @@ excerpt: >
   A grateful soul is an open soul. When you look at your lives in this way, when you seek the light, when you accentuate all that which is positive in your life, you are closer to God.
 door: >
   A grateful soul is an open soul. It is that simple.
-last_edited: 2026-12-28
+last_edited: 2026-12-31
 ---
 
 A grateful soul is an open soul. When you look at your lives in this way, when you seek the light, when you accentuate all that which is positive in your life, you are closer to God, you are closer to harmony and peace within yourselves. And when the blessing of God's Love clears away all the fear and the error, when you are in that place of gratitude and Love, when you find that deep peace within yourselves, the world changes around you, my beloveds, because you see the world differently, you know the world from a place of soul and Love and perception that comes from the soul.

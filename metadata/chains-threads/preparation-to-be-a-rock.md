@@ -49,7 +49,7 @@
   shredded and collapses, the door will open for you to serve";
   2017-06-06-af-seretta-kem makes all they have lived through the readying,
   "All of your experiences, all of these teachings, all of our messages, all
-  of God's Blessings, this great unfolding of light in your life are a
+  of God's blessings, this great unfolding of light in your life are a
   preparation," gives the rock in so many words, "You must be the rock, my
   beloveds, the rock of comfort, of truth, of love," and tells them not to
   picture what is coming, "Do not let your imaginations give you ideas as to
@@ -58,7 +58,7 @@
   the spirit side;
   2017-06-23-af-seretta-kem sets the rock against the sand, "much of it has
   been built upon sand that will wash away soon. In these preparations you
-  begin to build a new foundation upon the rock of Truth," a foundation built
+  begin to build a new foundation upon the rock of truth," a foundation built
   "within yourself," with the prepared moving "in this world but not of this
   world";
   2017-09-13-af-keea-atta-kem makes the readying God's own
@@ -141,7 +141,7 @@
   ready, "a response to what is coming, that you are preparing yourselves";
   2017-09-23-af-faith-nyquist, the steadiness made of faith, "faith is formed
   within you like a rock, a rock that can be relied upon and is strong and
-  unassailable"; 2017-09-24-af-jesus, "you have a Light within you that shall
+  unassailable"; 2017-09-24-af-jesus, "you have a light within you that shall
   guide you through even the darkened times";
   2017-09-24-af-seretta-kem, the readying done by spirit inside each one, "We
   continue to prepare you, each one, even those who are travelling";
@@ -156,7 +156,7 @@
   with a clear vision," with the season together "a proving ground for what
   you must be like in the times to come"; 2017-10-30-af-gandhi, steadiness
   for those who come seeking, "when you stand up to your brothers and sisters
-  who are crying out for Truth and comfort, that you do not weaken in your
+  who are crying out for truth and comfort, that you do not weaken in your
   stance";
   2018-01-21-af-professor-salyards, "You are being well prepared, my friends,
   to bring this message of Truth in conjunction with the Earth changes that

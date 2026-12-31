@@ -25,7 +25,7 @@ secondary_subjects:
   - "Faith & Trust"
 people: []
 spirits: []
-keywords: ["healing", "gifts opening", "Circles of Light", "channel of love", "sowing seeds", "angel companions", "Divine Essence", "soul faculties", "awakening", "world service", "guidance", "prayer", "wisdom", "hope", "truth"]
+keywords: ["healing", "gifts opening", "Circles of Light", "channel of Love", "sowing seeds", "angel companions", "Divine Essence", "soul faculties", "awakening", "world service", "guidance", "prayer", "wisdom", "hope", "truth"]
 questions:
   - "How does healing open my spiritual gifts?"
   - "How do I sow seeds of truth without forcing them on others?"
@@ -54,10 +54,10 @@ excerpt: >
 collections: ["The Saints & Apostles Speak"]
 door: >
   Allow these gifts that God has given you and will ignite within your soul to expand and be expressed and come awake within you
-last_edited: 2026-12-28
+last_edited: 2026-12-31
 ---
 
-Tis your teacher, Augustine. You have each received deep healings in your time together, healings that will help you in your work to come. Healings that will strengthen your bodies, will open gifts and will give insight and wisdom for the coming years where God will use you as His channels. There is much work to do, my beloveds. There are many opportunities awaiting each one of you. In your areas where you live, and beyond that, great Circles of Light will start to spread out into this world. Each servant of God, a channel of love, will be a part of this ever expanding Light that will come from God, to heal your world, to bring great change to the minds and souls of humanity. Those who are so lost will find some hope and truth and love.
+Tis your teacher, Augustine. You have each received deep healings in your time together, healings that will help you in your work to come. Healings that will strengthen your bodies, will open gifts and will give insight and wisdom for the coming years where God will use you as His channels. There is much work to do, my beloveds. There are many opportunities awaiting each one of you. In your areas where you live, and beyond that, great Circles of Light will start to spread out into this world. Each servant of God, a channel of Love, will be a part of this ever expanding Light that will come from God, to heal your world, to bring great change to the minds and souls of humanity. Those who are so lost will find some hope and truth and love.
 
 God's desire is that each of His children will find Him and come to know Him in their heart of hearts. So you must continue to walk in this world in light, to sow seeds of truth where you can, to be His instruments, willing and with knowledge of what God wishes for you to do. Continue in your prayers and ask that God will guide you and that you will have the capacity to understand and be receptive to His Will, and that the faculties within your souls will continue to grow and open and bring to you wisdom and understanding.
 

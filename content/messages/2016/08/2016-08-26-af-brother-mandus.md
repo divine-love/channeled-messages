@@ -29,7 +29,7 @@ secondary_subjects:
   - "Portals of Light"
 people: []
 spirits: ["jesus"]
-keywords: ["dedicated house", "sanctuary", "welcome", "hospitality", "plain speech", "esoteric religion", "lost and lonely souls", "channel of love", "gifts", "service", "self-love", "acceptance", "beam of light", "network of angels", "give and receive"]
+keywords: ["dedicated house", "sanctuary", "welcome", "hospitality", "plain speech", "esoteric religion", "lost and lonely souls", "channel of Love", "gifts", "service", "self-love", "acceptance", "beam of light", "network of angels", "give and receive"]
 questions:
   - "How should a place of prayer welcome people who walk in off the street?"
   - "Why does explaining my beliefs not seem to help people who are suffering?"
@@ -60,14 +60,14 @@ door: >
   Your esoteric understanding falls at the feet of the person who walked in
   hurting. A simple hello goes further.
 collections: ["Letters from History", "Service & Mission"]
-last_edited: 2026-12-28
+last_edited: 2026-12-31
 ---
 
 Brother Mandus here. How humbling it is for me to follow the presence of the Master in your midst. And it is my wish that the Master Jesus may walk within this place freely and his truths may be taught freely within this building for they are the truths of love and liberation, of exploring and expanding of the soul, of expressing gratitude by bringing healing and peace and comfort to the lost souls in this world. And this is my wish, for this house was dedicated to God and it is to be used in God's service, to whomever may come through this door that a blessing will be given, a greeting, an embrace, that there be respect, that there be humility for the servants of God who come to minister upon the people.
 
 This is my wish, that love be the foundation of this organization, that light be infused in every nook and cranny of this building, that truth be spoken plainly so that all can understand, and that those who come are not intimidated, or turned away but are welcomed and given some nurturance, an embrace, an acknowledgement. For when you are truly a servant of God this is a part of this service, this is a part of love, and to espouse upon the values and understandings of esoteric religions falls at the feet of those who come for nurturance and comfort and healing. It has no effect; it is the power of love, the simplicity of a simple hello, I love you, that reaches the soul, that nurtures the heart, that brings what is needed truly for the lost and lonely souls in this world, and there are many, so very many.
 
-How blessed you all are to know the Touch of God, to know this fellowship, to be strong in this light, this Love. How blessed you are. But for every soul that is blessed in this way they must give of themselves in what way is a part of God's Will in the world. Unique to each individual. As to their gifts so shall they walk in the world. Do not hold back, do not hold back, my friends, but give of your heart. Be a channel of love in the world. Do not judge, but embrace and allow that love to flow freely to all you meet no matter that they express themselves in ways that you find difficult to understand or accept. No, my beloved, beautiful friends, you must accept all. For when this Love resides within you, the message, the transformation, that it brings is to love all and to love yourself completely and when you love yourself completely you cannot but love all in this way.
+How blessed you all are to know the Touch of God, to know this fellowship, to be strong in this light, this Love. How blessed you are. But for every soul that is blessed in this way they must give of themselves in what way is a part of God's Will in the world. Unique to each individual. As to their gifts so shall they walk in the world. Do not hold back, do not hold back, my friends, but give of your heart. Be a channel of Love in the world. Do not judge, but embrace and allow that love to flow freely to all you meet no matter that they express themselves in ways that you find difficult to understand or accept. No, my beloved, beautiful friends, you must accept all. For when this Love resides within you, the message, the transformation, that it brings is to love all and to love yourself completely and when you love yourself completely you cannot but love all in this way.
 
 A goal is set when you receive God's Love, and that is, that your life and your beings may be filled with Love and nothing else but Love.
 

@@ -25,9 +25,9 @@ notes: >
   undeniable." Given in the context of teaching that the soul draws a person
   to God, and that every soul can receive His Essence through a simple prayer
   and the longing already within it.
-last_edited: 2026-11-02
+last_edited: 2026-12-31
 ---
-Dear God, open my soul to the inflowing of Your Divine Essence. I am willing and I desire to receive this Deep Touch from You and I want to know You. I want to know my true self.
+Dear God, open my soul to the inflowing of Your Divine Essence. I am willing and I desire to receive this deep touch from You and I want to know You. I want to know my true self.
 
 ---
 *Given by Luke through Al Fike, March 5, 2017. The full message is at [2017-03-05-af-luke](../messages/2017/03/2017-03-05-af-luke.md).*

@@ -21,7 +21,7 @@ secondary_subjects:
   - "God's Protection & Care"
 people: []
 spirits: []
-keywords: ["channel of love", "encouragement", "wave of light", "connection", "sharing", "uniqueness", "trust", "world transformation", "soul beauty"]
+keywords: ["channel of Love", "encouragement", "wave of light", "connection", "sharing", "uniqueness", "trust", "world transformation", "soul beauty"]
 questions:
   - "What would the world look like if everyone walked in love and trust with one another?"
   - "How do I acknowledge the beauty and uniqueness of every soul I meet?"
@@ -42,7 +42,7 @@ excerpt: >
 door: >
   What if every soul acknowledged every other in their beauty? That is what the world is meant to be.
 collections: []
-last_edited: 2026-12-28
+last_edited: 2026-12-31
 ---
 
 ... and I too wish to add my love and my appreciation for your efforts, beautiful souls, and I want you to know that many surprising turn of events will take place in your lives as you continue on as you do in pursuing God's Love, in exploring the possibilities of being His channel of Love in the world. Yes, you are riding a wonderful wave of light and Love and it will bring you to many beautiful souls and wonderful places and great circles of Love and light in your world. I merely wish to encourage you to carry on in your prayers and efforts, in your desire to connect with one another and to share with one another in loving ways. For how different the world would be if all the peoples of the world were able to do this with one another - trusting in love, giving in love, sharing your thoughts, your efforts, your desires, your light, your gifts, the beauty of your souls. This is what is meant to be, my beautiful children, to walk in the world in this way, to acknowledge every soul in their beauty and their uniqueness, to truly be a channel of Love in the world.

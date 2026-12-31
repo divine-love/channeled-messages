@@ -22,9 +22,9 @@ notes: >
   circle at a Direct Voice sitting, before turning to address them. It is
   Jesus praying for the circle, not words given for them to say. The first
   paragraph is the prayer.
-last_edited: 2026-12-11
+last_edited: 2026-12-31
 ---
-Dear Heavenly Father, may Your great Love settle within the souls of these dear brethren, these beautiful children and that all gifts, small and great, be theirs, all Light beautiful of Your Soul be blessed upon them that they may be protected always, that Your guidance may be clear as You whisper within, that Your Will may be expressed and become truly a part of their will, that there is such harmony between you, and such love abounding and flowing and healing and loving.
+Dear Heavenly Father, may Your great Love settle within the souls of these dear brethren, these beautiful children and that all gifts, small and great, be theirs, all light beautiful of Your Soul be blessed upon them that they may be protected always, that Your guidance may be clear as You whisper within, that Your Will may be expressed and become truly a part of their will, that there is such harmony between you, and such love abounding and flowing and healing and loving.
 
 ---
 *Given by Jesus of Nazareth through Al Fike, October 22, 2017. The full message is at [2017-10-22-af-jesus-2](../messages/2017/10/2017-10-22-af-jesus-2.md).*

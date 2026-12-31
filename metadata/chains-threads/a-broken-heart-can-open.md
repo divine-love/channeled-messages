@@ -6,7 +6,7 @@
   disciples' grief brought them to God. After the crucifixion "they were
   distressed and traumatized by this great loss," and felt that "their
   future had been dashed upon the rocks." He came back to them for a time
-  and gave them hope, "a renewed desire to know the Truth," and then he left
+  and gave them hope, "a renewed desire to know the truth," and then he left
   again. Lost and confused, "they came together in earnest prayer, very
   earnest prayer," and each one cried out to God from "that deep earnestness
   rising from their souls." God answered, "came a great rush in response to

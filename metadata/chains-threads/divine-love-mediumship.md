@@ -93,11 +93,11 @@
   the great and deep biases of any individual"; 2017-09-17-af-helen-padgett,
   the rapport between a spirit and her husband growing as she grew in the
   Love, "As I grew in the Divine Love our rapport and understanding of this
-  Truth grew as well";
+  truth grew as well";
   2017-10-02-af-tahlia, the Love in the soul as what lets the angels come
-  close, "We become closer because the Light in your soul makes this rapport
+  close, "We become closer because the light in your soul makes this rapport
   possible"; 2017-10-22-af-martin-luther, a spirit set to guard the circle,
-  "My role is to maintain the condition of Light around you and around us. I
+  "My role is to maintain the condition of light around you and around us. I
   act as a sort of gatekeeper"; 2017-10-26-af-matthew, the open, joyful
   condition that lets the angels come close, "when the doors and windows are
   open to light and all is welcoming and joyful, it is not difficult to

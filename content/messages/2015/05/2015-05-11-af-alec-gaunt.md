@@ -26,7 +26,7 @@ secondary_subjects:
   - "Law of Love"
 people: []
 spirits: []
-keywords: ["network of light", "Lattice of Light", "global prayer", "God's plan", "salvation of mankind", "loyalty", "prayer", "angels", "protection", "soul growth", "incremental growth", "gifts", "faculties", "channel of love", "timing"]
+keywords: ["network of light", "Lattice of Light", "global prayer", "God's plan", "salvation of mankind", "loyalty", "prayer", "angels", "protection", "soul growth", "incremental growth", "gifts", "faculties", "channel of Love", "timing"]
 questions:
   - "How does praying with others around the world make a difference?"
   - "Is there a global network of souls working together for God?"
@@ -54,7 +54,7 @@ excerpt: >
 collections: []
 door: >
   As one steps forward, you all step forward
-last_edited: 2026-12-28
+last_edited: 2026-12-31
 ---
 
 I am so happy to see you all here, my friends, my family and each precious soul who comes to pray for the Divine Love. And so many of you have been loyal and consistent and I have been with you so very, very often as you have faced life's challenges, as you have gone upon your individual roads seeking truth and seeking your Heavenly Father receiving God's Love within your souls. And you have grown, all of you, in whatever space of time you have taken upon this road, the Love has changed you, has influenced your thinking, and your choices, and the road that you have taken. And we in spirit come to assist you and we are with you often as you face whatever lies upon your path, and we pray for you and help to bring light to surround you and protection to guard you against the negative forces in this world.

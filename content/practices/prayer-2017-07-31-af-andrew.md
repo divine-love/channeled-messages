@@ -22,9 +22,9 @@ notes: >
   as words for the circle to say together. Given in the context of teaching
   that sincere prayer is a longing from the soul rather than a habit of the
   mind.
-last_edited: 2026-11-22
+last_edited: 2026-12-31
 ---
-Father, open my soul to the Inflowing of Your Divine Essence, open my soul.
+Father, open my soul to the inflowing of Your Divine Essence, open my soul.
 
 ---
 *Given by Andrew through Al Fike, July 31, 2017. The full message is at [2017-07-31-af-andrew](../messages/2017/07/2017-07-31-af-andrew.md).*

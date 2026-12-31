@@ -76,7 +76,7 @@
   God arranges everything, "Some believe that God orchestrates all within this
   world. This is error," since "the will of man is powerful and can thwart the
   Will of God to some degree," and God chooses "to allow the laws of His
-  Creation to have their effects." The plan has fixed ends but no fixed route,
+  creation to have their effects." The plan has fixed ends but no fixed route,
   "there is no set plan, but there are set goals."
   Section members. 2016-09-13-af-goldie clears the passivity belief in
   three sentences, "So many sit and wait, thinking that God will make
@@ -89,10 +89,10 @@
   No, my beloveds, a soul chooses to incarnate," the first of "millions upon
   millions of choices a soul makes in its life."
   Reframe, anchor: 2017-09-19-af-samuel turns around the wish to know God's
-  Plan. It is not somewhere else to be found out, "God's Plan for the
+  Plan. It is not somewhere else to be found out, "God's plan for the
   salvation of mankind resides within each one of you as a channel of His
   Love," and where the mind wants the details, he gives the day, "today is the
-  day you are serving God and today is the day that God's Plan will be
+  day you are serving God and today is the day that God's plan will be
   executed in your life. It is that simple." What it asks is "your acceptance
   of the Will of God and your desire to receive His Love in greater abundance
   with each day."

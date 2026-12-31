@@ -38,7 +38,7 @@
   Kingdom within you." 2017-05-11-af-jesus gives the post-crucifixion
   appearances as mechanism rather than miracle, "I transformed my spirit body
   into flesh and walked upon the Earth for some time and spoke with them and
-  told them of the Truth once more," and names what the disciples wrongly
+  told them of the truth once more," and names what the disciples wrongly
   expected of him, placing that misunderstanding at the source rather than in
   later tradition. It sits with the 2018-11-26 statement that he will never
   return in the flesh: the appearances were temporary and purposeful, not a

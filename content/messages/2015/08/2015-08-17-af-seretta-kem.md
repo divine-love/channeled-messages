@@ -24,7 +24,7 @@ secondary_subjects:
   - "Reassurance & Strength"
 people: []
 spirits: []
-keywords: ["healing", "blessing", "permanent", "barriers", "soul progression", "retreat", "unique gift", "channel of love"]
+keywords: ["healing", "blessing", "permanent", "barriers", "soul progression", "retreat", "unique gift", "channel of Love"]
 questions:
   - "Can spiritual gatherings bring permanent healing to the soul?"
   - "Does God give unique healing gifts to each individual soul?"
@@ -45,7 +45,7 @@ door: >
   The effort to gather was itself an act of love, and God answered it with
   a healing uniquely suited to each soul present.
 collections: []
-last_edited: 2026-12-28
+last_edited: 2026-12-31
 ---
 
 It is Seretta Kem. You have each been given a blessing of healing and have been touched by God in a way which will remove certain barriers to your soul's progression. This blessing and healing will have a permanent effect upon your being. It is a gift given for your efforts to come together. A special gift. And for each it is unique, and suited for your particular progression upon the Divine Path and will have its unique effects upon your being.

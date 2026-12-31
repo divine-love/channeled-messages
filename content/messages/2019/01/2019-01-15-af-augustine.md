@@ -41,16 +41,16 @@ excerpt: >
 door: >
   Everyone you walk past today can be blessed. No words required.
 collections: ["Service & Mission", "The Saints & Apostles Speak"]
-last_edited: 2026-12-28
+last_edited: 2026-12-31
 ---
 
 Beloveds, I am your teacher Augustine. God will continue to gather you together, beloved souls. He continues to envelop you and press you to His bosom so that you know that you are not alone, that you are indeed part of this great family of God's children.
 
 As you come close into the light, you will release those things that bring you away from God and you will feel a sense and know, a knowing, that you are with God. You will know His Love as the cornerstone of your life, that which opens many doors of understanding, awakens your soul so that wisdom comes and love and compassion flow to you and through you to many.
 
-Beloved children, you must walk in this world as a channel of love to pour out this light and compassion, strength and wisdom to all those you meet. You may not exchange words, but in your efforts as you walk, many things will flow and touch the souls who you encounter in your life. This ignites a longing within the souls of your brothers and sisters. Your presence, your light can do this and be a blessing for many.
+Beloved children, you must walk in this world as a channel of Love to pour out this light and compassion, strength and wisdom to all those you meet. You may not exchange words, but in your efforts as you walk, many things will flow and touch the souls who you encounter in your life. This ignites a longing within the souls of your brothers and sisters. Your presence, your light can do this and be a blessing for many.
 
-God uses you in this way, beloved souls. Remember this in your busy world that all those you walk by may be blessed. Pray for this and allow this to flow through you. Have love and compassion for all of your brothers and sisters. Spread love and light to all those you meet. It may be a gaze, a touch. It may be many things but with the intention of the soul ignited in love to be God's instruments of light, a channel of love in the world, the possibilities and opportunities are limitless.
+God uses you in this way, beloved souls. Remember this in your busy world that all those you walk by may be blessed. Pray for this and allow this to flow through you. Have love and compassion for all of your brothers and sisters. Spread love and light to all those you meet. It may be a gaze, a touch. It may be many things but with the intention of the soul ignited in love to be God's instruments of light, a channel of Love in the world, the possibilities and opportunities are limitless.
 
 One must walk in faith, be within that highest condition of love and intention, and all else will flow and be orchestrated by your Heavenly Father. Do not limit yourself, beloved souls, but allow the light within you to glow and brighten with each day, and thus, you will fulfil God's Desire to be His children of love and light.
 

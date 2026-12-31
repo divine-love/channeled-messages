@@ -58,7 +58,7 @@ excerpt: >
 door: >
   The pain is not the enemy. It is your soul asking you to look at something you have been unwilling to see.
 collections: []
-last_edited: 2026-12-28
+last_edited: 2026-12-31
 ---
 
 Beloved souls, I am Keea, Keea Atta Kem and I join you in your time of prayer, in your Circle of Light. Beloved son, what a heart-felt and soul-felt prayer you shared to open this circle. God bless you for speaking from your soul.
@@ -75,7 +75,7 @@ On the path of truth, one no longer has the freedom to ignore their true essence
 
 There is fear within the mind, fear that this pain and this turmoil and this suffering will continue but this is not so. It need not take so long. If you are enduring pain beloveds, your minds are insistent upon this. There is a desire within you to understand this from the mind's perspective and to deal with this from the mind's perspective.
 
-You very well know that the soul is different. That which is ready to be released from the soul, requires your courage to look at it straight, with truth. Do not try to mask over any parts of darkness that are ready to be released from you. Go deep; God is there and we are there. This is what is required on the path of truth. You long to be deep channels of love and we long for you to be that as well. Yet, if your mind is determined to resist acknowledging the truth, this shall not be. You limit your ability as a channel of love. You inhibit the beautiful light that is your soul from shining forward in unlimited ways.
+You very well know that the soul is different. That which is ready to be released from the soul, requires your courage to look at it straight, with truth. Do not try to mask over any parts of darkness that are ready to be released from you. Go deep; God is there and we are there. This is what is required on the path of truth. You long to be deep channels of Love and we long for you to be that as well. Yet, if your mind is determined to resist acknowledging the truth, this shall not be. You limit your ability as a channel of Love. You inhibit the beautiful light that is your soul from shining forward in unlimited ways.
 
 So I come today with deep love, compassion, empathy, understanding, and speak truth to you. You are encouraged to walk the path of your soul, to deepen the communion of your soul with God's Soul and to courageously allow these things that hold you back to be shown to you. Bring yourself before God and know that you are in His loving and caring arms, for you are His child. It is in this time when you are in the arms of God, deep healing and deep release and wisdom and these truths shall be shown to you.
 

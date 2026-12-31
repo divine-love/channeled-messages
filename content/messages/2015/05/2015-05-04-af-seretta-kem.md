@@ -20,7 +20,7 @@ secondary_subjects:
   - "Walking the Divine Path"
 people: []
 spirits: []
-keywords: ["healing", "blessing", "reaching higher", "channel of love", "peace", "soul gifts", "Divine Love", "service", "light", "God's Will", "awareness", "progress", "harmony"]
+keywords: ["healing", "blessing", "reaching higher", "channel of Love", "peace", "soul gifts", "Divine Love", "service", "light", "God's Will", "awareness", "progress", "harmony"]
 questions:
   - "How do I know my spiritual efforts are being seen and supported?"
   - "How does God's Love continue to change me over time?"
@@ -42,9 +42,9 @@ excerpt: >
 collections: []
 door: >
   Bless you, beloved souls, who reach eagerly for greater light and service
-last_edited: 2026-12-28
+last_edited: 2026-12-31
 ---
 
-God bless you, this is Seretta Kem. You have each received healing this night and received the Love of God within your souls and I wish to say to you, those who were here for the day that we are very pleased with what you have accomplished and that you have bared your souls to one another and made efforts to reach for something higher. And you have great aspirations, my beloved beautiful souls, to be God's willing channels in the world of Love. And as you so desire this and you reach for the highest, you will be those channels of love, you will bring blessings through you to many, and there will be many opportunities to walk in the world in light, in service, in Love.
+God bless you, this is Seretta Kem. You have each received healing this night and received the Love of God within your souls and I wish to say to you, those who were here for the day that we are very pleased with what you have accomplished and that you have bared your souls to one another and made efforts to reach for something higher. And you have great aspirations, my beloved beautiful souls, to be God's willing channels in the world of Love. And as you so desire this and you reach for the highest, you will be those channels of Love, you will bring blessings through you to many, and there will be many opportunities to walk in the world in light, in service, in Love.
 
 Be at peace my beautiful souls. Be at peace and know that the next steps are easily within your grasp and will flow beautifully in light, in goodness, in harmony with God's Will. Bless you, beloved souls, who reach eagerly for greater light and service. We are always with you in these efforts and you will continue to walk upon the Divine Path, and the Love within you will grow, and the shifting consciousness, awareness of your Heavenly Father and your soul's desires, and your gifts, and the beauty of your beings will continue to progress forward as the Father's Love enters your souls and changes you forever. God bless you, my beloveds, God bless you and good night.

@@ -24,7 +24,7 @@ secondary_subjects:
   - "Soul Awakening"
 people: []
 spirits: []
-keywords: ["new year", "prophecy", "change", "travel", "currency of love", "channel of love", "mission", "awakening", "seekers", "different beliefs", "prayer", "world change", "gifts", "service", "fellowship"]
+keywords: ["new year", "prophecy", "change", "travel", "currency of love", "channel of Love", "mission", "awakening", "seekers", "different beliefs", "prayer", "world change", "gifts", "service", "fellowship"]
 questions:
   - "What might the year ahead hold for me spiritually?"
   - "How do I prepare for unexpected changes in my life?"
@@ -47,7 +47,7 @@ door: >
   asks no passport and speaks every language.
 collections: ["Service & Mission", "Awakening Humanity", "The Saints & Apostles Speak"]
 notes: ""
-last_edited: 2026-12-28
+last_edited: 2026-12-31
 ---
 
 God bless you, beloved souls, I am Matthew and I have come to speak with you about the year that is to come as you mark the passing of each year and this becomes a milestone for what you have accomplished within your own lives and within your own souls, the growth and expansion of the Father's Love and you look ahead for what might be in service, in growth, in changes within your life. And I tell you, my beloveds, there is much change ahead for each one of you, many shifts within your beings, for many of you are on the verge of awakenings, openings, shiftings and understanding much deeper, more fully in your awareness of God's Truth within you, as the Love continues to flow abundantly within your souls, my beloveds. Indeed your eyes begin to open, you begin to bloom in the warmth of God's beautiful Love.

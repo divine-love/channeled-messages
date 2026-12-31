@@ -78,7 +78,7 @@
   change not only to yourselves but to this world," with the effect unseen,
   "the seeds are sown";
   2017-09-27-af-mary has prayer for one's own soul reach others, "as you pray
-  for your own soul, you bring the touch of this Light around you and it
+  for your own soul, you bring the touch of this light around you and it
   grows and spreads to many others";
   2018-08-13-af-seretta-kem asks intercession for the whole suffering world,
   "You must pray for these lost souls. You must pray for the leaders of your

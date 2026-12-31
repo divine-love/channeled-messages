@@ -55,7 +55,7 @@ excerpt: >
 door: >
   What you have become so far is a child barely aware of its surroundings. The awakening has only begun.
 collections: ["The Saints & Apostles Speak"]
-last_edited: 2026-12-05
+last_edited: 2026-12-31
 ---
 
 [Personal to Jeanne]
@@ -64,7 +64,7 @@ Yes, a blessed child of God. We in the Celestial Kingdoms acknowledge her upon t
 
 [End Personal]
 
-We will continue to minister to you all. Each soul here has a desire to serve their brothers and sisters and bring light and be a channel for blessings for many. We will indeed utilize your gifts and beings in many ways, many ways indeed. For God's Will is that each beautiful soul may have an express, a multiplicity of avenues to serve, to bring light. Your gifts, beloved souls, continue to grow and awaken. Yet, in this great journey of life, you have only touched the tip of the iceberg in terms of what you are capable of. So, there is much more, deeper and a fullness of expression that has not yet been reached. Yet, with each effort that you make, each prayer, each time you step forward in love to care for another, to do some service for another, to bring truth to another, to be a channel of love for another, so this opens the door for greater gifts, a depth of expression, a clarity and purpose.
+We will continue to minister to you all. Each soul here has a desire to serve their brothers and sisters and bring light and be a channel for blessings for many. We will indeed utilize your gifts and beings in many ways, many ways indeed. For God's Will is that each beautiful soul may have an express, a multiplicity of avenues to serve, to bring light. Your gifts, beloved souls, continue to grow and awaken. Yet, in this great journey of life, you have only touched the tip of the iceberg in terms of what you are capable of. So, there is much more, deeper and a fullness of expression that has not yet been reached. Yet, with each effort that you make, each prayer, each time you step forward in love to care for another, to do some service for another, to bring truth to another, to be a channel of Love for another, so this opens the door for greater gifts, a depth of expression, a clarity and purpose.
 
 For all of you, there is much more to come in your lives. As times change, so you will see more clearly how you may express yourselves and utilize your gifts for the betterment of humanity. It will come with a fervency, a confidence, a power, a quality of love, compassion that will strike the attention of many. For they will sense within you something that is unusual and powerful and beautiful and be drawn by this, these wondrous expressions of your soul, expressed through your minds and bodies and spirits, illuminating and radiating out through you. So, it is good that you are together in prayer, that you support one another, that you acknowledge one another, acknowledging the beautiful souls that you are, the unique creations of God, the unique expressions that are your true selves.
 

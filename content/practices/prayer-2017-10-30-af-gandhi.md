@@ -21,9 +21,9 @@ notes: >
   Appears in the source message in quotation marks, introduced with "Can you
   put aside those personal desires for your life and say". Given as Gandhi
   asks the Direct Voice circle whether they truly want the work ahead.
-last_edited: 2026-12-12
+last_edited: 2026-12-31
 ---
-Dear Father, I am willing to step forward without fear and without regret, so that I may truly serve you and serve my brothers and sisters in this world.
+Dear Father, I am willing to step forward without fear and without regret, so that I may truly serve You and serve my brothers and sisters in this world.
 
 ---
 *Given by Mahatma Gandhi through Al Fike, October 30, 2017. The full message is at [2017-10-30-af-gandhi](../messages/2017/10/2017-10-30-af-gandhi.md).*

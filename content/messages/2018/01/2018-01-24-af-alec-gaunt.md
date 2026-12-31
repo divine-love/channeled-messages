@@ -25,7 +25,7 @@ secondary_subjects:
   - "Being a Channel of Love"
 people: []
 spirits: []
-keywords: ["threshold", "change", "new life", "timing", "transition", "soul faculties", "gifts", "courage", "bravery", "dynamic life", "surprises", "harmony", "channel of love", "scales", "wisdom"]
+keywords: ["threshold", "change", "new life", "timing", "transition", "soul faculties", "gifts", "courage", "bravery", "dynamic life", "surprises", "harmony", "channel of Love", "scales", "wisdom"]
 questions:
   - "How do I know when I am ready to cross a threshold in my life?"
   - "Why does spiritual growth take so long?"
@@ -52,7 +52,7 @@ excerpt: >
 collections: []
 door: >
   Life conspires to bring growth. It is not stale and static but full of movement and openings
-last_edited: 2026-10-29
+last_edited: 2026-12-31
 ---
 
 Alec here and I am happy to be with you and I have been with you for this whole day and have enjoyed your conversations and your prayers and your desires to be in the highest condition and Light. How beautiful it is to see a group of people who are not so much engaged in the material but in the spiritual. How important this is to take time to discuss and to contemplate and to be within the Light of the spiritual.

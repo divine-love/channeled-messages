@@ -21,7 +21,7 @@ secondary_subjects:
   - "Circle of Light & Prayer Circles"
 people: []
 spirits: []
-keywords: ["Centres of Light", "perseverance", "obstacles", "God's Will", "material mind", "negotiation", "setbacks", "faith", "spirit assistance", "channels of love"]
+keywords: ["Centres of Light", "perseverance", "obstacles", "God's Will", "material mind", "negotiation", "setbacks", "faith", "spirit assistance", "channels of Love"]
 questions:
   - "How do I keep going when my efforts to do God's work face constant obstacles and setbacks?"
   - "How does God's Will eventually prevail even through circuitous and difficult paths?"
@@ -45,7 +45,7 @@ excerpt: >
   walk this road…
 door: >
   God's Will cannot be thwarted. Keep going.
-last_edited: 2026-12-28
+last_edited: 2026-12-31
 ---
 
 Dear God, may You bless these earnest souls who come together from far and wide that have Your Love burning within their souls and desire to be Your channels of Love in this world. Bless them, keep them under Your cloak of protection with Your loving Hand upon each beautiful soul in this circle and may Your peace that passes all understanding be with them as they traverse this world, as they deal with the conditions in this world and help them to shed all that which is not in harmony with Your Love.

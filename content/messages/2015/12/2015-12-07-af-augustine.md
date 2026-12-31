@@ -21,7 +21,7 @@ secondary_subjects:
   - "Walking the Divine Path"
 people: []
 spirits: []
-keywords: ["light", "darkened world", "channel of love", "boldness", "God's child", "prayer", "change", "peace", "service", "carry the light"]
+keywords: ["light", "darkened world", "channel of Love", "boldness", "God's child", "prayer", "change", "peace", "service", "carry the light"]
 questions:
   - "How do I carry my spiritual light into the world?"
   - "How do I walk boldly as a child of God?"
@@ -43,7 +43,7 @@ excerpt: >
 collections: ["The Saints & Apostles Speak"]
 door: >
   Carry it held high with Love and with the sure knowledge that God has touched your souls
-last_edited: 2026-12-28
+last_edited: 2026-12-31
 ---
 
 May God's peace be with you, my beloveds, and may you carry the light that you have received this night into the darkened world, for each of you has prayed for this to bring light to this darkened world and each of you, in your own way, may do so as God's channel of Love as you carry this light within you. Do not hide it, do not forget it, but carry it held high with Love, with the sure knowledge that God has touched your souls deeply with His mighty Hand and Light and Love. And you must carry this high and walk boldly in the world acknowledging that you are a true child of the Heavenly Father and you are loved and a beautiful creation of God.

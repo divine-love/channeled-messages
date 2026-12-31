@@ -25,7 +25,7 @@ secondary_subjects:
   - "Surrender to God's Will"
 people: []
 spirits: []
-keywords: ["instrumentality", "channel of love", "bell toll", "longing", "Living Waters", "at-onement", "free will", "God's Will", "awakening", "beacon", "transformation", "prayer", "agent of change", "instruments of God"]
+keywords: ["instrumentality", "channel of Love", "bell toll", "longing", "Living Waters", "at-onement", "free will", "God's Will", "awakening", "beacon", "transformation", "prayer", "agent of change", "instruments of God"]
 questions:
   - "How can I touch another person's soul just by carrying God's Love within me?"
   - "What does it mean to be an instrument or channel of God's Love?"
@@ -52,7 +52,7 @@ door: >
   you will never meet turn toward the sound.
 collections: ["Service & Mission", "Awakening Humanity"]
 notes: ""
-last_edited: 2026-12-28
+last_edited: 2026-12-31
 ---
 
 God bless you, my children, I am Confucius.

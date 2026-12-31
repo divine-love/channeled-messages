@@ -24,9 +24,9 @@ notes: >
   beloved souls, in ever greater abundance." Given in the context of teaching
   that the inflowing of the Love comes with intense, focused longing rather
   than passive waiting.
-last_edited: 2026-11-01
+last_edited: 2026-12-31
 ---
-Dear God, I wish to be close to you; to know you; to receive this great Love, and to be healed by it; awakened by it.
+Dear God, I wish to be close to You; to know You; to receive this great Love, and to be healed by it; awakened by it.
 
 ---
 *Given by Augustine through Al Fike, January 30, 2017. The full message is at [2017-01-30-af-augustine](../messages/2017/01/2017-01-30-af-augustine.md).*

@@ -54,16 +54,16 @@ essential_teachings: []
 language: en
 excerpt: >
   It begins, you begin, the transformation begins. Be in this world but not of
-  this world, my beloveds. Be God's beautiful channels of love.
+  this world, my beloveds. Be God's beautiful channels of Love.
 door: >
   The circle is the easy part. God can only use you out among those who need you.
 collections: ["The Saints & Apostles Speak", "Mind & Soul", "Service & Mission", "Awakening Humanity"]
-last_edited: 2026-12-28
+last_edited: 2026-12-31
 ---
 
 I doubt you will have trouble hearing my voice today and it is good that you pray for one another to allow the healing energies and the blessings to flow freely amongst yourselves.
 
-Beloved souls, each member of this little circle is precious to God and each has work to do for the Heavenly Father. So, I would urge you not to focus on any individual but to focus on every individual in your circle. Pray for them. Pray for their continued advancement in the Love, that their souls grow and expand in this Love, that their souls awaken in this Love. For it is crucial that each of you who are able, will step forward in the light of service and that their channels as channels of love be developed fully and clearly.
+Beloved souls, each member of this little circle is precious to God and each has work to do for the Heavenly Father. So, I would urge you not to focus on any individual but to focus on every individual in your circle. Pray for them. Pray for their continued advancement in the Love, that their souls grow and expand in this Love, that their souls awaken in this Love. For it is crucial that each of you who are able, will step forward in the light of service and that their channels as channels of Love be developed fully and clearly.
 
 For God has much work to do for those who are willing. This world is in great need of transformation, of healing, of light, and God has set in motion a change agent that will bring about a balancing of the world, a healing of this planet and in so doing He has made His clarion call to those who will listen. Step forth in the world of truth, be in that flow of Love, His Love, take up the challenge. For all about you, even in this precious place, there is a need for healing and truth, goodness and harmony.
 
@@ -89,6 +89,6 @@ This is the power of God’s Love acting within you, my beloveds. It is inevitab
 
 For as you walk in the world a transformed and beautiful soul the manifestations of God’s Love and healing and blessings will be mighty indeed through you and all about you. So we pray for you, my beloveds, many, many angels watch you and watch over you and assist you in whatever way that they can. And there are others in the world who are also being watched and carried and assisted and you will all join together one day in a great movement that cries out for healing of this world.
 
-It begins, you begin, the transformation begins. Be in this world but not of this world, my beloveds. Be God’s beautiful channels of love.
+It begins, you begin, the transformation begins. Be in this world but not of this world, my beloveds. Be God’s beautiful channels of Love.
 
 God bless you, your teacher Augustine loves you and I am with you, never to leave always to love. God bless you.

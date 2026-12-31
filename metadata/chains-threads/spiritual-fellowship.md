@@ -12,7 +12,7 @@
   Elaborations, what fellowship gives. 2014-12-15-af-mary has God care for
   each seeker through the others in the circle, "God is caring for you
   through your beloved friends who pray with you for the Love," each one "a
-  channel of love for the other," and the others holding up the one who
+  channel of Love for the other," and the others holding up the one who
   falters. 2016-11-28-af-luke states the exchange
   as an obligation running both ways, at the moment a circle is being formed,
   "each of you has something to give to your brothers and sisters here and
@@ -29,7 +29,7 @@
   perception claim a reason, each mind's lens being its own, "though these
   images that come forth in you, may be somewhat different, for the lens of
   your mind is unique, they come together in a beautiful tapestry, making a
-  great and wondrous picture of Truth," with the practice of "comparing your
+  great and wondrous picture of truth," with the practice of "comparing your
   wisdom, your knowledge, your inspiration." 2017-08-21-af-matthew gives the
   practice, first the sharing, "It is important to teach this my beloveds, to
   share in this experience together in prayer, to speak of your feelings, to
@@ -48,7 +48,7 @@
   and each adds to "the whole"; the views differ because each mind reads
   things its own way, so the truth is settled by what the circle receives in
   prayer together, "It is the experience of receiving this blessing together
-  that affirms the Truth."
+  that affirms the truth."
   2017-11-01-af-seretta-kem adds what one seeker gives another by saying the
   beauty they see in them, "This is so important that you express what you
   see, the beauty within one another," since the words can heal, "the power
@@ -111,7 +111,7 @@
   because your souls draw you together to reinforce this new awakening";
   2016-12-10-af-andrew, what the bond gives after the gathering ends, "With
   this bond between your souls you now have access to more powerful channels
-  of love to support you";
+  of Love to support you";
   2017-01-02-af-jesus, the bond as a shared experience of the Love, "you are
   forever bonded in this Love for you are each touched deeply in this way";
   2017-02-12-af-augustine, a gathering held by the felt blessing across

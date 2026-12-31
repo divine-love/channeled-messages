@@ -25,7 +25,7 @@ secondary_subjects:
   - "Teaching & Sharing the Message"
 people: []
 spirits: []
-keywords: ["Circles of Light", "purpose", "unique path", "faith", "stepping forward", "miracles", "simplicity of truth", "humility", "integrity", "God's timing", "soul gifts", "channel of love", "truth", "guidance"]
+keywords: ["Circles of Light", "purpose", "unique path", "faith", "stepping forward", "miracles", "simplicity of truth", "humility", "integrity", "God's timing", "soul gifts", "channel of Love", "truth", "guidance"]
 questions:
   - "How do I start a Circle of Light in my community?"
   - "How do I create a prayer group in my home?"
@@ -49,7 +49,7 @@ excerpt: >
   always been powerful in its simplicity.
 door: >
   Every city, every town, every home can become a point of light in the world.
-last_edited: 2026-12-28
+last_edited: 2026-12-31
 ---
 
 Beloved brothers and sisters upon the Path Divine, I am Confucius and I come to tell you that the angels weep in joy at your efforts and your willingness to love one another, to bring this light to the world. And you have each journeyed far, journeyed far within yourselves and shall continue on this journey for all eternity to come to know yourselves in the grace of our Father's Love.

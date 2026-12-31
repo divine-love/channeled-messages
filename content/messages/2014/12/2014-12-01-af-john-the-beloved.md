@@ -20,7 +20,7 @@ secondary_subjects:
   - "Circle of Light & Prayer Circles"
 people: []
 spirits: []
-keywords: ["prayer", "yearning", "soul longing", "fellowship", "prayer circle", "light", "faith", "humility", "service", "God's Will", "channel of love", "self-love", "guidance", "Divine Love"]
+keywords: ["prayer", "yearning", "soul longing", "fellowship", "prayer circle", "light", "faith", "humility", "service", "God's Will", "channel of Love", "self-love", "guidance", "Divine Love"]
 questions:
   - "How do I express my soul's longing to God?"
   - "Why is it important to pray together in a group?"
@@ -39,7 +39,7 @@ essential_teachings: []
 door: >
   Your longing is already a prayer and God hears it before you find the words
 collections: ["The Saints & Apostles Speak"]
-last_edited: 2026-12-28
+last_edited: 2026-12-31
 ---
 
 God bless you, beloved souls, who come together in prayer, who come together because they desire fellowship, who come because their souls yearn for the Love of God. And in this yearning, you all express yourselves to God and create a light amongst you that is powerful and beautiful as God responds to your prayers, your soul longings and bring you fully into His Presence. Beloved souls, can you see how precious is this circle and how rare this is for mortals to come together in this way with this purity of intention, with this soul desire?
@@ -50,7 +50,7 @@ You have learned great lessons, my children. You have sought to grow within your
 
 May you walk with surety, peace and joy. This will come, the surety will come and you are already drawn within your souls, it awaits your acknowledgement, it awaits for you to put aside your resistance, your suspicions and to accept God's Will and accept the burning light within you.
 
-It will come. It is indeed part of you and at times you do acknowledge it. There will be a time in your life this will be the predominant motivation and consciousness within you, the desires of your souls and to know God's Will and for that channel of love within you to be a mighty river flowing through you to the world. This is the power of God's Love. This is the healing of God's Love. This is the wisdom of God's Love. And it is the truth that burns within you that will clear away all of the obstacles, doubts and the distorted perceptions.
+It will come. It is indeed part of you and at times you do acknowledge it. There will be a time in your life this will be the predominant motivation and consciousness within you, the desires of your souls and to know God's Will and for that channel of Love within you to be a mighty river flowing through you to the world. This is the power of God's Love. This is the healing of God's Love. This is the wisdom of God's Love. And it is the truth that burns within you that will clear away all of the obstacles, doubts and the distorted perceptions.
 
 Bless you, my beloveds, bless you. I am John and I love you. I love you.
 

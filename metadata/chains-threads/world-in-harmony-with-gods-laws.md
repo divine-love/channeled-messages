@@ -19,7 +19,7 @@
   brought down "to make way for something that is in alignment with God's
   Laws of Creation"; 2017-09-25-af-matthew joins the change in one person to
   the change in the world, the merging of soul and mind "that will give rise
-  to a new world, a new reality, one that is in harmony with God's Laws";
+  to a new world, a new reality, one that is in harmony with God's laws";
   2017-10-02-af-tahlia says why the old ways lasted and why they now end, God
   "bringing this world back to harmony, correcting the imbalances," and the
   old ways, "allowed to flourish because God gives the gift of free will,"
@@ -42,9 +42,9 @@
   choose it, and God letting them choose, "Yet God continues to allow humanity
   to choose their fate, to choose the conditions of their lives," for "He
   does not insist, but He does invite and attempt to inspire every soul to
-  seek Light"; 2017-10-04-af-matthew, the choice before humanity, "Will they
-  build a world of light through their relationship with the Source of All
-  Light, the Heavenly Father, or will they continue to be insistent upon their
+  seek light"; 2017-10-04-af-matthew, the choice before humanity, "Will they
+  build a world of light through their relationship with the Source of all
+  light, the Heavenly Father, or will they continue to be insistent upon their
   own power"; 2017-10-24-af-seretta-kem, a glimpse of the world once harmony
   comes, "There will be symmetry in the world," with "a life of peace and
   prosperity" for "those generations to come"; 2017-10-27-af-martin-luther,

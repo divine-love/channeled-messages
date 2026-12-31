@@ -25,7 +25,7 @@ secondary_subjects:
   - "Unique Soul Gifts"
 people: []
 spirits: []
-keywords: ["healing", "world", "creation", "beauty", "creativity", "harmony", "balance", "creatures", "disruptions", "Earth changes", "God's handiwork", "channels of love", "soul faculties", "garden"]
+keywords: ["healing", "world", "creation", "beauty", "creativity", "harmony", "balance", "creatures", "disruptions", "Earth changes", "God's handiwork", "channels of Love", "soul faculties", "garden"]
 questions:
   - "How do I bring healing and beauty into the world?"
   - "What is God's plan for healing the Earth?"
@@ -49,7 +49,7 @@ door: >
   The world is not beyond healing, but it needs souls willing to be
   instruments of that healing.
 collections: ["The Saints & Apostles Speak"]
-last_edited: 2026-12-28
+last_edited: 2026-12-31
 ---
 
 It is Francis of Assisi and I was with this instrument in the garden and we enjoyed some moments together in the sunlight surrounded by God's beautiful creation and his beautiful creations which he has made in his place of residence.

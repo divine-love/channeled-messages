@@ -13,7 +13,7 @@ receive His Divine Love, at any time. You can do it right now.
 3. Reach out to God with your feelings. With the sincere and earnest desire of your heart, ask for His Love, the way you would wish for something you desperately want. Ask as though you were standing before Him, with His loving gaze upon you. His Love can heal every wound, every hurt, and every bit of pain within your soul.
 4. Let your longing do the asking. You don't need words; your heartsong is enough. As @spirit[Keea Atta Kem] says in her message about @message[2018-07-30-af-keea-atta-kem], "It is not so much the words of a prayer that are important, but the feelings and longings that come with it as this truly reaches God." If you would like words, use your own, or these from @spirit[Augustine]:
 
-   *"Dear God, I wish to be close to you; to know you; to receive this great Love, and to be healed by it; awakened by it."*
+   *"Dear God, I wish to be close to You; to know You; to receive this great Love, and to be healed by it; awakened by it."*
 
 5. Stay a few quiet minutes, open to receive.
 6. Come back to it each day.
@@ -33,7 +33,7 @@ receive His Divine Love, at any time. You can do it right now.
 >
 > **If you are not sure God is there**
 >
-> *"Father let me know of your Existence, of your Love, open my soul to the inflowing of your Divine Essence, help me to change, to come into more harmony, to be at peace."*
+> *"Father let me know of Your existence, of Your Love, open my soul to the inflowing of Your Divine Essence, help me to change, to come into more harmony, to be at peace."*
 >
 > From @spirit[Augustine], in @message[2017-05-21-af-augustine]
 >
@@ -45,7 +45,7 @@ receive His Divine Love, at any time. You can do it right now.
 >
 > **If you want only a few words**
 >
-> *"Father, open my soul to the Inflowing of Your Divine Essence, open my soul."*
+> *"Father, open my soul to the inflowing of Your Divine Essence, open my soul."*
 >
 > From @spirit[Andrew], in @message[2017-07-31-af-andrew]
 

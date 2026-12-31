@@ -25,7 +25,7 @@ secondary_subjects:
   - "Teaching & Sharing the Message"
 people: []
 spirits: []
-keywords: ["preparation", "unique gifts", "retreat", "inspiration", "testimony", "voice", "Divine Path", "self-love", "true self", "channel of love", "bond of love", "soul discovery", "confidence", "treasure"]
+keywords: ["preparation", "unique gifts", "retreat", "inspiration", "testimony", "voice", "Divine Path", "self-love", "true self", "channel of Love", "bond of love", "soul discovery", "confidence", "treasure"]
 questions:
   - "What unique gift do I have to offer others on the spiritual path?"
   - "How do I discover my own spiritual gifts?"
@@ -50,7 +50,7 @@ excerpt: >
 collections: ["The Saints & Apostles Speak"]
 door: >
   What do I have to give to others that is uniquely from me and my experience upon the Divine Path?
-last_edited: 2026-12-28
+last_edited: 2026-12-31
 ---
 
 Each of you is being prepared, and in this preparation, and as you continue to beseech your Heavenly Father to receive His Love in these coming months before you gather the souls together, you will each be able to give those whom you have gathered a gift, a gift that is uniquely from you to them, a gift of inspiration, of clarity, of truth all in the flow of God's Love. When you are in your prayers and when you come together think of this, my beloveds, what do I have to give to the others that is uniquely from me and my experience upon the Divine Path? What are my gifts? What is my voice to express God's Truth in loving and profound ways? And how can I demonstrate to others my journey, my walk upon this path that will give comfort and Love and acceptance to those whom I am embracing as they come together under one roof?

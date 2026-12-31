@@ -25,7 +25,7 @@ secondary_subjects:
   - "Lattice of Light & Global Prayer Network"
 people: []
 spirits: []
-keywords: ["Circles of Light", "group prayer", "healing", "outreach", "love", "warmth", "lost souls", "channel of love"]
+keywords: ["Circles of Light", "group prayer", "healing", "outreach", "love", "warmth", "lost souls", "channel of Love"]
 questions:
   - "How do I start a prayer circle in my community?"
   - "Does praying as a group really make a difference compared to praying alone?"
@@ -52,7 +52,7 @@ door: >
 collections:
   - "Service & Mission"
   - "Awakening Humanity"
-last_edited: 2026-12-28
+last_edited: 2026-12-31
 ---
 
 Beloved, beautiful souls, I am Confucius. You did indeed come together to give healing to the world and healing to yourselves. And it was demonstrated to you the power of group prayer and the wonderment of this blessing that came through you for the world. Much was accomplished in this effort that you made together and some of you felt the power of it and perceived its beauty.

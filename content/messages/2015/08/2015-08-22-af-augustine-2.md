@@ -28,7 +28,7 @@ secondary_subjects:
   - "Laws of Creation"
 people: []
 spirits: []
-keywords: ["soul encrustations", "group prayer", "Path Divine", "at-onement", "world changes", "climate", "prophecy", "earthquakes", "rising seas", "channel of love", "gifts"]
+keywords: ["soul encrustations", "group prayer", "Path Divine", "at-onement", "world changes", "climate", "prophecy", "earthquakes", "rising seas", "channel of Love", "gifts"]
 questions:
   - "What does the path of Divine Love do to the soul over time?"
   - "Why is group prayer so much more powerful than praying alone?"
@@ -57,7 +57,7 @@ collections:
   - "Two Paths"
   - "Awakening Humanity"
   - "The Saints & Apostles Speak"
-last_edited: 2026-12-28
+last_edited: 2026-12-31
 ---
 
 God bless you, my beloved souls, it is Augustine, your teacher, and I promised you some commentary on the changes in the world and the changes within your souls, so I shall begin.

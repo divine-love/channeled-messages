@@ -26,7 +26,7 @@ secondary_subjects:
   - "Self-Love & Acceptance"
 people: []
 spirits: []
-keywords: ["two selves", "soul", "material mind", "human condition", "soul consciousness", "Divine Love", "Earth changes", "choice", "self-love", "channel of love", "preparation", "strength", "light", "transformation"]
+keywords: ["two selves", "soul", "material mind", "human condition", "soul consciousness", "Divine Love", "Earth changes", "choice", "self-love", "channel of Love", "preparation", "strength", "light", "transformation"]
 questions:
   - "What are the two selves within me, the soul and the mind?"
   - "How do I bring my soul into greater alignment with my daily consciousness?"
@@ -53,7 +53,7 @@ excerpt: >
 collections: ["Mind & Soul", "The Saints & Apostles Speak"]
 door: >
   Do you recognize your two selves, the one which is human and the one which is your soul?
-last_edited: 2026-12-28
+last_edited: 2026-12-31
 ---
 
 Do you recognize your two selves, the one which is human and the one which is your soul? When you are born these two selves are distinct, and as you grow in this world most of humanity develops the human qualities, the natural love, the mind, the appetites of the flesh. And these become hardened within yourselves, a steady and great influence upon your being. Yet you have come together to develop your souls, to seek the ascension of your souls within you by receiving God's Love and abundance, by making your relationship with God the first and foremost part of yourselves, and this is what we who are with you in Love and support continue to encourage you to do. We walk with you each day. We are with you in your prayers. We pray for you and we make our efforts to support and teach you.

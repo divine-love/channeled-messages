@@ -101,9 +101,9 @@
   or soul out of order "there is no possibility to have this gift come to the
   fore";
   2017-11-02-af-jesus makes the gift one of many, "but one blessing amongst
-  many," with speaking, healing and hearing "the Voice of God in you" beside
+  many," with speaking, healing and hearing "the voice of God in you" beside
   it, all growing as the circle gives itself to God's Will, "As you continue
-  to commit deeply with the Will of God, so these Truths, these gifts and His
+  to commit deeply with the Will of God, so these truths, these gifts and His
   Love shall be expressed in ever deeper measure with each one of you";
   2017-11-02-af-seretta-kem has the gift wait on a bond with the spirits who
   will speak through it, "it is important that you establish these bonds
@@ -174,12 +174,12 @@
   keeps praying together, "as you continue to pray and sincerely come together
   in love and harmony"; 2017-09-19-af-samuel, the Truth made ready before the
   gift draws people, "when the manifestations come forth that are planned,
-  many will be curious, many will seek to know how you received these Truths";
+  many will be curious, many will seek to know how you received these truths";
   2017-09-24-af-jesus, the gift promised and its condition named, "I shall
   speak through the mediums for Direct Voice," and "you must pray hard and
   seek to be ever closer to God so these gifts may manifest through you";
   2017-09-24-af-seretta-kem, the gift waiting on lives that match the Truth,
-  "if you are to be an ambassador of this Truth, you must live accordingly";
+  "if you are to be an ambassador of this truth, you must live accordingly";
   2017-10-02-af-tahlia, the gifts coming as the circle grows in harmony with
   God, "There will be many manifestations when you are in alignment with God's
   Will"; 2017-10-18-af-goldie, the goals reached through joy, "With the joy in

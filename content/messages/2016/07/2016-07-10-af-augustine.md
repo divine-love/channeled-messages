@@ -28,7 +28,7 @@ secondary_subjects:
   - "Natural Love Path vs Divine Love Path"
 people: []
 spirits: []
-keywords: ["yearning soul", "curious mind", "faith", "vulnerability", "armour", "longing", "at-onement", "soul perceptions", "mind dominance", "choice", "two paths", "religion", "materialism", "skepticism", "soul faculties", "Law of desire"]
+keywords: ["yearning soul", "curious mind", "faith", "vulnerability", "armour", "longing", "at-onement", "soul perceptions", "mind dominance", "choice", "two paths", "religion", "materialism", "skepticism", "soul faculties", "Law of Desire"]
 questions:
   - "Why does the mind get in the way of spiritual growth?"
   - "What is the difference between a yearning soul and a curious mind?"

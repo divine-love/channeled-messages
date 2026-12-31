@@ -14,7 +14,7 @@ message_type: ["Guidance"]
 description: >
   Confucius, speaking on behalf of many angels who wish to address the circle,
   announces that the time is approaching when years of prayer and soul longing
-  will open many doors of opportunity to bring Light, Truth, Peace, and Love to a
+  will open many doors of opportunity to bring light, truth, peace, and Love to a
   world in desperate need - with the entire Celestial Kingdom watching and ready
   to guide and support each willing instrument.
 primary_subjects: "Readiness & Spiritual Maturity"
@@ -24,7 +24,7 @@ secondary_subjects:
   - "Confidence in the Path"
 people: []
 spirits: []
-keywords: ["time approaches", "many angels", "doors opening", "Celestial Kingdom", "instruments", "gifts", "guidance", "lost souls", "Light", "Truth", "mission", "prophecy", "prayer", "soul longing"]
+keywords: ["time approaches", "many angels", "doors opening", "Celestial Kingdom", "instruments", "gifts", "guidance", "lost souls", "light", "truth", "mission", "prophecy", "prayer", "soul longing"]
 questions:
   - "How does God open doors for me in spiritual service?"
   - "How do I know when God is calling me to step forward in my mission?"
@@ -42,18 +42,18 @@ essential_teachings: []
 language: en
 excerpt: >
   Yes, the time approaches where God will guide you through to a place where many
-  doors will open, many opportunities to speak and to love, to bring Light and
-  Peace.
+  doors will open, many opportunities to speak and to love, to bring light and
+  peace.
 collections: ["Awakening Humanity"]
 door: >
   All those years of prayer are about to open doors you have not yet imagined.
-last_edited: 2026-12-28
+last_edited: 2026-12-31
 ---
 
 There are many angels who wish to speak to you, my beloveds. The time approaches when you will bring forth many blessings and truths to this world. All of those years of prayers, of coming together with the longing of the soul will open up these doors as God continues to bless you within your soul, beloveds, and helps you to see beyond the limitations of your minds to know the great gifts of your soul.
 
-Yes, the time approaches where God will guide you through to a place where many doors will open, many opportunities to speak and to love, to bring Light and Peace.
+Yes, the time approaches where God will guide you through to a place where many doors will open, many opportunities to speak and to love, to bring light and peace.
 
-So the entire Celestial Kingdom observes this time on Earth, so crucial and vital to bring greater Light to this place, to help the lost souls find Light and Truth, to bring the knowledge that is required to know the Truth in its simplicity and power. So those of you who are willing to operate as instruments of God in whatever capacity and blessing and skill and gifts that you have, you will follow as you are guided. And we will guide and give what you require in these great blessings.
+So the entire Celestial Kingdom observes this time on Earth, so crucial and vital to bring greater light to this place, to help the lost souls find light and truth, to bring the knowledge that is required to know the truth in its simplicity and power. So those of you who are willing to operate as instruments of God in whatever capacity and blessing and skill and gifts that you have, you will follow as you are guided. And we will guide and give what you require in these great blessings.
 
 God bless you, beloveds. God bless you.

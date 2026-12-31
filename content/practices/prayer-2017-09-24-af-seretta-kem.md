@@ -24,9 +24,9 @@ notes: >
   of old habits, negative thoughts and judgments, which Seretta Kem calls
   "remnants of an old time in your life", as the circle prepares for its
   work in Direct Voice.
-last_edited: 2026-12-08
+last_edited: 2026-12-31
 ---
-I have outgrown these old things. Now, Father, help me to let them go truly and forever for I need not these old crutches, these old thoughts, these old feelings for I am now Your child and Your instrument and a soul claimed by Your Love. May I claim my birthright? May I walk in this Light forsaking that which is not of Light and claiming that which is of Light and Love and harmony and peace, joy and wonderment.
+I have outgrown these old things. Now, Father, help me to let them go truly and forever for I need not these old crutches, these old thoughts, these old feelings for I am now Your child and Your instrument and a soul claimed by Your Love. May I claim my birthright? May I walk in this light forsaking that which is not of light and claiming that which is of light and Love and harmony and peace, joy and wonderment.
 
 ---
 *Given by Seretta Kem through Al Fike, September 24, 2017. The full message is at [2017-09-24-af-seretta-kem](../messages/2017/09/2017-09-24-af-seretta-kem.md).*

@@ -57,7 +57,7 @@ excerpt: >
 door: >
   God's Will is as clear as the sun. It is the weather down here that clouds it.
 collections: ["Mind & Soul", "The Saints & Apostles Speak"]
-last_edited: 2026-12-28
+last_edited: 2026-12-31
 ---
 
 It is Augustine your teacher and I wish to discuss the topic of the Will of God, how it is manifest in your lives, and in this world.
@@ -76,7 +76,7 @@ You should move forward with the grounded viewpoint that not all of God’s Will
 
 You must understand this, that God’s Will cannot always be enacted in the world in a pure and unadulterated way. No, but as you grow in the Love, as your souls expand in the Love it acts to clear away these conditions and brings you into greater alignment with His Will and you begin to have the faculties that enable you to hear and see and understand in a clear way what that will is. And even then, my beloveds, you still must deal with the human condition in this world and this is a challenge also. Two challenges, one in the clearing of the conditions within your own souls and then the clearing of the conditions around you. As you continue to work in these areas, as you continue to pray for more of God’s Love, as you learn discernment, as you grow, as you move in this world and become wise, your perceptions of the soul deepen, you begin to release those deep conditions which distort your thinking and your faith grows and God’s Will will become apparent and a powerful aspect of your lives. You will begin to release the burden that many of you carry, a sense of responsibility, of upholding this truth in the world and often you feel anguished when others turn away, do not understand and you feel guilty that you have missed opportunities and you do not feel as if you have done enough.
 
-It is in the growing of your souls that all of these dilemmas will fall away and find solutions and come into clarity. You are not alone, you are never alone and God is joyed by your efforts to be His channels of love and to be close to Him. Do not ever feel that you are inadequate, that you do not give enough.
+It is in the growing of your souls that all of these dilemmas will fall away and find solutions and come into clarity. You are not alone, you are never alone and God is joyed by your efforts to be His channels of Love and to be close to Him. Do not ever feel that you are inadequate, that you do not give enough.
 
 There are always times to pray, my beloveds. If you feel you are at a loose end, pray. If you feel you need to do something more, pray. Dedicate your soul to the inflowing of His Love, for here lies the key to all. There is nothing to be concerned about other than concern about the relationship between you and your Heavenly Father and in this the clarity will come, the light will shine, the guidance will be given and you will know the joy of that intimate and caring, deep and vital relationship that comes with the Father’s Love and His Presence within your life, within your consciousness. It must be a constant shining light for each of you.
 

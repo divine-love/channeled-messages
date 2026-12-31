@@ -25,7 +25,7 @@ secondary_subjects:
   - "Beauty & Spiritual Joy"
 people: []
 spirits: []
-keywords: ["seeds of love", "sowing", "presence", "channel of love", "nature", "whales", "perception", "gifts", "open"]
+keywords: ["seeds of love", "sowing", "presence", "channel of Love", "nature", "whales", "perception", "gifts", "open"]
 questions:
   - "Do I bring God's Love to others even when I am not aware of it?"
   - "How does my soul touch other souls without words?"
@@ -52,7 +52,7 @@ door: >
   see yet which ones will bloom.
 collections:
   - "Service & Mission"
-last_edited: 2026-12-28
+last_edited: 2026-12-31
 ---
 
 Precious and beloved souls, I am Confucius and I come to greet you this morning with my love and to give you some guidance.

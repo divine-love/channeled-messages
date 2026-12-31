@@ -21,13 +21,13 @@ secondary_subjects:
   - "Redemption of Humanity"
 people: []
 spirits: []
-keywords: ["gifts", "expression", "unity", "judgment", "threshold", "river of love", "spiritual hunger", "readiness", "harmony", "channel of love"]
+keywords: ["gifts", "expression", "unity", "judgment", "threshold", "river of love", "spiritual hunger", "readiness", "harmony", "channel of Love"]
 questions:
   - "How do I stop standing at the threshold of my spiritual potential and actually step in?"
   - "What does it mean to express the soul gifts God has placed within me?"
   - "Why do I need to release judgment of others before my gifts can truly flow?"
   - "How does division and conflict within a group block the flow of God's Love through it?"
-  - "What does it mean to walk together in unity as channels of love?"
+  - "What does it mean to walk together in unity as channels of Love?"
   - "How do I know when I am finally in the flow of God's Love rather than just near it?"
   - "What does the Bible mean by hungering and thirsting for righteousness?"
   - "How does God feed those who are starving for spiritual truth and love?"
@@ -42,7 +42,7 @@ excerpt: >
 door: >
   There is a mighty river in your soul. Let go of the judgment that is holding back the flood.
 collections: ["Prism of the Soul"]
-last_edited: 2026-12-28
+last_edited: 2026-12-31
 ---
 
 It is Keea. You have each received a blessing of Love within your souls and you have been given healing and peace and many blessings from God. And so it is as you come together in blessed harmony, so it is when you pray together in Love and you make those efforts within yourselves to be at peace, to be close to God with each day. And so it is that God wishes to give you these gifts, a constant flow to you, my beloveds, a constant flow of Love.
