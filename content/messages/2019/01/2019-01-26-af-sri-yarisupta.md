@@ -9,7 +9,7 @@ location:
   city: Gibsons
   region: BC
   country: Canada
-gathering:
+gathering: ""
 message_type: ["Teaching"]
 description: >
   Sri Yarisupta answers a question about healing energies, teaching that the universe contains a vast rainbow of healing gifts and that attempting to define, narrow, or ritualise them limits what God can bring through an open channel. He affirms that every soul has some degree of healing gift, and that receiving the Divine Love widens and deepens all healing capacities beyond what the mind can currently imagine.
@@ -38,8 +38,7 @@ related_messages:
   - 2019-01-27-af-sri-yarisupta
 audio_url: ""
 canonical_url: "https://divinelovesanctuary.com/questions-answered-about-divine-love-healing/"
-notes: >
-  Delivered in response to a specific question from a healer in the group.
+notes: ""
 essential_teachings: ["Divine Healing"]
 language: en
 excerpt: >

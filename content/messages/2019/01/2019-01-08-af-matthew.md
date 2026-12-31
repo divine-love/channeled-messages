@@ -9,7 +9,7 @@ location:
   city: Fitzroy Falls
   region: NSW
   country: Australia
-gathering:
+gathering: ""
 message_type: ["Guidance"]
 description: >
   Matthew addresses an online Circle of Light, affirming that their internet connections are being used by spirit to build the Lattice of Light among souls across the world. He encourages them to trust their souls over their minds, to pray through confusion and tension, and assures them that as God's Love reconciles the duality between mind and soul, each person's unique role in the coming year will become clear.
@@ -33,19 +33,20 @@ related_messages:
   - 2018-12-16-af-seretta-kem
 audio_url: ""
 canonical_url: "https://divinelovesanctuary.com/mathews-message-of-reassurance-to-the-group/"
-notes: >
-  Delivered to an online Circle of Light connected to Fitzroy Falls, NSW. The source document includes a "Lattice Collection" tag, indicating this message belongs in the Lattice of Light thematic collection.
+notes: ""
 essential_teachings: []
 language: en
 excerpt: >
-  We utilize these machines and ways of communicating in order to build this great network amongst you and amongst many. Continue to feed this bond of love, to think of one another, pray for one another.
+  It is important that you continue to feed this bond of love, to think of one
+  another, pray for one another and allow the light to flow amongst you so that
+  you will strengthen this Lattice of Light in the world.
 door: >
   The internet can be a thread in the Lattice of Light. Your online prayers are already having their effect.
 collections: ["The Saints & Apostles Speak"]
 last_edited: 2026-12-31
 ---
 
-I am Matthew. It is good to see that you are reaching out to one another, seeking connection and coming to build the love bond that is so important, that has its own power and ability to intersperse the light amongst you in this great network and net of light that is being built in your world. Yes, we utilize these machines (internet) and ways of communicating in order to build this great network amongst you and amongst many. It is important that you continue to feed this bond of love, to think of one another, pray for one another and allow the light to flow amongst you so that you will strengthen this Lattice of Light in the world.
+I am Matthew. It is good to see that you are reaching out to one another, seeking connection and coming to build the love bond that is so important, that has its own power and ability to intersperse the light amongst you in this great network and net of light that is being built in your world. Yes, we utilize these machines [internet] and ways of communicating in order to build this great network amongst you and amongst many. It is important that you continue to feed this bond of love, to think of one another, pray for one another and allow the light to flow amongst you so that you will strengthen this Lattice of Light in the world.
 
 In the coming year there will be many challenges and many surprises. Those things that you can imagine that you will be doing in this coming year reflect the Will of God at times and at times they do not. For what is of the soul is different from what is of the mind. So, it is in your capacity to understand the knowledge of your soul and the faculties of your soul that will guide you forward in your efforts to serve and to be amongst mankind as a channel of Love. Each of you are part of a great plan. Each of you has a role to play. Each of you feels within your heart a sense of purpose, an awakening to new and beautiful avenues of service that will be fuelled by your gifts and the opening of your soul's faculties to serve God.
 

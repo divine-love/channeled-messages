@@ -9,7 +9,7 @@ location:
   city: Gibsons
   region: BC
   country: Canada
-gathering:
+gathering: ""
 message_type: ["Teaching"]
 description: >
   John the Beloved delivers a detailed teaching on what the soul does during sleep, explaining that the spirit body travels, serves, meets other souls, and learns while the material mind rests. He takes questions from those gathered on topics including spirit clinics and educational places, setting intentions before sleep, the limitations of the silver cord, planning future events, resolving conflicts, cross-timezone meetings, and soul condition awareness in the sleep state.
@@ -39,7 +39,7 @@ related_messages: []
 audio_url: ""
 canonical_url: "https://divinelovesanctuary.com/sleep-state-q-a/"
 notes: >
-  Structured as a teaching followed by a live Q&A with those gathered. Questions are attributed to initials J, L, and M in the transcript; these have been preserved. John mentions that he tutors those gathered in their sleep state, and that the medium has been used as an instrument to speak through for Celestial angels while in the sleep state without his conscious awareness.
+  J, L and M are people in the circle who asked questions.
 essential_teachings: ["Core Teaching"]
 language: en
 excerpt: >

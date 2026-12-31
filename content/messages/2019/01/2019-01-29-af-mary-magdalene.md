@@ -35,14 +35,15 @@ related_messages:
   - 2019-01-28-af-matthew
 audio_url: ""
 canonical_url: "https://divinelovesanctuary.com/mary-magdalene-is-not-jesus-soulmate/"
-notes: >
-  Delivered as a direct confirmation of 2019-01-27-af-jesus. Mary Magdalene discloses she is now an inhabitant of the Celestial Kingdom.
+notes: ""
 essential_teachings:
   - "Core Teaching"
   - "Spirit Biography"
 language: en
 excerpt: >
-  I was never his wife nor his lover nor anything but one who loved in innocence and gratitude, he who taught truth and brought salvation to mankind in his message of Love.
+  …I was never his wife nor his lover nor anything but one who loved in
+  innocence and gratitude, he who taught truth and brought salvation to mankind
+  in his message of Love.
 door: >
   She came to set the record straight. Two thousand years of myth, and the answer is simply: she was a grateful student.
 collections: ["The Saints & Apostles Speak"]

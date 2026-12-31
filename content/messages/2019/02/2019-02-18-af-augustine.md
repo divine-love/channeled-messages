@@ -40,7 +40,7 @@ related_messages:
 audio_url: ""
 canonical_url: "https://divinelovesanctuary.com/be-receptive-to-god-and-the-celestial-angels/"
 notes: >
-  Delivered while the circle was travelling aboard a cruise ship off Florida. The recording begins after Augustine had started speaking; the message opens mid-sentence, marked by a leading ellipsis.
+  The recording begins after Augustine had started speaking.
 essential_teachings: []
 language: en
 excerpt: >

@@ -9,7 +9,7 @@ location:
   city: Gibsons
   region: BC
   country: Canada
-gathering:
+gathering: ""
 message_type: ["Teaching"]
 description: >
   Augustine responds to a question about whether every soul has a purpose, teaching that God has imbued each soul with gifts, abilities, and an invitation to fulfil a unique role in His plan. He assures those gathered that their purpose is already within them, drawing them forward naturally like gravity, and that God has arranged every experience of their lives to prepare them for its full expression in Love.
@@ -41,12 +41,12 @@ related_messages:
   - 2019-02-03-af-andrew
 audio_url: ""
 canonical_url: "https://divinelovesanctuary.com/does-every-soul-have-a-purpose/"
-notes: >
-  Delivered in response to a question posed by a specific woman in the gathering, whom Augustine praises for the clarity and beauty of her words.
+notes: ""
 essential_teachings: ["Core Teaching"]
 language: en
 excerpt: >
-  Every soul has a purpose, something that God has entrusted that soul to accomplish in their earthly existence to bring greater light to this world. Along with this invitation, God has imbued each soul with free will.
+  Yes, every soul has a purpose, something that God has entrusted that soul to
+  accomplish in their earthly existence to bring greater light to this world.
 door: >
   Your purpose is not something you figure out. It is something already pulling you, like gravity toward the sea.
 collections: ["Prism of the Soul", "The Saints & Apostles Speak"]

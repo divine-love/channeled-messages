@@ -9,7 +9,7 @@ location:
   city: Gibsons
   region: BC
   country: Canada
-gathering:
+gathering: ""
 message_type: ["Teaching"]
 description: >
   Augustine responds to a question about how the world's diverse and conflicting perspectives can ever come into harmony. He teaches that the coming changes will dissolve the old anchors of mind-based truth and spiritual ideology, creating an opening for the soul to be recognized and for God's Love to bring a new awakening in which differences of belief give way to the soul's deeper knowing.
@@ -36,11 +36,14 @@ related_messages: []
 audio_url: ""
 canonical_url: "https://divinelovesanctuary.com/how-diverse-beliefs-can-be-unified/"
 notes: >
-  Augustine opens by acknowledging Sri Yarisupta, described as a member of the Celestial Kingdom and a wonderful teacher and healer, placing this message in the same gathering as 2019-01-26-af-sri-yarisupta and 2019-01-26-af-andrew. Delivered in response to a question from a specific woman about how diverse perspectives in the world will come to harmony.
+  The "dear and beloved soul" Augustine speaks of at the start is Sri Yarisupta,
+  whose message that day is 2019-01-26-af-sri-yarisupta.
 essential_teachings: ["Prophecy"]
 language: en
 excerpt: >
-  Those who have felt that they understand the structure of your world will have their theories and ideas dissolve in front of them as new realities take shape on this planet.
+  Those who have felt that they understand and recognize the structure and
+  make-up of your world will have their theories and ideas dissolve in front of
+  them as new realities take shape on this planet.
 door: >
   The world's disagreements are a function of the mind. When the changes come, it is the soul that will know how to respond.
 collections: ["Awakening Humanity", "Two Paths", "The Saints & Apostles Speak"]
@@ -51,7 +54,7 @@ May God bless you. I am Augustine, your teacher. This dear and beloved soul is a
 
 Now our daughter has a question regarding how the different perspectives and individuals in our world, your world, will come together in harmony. Is this what you asked my daughter? (D- Yes) And it is a good question, absolutely, a good question because as you see the variations and differences in perspectives in the world and how the minds of humanity continue to take great pleasure and pride and desire to delineate their perspective from another, there is so much fear in the world, so much longing for recognition because so few feel loved and clamour for those who will acknowledge them. So many bear down with their opinions and ideas to any who will listen. They challenge those in the world who they believe are not in harmony with truth. And so it has been for millennia in your world, this terrible condition of fear and judgment, of desire for power, a desire to be right, to be filled with a sense of self that is based upon the needs of the mind rather than the gentle love of the soul.
 
-But, my dear beloved daughter, we have indicated that the world is changing. In this process of change, many conventions and ideas will be turned on their head. There will be great confusion and disorientation that many will feel. Those who have felt that they understand and recognize the structure and make-up of your world will have their theories and ideas dissolve in front of them as new realities takes shape on this planet. In this trauma and these difficulties and this adjustment to a new world, the old anchors of truth, platforms of thought, ideas of spirituality will not be applicable.
+But, my dear beloved daughter, we have indicated that the world is changing. In this process of change, many conventions and ideas will be turned on their head. There will be great confusion and disorientation that many will feel. Those who have felt that they understand and recognize the structure and make-up of your world will have their theories and ideas dissolve in front of them as new realities take shape on this planet. In this trauma and these difficulties and this adjustment to a new world, the old anchors of truth, platforms of thought, ideas of spirituality will not be applicable.
 
 God will bring greater truth to humanity, great waves of Love, upliftment, healing to the many souls upon your world. In these manifestations and blessings and gifts, there will come a new awakening where the soul may be recognized and the mind will take its place as a secondary way of understanding truth.
 

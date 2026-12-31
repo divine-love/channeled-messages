@@ -47,14 +47,13 @@ related_messages:
   - 2019-09-27-mc-elijah
 audio_url: ""
 canonical_url: "https://divinelovesanctuary.com/seek-the-counsel-of-your-soul/"
-notes: >
-  Received through Maureen Cardoso during an online Circle of Light with
-  participants praying together from their respective homes.
+notes: ""
 essential_teachings: []
 language: en
 excerpt: >
-  Under your pain and suffering, underneath there is a truth, a truth that you
-  carry in your soul, a part of your soul that desires healing.
+  Under your pain and suffering, these pains in the body and this turmoil of the
+  mind, underneath there is a truth, a truth that you carry in your soul, a part
+  of your soul that desires healing, desires to be released.
 door: >
   The pain is not the enemy. It is your soul asking you to look at something you have been unwilling to see.
 collections: []

@@ -43,11 +43,8 @@ related_messages:
 audio_url: ""
 canonical_url: "https://divinelovesanctuary.com/realms-of-light-2/"
 notes: >
-  Received in the circle following the passing of Kay Dunbar, mother of a
-  circle member. The parenthetical within the message is the medium's note
-  identifying the companion message received the same day through Maureen
-  Cardoso, in which Mary speaks on behalf of the departed, catalogued as
-  2019-04-08-mc-mary. The "dear one just stated" refers to that message.
+  Given in the circle after the passing of Kay Dunbar. That same day Mary spoke
+  for Kay through Maureen Cardoso, in 2019-04-08-mc-mary.
 essential_teachings: []
 language: en
 excerpt: >
@@ -60,7 +57,7 @@ last_edited: 2026-12-31
 
 I am Yogananda. I come with God’s Love for all.
 
-I wish to remind you that the Master said “there are many mansions in my Father’s house”. Those who have passed on, so many live in realms of light so far above this Earth plane. For in most cases, it is we who grieve. It is our loss but their gain. They wish for us to know, as the dear one just stated that “when you call they will come”. (*Maureen receiving a message from Mary on behalf of Jeanne’s mom who had just passed*), “when you think of them, they are there”. This is reflected in this statement “ask and you shall receive”, “if you knock, the door will be opened”. So to those here who have lost ones to spirit world and are grieving, please know they are progressing in realms of light and love towards the Celestial Heavens. This is our wish for all of you.
+I wish to remind you that the Master said “there are many mansions in my Father’s house”. Those who have passed on, so many live in realms of light so far above this Earth plane. For in most cases, it is we who grieve. It is our loss but their gain. They wish for us to know, as the dear one just stated that “when you call they will come”. [*Maureen receiving a message from Mary on behalf of Jeanne’s mom who had just passed*], “when you think of them, they are there”. This is reflected in this statement “ask and you shall receive”, “if you knock, the door will be opened”. So to those here who have lost ones to spirit world and are grieving, please know they are progressing in realms of light and love towards the Celestial Heavens. This is our wish for all of you.
 
 So yes, work with them, remember them, hold them close to your heart. They are not going anywhere. They are not leaving your heart. They shall always be with you. But the responsibility now is yours and the choices you make, these are yours. You have free will. The Heavenly Father wishes to be at one with you and should you ask, it will be so, this you know.
 

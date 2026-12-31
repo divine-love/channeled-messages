@@ -9,7 +9,7 @@ location:
   city: Abbotsford
   region: BC
   country: Canada
-gathering:
+gathering: ""
 message_type: ["Teaching"]
 description: >
   Seretta Kem explains the process of expiation, using one soul's recent experience, with her consent, as an example. He describes how the inflowing of Divine Love first brings warmth and joy, then loosens the conditions that inhibit the soul, surfacing buried pain, a stage when God can feel most distant though the angels are closest. He recounts a deep release that came when the angels called her into prayer with two others, followed by tears and a lasting peace. He assures all that these conditions are cleansed by the prayer for Divine Love, and that no soul is ever alone in the process.
@@ -33,16 +33,19 @@ questions:
   - "How does Divine Love cleanse the wounds I carry from my life?"
   - "Why does healing the soul sometimes feel worse before it feels better?"
 related_messages:
-  - 2018-07-14-af-seretta-kem
   - 2017-12-12-af-seretta-kem
+  - 2018-07-14-af-seretta-kem
 audio_url: ""
 canonical_url: "https://divinelovesanctuary.com/process-of-expiation/"
 notes: >
-  Received through medium Maureen Cardoso. The published text is bracketed by two notes from the medium, which are her editorial framing and not part of the channeled message. Opening note: "We are unique in our expiating process. The experience referred to in this message is not a standard. I believe Seretta Kem chose to make reference as it shows how close God and the angels are during these periods of release truly helping us on our journey to at-onement with God. Not all expiation are as tangible as this one experience." Closing note: "each of us has our unique way and experience during expiation. The experience referred to in this message I believe is used as an example of what the process can look like and the importance of the angels letting us know how close they are during these times. It is not a guide as to how to expiate other that to move through your unique experience intuitively." Seretta Kem describes the recent expiation experience of one soul, referred to only in the third person and with her consent, including her use of yoga to move the energies through her body and her being called into prayer with two others for the release.
+  The medium, Maureen Cardoso, adds that each soul goes through expiation in its
+  own way, and that this experience is one example, not a guide.
 essential_teachings: ["Core Teaching"]
 language: en
 excerpt: >
-  In her description to her friends afterward she shared it felt as though an ice block was being extracted from her solar plexus.
+  We say to you that you are never alone and we know beloveds that at times you
+  do feel alone, but it is our guarantee, our service that you are never, never
+  alone.
 door: >
   When God feels furthest away, the angels are standing closest. They are not absent. They are letting the wound come up so it can leave.
 collections: ["Healing Path"]

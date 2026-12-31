@@ -35,8 +35,7 @@ related_messages:
   - 2019-01-26-af-seretta-kem
 audio_url: ""
 canonical_url: "https://divinelovesanctuary.com/come-together-again-with-your-questions/"
-notes: >
-  Much of the message is addressed personally to the host of the circle, referred to throughout as "beloved daughter" and "beloved sister." Text retained as publicly published.
+notes: ""
 essential_teachings: []
 language: en
 excerpt: >

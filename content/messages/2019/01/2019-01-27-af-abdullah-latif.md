@@ -9,7 +9,7 @@ location:
   city: Gibsons
   region: BC
   country: Canada
-gathering:
+gathering: ""
 message_type: ["Teaching"]
 description: >
   Abdullah Latif teaches that the world's darkness and suffering is not God's creation but the cumulative result of humanity's free choices, each thought and action piling dark energy upon the Earth. He calls those gathered to have compassion for themselves as they struggle to hold light in an environment hostile to it, assuring them that thousands of spirits watch their efforts with admiration and hope.
@@ -35,12 +35,14 @@ questions:
 related_messages: []
 audio_url: ""
 canonical_url: "https://divinelovesanctuary.com/mankind-has-the-power-to-create-its-own-reality/"
-notes: >
-  Message contains a personal section addressed to a specific individual named Jeanne regarding physical exhaustion and the body's signals for rest. Personal content kept general in questions and description.
+notes: ""
 essential_teachings: []
 language: en
 excerpt: >
-  What power you each hold, beloved souls, to form the reality and conditions of this world. God created a perfect world, yet with free will, humanity continues upon a course that proliferates darkness.
+  God created a perfect world, one that can and will fulfil every need and
+  desire that is in accordance to His Laws of Creation. Yet, with free will,
+  humanity continues upon a course that proliferates darkness that disobeys the
+  Laws of Creation.
 door: >
   God created a perfect world. Humanity created this one. The difference is free will, and the remedy is the same.
 collections: ["Letters from History", "Awakening Humanity"]

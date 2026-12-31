@@ -8,7 +8,7 @@ Status, 2026-12-31: the notes settled with the curator are done (listed at the e
 |Action|Notes|What happens|
 |---|---|---|
 |Keep|30|The note stays as it is, for readers|
-|Rewrite|14|The note stays for readers, in shorter, plainer words|
+|Rewrite|0|The note stays for readers, in shorter, plainer words|
 |Move|8|What the note says goes into a field or a spirit or medium file, and the note goes|
 |Cut|119|Already recorded elsewhere, or not needed|
 
@@ -57,63 +57,6 @@ All settled 2026-12-28. The answers are in the messages, and the list is under D
 ## 3. Rewrite
 
 Old note, then the new note a reader would see.
-
-**2019-01-08-af-matthew**, Matthew's Message of Reassurance to the Group  
-Old: Delivered to an online Circle of Light connected to Fitzroy Falls, NSW. The source document includes a "Lattice Collection" tag, indicating this message belongs in the Lattice of Light thematic collection.  
-New: Given to an online Circle of Light linked to Fitzroy Falls, NSW.
-
-**2019-01-26-af-augustine**, How Diverse Beliefs Can Be Unified  
-Old: Augustine opens by acknowledging Sri Yarisupta, described as a member of the Celestial Kingdom and a wonderful teacher and healer, placing this message in the same gathering as 2019-01-26-af-sri-yarisupta and 2019-01-26-af-andrew. Delivered in response to a question from a specific woman about how diverse perspectives in the world will come to harmony.  
-New: Given in answer to a woman's question about how the world's many points of view will come to harmony.
-
-**2019-01-26-af-sri-yarisupta**, Questions Answered about Divine Love Healing  
-Old: Delivered in response to a specific question from a healer in the group. Typo corrected: "andl" to "and" in paragraph 3.  
-New: Given in answer to a question from a healer in the group.
-
-**2019-01-27-af-abdullah-latif**, Mankind Has the Power to Create Its Own Reality  
-Old: Message contains a personal section addressed to a specific individual named Jeanne regarding physical exhaustion and the body's signals for rest. Personal content kept general in questions and description.  
-New: Part of the message is spoken to Jeanne, about tiredness and the body's need for rest.
-
-**2019-01-27-af-jesus**, Jesus Incarnated as a Complete Soul and Has No Other Half or Soulmate  
-Old: Delivered in response to a question from a person described as "our dear brother from far off." Jesus addresses directly the widespread speculation about Mary Magdalene as his soulmate.  
-New: Given in answer to a question about Mary Magdalene from "our dear brother from far off".
-
-**2019-01-27-af-john-the-beloved**, Sleep State Q & A  
-Old: Structured as a teaching followed by a live Q&A with those gathered. Questions are attributed to initials J, L, and M in the transcript; these have been preserved. John mentions that he tutors those gathered in their sleep state, and that the medium has been used as an instrument to speak through for celestial angels while in the sleep state without his conscious awareness.  
-New: A teaching followed by questions from those gathered, who are named by initials (J, L and M).  
-Also: Move to mediums/al-fike.yml, citing this message: John says the medium has been used as an instrument for celestial angels while asleep, without knowing it.
-
-**2019-01-29-af-augustine**, Does Every Soul Have a Purpose?  
-Old: Delivered in response to a question posed by a specific woman in the gathering, whom Augustine praises for the clarity and beauty of her words.  
-New: Given in answer to a question from a woman in the gathering.
-
-**2019-01-29-af-mary-magdalene**, Mary Magdalene Is Not Jesus' Soulmate  
-Old: Delivered as a direct confirmation of 2019-01-27-af-jesus. Mary Magdalene discloses she is now an inhabitant of the Celestial Kingdom.  
-New: Mary Magdalene confirms what Jesus said in 2019-01-27-af-jesus.
-
-**2019-02-01-af-confucius**, Come Together Again With Your Questions  
-Old: Much of the message is addressed personally to the host of the circle, referred to throughout as "beloved daughter" and "beloved sister." Text retained as publicly published.  
-New: Much of the message is spoken to the host of the circle.
-
-**2019-02-06-af-francis-of-assisi**, Your Prayers May Change the Conditions of the World  
-Old: The recording begins after Francis had started speaking; the message opens mid-sentence, marked by a leading ellipsis. Much of the message is addressed personally to the host of the circle, referred to as "beloved daughter," in response to her concern for the creatures and conditions of the world.  
-New: The recording begins partway through the message. Much of the message is spoken to the host of the circle, in answer to her concern for the creatures and conditions of the world.
-
-**2019-02-16-mc-seretta-kem**, Process of Expiation  
-Old: Received through medium Maureen Cardoso. The published text is bracketed by two notes from the medium, which are her editorial framing and not part of the channeled message. Opening note: "We are unique in our expiating process. The experience referred to in this message is not a standard. I believe Seretta Kem chose to make reference as it shows how close God and the angels are during these periods of release truly helping us on our journey to at-onement with God. Not all expiation are as tangible as this one experience." Closing note: "each of us has our unique way and experience during expiation. The experience referred to in this message I believe is used as an example of what the process can look like and the importance of the angels letting us know how close they are during these times. It is not a guide as to how to expiate other that to move through your unique experience intuitively." Seretta Kem describes the recent expiation experience of one soul, referred to only in the third person and with her consent, including her use of yoga to move the energies through her body and her being called into prayer with two others for the release.  
-New: The medium framed the message with two notes of her own, which are not part of it. She wrote that each soul's expiation is unique, and that the experience described is an example of how close God and the angels are during it, not a guide to follow. The soul whose experience is described gave her consent.
-
-**2019-02-18-af-augustine**, Be Receptive to God and the Celestial Angels  
-Old: Delivered while the circle was travelling aboard a cruise ship off Florida. The recording begins after Augustine had started speaking; the message opens mid-sentence, marked by a leading ellipsis.  
-New: Delivered while the circle was travelling aboard a cruise ship off Florida. The recording begins partway through the message.
-
-**2019-03-03-mc-keea-atta-kem**, Seek the Counsel of Your Soul  
-Old: Received through Maureen Cardoso during an online Circle of Light with participants praying together from their respective homes.  
-New: Received during an online Circle of Light, with those taking part praying from their own homes.
-
-**2019-04-08-jw-yogananda**, Realms of Light  
-Old: Received in the circle following the passing of Kay Dunbar, mother of a circle member. The parenthetical within the message is the medium's note identifying the companion message received the same day through Maureen Cardoso, in which Mary speaks on behalf of the departed, catalogued as 2019-04-08-mc-mary. The "dear one just stated" refers to that message.  
-New: Received in the circle after the passing of Kay Dunbar, the mother of a circle member. The words in parentheses are the medium's note, naming the message Mary gave the same day through Maureen Cardoso (2019-04-08-mc-mary); "dear one just stated" refers to it.
 
 ## 4. Move
 
@@ -426,6 +369,23 @@ The 2018 notes, with their excerpts and doors, 2026-12-31:
 - **2018-11-29-af-abdullah-latif**, note cut
 - **2018-12-02-af-augustine**, note cut
 - **2018-12-04-af-yogananda**, note cut
+
+Rewritten, 2019:
+
+- **2019-01-08-af-matthew**, note cut
+- **2019-01-26-af-augustine**
+- **2019-01-26-af-sri-yarisupta**, note cut
+- **2019-01-27-af-abdullah-latif**, note cut
+- **2019-01-27-af-jesus**, note cut
+- **2019-01-27-af-john-the-beloved**
+- **2019-01-29-af-augustine**, note cut
+- **2019-01-29-af-mary-magdalene**, note cut
+- **2019-02-01-af-confucius**, note cut
+- **2019-02-06-af-francis-of-assisi**
+- **2019-02-16-mc-seretta-kem**
+- **2019-02-18-af-augustine**
+- **2019-03-03-mc-keea-atta-kem**, note cut
+- **2019-04-08-jw-yogananda**
 
 Found already done: 2015-01-05-af-mary, 2015-03-23-af-goldie and 2018-06-04-af-augustine.
 
