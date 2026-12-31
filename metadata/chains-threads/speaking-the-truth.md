@@ -35,7 +35,7 @@
   is coming when "you will be called upon to recite these truths in clarity
   and simplicity," by people who "hunger for these truths." Each is to work
   out what they truly hold, "not that you recite the truth of others," because
-  seekers first look for the Truth in a person, and "it is this surety, this
+  seekers first look for the truth in a person, and "it is this surety, this
   expression of Love and knowledge that will draw many souls";
   2017-10-30-af-gandhi says what all will understand even where the Love is
   not taken in, "all will understand your message of truth and light
@@ -98,7 +98,7 @@
   listen being the Love grown in the speaker, "as the Love grows within your
   soul, this will bring credibility"; 2017-09-17-af-james-padgett, his own
   word again, "I was reluctant to share these truths in an overt way," with
-  the work left to his friends; 2017-09-25-af-matthew, the Truth seen before
+  the work left to his friends; 2017-09-25-af-matthew, the truth seen before
   it is taught, "So you must if you are to teach those who are confused";
   2017-09-26-af-augustine, what to say and how, "it is a choice that comes
   with the desire of the soul," in words "that are true and authentic to your
@@ -107,12 +107,12 @@
   what is happening to those who are afraid, "where they must go to find the
   answers. They must go to God"; 2017-10-04-af-matthew, the time to speak,
   "When the children begin to see, begin to ask questions," then "you must
-  come with the truth"; 2017-10-27-af-martin-luther, the Truth told from
+  come with the truth"; 2017-10-27-af-martin-luther, the truth told from
   one's own life to those afraid of the Love, "Talk of your own experience,
   talk of your own progression in the flow of God's Love";
   2017-10-29-af-james, the prepared to teach others as the changes come, "You
   must in turn educate others as these changes become more extreme";
-  2017-12-12-af-seretta-kem, the Truth spoken as one's own witness, "it is
+  2017-12-12-af-seretta-kem, the truth spoken as one's own witness, "it is
   your testimony, your acknowledgement of the power of this Love that you must
   bring forth to your brothers and sisters in this world";
   2018-10-23-af-andrew, the truth taught and lived, "So you must go out, my

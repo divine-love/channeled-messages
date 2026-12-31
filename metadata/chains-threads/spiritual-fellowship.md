@@ -102,7 +102,7 @@
   and this desire that you share amongst you, my brethren, makes for a
   powerful bond which shall last for all eternity," which 2016-11-28-af-luke
   carries developed;
-  2016-04-14-af-john-the-beloved, the circle's friendship as a Light that
+  2016-04-14-af-john-the-beloved, the circle's friendship as a light that
   draws others, "To have this friendship, this fellowship, to work together in
   this way, creates a powerful light";
   2016-12-02-af-confucius, fellowship as a need, "continue

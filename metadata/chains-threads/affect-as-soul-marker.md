@@ -1,6 +1,6 @@
 ### affect-as-soul-marker
 
-- `affect-as-soul-marker`: running from the feeling God's touch brings to why
+- `affect-as-soul-marker`: running from the feeling God's Touch brings to why
   the feeling can be trusted as a sign.
   Foundation, presumptive anchor: 2017-07-30-af-augustine names the feeling,
   says why it can be trusted, and asks the seekers to look for it. They are
@@ -45,7 +45,7 @@
   Structural note: the anchor is a choice for build. 2017-07-30-af-augustine
   gives the reason the feeling can be trusted, in a few sentences inside a
   message on the two paths; 2016-04-12-af-andrew makes the marker its whole
-  subject but gives the reason only as the joy coming with the Touch.
+  subject but gives the reason only as the joy coming with the touch.
   Structural note: the thread must not be read backward. A feeling can be a
   sign that God has touched the soul, but feeling nothing does not mean that
   God is far away. 2025-12-22-jw-care says a person can "feel separated"

@@ -55,7 +55,7 @@
   on what the Love is made of rather than on its eternality, "it is the
   highest blessing, the most powerful of all blessings, for Love is the most
   powerful of all substances in this universe," and states the healing
-  directly, the Touch reaching "those conditions brought about by your
+  directly, the touch reaching "those conditions brought about by your
   experiences in life and the conditions of this world that cling to your
   souls." He makes no comparison with the other healing energies, which is the
   move the thread is built on, so it sits alongside rather than within. A

@@ -1,7 +1,7 @@
 ### bell-toll-instrumentality
 
 - `bell-toll-instrumentality`: running
-  from the awakened soul's Light reaching others like a bell toll to that
+  from the awakened soul's light reaching others like a bell toll to that
   signal being inseparable from the soul itself.
   Foundation, anchor: 2015-11-30-af-andrew, which introduces the image, God's
   Touch flowing through awakened souls and reaching many like a bell toll
@@ -53,7 +53,7 @@
   Where the one-way picture breaks. 2016-08-02-af-augustine turns the bell
   around, the seeker also the signal's recipient, "listen to that chime
   within you that draws you to be awake"; 2016-09-15-af-augustine denies that
-  the Light is selectively attractive, since it provokes according to what it
+  the light is selectively attractive, since it provokes according to what it
   lands on and both responses scale together, "as your light grows so will
   the reaction intensify"; 2016-08-15-af-jesus carries the thread past the
   toll to the encounter that follows, the drawn soul unable to name what
@@ -73,7 +73,7 @@
   your mind is not engaged in this work does not mean your soul does not find
   its mark as a channel of Love in the world."
   Testimony. 2016-01-28-af-francis-of-assisi offers his own Earth life as
-  evidence, a soul seeking God's Love bringing a Light that "rings the bell
+  evidence, a soul seeking God's Love bringing a light that "rings the bell
   and the bell tolls and the souls have a flicker of awakening and respond."
   Chrysalis. 2016-03-16-af-jesus opens the vista: once the soul sheds its
   conditions there is "no resistance, no fear, no concern for self, merely a

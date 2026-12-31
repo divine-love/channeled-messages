@@ -69,7 +69,7 @@
   free will," so the seeker discovers it step by step, "it must come in
   droplets of awareness and knowledge."
   Witnesses, knowing arriving through growth. 2015-09-21-af-mary has each soul
-  carry a unique purpose and Light, the gifts awaiting the transformation of
+  carry a unique purpose and light, the gifts awaiting the transformation of
   consciousness into soul awareness, with God's Love flushing away whatever
   obscures the knowing, "as it pours within you it flushes away all that keeps
   you from this understanding and knowledge"; 2015-10-26-af-faith-nyquist

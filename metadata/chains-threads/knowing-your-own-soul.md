@@ -32,7 +32,7 @@
   know You. I want to know my true self," with the soul lost beneath the
   mind's filters and the soul as the route, "it is the soul that will draw
   you to God, if you listen."
-  2017-07-29-af-confucius makes knowing the soul the first step to Truth,
+  2017-07-29-af-confucius makes knowing the soul the first step to truth,
   "this is the first step in coming to know truth," because the soul is what
   can know God, "For your souls have the capacity to know God in a deep and
   intimate way."

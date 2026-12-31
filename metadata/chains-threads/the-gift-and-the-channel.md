@@ -1,7 +1,7 @@
 ### the-gift-and-the-channel
 
 - `the-gift-and-the-channel`: running from the gift as a means of carrying
-  the Truth, through the work that goes on with it or without it, to the
+  the truth, through the work that goes on with it or without it, to the
   condition of the people the gift waits on, and why it waits.
   Foundation, anchor: 2017-06-06-af-seretta-kem has both halves. The gift is
   not certain, but God's Will is, "not all is guaranteed but God's Will will
@@ -13,9 +13,9 @@
   "it is in this deep desire and acknowledgement that the power and the
   beauty of this gift will manifest."
   Elaborations, what the gift is for. 2017-09-10-af-seretta-kem has the gift
-  carry the Truth to the world without passing through a medium's mind, so
+  carry the truth to the world without passing through a medium's mind, so
   that no one can say it is "subject to the great and deep biases of any
-  individual," and the Truth reaches people "not distorted";
+  individual," and the truth reaches people "not distorted";
   2017-10-01-af-seretta-kem has the gift as "merely the prelude to the truths
   that you will speak," of "little purpose if it does not point towards the
   higher truths," and asks for strength and humility once it comes, "you must
@@ -36,14 +36,14 @@
   changed by reaching for it either way, "Even if this gift of Direct Voice is
   not accomplished, you will go forth in the world as truer servants of God";
   2018-01-21-af-professor-salyards holds the gift worth seeking for the
-  attention it draws to the Truth, "this gift will bring great interest and
-  awareness and is very much worth pursuing," while the Truth goes out either
+  attention it draws to the truth, "this gift will bring great interest and
+  awareness and is very much worth pursuing," while the truth goes out either
   way, "even if you are not successful with this gift, you will bring this
   truth forth."
   Elaborations, what the gift waits on. 2017-05-25-af-seretta-kem spells out
   the preparation, "a certain physical stamina, chemical balances within the
   body, good health and a mind clear of negativity and judgments," and puts
-  the gift below the Truth, "The gift of Direct Voice is but one gift";
+  the gift below the truth, "The gift of Direct Voice is but one gift";
   2017-06-12-af-seretta-kem says why the gift asks so much: the carrier will
   meet "many challenges upon this road" and must be able "to shine this light
   over great distances" and "to not compromise," with the Love in them
@@ -147,10 +147,10 @@
   power to manifest as we so desired," and says what this circle has that his
   group lacked, "a great deal of Divine Love within your souls."
   Capstone. 2017-06-14-af-augustine says why the gift comes second to the
-  Truth: the Direct Voice of earlier times came "by natural spirits and
+  truth: the Direct Voice of earlier times came "by natural spirits and
   mortals," without the Love, and was "a natural phenomenon"; the Love
   "changes every gift," and without the soul's longing the circle's gift
-  would be "merely a physical manifestation." The goal is the Truth, "Your
+  would be "merely a physical manifestation." The goal is the truth, "Your
   goal is to bring the truth of God's Love to mankind," so the order is set,
   "Do not put the cart before the horse, beloveds."
   Witnesses. 2017-06-05-af-stephen, the medium and those around him being
@@ -172,13 +172,13 @@
   life and being";
   2017-08-20-af-augustine, faculties for the work opening as the circle
   keeps praying together, "as you continue to pray and sincerely come together
-  in love and harmony"; 2017-09-19-af-samuel, the Truth made ready before the
+  in love and harmony"; 2017-09-19-af-samuel, the truth made ready before the
   gift draws people, "when the manifestations come forth that are planned,
   many will be curious, many will seek to know how you received these truths";
   2017-09-24-af-jesus, the gift promised and its condition named, "I shall
   speak through the mediums for Direct Voice," and "you must pray hard and
   seek to be ever closer to God so these gifts may manifest through you";
-  2017-09-24-af-seretta-kem, the gift waiting on lives that match the Truth,
+  2017-09-24-af-seretta-kem, the gift waiting on lives that match the truth,
   "if you are to be an ambassador of this truth, you must live accordingly";
   2017-10-02-af-tahlia, the gifts coming as the circle grows in harmony with
   God, "There will be many manifestations when you are in alignment with God's
@@ -195,7 +195,7 @@
   development of the Direct Voice"; 2017-10-24-af-seretta-kem, the gift
   bringing understanding of the changes, "With this gift you bring greater
   understanding of this";
-  2017-10-25-af-yogananda, the Truth carried "whether you are endowed with the
+  2017-10-25-af-yogananda, the truth carried "whether you are endowed with the
   gift of Direct Voice or not"; 2017-10-30-af-gandhi, Celestial spirits
   wishing to speak to their own peoples, "there are many in the Celestial
   Kingdom within the high spiritual realms that wish to speak to their
@@ -212,9 +212,9 @@
   2018-06-24-af-luke, "But first you must be the epitome of this Love."
   Fences. Against `divine-love-mediumship`: that thread is how a medium
   becomes a clear channel and why every message comes through a person; this
-  one is the gifts as a means for the Truth and what they wait on. Against
+  one is the gifts as a means for the truth and what they wait on. Against
   `bell-toll-instrumentality`: that thread is the Love going out from a soul
-  without words; this one is a gift sought to draw attention to the Truth.
+  without words; this one is a gift sought to draw attention to the truth.
   2017-11-03-af-nikola-tesla marks the edge: knowledge held back until
   humanity "is able to utilize these gifts with wisdom" is the same rule for
   all of humanity, not a gift a circle prays for.

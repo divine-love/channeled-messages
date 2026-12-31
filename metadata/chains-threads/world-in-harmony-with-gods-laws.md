@@ -72,7 +72,7 @@
   in love to bring it back into harmony. So a world "governed by God," in the
   Foundation's words, is a world that desires to live in harmony with God's
   Laws of Love, and a message that speaks of the world coming into harmony
-  with God's Laws belongs here even where it does not use the word governed.
+  with God's laws belongs here even where it does not use the word governed.
   2017-09-24-af-lotus-blossom's "God will ensure that these excesses are no
   longer available" reads as that compensating effect; see its build note in
   `earth-changes`.

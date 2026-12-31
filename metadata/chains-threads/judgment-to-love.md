@@ -63,7 +63,7 @@
   prayer for them and move on," but "You cannot turn away forever," and names
   the mind's part in withdrawing, "to fabricate within your minds reasons and
   explanations for these behaviours"; 2017-09-17-af-helen-padgett carries it
-  into the fellowship of those who teach the Truths, where each holds a view
+  into the fellowship of those who teach the truths, where each holds a view
   shaped by the mind: the soul, not the view, is what to be drawn to,
   "Whether their perspective and their personality is attractive to you means
   nothing, but the light of that soul you must be drawn to," and the angels
@@ -96,7 +96,7 @@
   2016-01-04-af-confucius, judgment let fall before what repels, "that which
   you find repulsive you must love and give love and allow your judgments to
   fall away"; 2016-02-29-af-confucius,
-  judgment named among the conditions that pull a soul from the Light;
+  judgment named among the conditions that pull a soul from the light;
   2016-08-26-af-brother-mandus; 2016-09-01-af-jesus, on which see the
   structural note; 2016-09-12-af-jerome, participation in a service whose
   doctrine the servant believes false, with humility redefined as that

@@ -19,7 +19,7 @@ description: >
   beautiful is where its healing begins. Many will turn from Direct Voice for
   fear of losing themselves; the circle is to reassure them from their own
   experience that nothing is lost and everything is gained, and to live the
-  Truth so the gift can last.
+  truth so the gift can last.
 primary_subjects: "Cleansing & Expiation"
 secondary_subjects:
   - "Overcoming Fear & Doubt"

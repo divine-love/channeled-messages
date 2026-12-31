@@ -13,7 +13,7 @@
   2016-12-21-af-alec-gaunt gives the cause as scale and law together: the
   world "at a breaking point, as the populations of your world put more and
   more stress upon this beautiful planet," with the response built into
-  Creation, "there are safeguards in place in the laws of God's creation which
+  creation, "there are safeguards in place in the laws of God's creation which
   prevent the unravelling of the natural world," and the scale named as what
   changed, "When the world had a small population such actions were absorbed
   without any great detriment to the planet." The changes come "so that you
@@ -61,7 +61,7 @@
   great change as this world is transformed, as God places His Hand upon this
   planet to bring change and healing and balance. And He desires that His
   emissaries of Love will help ease the fears and the confusion that will
-  ensue from these changes." Explicit that the Hand is God's and the intended
+  ensue from these changes." Explicit that the hand is God's and the intended
   end is balance, as the Foundation also has it. 2017-10-24-af-seretta-kem
   names the misreading that will come, "a misinterpretation that somehow God
   has become mankind’s enemy," the anger of those losing their power, "for
@@ -73,7 +73,7 @@
   suffering the changes bring is sent by God, "God is not cruel, my beloveds.
   God does not bring suffering to others or to you. It is humanity that
   brings suffering upon itself by not following the Laws of Creation." The
-  changes are the Laws answering what people have done, "reactions and
+  changes are the laws answering what people have done, "reactions and
   consequences brought about by the Laws of Creation," which gives the law
   reading that the structural note weighs for 2016-12-21-af-alec-gaunt and
   2017-01-15-af-peter. 2017-10-29-af-james clears the belief that the changes
@@ -146,7 +146,7 @@
   focused upon this Earth" and has God take away what people have built, "as
   God wipes from this planet so much of what man has created replacing it
   with God's Laws of Creation." It fits the law reading if those energies are
-  how the Laws bring the world back into balance; weigh it with
+  how the laws bring the world back into balance; weigh it with
   2016-09-06-af-mary and 2017-10-04-af-matthew, where God's Hand is placed on
   the planet and God must intervene.
   Read together at build.

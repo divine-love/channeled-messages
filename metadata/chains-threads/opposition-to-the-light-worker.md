@@ -1,6 +1,6 @@
 ### opposition-to-the-light-worker
 
-- `opposition-to-the-light-worker`: running from why a soul carrying Light is
+- `opposition-to-the-light-worker`: running from why a soul carrying light is
   opposed to why the answer is never counter-attack.
   Foundation, presumptive anchor: 2016-06-04-af-confucius, opposition as
   organized and the daily fortress of prayer built against it, with the
@@ -17,7 +17,7 @@
   light-worker, here they are drawn by his own state, and the defence changes
   with the cause, from a fortress of prayer to discipline of thought plus
   prayer. 2016-09-15-af-augustine supplies a reason why opposition comes at
-  all and a law governing it: the Light itself provokes, and both responses
+  all and a law governing it: the light itself provokes, and both responses
   scale together, "the power of the light within your souls causes a response
   and a reaction in the world, and as your light grows so will the reaction
   intensify," with the hostile half described, "a desire to snuff out your

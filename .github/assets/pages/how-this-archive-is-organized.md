@@ -4,7 +4,7 @@ There are many ways into the archive. This page describes each of them, and
 the spirits whose voices you will meet inside. If you have just arrived,
 [[Begin Here]] offers a few messages to read first.
 
-## What you will find here
+## What You Will Find Here
 
 **Messages** are the archive itself, {messages} of them, each carefully
 catalogued with its date, the spirit who gave it, the medium who received it,
@@ -56,7 +56,7 @@ their case in their own words, often across many years and through many
 different voices. Begin at the [[Threads Index]], where the threads are grouped
 by theme.
 
-## Who speaks here
+## Who Speaks Here
 
 They introduce themselves by name, and the names are not small ones.
 @spirit[Jesus] is here, along with many who walked beside him in his earthly
@@ -80,4 +80,4 @@ expressly to set the record straight. @spirit[Solomon] comes to say that the
 wisdom he was celebrated for was mistaken. @spirit[Martin Luther] comes to say
 he has since released much of what he spent his life fighting for. If you hope
 these messages will confirm what you were raised to believe, they may surprise
-you. They surprised me.
+you.

@@ -74,7 +74,7 @@ that chain's argument:
 - **Reframe**, recasts an idea in a new light or corrects a misunderstanding.
 - **Testimony**, a spirit's first-person experience offered as evidence.
 - **Chrysalis**, the transformational turn: once an objection is cleared or a
-  premise laid, the chain opens a glimpse of what God's Divine Plan holds for
+  premise laid, the chain opens a glimpse of what God's Divine plan holds for
   the soul who walks this path. Forward-looking and revelatory. Distinct from
   Reframe (which changes how an idea is *seen*) and Testimony (which offers
   *evidence*); the Chrysalis shows the transformed vista the cleared ground

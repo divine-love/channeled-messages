@@ -104,12 +104,12 @@
   2017-02-23-af-andrew has the circle as the means by which God answers
   others' prayers, "You... have been used by God to answer prayer," the souls
   touched being "those who are connected to you," in this world and in spirit;
-  2017-03-08-af-confucius, the Light flowing out along the circle's own bonds,
+  2017-03-08-af-confucius, the light flowing out along the circle's own bonds,
   "All those connected to you are touched by your prayers and efforts together
   in this Circle of Light";
   2017-05-19-af-laila, a small circle's prayer warming many outside it, "To
   form this little circle is to bring a blessing to many others";
-  2017-06-28-af-peter, the Light in the circle flowing out, "it may flow out
+  2017-06-28-af-peter, the light in the circle flowing out, "it may flow out
   to others, to many places in the world, to many peoples, many who are
   connected to each one, many who are in need";
   2019-02-06-af-francis-of-assisi states the argument strongly without

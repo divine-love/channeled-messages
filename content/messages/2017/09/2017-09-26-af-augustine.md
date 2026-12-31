@@ -15,7 +15,7 @@ description: >
   Augustine teaches on the power of free will. A soul chooses to incarnate, and
   every choice after is its own; most choose out of ignorance, led by the mind
   and the conditions of the world, so the world is out of harmony with God's
-  Laws and suffers. As the Love awakens the soul, its desire and God's Will
+  laws and suffers. As the Love awakens the soul, its desire and God's Will
   blend, and free will stays whole as the soul creates together with God. Every
   step toward God begins with the soul's desire expressed as a choice, and when
   the circle shares this truth they are to stress that it rests on each

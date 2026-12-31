@@ -1,6 +1,6 @@
 ### the-fall
 
-- `the-fall`: tracing the Gift offered, declined, withdrawn and restored.
+- `the-fall`: tracing the gift offered, declined, withdrawn and restored.
   Foundation, anchor: 2016-05-29-af-aman, the refusal told by the one who made
   it. The original state is given in physical detail, bodies "perfectly
   proportioned, lean and fit," minds "keen and clear," souls "untainted with
@@ -71,7 +71,7 @@
   caused the refusal and ambition characterises what the fall produced. The
   ordering rests on one message and should be held as the likely shape rather
   than built as settled. Separately, the Judas message lays out the whole arc
-  of Divine Love, reflection placed, Essence offered and rejected, withdrawn,
+  of Divine Love, reflection placed, essence offered and rejected, withdrawn,
   restored by Jesus, confirmed at Pentecost, held open to every soul; whether
   that arc is an argument in its own right or simply the sum of this thread,
   `who-jesus-was` and `pentecost` is a `divine-love-history` candidate to

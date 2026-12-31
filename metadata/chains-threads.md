@@ -75,7 +75,7 @@ that chain's argument:
 - **Reframe**, recasts an idea in a new light or corrects a misunderstanding.
 - **Testimony**, a spirit's first-person experience offered as evidence.
 - **Chrysalis**, the transformational turn: once an objection is cleared or a
-  premise laid, the chain opens a glimpse of what God's Divine Plan holds for
+  premise laid, the chain opens a glimpse of what God's Divine plan holds for
   the soul who walks this path. Forward-looking and revelatory. Distinct from
   Reframe (which changes how an idea is *seen*) and Testimony (which offers
   *evidence*); the Chrysalis shows the transformed vista the cleared ground
@@ -184,7 +184,7 @@ message_ids already carry the dates.
 | `a-broken-heart-can-open` | Sorrow can be the place where a soul opens to God's Love | A great loss or hurt can break a person's heart → in that hurt the soul can cry out to God with a deep earnestness → God answers that earnestness, and His Love flows in → so powerful hurt can bring powerful healing, and what was closed can bloom → sorrow is not asked for, and it is not the only way, since the longing is what opens the soul, but no one whose heart is broken needs to despair | Grief & Loss; Receiving the Divine Love through Prayer |
 | `a-time-apart` | A work of God may ask those doing it to set the world aside for a season | A work of God may ask those doing it to set the world's concerns aside for a while → so they can rise to a condition the world's concerns would hold down, and the angels can do their part → it is done by staying loving to all, handing to God what lies outside the work, and putting each worry aside as it comes → the time apart is a taste of how the angels live, and what is let go in it can be let go for good | Sanctuary & Sacred Space; Surrender & Trust in God |
 | `affect-as-soul-marker` | A feeling the Love brings is a sign by which a soul can know God has touched it | When God touches a soul, a feeling rises in it, joy, peace, excitement → the feeling is a marker that tells the soul where it stands: that God has touched it and all is right within → it can be trusted because the soul recognizes its Creator, and the peace is God's own mark → so the seeker can look to what they feel, rather than wait on the mind's explanations | Joyful Living; Knowing God |
-| `armour-of-the-world` | The soul moves through the world in clothing that is not its own, and it must be exchanged | A person navigates a wounding world in armour: a shield against betrayal, a cloak of accumulated pain, mental assumptions worn as protection → the armour is worn deliberately and for good reason, since the world it answers is real → but it is the same thing that keeps God out, so it cannot be reinforced, only set down → and it is not simply removed and gone, it is exchanged, the cloak of error shed for a cloak of Light | Surrender & Trust in God; Overcoming Fear & Doubt |
+| `armour-of-the-world` | The soul moves through the world in clothing that is not its own, and it must be exchanged | A person navigates a wounding world in armour: a shield against betrayal, a cloak of accumulated pain, mental assumptions worn as protection → the armour is worn deliberately and for good reason, since the world it answers is real → but it is the same thing that keeps God out, so it cannot be reinforced, only set down → and it is not simply removed and gone, it is exchanged, the cloak of error shed for a cloak of light | Surrender & Trust in God; Overcoming Fear & Doubt |
 | `bell-toll-instrumentality` | The awakened soul is itself the instrument that awakens others | A soul carrying Divine Love radiates a signal like a tolling bell → this reaches other souls wordlessly and ignites their longing for God → the stronger the Love within, the further it resonates → this silent instrumentality is the greatest gift and the true agent that changes the world | Service, Ministry & Being a Channel of Love; Service & Mission; Awakening Humanity |
 | `challenges-as-blessings` | Every difficulty is a blessing that strengthens the soul | Hardship, whatever its source, is redeemed into soul-growth by God's design → every struggle, test, and challenge brings insights and lessons that strengthen the soul → the strengthened soul becomes a more powerful channel of Love → so the challenge is met with trust rather than resentment | Soul Growth through Challenges |
 | `comfort-dulls-longing` | A good life can make the mind reluctant to pursue the Divine Love path | A soul whose life is already good, even a bright, purified soul on the natural love road, can see nothing of value in the Divine Love path → it is not weak; its life seems so complete that it cannot imagine anything greater, so it turns the gift away → contentment, not sin, is what refuses the gift, from the first parents in paradise to the spirits of the Sixth Sphere → the good life is not wrong, only not enough, and seekers already on the Divine road could move faster if their desire were greater → contentment holds because a satisfied mind has settled what is real and is hard to change, while an innocent soul is more open | Receiving the Divine Love through Prayer; natural love Path vs Divine Love Path |
@@ -208,15 +208,15 @@ message_ids already carry the dates.
 | `judgment-to-love` | Judgment is incompatible with Love; the soul learns to choose Love instead | Judgment of others reveals our own soul state → beneath judgment lies hidden hurt → the antidote is conscious choice, not suppression → as the soul grows in Love, compassion and forgiveness come reflexively | Compassion & Empathy; Self-Love & Acceptance |
 | `knowing-your-own-soul` | The soul is the part of yourself you know least, and coming to know it is the route to God | Mankind reveres and nurtures the mind and neglects the soul → so the soul lies cloistered, and the mind's own account of who you are is distorted → the path you forge to your own soul is the same path you forge to God → and this self-knowledge is prior to prayer, service and any effort to change the world → so knowing your soul and knowing God are one movement, not two | Soul's True Nature; Knowing God |
 | `love-ends-loneliness` | God's Love ends a soul's loneliness | A soul without the Love feels alone, and in its longing it can turn to God → the Love comes in and the soul begins to know that God is present → once it knows this, it cannot feel alone, whatever company it has → and it can carry the Love to others who feel alone | Emotional Struggles; Knowing God |
-| `love-the-greatest-influence` | Once received, the Divine Love becomes the greatest influence on a life | Many influences bear on a person: the planets, the Earth, the cycles of creation, other people's thoughts, parents, experience and spirit → once the soul opens to the Divine Love, it becomes the greatest of them, because its power comes above the natural laws and cycles that govern the rest → outside conditions are changed or neutralized by the Light within, and touch the soul less and less as it grows → in the end the soul can be freed from the lower laws altogether, as Jesus was | Laws of Creation; Law of Compensation |
+| `love-the-greatest-influence` | Once received, the Divine Love becomes the greatest influence on a life | Many influences bear on a person: the planets, the Earth, the cycles of creation, other people's thoughts, parents, experience and spirit → once the soul opens to the Divine Love, it becomes the greatest of them, because its power comes above the natural laws and cycles that govern the rest → outside conditions are changed or neutralized by the light within, and touch the soul less and less as it grows → in the end the soul can be freed from the lower laws altogether, as Jesus was | Laws of Creation; Law of Compensation |
 | `mind-vs-soul` | The soul, not the mind, is the seat of truth and the receiver of Divine Love | The mind and soul are distinct faculties → the mind constructs and can obstruct → the soul knows and receives directly → truth and Divine Love come through the soul, not intellectual effort → the two minds are ultimately integrated into one consciousness | Mind vs Soul Conflict; Mind & Soul |
-| `opposition-to-the-light-worker` | The Light a soul carries provokes opposition, and the response is never counter-attack | A soul growing in Divine Love becomes visible, and what is visible is opposed → the opposition arrives from three directions: organized forces that conspire, energies drawn by the seeker's own reactivity, and human hostility from those not close to God → it scales with the Light rather than diminishing as the soul grows, so hostility is a sign of progress and not of error → and the response differs in each case, a fortress of prayer, discipline of thought, non-reaction in love, but is never counter-attack | Darkness vs Light; earthly Challenges & Human Condition |
+| `opposition-to-the-light-worker` | The Light a soul carries provokes opposition, and the response is never counter-attack | A soul growing in Divine Love becomes visible, and what is visible is opposed → the opposition arrives from three directions: organized forces that conspire, energies drawn by the seeker's own reactivity, and human hostility from those not close to God → it scales with the light rather than diminishing as the soul grows, so hostility is a sign of progress and not of error → and the response differs in each case, a fortress of prayer, discipline of thought, non-reaction in love, but is never counter-attack | Darkness vs Light; Earthly Challenges & Human Condition |
 | `pentecost` | The two modes of soul awakening, sudden and gradual | The Pentecost was a real and sudden infilling, a fire that did not burn but healed → it arose from specific conditions of longing and readiness in those present → most seekers instead walk the incremental road of cleansing they have chosen → which mode arrives turns on the depth and urgency of the soul's yearning, not on merit → and a gathering of sufficient longing can still produce it | Soul Awakening; Personal Transformation Journey |
 | `portals` | Portals of Light: conferred conduits of concentrated blessing | A portal is a mechanism for communication and the concentrated flow of God's blessings, made of energy with substance → it cannot be built by human effort; it is conferred by God's Will upon souls committed to serve, constructed by a team of spirits, and the foundation of each portal known to this circle was ignited by Jesus → humans supply the conditions: presence and dedicated prayer in a place anchor one end of the bridge, and prayer sustains what it cannot create → portals attach to places and may be conferred wherever committed souls pray, including temporarily, and their proliferation to elevate the world's conditions is God's Will → BOUNDARY: communication does not require a portal; portals concentrate blessing, they do not gate contact | Circle of Light & Prayer Circles; Lattice of Light & Global Prayer Network |
 | `prayer-changes-world-conditions` | Prayer as an outward force on the world | Intercessory prayer acts on distant souls and conditions through a describable route: collection in a vessel within the praying circle → overflow into directed streams → angelic division, direction, and exponential multiplication → arrival at thousands never met, with the intended end that God places in them the desire for His Love → the same laws work when the prayer is for one person, for protection or for healing, as when it is for many. FENCE: `earth-conditions-and-prayer` is defensive (the darkness-field met by prayer, respite and protection); this thread looks outward (prayer discharged outward to change conditions and souls elsewhere) | Prayer & Devotion; Awakening Humanity |
 | `prayer-soul-longing` | True prayer is the longing of the soul, not the recitation of the mind | Prayer is the foundation and anchor of the Divine Love path → but words alone are not prayer; the sincere longing of the soul is what prayer essentially is → repetition without feeling elicits no real response → it is soul-longing that activates God's answer (the Law of Activation) → as Divine Love accumulates, prayer becomes easier and the conscious knowing of God deepens | Prayer & Devotion; Law of Activation; Receiving the Divine Love through Prayer |
-| `preparation-to-be-a-rock` | God is actively preparing souls for what is coming, so that they are steady in themselves and a stability others can lean on | Great change is coming and preparation is required, including refuges of Light → the preparation is God's own work, orchestrated in the seeker's life rather than undertaken alone → its content is inner, cleansing and release and maturity, completed through mind-soul alignment → it works through the soul's own faculties, dreams, portents and insight, rather than through information given in advance → so it cannot be delivered as specific prophecy, and the readying is a compass rather than a map → what it produces is a soul steady and protected in itself, and therefore a rock others lean on amid the storms, set within a coordinated network of prepared souls | Preparation for Earth Mission; Earth Changes & Prophecy; Faith & Trust |
-| `provision-for-service` | God's provision for God-guided work | When a mission is guided by God, all that is required is provided on every level, including the monetary → worry, guilt, and conflict are barriers the servant raises, not conditions God imposes, and they work as barriers because they attract what obstructs and exclude the Touch that would otherwise be present → provision meets requirements, not indulgence → harmony is the mark of God's Hand upon the work | Faith & Trust; Divine Plan & Timing |
+| `preparation-to-be-a-rock` | God is actively preparing souls for what is coming, so that they are steady in themselves and a stability others can lean on | Great change is coming and preparation is required, including refuges of light → the preparation is God's own work, orchestrated in the seeker's life rather than undertaken alone → its content is inner, cleansing and release and maturity, completed through mind-soul alignment → it works through the soul's own faculties, dreams, portents and insight, rather than through information given in advance → so it cannot be delivered as specific prophecy, and the readying is a compass rather than a map → what it produces is a soul steady and protected in itself, and therefore a rock others lean on amid the storms, set within a coordinated network of prepared souls | Preparation for Earth Mission; Earth Changes & Prophecy; Faith & Trust |
+| `provision-for-service` | God's provision for God-guided work | When a mission is guided by God, all that is required is provided on every level, including the monetary → worry, guilt, and conflict are barriers the servant raises, not conditions God imposes, and they work as barriers because they attract what obstructs and exclude the touch that would otherwise be present → provision meets requirements, not indulgence → harmony is the mark of God's Hand upon the work | Faith & Trust; Divine Plan & Timing |
 | `redemption-universal` | No soul is beyond redemption | Hell is not eternal → the dark spheres are a condition, not a sentence → any soul there can still turn toward God → Divine Love is available even there → therefore no soul is beyond redemption | God's Mercy & Unconditional Love; The Hells & Dark Spheres |
 | `reincarnation-progression` | Reincarnation is not real; the soul progresses through the spirit planes instead | Reincarnation belief explained and corrected → the soul incarnates once → it progresses through many planes after death → Divine Love accelerates that journey to the Celestial Heavens | Soul Spheres & Progression; Two Paths |
 | `religious-error` | Established religious doctrines have obscured the simple truth of Divine Love | Inherited doctrines are human constructs, not absolute truth → the Vicarious Atonement is false → organized religion lets human will usurp God's → no written word is final → truth comes through the soul, personally | Religious Error & Reformation; Letters from History |
@@ -225,16 +225,16 @@ message_ids already carry the dates.
 | `short-life-long-road` | The choices of a short life on Earth set where the soul begins in spirit and how long its road is from there | Life on Earth is short and what is gathered here stays behind → the soul takes with it only itself, everything it has thought and done, and its acts of love → its capacity to love decides where it begins in spirit, and that place keeps it in its condition → Divine Love remakes the soul and lets it pass by many dark layers, so the road is swift for the soul that knows the way and long for the soul that does not | Soul Spheres & Progression; Purpose of Physical Life |
 | `simplicity-of-the-path` | Simplicity as the effective register of the path and its ministry | The Divine Love path is inherently simple and complication is human-made → the simple register is what actually reaches the soul, and esoteric complexity has no effect (the failure mode) → lived simply, the complexities fall away or fall into place → the scope covers both the walking and the speaking: the seeker's life and the servant's ministry | Walking the Divine Path; Service, Ministry & Being a Channel of Love |
 | `soul-expiation` | How the soul is cleansed of inherited and accumulated darkness | The soul carries encrustations and inherited conditions → these block the inflowing of Love → expiation alternates joy and the surfacing of buried pain → Divine Love washes through and cleanses where effort alone cannot → the new birth brings permanent joy | Cleansing & Expiation; Soul Healing & Emotional Restoration |
-| `soul-faculties` | The soul has distinct, nameable faculties that awaken and refine under Divine Love | The soul holds chambers/faculties beyond the material mind (awareness of God, knowing Truth, perceiving spirits, sensing God's Will, healing, creativity, original thought, moral compass, the higher capacity to love) → these are unique to each soul and must be experienced to be understood → Divine Love opens the chambers and refines each faculty | Soul Awakening; Nature of the Soul; Prism of the Soul |
+| `soul-faculties` | The soul has distinct, nameable faculties that awaken and refine under Divine Love | The soul holds chambers/faculties beyond the material mind (awareness of God, knowing truth, perceiving spirits, sensing God's Will, healing, creativity, original thought, moral compass, the higher capacity to love) → these are unique to each soul and must be experienced to be understood → Divine Love opens the chambers and refines each faculty | Soul Awakening; Nature of the Soul; Prism of the Soul |
 | `soul-purpose-emergence` | Each soul's unique purpose emerges through awakening rather than arriving as a revelation | God designs a unique purpose for each soul and gives the gifts to fulfil it, and the soul's commitment to it is made before birth → the invitation is deeply embedded but free will may decline it → the purpose is not grasped by the mind nor handed over in a single revelation → it surfaces as the soul awakens and its gifts become self-evident, on the natural love path as well as the Divine, with Divine Love making it clearer where it is received, and where it has already been seen the soul still grows into it → until one finds oneself already walking a path in harmony with God's Will | Unique Soul Gifts; Divine Purpose |
 | `speaking-the-truth` | The truth of God's Love must be spoken, plainly and in love | Silence before error is itself a failure, so the truth must be spoken → what holds the speaker back is fear for reputation and the desire for recognition → it is spoken best as one's own experience, plainly and in love, with calm resolution rather than argument or anger → the occasions and the words are asked of God → many will turn away and some will hear, and the cost is accepted | Teaching & Sharing the Message; Overcoming Fear & Doubt |
-| `spiritual-fellowship` | The company of other seekers is a requirement of the path, not a comfort | Fellowship holds the seeker against the pull back into the human conditions → it also supplies perception the seeker cannot reach alone, since each journey reveals what another's cannot → but fellowship sought for its own sake costs the truth, when belonging is traded for what one is told to believe → so a true church is any community that seeks Light together, with no institution, label or office required | Spiritual Community & Fellowship |
-| `the-fall` | The fall as the declining of a gift, not a transgression punished | God placed His individuated reflection in the first parents → He offered them the Essence of His being, and offered it as a choice → content in what they already had, they declined it → the gift was withdrawn until Jesus, a soul again free of sin and error, accepted it and brought it back → so the fall is a refusal, and the Essence remains a choice for every soul since | Free Will & Human Error; Redemption of Humanity |
-| `the-gift-and-the-channel` | The gifts come second to the Truth and wait on those who carry them | The gifts the circle prays for, Direct Voice among them, are a means of carrying the Truth and come second to it → the work does not wait on the gift: the Truth goes out with it or without it → the gift waits on the condition of those who would carry it: a clear and loving life and an example of the Love → because the gift's power comes through souls grown in the Love, and a group without that growth cannot bring it through → so the Love comes first, and the gift follows | Direct Voice Communication; Service & Mission |
+| `spiritual-fellowship` | The company of other seekers is a requirement of the path, not a comfort | Fellowship holds the seeker against the pull back into the human conditions → it also supplies perception the seeker cannot reach alone, since each journey reveals what another's cannot → but fellowship sought for its own sake costs the truth, when belonging is traded for what one is told to believe → so a true church is any community that seeks light together, with no institution, label or office required | Spiritual Community & Fellowship |
+| `the-fall` | The fall as the declining of a gift, not a transgression punished | God placed His individuated reflection in the first parents → He offered them the essence of His being, and offered it as a choice → content in what they already had, they declined it → the gift was withdrawn until Jesus, a soul again free of sin and error, accepted it and brought it back → so the fall is a refusal, and the essence remains a choice for every soul since | Free Will & Human Error; Redemption of Humanity |
+| `the-gift-and-the-channel` | The gifts come second to the Truth and wait on those who carry them | The gifts the circle prays for, Direct Voice among them, are a means of carrying the truth and come second to it → the work does not wait on the gift: the truth goes out with it or without it → the gift waits on the condition of those who would carry it: a clear and loving life and an example of the Love → because the gift's power comes through souls grown in the Love, and a group without that growth cannot bring it through → so the Love comes first, and the gift follows | Direct Voice Communication; Service & Mission |
 | `two-paths` | The natural love path and the Divine Love path are distinct, and the Divine path is swifter and higher | Every soul carries wounds requiring purification → two paths exist: natural love (long, by full conscious recompense) and Divine Love (swift, by God's transforming fire) → natural love is itself a gift from God and its road leads to real harmony and joy, so the roads differ in how far they reach, not in whether the love is good → Divine Love reaches the Celestial Heavens where natural love cannot → the choice is open to all | Two Paths; natural love Path vs Divine Love Path |
 | `vanguards-of-change` | The commission to mobile service | God has commissioned these souls as vanguards and will open the doors in His timing → answering the commission requires releasing material burdens to be free to go wherever guided → the release is operational, mobility at a moment's notice, and the fears blocking it are unfounded → the world changes through changed people walking through opened doors | Preparation for Earth Mission; Service & Mission |
 | `who-jesus-was` | Correcting the record on Jesus' nature and relationships | Jesus was not God incarnate but a man who found the way to the Father's Love → what made him able was the soul he incarnated with, complete and purified by prior agreement with God → so the doctrines resting on his divinity fall with it: the birth record, the soulmate legend, and the worship of him → the record went wrong because those closest to him did not understand him while he lived → what he did was open the door to Divine Love for mankind and all spirits, and he lives still, which is why impersonation is possible | Jesus Speaks; Religious Error & Reformation |
-| `world-in-harmony-with-gods-laws` | The world comes to desire harmony with God's Laws of Love, and His Laws ensure that it will get there | The world runs on an order of man's making, not God's → the goal of God's Plan is a world governed by a desire for harmony, and God's Laws of Harmony and Love ensure that a state of harmony will be reached: a world that desires to live in harmony with God's Laws of Love → God forces no one, so free will decides how long the road takes, and when the world is out of alignment the Laws set a compensating effect in motion, meant in love to bring it back into harmony → the same order is made inside each person first, a life led by the soul and a soul in harmony with God, and changed people give rise to the new world → so harmony will come one way or another, through willing souls or through great struggle | Laws of Creation; Law of Compensation; Redemption of Humanity |
+| `world-in-harmony-with-gods-laws` | The world comes to desire harmony with God's Laws of Love, and His Laws ensure that it will get there | The world runs on an order of man's making, not God's → the goal of God's plan is a world governed by a desire for harmony, and God's Laws of Harmony and Love ensure that a state of harmony will be reached: a world that desires to live in harmony with God's Laws of Love → God forces no one, so free will decides how long the road takes, and when the world is out of alignment the laws set a compensating effect in motion, meant in love to bring it back into harmony → the same order is made inside each person first, a life led by the soul and a soul in harmony with God, and changed people give rise to the new world → so harmony will come one way or another, through willing souls or through great struggle | Laws of Creation; Law of Compensation; Redemption of Humanity |
 
 ---
 
@@ -323,7 +323,7 @@ only stating it.
   Love"; 2016-12-28-af-alec-gaunt, "your angel friends will gather around
   you, supporting you, being with you in a conscious way," as the seeker
   prays intensely for the Love; 2017-06-05-af-stephen, with each prayer for
-  God's Blessing, "angels will surround you"; 2017-06-24-af-confucius, with
+  God's blessing, "angels will surround you"; 2017-06-24-af-confucius, with
   steady prayer making spirit's help stronger, "As you continue to pray and
   to be in alignment with God, you allow our ministrations to be more
   effective and powerful"; 2017-06-28-af-peter, "I come to be with you in
@@ -506,7 +506,7 @@ only stating it.
   accompaniment rather than asserting it.
 - `divine-love-history`, the whole arc told as a single history rather than as
   separate episodes: God's individuated reflection placed in the first
-  parents, the Essence offered and declined, withdrawn, restored through
+  parents, the essence offered and declined, withdrawn, restored through
   Jesus, confirmed at Pentecost, and held open to every soul since as a free
   choice, until a time when the offer ends. Seen: 2016-03-31-af-judas, which narrates the entire sequence in one
   message, "the gift was withdrawn until another beautiful soul was incarnated
@@ -602,17 +602,17 @@ only stating it.
   afterwards "our previous exalted state within the Sixth Sphere or natural
   Heavens." The Divine side is told to praying seekers as a promise:
   2015-11-02-af-seretta-kem, which comes nearest to a threshold by tying it to
-  the strength of the Touch, "when this touch is powerful within you, you
+  the strength of the touch, "when this touch is powerful within you, you
   cannot turn back"; 2015-12-14-af-faith-nyquist, "you cannot turn back,
   beloveds, but only move forward"; 2016-01-09-af-faith-nyquist, "you cannot
   turn back"; 2016-03-12-af-john-the-beloved, "There is no turning back for
   any of you"; 2016-03-31-af-judas, "you cannot turn back on this path, you
   only can move forward"; 2016-12-01-af-john-the-beloved, "There will be no
   turning back to the darkness for any of you"; 2016-12-21-af-jesus, the
-  Essence that will "change you forever"; 2017-01-02-af-jesus,
+  essence that will "change you forever"; 2017-01-02-af-jesus,
   "There is no turning back, my beloveds"; and 2017-01-30-af-augustine,
   "Once you have tasted these Living Waters... you will not turn away";
-  2017-02-23-af-andrew, the Light placed in the soul "Never to be
+  2017-02-23-af-andrew, the light placed in the soul "Never to be
   diminished"; 2017-03-27-af-james, "This is inevitable upon your path for
   you have already chosen"; 2017-07-10-af-augustine, "You will not stray off
   this path, no my beloveds." 2017-07-12-af-seretta-kem ties it to how far the
@@ -720,7 +720,7 @@ only stating it.
   together, why people lean on others and why the soul's own test is the sure
   one, or argues the test at length.
 - `the-starved-soul`, when the mind leads, chasing its own desires and
-  material pleasures against God's harmony and Laws, the soul is starved of
+  material pleasures against God's harmony and laws, the soul is starved of
   the Love it needs; in darkness and disharmony it grows small and its cries
   for God grow faint. Yet a soul that has suffered deeply often longs for
   God's Love more than others, and once it turns to the Divine Love path it
@@ -809,11 +809,11 @@ only stating it.
   whether this belongs inside `provision-for-service` instead.
 - `two-currents-cosmology`, the world framed as a contest between two
   currents, one toward darkness and one toward light, with the collective
-  movement of awakened souls as the means by which Light overcomes the
+  movement of awakened souls as the means by which light overcomes the
   darkness. Distinct from `earth-conditions-and-prayer` (the darkness that
   presses on the individual soul, met by daily prayer): this is the
   large-scale contest and the gathering movement that wins it. Overlaps
-  `bell-toll-instrumentality` (how the Light spreads) but is framed at the
+  `bell-toll-instrumentality` (how the light spreads) but is framed at the
   scale of the world, not the individual. Seen: 2015-08-24-af-augustine (Love
   must prevail and spread to create Circles of Light against the negative
   forces of the world); 2018-05-28-af-jesus ("association of souls of light
@@ -834,19 +834,19 @@ only stating it.
   movement that cries out for healing of this world"; 2017-07-22-af-seretta-kem,
   the circle "creating a beachhead of light in the darkness";
   2017-07-30-af-seretta-kem, the parched lands of the world "flooded with Love";
-  and 2017-09-13-af-keea-atta-kem, angels, spirits of Light and willing souls
+  and 2017-09-13-af-keea-atta-kem, angels, spirits of light and willing souls
   gathering into one force, "all of these forces of light and harmony are
   coming together to salvage and reclaim humanity".
   Mint when a message develops the two-currents framing rather than restating
   it.
 - `unique-in-harmony`, souls keep their distinctness when they come to the
   Love, whether they differ in tradition or in person, and the differences
-  joined in harmony make the Truth fuller rather than divide it, so every
+  joined in harmony make the truth fuller rather than divide it, so every
   seeker is to be accepted. Seen:
   2015-03-27-af-confucius calls a gathering of "many different types of
   diversities and perspectives" one family and asks it to find what it shares,
   "it is for you to discover your commonalities of understanding," without
-  saying the differences make the Truth fuller. 2017-05-13-af-yogananda, the differences as God's design, "This is how God
+  saying the differences make the truth fuller. 2017-05-13-af-yogananda, the differences as God's design, "This is how God
   created us all, is it not, with these differences? When we bring them
   together, we create truth, beautiful truth." 2017-08-16-af-confucius calls
   the differences "superficial" and still asks that they be loved,
@@ -858,30 +858,30 @@ only stating it.
   2017-09-17-af-helen-padgett has the Love keep each person their own, "Does
   this change the personality? No, my beloveds, this enhances the experience
   of each individual," and asks that differences be honoured, without saying
-  they make the Truth fuller. 2017-09-19-af-samuel gives a reason for the
+  they make the truth fuller. 2017-09-19-af-samuel gives a reason for the
   openness, being sure of God, "you are beginning to accept and to be open to
   those of different faiths, different understandings. Why is this? Because
   you are secure with God in His Love," also without saying the differences
-  make the Truth fuller. 2017-09-27-af-samuel says it of the gifts within one
+  make the truth fuller. 2017-09-27-af-samuel says it of the gifts within one
   circle, "to acknowledge that each one is unique. This is beautiful," with
   the gifts joined "in a beautiful Circle of Light, a beautiful expression
   that makes the circle whole," without saying that the differences make the
-  Truth fuller. 2017-09-30-af-joshua has the variety of humanity as God's
+  truth fuller. 2017-09-30-af-joshua has the variety of humanity as God's
   beauty, "in this diversity is such beauty, such an overwhelming amount of
   creative expression," and calls the differences "superficial" beside the
-  soul, without saying that the differences make the Truth fuller.
+  soul, without saying that the differences make the truth fuller.
   2017-10-04-af-matthew
   has those who see differently still add to the whole, "they bring a light,
   they bring a piece of the puzzle," without saying why the differences make
-  the Truth fuller. 2017-10-28-af-thomas-aquinas has the angels keep their
+  the truth fuller. 2017-10-28-af-thomas-aquinas has the angels keep their
   own views in harmony, "We do not disagree with one another although we may
   present different perspectives which all may readily perceive," their
   unique qualities making "the wonderful texture of Heaven," without quite
-  saying that the differences themselves make the Truth fuller.
+  saying that the differences themselves make the truth fuller.
   2017-11-02-af-seretta-kem has each member on a different path to one
   place, "a slightly different trajectory and path to come to that one place
   of unity," and "Each of you is unique," without saying the differences make
-  the Truth fuller.
+  the truth fuller.
   Fenced from `divine-love-without-knowing`, which is reception without the
   mind's understanding; from `judgment-to-love`, which is what to do with the
   impulse to judge; and from `religious-error`, which is the error a tradition

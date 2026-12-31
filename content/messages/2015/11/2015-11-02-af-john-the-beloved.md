@@ -17,7 +17,7 @@ description: >
   of error and pain. He describes how God's Love heals wounds, awakens the
   soul's faculties, and breaks the chain of error passed from generation to
   generation, calling each soul to shout 'I am loved' and walk boldly toward the
-  Light.
+  light.
 primary_subjects: "Cleansing & Expiation"
 secondary_subjects: ["Self-Love & Acceptance", "Soul Awakening", "Rebirth of the Soul (New Birth)", "Guilt & Regret"]
 people: []
@@ -43,7 +43,7 @@ essential_teachings: []
 door: >
   The yoke you are carrying was never meant for you. It can be laid down.
 collections: ["The Saints & Apostles Speak"]
-last_edited: 2026-12-28
+last_edited: 2026-12-31
 ---
 
 Beloved souls, I am John. Blessings of Love to you, my beloved dear children, who seek truth and desire to live by the precepts of God's Love. Blessings to you who continue to rise above those conditions of the world, to seek something higher and better, purer and more beautiful in your lives.

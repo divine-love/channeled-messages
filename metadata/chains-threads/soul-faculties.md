@@ -6,7 +6,7 @@
   names the faculties one by one and says they are understood only by being
   lived, "To truly understand the faculties of the soul, one must experience
   them in action." The greatest is "the emerging awareness of God"; then
-  perceiving spirits, knowing Truth, "Truth in a pure form can only be
+  perceiving spirits, knowing truth, "Truth in a pure form can only be
   understood by the soul," sensing God's Will, "somewhat like an antenna
   within you," and the channel of Love itself; and in layers present in
   everyone and refined by the Love, memory, healing, creativity, original
@@ -23,7 +23,7 @@
   has use itself strengthen them, "as you exercise these faculties of the soul
   they become stronger and clearer," with the Love as "the great activator
   within your soul"; 2017-04-10-af-james takes one faculty apart, the
-  expression of God's Will, as a camera working in reverse, the image of Truth
+  expression of God's Will, as a camera working in reverse, the image of truth
   placed in the soul by the Love, "the iris is your will and your desire,"
   "The lens is your mind," clear when all three align and otherwise "leading
   to much interpretation and guesswork"; 2017-08-20-af-augustine has a new

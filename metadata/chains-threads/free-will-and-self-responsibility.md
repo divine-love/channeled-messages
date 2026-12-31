@@ -131,7 +131,7 @@
   for another," for "it is reliant upon the desire and choice of each
   individual and your efforts are to teach and exemplify these truths in your
   own life."
-  2017-12-12-af-seretta-kem applies the release to sharing the Truth, "It is
+  2017-12-12-af-seretta-kem applies the release to sharing the truth, "It is
   not your responsibility to ensure that they follow one route or another,
   merely that you give them the truth of the Father's Love and demonstrate to
   them your own light and understanding."

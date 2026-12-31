@@ -36,7 +36,7 @@
   cadence requirement and its cost, "you, my beloveds, must take the time,
   make the effort, say the prayers, sit in silence to receive God's answers to
   the longings of your souls," measured as "at least one portion of your day,"
-  and without the daily Touch "you become lost in the human condition, in the
+  and without the daily touch "you become lost in the human condition, in the
   ebb and flow of all the disparate energies of this world";
   2016-09-04-af-john-the-beloved sets the floor and the rate, "It is a simple
   choice to sit in prayer. To long for this Love requires nothing but your

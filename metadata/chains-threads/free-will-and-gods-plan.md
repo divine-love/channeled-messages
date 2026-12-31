@@ -89,7 +89,7 @@
   No, my beloveds, a soul chooses to incarnate," the first of "millions upon
   millions of choices a soul makes in its life."
   Reframe, anchor: 2017-09-19-af-samuel turns around the wish to know God's
-  Plan. It is not somewhere else to be found out, "God's plan for the
+  plan. It is not somewhere else to be found out, "God's plan for the
   salvation of mankind resides within each one of you as a channel of His
   Love," and where the mind wants the details, he gives the day, "today is the
   day you are serving God and today is the day that God's plan will be

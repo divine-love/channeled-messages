@@ -41,14 +41,14 @@ essential_teachings: ["Divine Healing"]
 collections: ["Healing Path"]
 notes: >
   Received after the prayer circle made a healing merkaba: a ball of healing
-  Light and Love that a group builds in prayer and sends out to those in need.
+  light and Love that a group builds in prayer and sends out to those in need.
 excerpt: >
   Do not seek to change the thinking of another, seek to love all, embrace all
   in tolerance and acceptance and generosity of Love.
 door: >
   When souls join hands in prayer, they share not just intention but their
   very being.
-last_edited: 2026-12-28
+last_edited: 2026-12-31
 ---
 
 Beautiful and beloved souls, welcome to this Circle of Light.

@@ -47,9 +47,9 @@ excerpt: >
   Every day can be filled with light, my beloveds, every day.
 door: >
   You save your gladness for the sunny days. Every day was already full of
-  Light.
+  light.
 collections: []
-last_edited: 2026-12-28
+last_edited: 2026-12-31
 ---
 
 How you love your sunny days, do you not? And what a beautiful day it is as you come together in love and joy. Every day can be filled with light, my beloveds, every day. When you are with God and you feel the joy within your souls as God has implanted within you His great Love, bringing your souls to a place of awakening and acknowledging the true purpose of life, the true power of love, the true touch of joy.

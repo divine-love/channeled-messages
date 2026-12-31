@@ -34,7 +34,7 @@
   is put on instead, which is what turns a repeated figure into an argument
   with an end.
   Witnesses. 2015-08-15-af-jesus has the clothing as pain and fear, laid
-  down to walk in the Light, "Release your cloak of pain, of fear, of
+  down to walk in the light, "Release your cloak of pain, of fear, of
   reticence and doubt and walk boldly into the light."
   2016-07-10-af-augustine has the longing for God come out where
   the armour cracks, "an opening, a crack in the armour where the fears fall

@@ -37,7 +37,7 @@
   part of your life at this time"; 2017-10-21-af-seretta-kem, the thoughts
   kept on the work though not every hour together, "but that their focus and
   thoughts and intentions play primarily with the task at hand";
-  2017-10-23-af-augustine, the season as a time of more Light for the inner
+  2017-10-23-af-augustine, the season as a time of more light for the inner
   work, "this is the time to take full advantage of what is available to
   you"; 2017-10-25-af-seretta-kem, the season as a shelter that also shows
   the circle what holds it back, "a sort of womb, as you call it, a condition

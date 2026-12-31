@@ -165,7 +165,7 @@
   Section member: 2017-09-15-af-aekarius makes the same turn as the anchor
   and argues it from the other side. The material mind is a gift, "It is a
   blessing, a beautiful blessing," and the trouble lies only in taking it as
-  the one way to Truth; the two are to work together, each in its place, "One
+  the one way to truth; the two are to work together, each in its place, "One
   is not lost over the other if they are both given their positions within
   your awareness." Section member: 2018-08-27-af-augustine turns around the
   sadness of finding out that one's beliefs were wrong. The loss is real,
@@ -355,7 +355,7 @@
   would be" and also "a part of you and a gift from God."
   2017-09-15-af-aekarius gives the mind its place as a gift, "The gift of your
   material mind is a powerful gift," while still holding that the mind alone
-  cannot reach the higher Truths. Building
+  cannot reach the higher truths. Building
   the chain around the adversarial picture alone would be tidier than the
   evidence.
   Structural note: no Capstone, and the thread does not appear to want one,

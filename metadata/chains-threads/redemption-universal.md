@@ -26,7 +26,7 @@
   of the world now prays for the circle, having taken the other road once the
   door reopened, "we were able to choose, this time more wisely, the way of
   the Divine Love." Where Judas is the soul who betrayed the Master, Aman is
-  the soul who declined the Gift at the start. The redemption is a closing
+  the soul who declined the gift at the start. The redemption is a closing
   clause in a message about the fall, which is why it sits beneath the anchor
   rather than at it. 2018-03-02-af-andrew gives the
   Judas rescue from the other side, a first-person account of descending from

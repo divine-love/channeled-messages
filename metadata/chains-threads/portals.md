@@ -82,7 +82,7 @@
   2017-02-15-af-confucius gives another, the Law of Attraction between the
   light in souls, "that light within your souls draws other souls."
   2016-09-10-af-andrew is an explicit negative with the distinction stated,
-  that portals attach to places and are conferred whereas a network of Light
+  that portals attach to places and are conferred whereas a network of light
   joins people and is joined by praying.
   What is awaited. A message that develops the attractive function, which
   would promote 2016-08-28-af-faith-nyquist.

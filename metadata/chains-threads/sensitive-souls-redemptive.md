@@ -48,7 +48,7 @@
   feel saddened that your brothers and sisters cannot experience this holy
   blessing."
   Fences. Against `opposition-to-the-light-worker`: that thread is the
-  opposition a soul's Light provokes and the response to it, including the
+  opposition a soul's light provokes and the response to it, including the
   daily fortress of prayer under targeting; this one is the sensitive soul's
   own constitution and what it does for the world. Against
   `self-love-foundation`: that thread is how a person regards themselves; this

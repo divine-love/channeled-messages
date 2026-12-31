@@ -15,7 +15,7 @@ description: >
   Seretta Kem explains what a committed prayer circle makes possible: as the
   group prays for God's Love, a door opens through which the Celestial angels
   can work with them, and the circle itself becomes a portal for healing,
-  Light, and influence to enter the world. He tells them the effects reach
+  light, and influence to enter the world. He tells them the effects reach
   further than they can perceive, and asks only for commitment, purity of
   desire, and prayerful preparation rather than an understanding of the
   mechanics.
@@ -54,7 +54,7 @@ door: >
   A handful of people praying together is not a small thing. It is a door the
   angels come through.
 collections: ["Awakening Humanity", "Service & Mission"]
-last_edited: 2026-12-28
+last_edited: 2026-12-31
 ---
 
 There is much that we can accomplish with this group as it is if you wish to commit to sitting in circle in prayer, seeking for the highest as you do, for God’s Love and His blessing. And as you do so and are open to the energies, the currents and waves of light, the blessings that come, we may utilize this group to help others in the world, to even change the conditions of this world, as we do with other groups around the world. And there is much work to be done, beloved souls, as you make these efforts in prayer together and as you connect with others in the world, as you all share your mutual desires for God’s blessings and to be used as instruments and channels of light and Love and healing for this world.
