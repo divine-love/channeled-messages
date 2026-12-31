@@ -47,12 +47,12 @@ related_messages:
 audio_url: ""
 canonical_url: ""
 notes: >
-  Praying simultaneously with Gemma's group in Swansea, Wales.
+  The circle prayed at the same time as Gemma's group in Swansea, Wales.
 essential_teachings: ["Core Teaching"]
 language: en
 excerpt: >
   As God energizes these strands and lattice work of light, this is how the
-  world will be changed.
+  world will be changed, my beloveds.
 door: >
   Every time you pray for someone far away, the light between you grows stronger.
 collections: ["The Saints & Apostles Speak", "Awakening Humanity"]

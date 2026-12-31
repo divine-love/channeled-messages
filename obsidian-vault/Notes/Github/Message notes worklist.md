@@ -1,14 +1,14 @@
 
 Made 2026-11-24. The rule: a reader sees a note only when it brings deeper understanding of the message. Everything else is recorded in another place, or it goes.
 
-Status, 2026-12-28: the notes settled with the curator are done (listed at the end). Everything else waits for her review: mark up anything to change, and once she approves, the changes come as one zip built on her latest commit.
+Status, 2026-12-31: the notes settled with the curator are done (listed at the end). Everything else waits for her review: mark up anything to change, and once she approves, the changes come as one zip built on her latest commit.
 
 ## The count
 
 |Action|Notes|What happens|
 |---|---|---|
 |Keep|30|The note stays as it is, for readers|
-|Rewrite|43|The note stays for readers, in shorter, plainer words|
+|Rewrite|38|The note stays for readers, in shorter, plainer words|
 |Move|8|What the note says goes into a field or a spirit or medium file, and the note goes|
 |Cut|119|Already recorded elsewhere, or not needed|
 
@@ -57,28 +57,6 @@ All settled 2026-12-28. The answers are in the messages, and the list is under D
 ## 3. Rewrite
 
 Old note, then the new note a reader would see.
-
-**2017-02-12-af-augustine**, The Power of Simultaneous Prayer Creates a Lattice of Light  
-Old: Praying simultaneously with Gemma's group in Swansea, Wales.  
-New: The circle prayed at the same time as Gemma's group in Swansea, Wales.
-
-**2017-05-18-af-goldie**, Goldie's Enthusiasm and Encouragement  
-Old: The transcript opens with the medium's framing, which is not part of the message: "Goldie comes in laughing, bringing great joy!"  
-New: The medium noted, "Goldie comes in laughing, bringing great joy!"
-
-**2017-06-04-af-jesus**, God's Blessing Through Jesus  
-Old: Received at the First United Spiritualist Church, Burnaby, BC. The bracketed lines in the text are the transcriber's notes, not part of the spoken message.  
-New: Received at the First United Spiritualist Church, Burnaby, BC.  
-Also: The bracket sentence is covered by the site-wide bracket line.
-
-**2017-06-08-af-augustine**, Release of Soul Wounds Is a Free Will Choice  
-Old: The transcript adds a footnote to "somatized": "Somatized is the generation of physical symptoms from a mental condition such as anxiety."  
-New: "Somatized" means the making of physical symptoms from a mental condition such as anxiety (the transcript's own footnote).
-
-**2017-10-25-af-yogananda**, Choice and Accepting the Will of God  
-Old: Yogananda references an earlier invitation he gave to visit India, and speaks directly to the group's deliberations about whether to proceed with the journey. He also anticipates speaking in Direct Voice in the future.  
-New: Yogananda speaks to the circle's weighing of whether to make the journey to India he had invited them on.  
-Also: His wish to speak in Direct Voice is already in his spirit file.
 
 **2018-03-02-af-andrew**, Allow the Soul to Have Its Say  
 Old: Andrew shares the personal account of his journey from the Celestial Heavens to help Judas in the Hells after Judas passed into spirit. The term "mindal" is preserved as-is, consistent with its use in the Padgett Messages tradition to describe mind-based as opposed to soul-based perception.  
@@ -512,6 +490,14 @@ The 2016 notes, with their excerpts and doors, also 2026-12-28:
 - **2016-12-05-af-augustine**
 - **2016-12-05-af-care**
 - **2016-12-21-af-jesus**
+
+2026-12-31, the rewrites of 2017:
+
+- **2017-02-12-af-augustine**, with the excerpt made a whole sentence
+- **2017-05-18-af-goldie**
+- **2017-06-04-af-jesus**
+- **2017-06-08-af-augustine**
+- **2017-10-25-af-yogananda**, note cut
 
 Found already done: 2015-01-05-af-mary, 2015-03-23-af-goldie and 2018-06-04-af-augustine.
 

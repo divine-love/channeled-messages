@@ -49,10 +49,7 @@ related_messages:
   - 2019-04-06-af-yogananda
 audio_url: ""
 canonical_url: "https://divinelovesanctuary.com/choice-and-accepting-the-will-of-god/"
-notes: >
-  Yogananda references an earlier invitation he gave to visit India, and speaks
-  directly to the group's deliberations about whether to proceed with the
-  journey. He also anticipates speaking in Direct Voice in the future.
+notes: ""
 essential_teachings: ["Spirit Biography"]
 language: en
 excerpt: >

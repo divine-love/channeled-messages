@@ -48,8 +48,8 @@ related_messages:
 audio_url: ""
 canonical_url: ""
 notes: >
-  The transcript adds a footnote to "somatized": "Somatized is the generation of
-  physical symptoms from a mental condition such as anxiety."
+  "Somatized" means that a condition of the mind, such as anxiety, shows itself
+  as a physical symptom in the body.
 essential_teachings: ["Core Teaching", "Divine Healing"]
 language: en
 excerpt: >
