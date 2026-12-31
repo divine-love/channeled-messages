@@ -120,7 +120,7 @@
   2018-05-12-af-luke states the at-onement gate, "at-onement cannot come
   without the healing of the soul... without the infusion of Divine Love to
   such a degree that there is a resonance between the mortal soul that becomes
-  a Divine Soul and God's Soul," which is arguably the truer close, since it
+  a Divine soul and God's Soul," which is arguably the truer close, since it
   names what the natural path cannot reach rather than only how far it goes.
   The working reading keeps Andrew: he addresses a hearer who has not yet
   chosen, Luke expounds for a circle that already has, so Andrew closes the

@@ -15,7 +15,7 @@ description: >
   Seretta Kem speaks urgently about the intensifying imbalance of the Earth and
   humanity's blindness to its causes, teaching that true solutions will not come
   from more inventions or structures but from each soul turning honestly inward
-  and seeking God. He calls those who carry the Truth of Divine Love to pray
+  and seeking God. He calls those who carry the truth of Divine Love to pray
   earnestly, be examples of the awakened life, and trust that the light they
   build within themselves is the greatest service they can render to a suffering world.
 primary_subjects: "Readiness & Spiritual Maturity"
@@ -71,7 +71,7 @@ There is so much work to do my beloved souls. So much that needs to be done to a
 
 God will guide you, beloved souls. Within your awakened soul, you will hear and know the Will of God. Within your awakened souls, you will see the road clearly, the road to service, the road towards healing of many and the reclamation of this beloved planet. Yes, there is an endless flow of wisdom that comes from God. As your soul is magnified with His Essence, that wisdom may come to you and may illuminate you and show you the way.
 
-This you must teach, beloved souls. These simple truths, the power of love, the power of God's Love to awaken humanity. For the world needs this Truth more than ever. The suffering continues to multiply, darkness, confusion, pain and violence and all the conditions of the world that conspire to bring greater destruction to this world. The world needs you, beloved souls. The world needs all who are willing to live in the light, to speak the truth, to walk as a channel of Love. Though your walk may be gentle and quiet, it is the light that you carry that pushes back the darkness.
+This you must teach, beloved souls. These simple truths, the power of love, the power of God's Love to awaken humanity. For the world needs this truth more than ever. The suffering continues to multiply, darkness, confusion, pain and violence and all the conditions of the world that conspire to bring greater destruction to this world. The world needs you, beloved souls. The world needs all who are willing to live in the light, to speak the truth, to walk as a channel of Love. Though your walk may be gentle and quiet, it is the light that you carry that pushes back the darkness.
 
 Remember this, beloved souls: no matter what situation you are in in your life, it is your efforts in prayer, your desire to serve, your continued awakening that brings change to this world. Though your overt actions in service are important, remember it is the light that you carry and the light that builds within you that will have the greatest effect and will inform your journey and your service in this world. So, earnest prayer will bring you to that place where you may truly be an instrument of change and light in the world.
 

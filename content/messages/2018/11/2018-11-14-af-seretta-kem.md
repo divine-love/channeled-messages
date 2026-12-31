@@ -17,7 +17,7 @@ description: >
   of the world, benefiting both physical and spirit souls. He encourages them
   to trust God's guidance, release the need to assess outcomes with the mind,
   and allow their individual gifts to unfold in harmony as God's channels of
-  Love and Truth.
+  Love and truth.
 primary_subjects: "Divine Plan & Timing"
 secondary_subjects:
   - "Being a Channel of Love"
@@ -54,7 +54,7 @@ excerpt: >
   be opened that you may hear, that your soul may be opened so that you may
   understand.
 door: >
-  What looks like a modest gathering is, in God's hands, the planting of
+  What looks like a modest gathering is, in God's Hands, the planting of
   seeds whose fruit you may never see but others will taste.
 collections:
   - "Service & Mission"
@@ -71,7 +71,7 @@ Realize that you each bring certain gifts, perceptions and abilities that comple
 
 Again, I reiterate, do not underestimate the power and the possibilities of what may come from your efforts. As long as you are in alignment with God, so many possibilities may flow forth from your ability to release control of the outcomes and allow the flow of God's Will in everything that you do together.
 
-Much can be accomplished in this way and much will unfold in the possibilities of your present situation. Pray to be guided, beloved friends. Pray that your eyes may be opened so that you may see, that your ears may be opened that you may hear, that your soul may be opened so that you may understand. And in this way, all will unfold in the beauty, wonderment, and Grace of God's Will.
+Much can be accomplished in this way and much will unfold in the possibilities of your present situation. Pray to be guided, beloved friends. Pray that your eyes may be opened so that you may see, that your ears may be opened that you may hear, that your soul may be opened so that you may understand. And in this way, all will unfold in the beauty, wonderment, and grace of God's Will.
 
 God bless you my friends. I am happy to greet you and we will continue to work together. There is much that we in spirit wish to convey in this time that you share and that we share with you. Allow God's guidance to infuse your dreams, your prayers, your thoughts and do not restrict yourselves. Allow all to unfold in harmony.
 

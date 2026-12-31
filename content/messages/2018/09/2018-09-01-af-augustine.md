@@ -26,7 +26,7 @@ secondary_subjects:
   - "Unique Soul Gifts"
 people: []
 spirits: []
-keywords: ["tolling bell", "light", "magnetism", "channel of Love", "soul awakening", "world service", "truth", "beacon", "at-onement", "God's will", "prayer", "born again", "normalcy", "soul faculties", "confidence", "outward service"]
+keywords: ["tolling bell", "light", "magnetism", "channel of Love", "soul awakening", "world service", "truth", "beacon", "at-onement", "God's Will", "prayer", "born again", "normalcy", "soul faculties", "confidence", "outward service"]
 questions:
   - "How does the light in my soul affect people around me even when I say nothing?"
   - "Why do some people react with suspicion or anger when I live my spiritual truth?"
@@ -62,7 +62,7 @@ door: >
 last_edited: 2026-12-31
 ---
 
-It is your teacher, Augustine. As our beloved brother and Master speaks, you must all go out into the world to teach this truth and live this truth. For humanity is at the crucial hour to awaken, to come to its senses so that harmony may come to this world, peace may come to this world, love may be the currency of this world. Though every soul may struggle with its inner conditions and be fearful and ignorant and full of error, there is a light, the light within each soul that compels each one to seek God. As you walk in the world a bell tolls with your presence, a bell that says, "Awaken brothers and sisters to this Truth that God loves you, that you may receive His blessings of Love, that your souls and hearts may come to a deep awakening and knowing of this Truth".
+It is your teacher, Augustine. As our beloved brother and Master speaks, you must all go out into the world to teach this truth and live this truth. For humanity is at the crucial hour to awaken, to come to its senses so that harmony may come to this world, peace may come to this world, love may be the currency of this world. Though every soul may struggle with its inner conditions and be fearful and ignorant and full of error, there is a light, the light within each soul that compels each one to seek God. As you walk in the world a bell tolls with your presence, a bell that says, "Awaken brothers and sisters to this truth that God loves you, that you may receive His blessings of Love, that your souls and hearts may come to a deep awakening and knowing of this truth".
 
 So those of you in the world who know of God's Love and have experienced to some degree its transforming effects upon you, carry this message wherever you go. The light of your soul touches other souls. The capacities of your soul to be a channel of Love flows out to many others. Even when you are sitting in your home doing idle things, you still send out this signal of light into the world. It is with you. It is always with you for it is truly a part of you beloved souls, this light, this message, this tolling bell of truth.
 

@@ -59,6 +59,6 @@ Each of you have dedicated your lives to service to God. Beloved souls, acknowle
 
 May this day be blessed, my beloved brothers, this day a gift, this day magnificent in all its wonderment and possibilities. This day is another blessing from God. Keep God close to you. Forever open your souls to His Love and all will unfold in harmony, peace and love.
 
-God bless you, beloved, beloved brothers. I continue to observe your progress and come to help you when I can in your efforts to grow spiritually, to increase your soul in Love, to increase your consciousness in Truth, to increase your gifts in the holy blessing of Divine Love.
+God bless you, beloved, beloved brothers. I continue to observe your progress and come to help you when I can in your efforts to grow spiritually, to increase your soul in Love, to increase your consciousness in truth, to increase your gifts in the holy blessing of Divine Love.
 
 God bless you. God bless you my friends. I am Yogananda.

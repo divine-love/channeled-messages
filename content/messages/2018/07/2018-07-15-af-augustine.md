@@ -12,7 +12,7 @@ location:
 gathering: ""
 message_type: ["Guidance"]
 description: >
-  Augustine encourages all who have committed to bringing the Truth of God's
+  Augustine encourages all who have committed to bringing the truth of God's
   Love to the world, assuring them that even the smallest effort is blessed
   ten times over by God. He calls them not to judge those who mix error with
   truth in their service, affirms the power of the bonds of love in the

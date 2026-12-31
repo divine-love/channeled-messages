@@ -53,10 +53,10 @@ door: >
   soul, and asks the mind to follow.
 collections:
   - "Mind & Soul"
-last_edited: 2026-12-28
+last_edited: 2026-12-31
 ---
 
-I am Confucius and I am happy to see you together in prayer, in a desire to increase your service to humanity and to God. You carry within you, beloved, beloved brothers, a great strength, the strength of the Divine Love burning its fires in your souls. You must utilize this strength in whatever efforts you do on behalf of God to bring this Truth to humanity. You must truly know your soul, the composition of your soul, the light of your soul, the capacities of your soul to know truth and to be in alignment with your Creator. When this understanding is well-established within your consciousness and is expressed in all of your efforts, then the work truly begins, beloved brothers, the work truly unfolds in the harmony and timing and plan of God.
+I am Confucius and I am happy to see you together in prayer, in a desire to increase your service to humanity and to God. You carry within you, beloved, beloved brothers, a great strength, the strength of the Divine Love burning its fires in your souls. You must utilize this strength in whatever efforts you do on behalf of God to bring this truth to humanity. You must truly know your soul, the composition of your soul, the light of your soul, the capacities of your soul to know truth and to be in alignment with your Creator. When this understanding is well-established within your consciousness and is expressed in all of your efforts, then the work truly begins, beloved brothers, the work truly unfolds in the harmony and timing and plan of God.
 
 Do you see the light that is pouring upon you at this moment? How God continues to nurture you, beloved souls, to help you to come to that holy place of communion, that powerful place of true understanding? So God pours upon you His Love. He makes available to you all the resources and blessings that you may require to step forward in light in this world. You must first release your judgments or your reticence and walk in faith, the faith that does not require true and clear understanding of what is next. With faith, it is a trust that God knows what you must do and will convey this knowledge to you with each moment and your souls will acknowledge this guidance. Then, you must allow this understanding to rise into your minds to complete the efforts to express the Will of God.
 

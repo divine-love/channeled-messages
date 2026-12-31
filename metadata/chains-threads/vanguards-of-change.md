@@ -141,7 +141,7 @@
   this world," as "a purveyor of His plan for the salvation of mankind," once
   they "unburden yourselves, so you may fly freely";
   2018-06-18-af-matthew carries the vanguard title as its door, "You are the
-  vanguards seeking to move forward... into a new dawn of Love and Truth that
+  vanguards seeking to move forward... into a new dawn of Love and truth that
   God intends for this world," with the circle cast as explorers rather than
   as recipients.
   Witnesses, the release half. 2016-08-15-af-alec-gaunt names the attachments,

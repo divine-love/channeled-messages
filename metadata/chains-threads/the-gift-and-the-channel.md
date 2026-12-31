@@ -39,7 +39,7 @@
   attention it draws to the Truth, "this gift will bring great interest and
   awareness and is very much worth pursuing," while the Truth goes out either
   way, "even if you are not successful with this gift, you will bring this
-  Truth forth."
+  truth forth."
   Elaborations, what the gift waits on. 2017-05-25-af-seretta-kem spells out
   the preparation, "a certain physical stamina, chemical balances within the
   body, good health and a mind clear of negativity and judgments," and puts

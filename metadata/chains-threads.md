@@ -816,8 +816,8 @@ only stating it.
   `bell-toll-instrumentality` (how the Light spreads) but is framed at the
   scale of the world, not the individual. Seen: 2015-08-24-af-augustine (Love
   must prevail and spread to create Circles of Light against the negative
-  forces of the world); 2018-05-28-af-jesus ("association of souls of Light
-  and Truth that is coming together and coalescing into a beautiful movement
+  forces of the world); 2018-05-28-af-jesus ("association of souls of light
+  and truth that is coming together and coalescing into a beautiful movement
   that shall indeed push back the darkness"); 2018-10-24-af-seretta-kem
   ("nodes of deep darkness... surrounded and neutralized by your efforts");
   2019-02-04-af-jesus ("two powerful currents... beachheads of Light... nodes
@@ -852,7 +852,7 @@ only stating it.
   the differences "superficial" and still asks that they be loved,
   "appreciate the differences, appreciate the variety of life." 2018-08-01-af-andrew develops
   it from the Celestial Heavens, where those who led "various religions in the
-  world have come to the highest Truth of God's Love" and their trappings are
+  world have come to the highest truth of God's Love" and their trappings are
   "both inconsequential as well as beautiful adornments of the spirit," each
   soul "like a magnificent flower in God's garden, unique and beautiful."
   2017-09-17-af-helen-padgett has the Love keep each person their own, "Does

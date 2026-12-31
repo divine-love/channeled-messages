@@ -21,7 +21,7 @@ receive His Divine Love, at any time. You can do it right now.
 > [!quote]- More prayers to choose from
 > **If you are just beginning**
 >
-> *"Beloved God, open my soul to your Love. Bring me close. Embrace me with your Love that I may feel the peace that passes all understanding, that I may know your presence, that I may feel your essence flowing into me, healing and changing me."*
+> *"Beloved God, open my soul to Your Love. Bring me close. Embrace me with Your Love that I may feel the peace that passes all understanding, that I may know Your Presence, that I may feel Your Essence flowing into me, healing and changing me."*
 >
 > From @spirit[Michael], in @message[2018-11-25-af-michael]
 >

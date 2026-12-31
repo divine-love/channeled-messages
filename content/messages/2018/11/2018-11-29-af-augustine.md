@@ -47,7 +47,7 @@ excerpt: >
 door: >
   The bells are already pealing. Those walking in God's Love will find their way through.
 collections: ["Awakening Humanity", "The Saints & Apostles Speak"]
-last_edited: 2026-12-28
+last_edited: 2026-12-31
 ---
 
 I am Augustine. You know no true adversity, beloveds. Your life is well insulated from true adversity. You want for nothing. You have all that you required to be in God's grace. You are comfortable in your lives. Though there are imperfections, some difficulties and some challenges, compared to many in your world you live a life that is ideal. At times, we who are in charge of your progression and work and soul awakening worry that when true adversity comes your way, that you are strong enough to withhold against the onslaught of the chaotic world in which you live.
@@ -60,7 +60,7 @@ I cannot tell you that you will be immune from the consequences of earthly chang
 
 There will never be perfect harmony in your world. It is too dynamic for such things. There is too much in play for the world to come to a place of complete harmony. But there are great forces at work that will bring into play the energies and shifts and conditions in your world that will bring a semblance of balance and harmony.
 
-This is God's work, beloveds, his plan for the salvation of mankind. It plays out at this very moment as you continue to experience conditions and situations in your world that grab your attention, that are overtly dramatic as your world is in a tumult and continues to be unpredictable compared to years past. This will intensify, these situations, these calamities of the weather, of the earth and the air and of the waters as you continue to add and add elements that are not in harmony with nature. So there is a response and a reaction, bringing fires and floods, rumblings of the Earth. So this will continue and, in time, will wipe away these structures of men, designed to feed their greed rather than bring all that is required for the harmony of existence of life in your world. But in time, harmony will be struck.
+This is God's work, beloveds, His plan for the salvation of mankind. It plays out at this very moment as you continue to experience conditions and situations in your world that grab your attention, that are overtly dramatic as your world is in a tumult and continues to be unpredictable compared to years past. This will intensify, these situations, these calamities of the weather, of the earth and the air and of the waters as you continue to add and add elements that are not in harmony with nature. So there is a response and a reaction, bringing fires and floods, rumblings of the Earth. So this will continue and, in time, will wipe away these structures of men, designed to feed their greed rather than bring all that is required for the harmony of existence of life in your world. But in time, harmony will be struck.
 
 You will see and experience and witness in your own life time, a miracle of the transformation of your world, into greater light and harmony. It will not come in an instant, easily attained. No, there will be consequences and struggles. That which man relied on for so long, bringing you comfort, may be nonexistent in the future. But in its place will come a simpler life, a life in which your needs will be met and your spiritual condition will be of a greater magnitude and harmony, bringing less of a need for the distractions and comforts of this world. For you will be in harmony with God and know and feel and experience a sense of peace, deep peace.
 

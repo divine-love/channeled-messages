@@ -18,7 +18,7 @@ description: >
   trusting that what has been years in preparation is now very close to fruition.
   He assures them that though the work will begin small and humble, it will grow
   as they persist in faith, and that each of them will find their unique role in
-  the coming Dawn of Love.
+  the coming dawn of Love.
 primary_subjects: "Unique Soul Gifts"
 secondary_subjects:
   - "Soul Awakening"
@@ -27,7 +27,7 @@ secondary_subjects:
   - "Supporting One Another"
 people: []
 spirits: []
-keywords: ["ready to step forward", "gifts developing", "Circles of Light", "doors opening", "world service", "soul alignment", "mind and soul", "Dawn of Love", "dark forces", "preparation", "channel of Love", "transformation", "awakening", "God's plan", "unique role", "soul eagerness"]
+keywords: ["ready to step forward", "gifts developing", "Circles of Light", "doors opening", "world service", "soul alignment", "mind and soul", "dawn of Love", "dark forces", "preparation", "channel of Love", "transformation", "awakening", "God's plan", "unique role", "soul eagerness"]
 questions:
   - "How do I know when I am ready to step forward in spiritual service?"
   - "How do I align my mind and soul so I can serve God more clearly?"
@@ -37,7 +37,7 @@ questions:
   - "How does God use each person's unique gifts in His larger plan?"
   - "Why does God's work often begin small and humble before growing?"
   - "How do I trust God's plan when I cannot anticipate what is coming?"
-  - "What does a Dawn of Love mean for the world?"
+  - "What does a dawn of Love mean for the world?"
   - "How do I balance caring for those who need me with answering God's call to serve?"
   - "What does the Bible mean when it says be strong and courageous, the Lord your God goes before you?"
   - "How do I move from one eye on God and one on the world to my gaze fully on God?"
@@ -53,10 +53,10 @@ language: en
 excerpt: >
   You are on the verge of great transformation, not only personally but in this
   world. You will know a great joy as God's plan unfolds and you awaken to a new
-  dawn, the Dawn of Love.
+  dawn, the dawn of Love.
 collections: ["Awakening Humanity"]
 door: >
-  You are on the verge of great transformation, not only personally but in this world. You will know a great joy as God's plan unfolds and you awaken to a new dawn, the Dawn of Love
+  You are on the verge of great transformation, not only personally but in this world. You will know a great joy as God's plan unfolds and you awaken to a new dawn, the dawn of Love
 last_edited: 2026-12-31
 ---
 
@@ -68,10 +68,10 @@ You must continue to pray and redouble your efforts to walk in light, to listen 
 
 You are needed, beloveds, deeply needed. Though you have many concerns and cares in your life and for those who need you, you will find your way to serve in powerful ways to be that channel of light, light and purpose, which God has designated in this unique journey that is your soul and your being. For many of you, we have spent many years preparing you, preparing you for a time to come that is now very close. You must change your perspectives from that of walking upon this Earth with one eye upon the material condition and one eye on God. Instead, you must turn your gaze to your Heavenly Father as much as you are able, in prayerful supplication, in openness so that God may pour within you those blessings, inspirations and revelations that He wishes to give to each one of you. You will see in your own way. You will receive in your own way and yet you will all be united in a sense and commitment to what is needed. In this way you will work together in love. You will see clearly your role. You will enact this role in love and joy for this is what is truly meant for you. You will not envy another because they have a role to play that may be more overt. Instead, as one steps forward, you all will feel a sense of progression and movement towards light. This is how God will work with you all, using each of your gifts in appropriate ways, effective ways, powerful ways that will garner the attention of mankind and stir within them a desire for those higher things that awaken the soul.
 
-God will not wave His Hand and all will be right with the world. This is not how Creation evolves. But the corner will be turned from darkness to light and you will all be involved in this infusion of truth and light that will inspire your brothers and sisters. Though in your mind's eye you may fantasize and consider these possibilities, know that these things are not reality. What is coming you cannot anticipate and must progress and step forward day by day in deep faith and trust in God's plan. In this way, what is meant to come and be manifest in this work will do so. Though what begins as something small and humble will grow as you persist and work to bring the truth to mankind in a guided way.
+God will not wave His Hand and all will be right with the world. This is not how creation evolves. But the corner will be turned from darkness to light and you will all be involved in this infusion of truth and light that will inspire your brothers and sisters. Though in your mind's eye you may fantasize and consider these possibilities, know that these things are not reality. What is coming you cannot anticipate and must progress and step forward day by day in deep faith and trust in God's plan. In this way, what is meant to come and be manifest in this work will do so. Though what begins as something small and humble will grow as you persist and work to bring the truth to mankind in a guided way.
 
-You have great light in your souls beloveds, and that light is bursting in great anticipation and desire to infuse your entire being and your entire life and this will be so in the coming days, weeks and months. You will see. Your soul begins to awaken. The truth begins to take hold in powerful ways in your being and you feel the difference, do you not? You feel the fires being stoked within your soul, this awakening changing and transforming everything within you. This is the power of Love, God's Essence. You are on the verge of great transformation, not only personally but in this world. You will know a great joy as God's plan unfolds and you awaken to a new dawn, the Dawn of Love.
+You have great light in your souls beloveds, and that light is bursting in great anticipation and desire to infuse your entire being and your entire life and this will be so in the coming days, weeks and months. You will see. Your soul begins to awaken. The truth begins to take hold in powerful ways in your being and you feel the difference, do you not? You feel the fires being stoked within your soul, this awakening changing and transforming everything within you. This is the power of Love, God's Essence. You are on the verge of great transformation, not only personally but in this world. You will know a great joy as God's plan unfolds and you awaken to a new dawn, the dawn of Love.
 
-May you continue to allow God to ignite the awakening of your soul. May you yearn for this. May you pray fervently and may you trust in the deep Touch and Holy Communion that comes with your relationship with God. In this everything is possible. In this comes the fulfilment of your purpose. In this comes a fulfilment of the awakening of mankind. You must teach these truths and be an example and allow God's Will to manifest fully in your life. Then all your dreams, all that bubbles forth in your souls, these deep desires will become a reality and the world will begin to change for the better and you will be a part of it, with deep soul satisfaction and joy.
+May you continue to allow God to ignite the awakening of your soul. May you yearn for this. May you pray fervently and may you trust in the deep touch and Holy Communion that comes with your relationship with God. In this everything is possible. In this comes the fulfilment of your purpose. In this comes a fulfilment of the awakening of mankind. You must teach these truths and be an example and allow God's Will to manifest fully in your life. Then all your dreams, all that bubbles forth in your souls, these deep desires will become a reality and the world will begin to change for the better and you will be a part of it, with deep soul satisfaction and joy.
 
 May God bless you deeply beloved brothers and sisters with His great and holy Love so that you may indeed find your way along this trail towards at-onement, towards light, towards the healing of your world and the healing of your inner soul. I am Seretta Kem and I walk with you upon this trail of discovery. God bless you. I love you. God bless you.

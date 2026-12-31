@@ -61,7 +61,7 @@
   alone, transmitted parent to child across history; 2018-05-12-af-luke names
   the Law and states its insistence, "The Laws of Compensation which insist
   that every part of your soul that is contaminated with darkness, memories
-  and pain, be reconciled and brought to Light, bit by bit," and adds the
+  and pain, be reconciled and brought to light, bit by bit," and adds the
   positive ledger, so the accounting runs both directions rather than tallying
   injury alone; 2018-06-24-af-luke makes the seeker's honesty the way in, the
   realizations disclosed "primarily to yourselves" and answered by the soul,

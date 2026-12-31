@@ -27,7 +27,7 @@ secondary_subjects:
   - "Faith & Trust"
 people: []
 spirits: []
-keywords: ["service", "network of light", "soul gifts", "reputation", "God's plan", "angels", "light workers", "materialism", "hunger for truth", "upheaval", "flame of truth", "Jesus", "soul faculties", "God's will", "day by day", "faith", "precipice"]
+keywords: ["service", "network of light", "soul gifts", "reputation", "God's plan", "angels", "light workers", "materialism", "hunger for truth", "upheaval", "flame of truth", "Jesus", "soul faculties", "God's Will", "day by day", "faith", "precipice"]
 questions:
   - "How does God coordinate the work of light workers around the world?"
   - "Is there a global network of souls working together for the healing of the world?"
@@ -52,9 +52,9 @@ essential_teachings: ["Core Teaching"]
 language: en
 excerpt: >
   You are but one component of a vast network that is being built and will
-  flourish with the hand of God upon it.
+  flourish with the Hand of God upon it.
 door: >
-  You are but one component of a vast network that is being built and will flourish with the hand of God upon it.
+  You are but one component of a vast network that is being built and will flourish with the Hand of God upon it.
 collections: ["Awakening Humanity"]
 last_edited: 2026-12-31
 ---
@@ -65,7 +65,7 @@ You will each be known in this world. For those of you who are shy about being k
 
 These souls will come to know you as word of your work spreads. So this will prick up the ears of those who too desire to bring this blessing forth and light forth. Some will not subscribe to this understanding of God's Love, but all will feel your light, know your integrity, experience the gifts that you have to bring as you touch another pocket of light. So, your reputation will spread. God will assure that many will come to know you. For this is God's plan as well. You will meet others who walk a similar path who are in themselves gifted and of light. So a vast network of connection and effort will grow and will to some degree be coordinated amongst you.
 
-You are but one component of a vast network that is being built and will flourish with the hand of God upon it. With your lights and the lights of many others, those nodes of deep darkness that exist in the world will be surrounded and neutralized by your efforts as a channel of God's Will and Love. So, my beloveds, you carry a great responsibility. This is a time of deep change, deep healing for the world. Great shifts are happening. Though they seem subtle at this time, the power of these changes will grow and become very overt in the world. Not just the ideas and new thoughts that are being spoken by others through your various technologies, but a hunger, a deep hunger will step within the souls of many for truth and light. They hunger for love. They hunger for change, for healing, for peace in this world.
+You are but one component of a vast network that is being built and will flourish with the Hand of God upon it. With your lights and the lights of many others, those nodes of deep darkness that exist in the world will be surrounded and neutralized by your efforts as a channel of God's Will and Love. So, my beloveds, you carry a great responsibility. This is a time of deep change, deep healing for the world. Great shifts are happening. Though they seem subtle at this time, the power of these changes will grow and become very overt in the world. Not just the ideas and new thoughts that are being spoken by others through your various technologies, but a hunger, a deep hunger will step within the souls of many for truth and light. They hunger for love. They hunger for change, for healing, for peace in this world.
 
 Like never before, humanity is well aware of what is happening in your world, where the darkness prevails, where the suffering is, where the error continues to flourish. In time, a great outrage will begin to grow in humanity, desiring to topple the forces of evil in this world, the governments, those who have wealth and power, and those who desire to exploit humanity. This is all being known in the minds of so many in the world.
 
@@ -73,7 +73,7 @@ Though many in this world are engaged in their lives, seeking the betterment of 
 
 You live in a very important time, my friends, a time of great change and great opportunities. Though it is hard for you to see yourselves engaged in such great work, to be connected so extensively with others, to work together to bring the blessings of truth and love and harmony to your world through the power and awakening of your souls and your connection with the Creator, many, many things are possible and many opportunities will open to you. Remember, there is a vast network of angels working and coordinating and abiding by this divine plan. Yes, there are few of you who are so well-connected to we in the Celestial Heavens, but there are many others who are also connected but not as clearly so and you will help to clarify and to assist in their understanding so that they may work more powerfully in this great effort. So, my beloveds, you are very precious to us all. We have spent a great deal of time with you in love, in a deep desire to bring change within you, an awakening, so that you may carry this out into the world with eyes shining in love, with knowledge deep, profound, yet simple and humble, with the power and beauty of God's Touch working through you, inspiring and awakening others who will in turn awaken others.
 
-It is a great flame that will purify the Earth, beloveds, the flame of Truth that will turn darkness to ashes where you may begin again with the surety and knowledge of what is in harmony with God's Creation, with His Love. So, my beloveds, we continue to encourage and nurture you, to be with you in prayer, to help open and awaken your souls to God. For it is in the intimacy and power of your relationship with God that will bring the gifts, the awareness, the love, forward in your life.
+It is a great flame that will purify the Earth, beloveds, the flame of truth that will turn darkness to ashes where you may begin again with the surety and knowledge of what is in harmony with God's creation, with His Love. So, my beloveds, we continue to encourage and nurture you, to be with you in prayer, to help open and awaken your souls to God. For it is in the intimacy and power of your relationship with God that will bring the gifts, the awareness, the love, forward in your life.
 
 In many of you, your sense of yourself is somewhat feeble and weakened by your lack of trust in the power of your soul and your relationship with God. This must be released so that you may truly recognize the beauty and wonderment that is your soul, your being in the world. It is with this understanding which is not a feeling of power and dominance, rather it is of humility and love, that you may go out into the world and teach and heal, bring wisdom and light. You are each coming to that time of awakening, of accepting, of moving ahead with this great plan.
 

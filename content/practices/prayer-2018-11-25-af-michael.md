@@ -22,9 +22,9 @@ notes: >
   "This all you need say, my beloved friends, and God will do the rest." Given
   in the context of assuring the group that they are never alone, and that
   help comes to those who ask.
-last_edited: 2026-12-25
+last_edited: 2026-12-31
 ---
-Beloved God, open my soul to your Love. Bring me close. Embrace me with your Love that I may feel the peace that passes all understanding, that I may know your presence, that I may feel your essence flowing into me, healing and changing me.
+Beloved God, open my soul to Your Love. Bring me close. Embrace me with Your Love that I may feel the peace that passes all understanding, that I may know Your Presence, that I may feel Your Essence flowing into me, healing and changing me.
 
 ---
 *Given by Michael through Al Fike, November 25, 2018. The full message is at [2018-11-25-af-michael](../messages/2018/11/2018-11-25-af-michael.md).*

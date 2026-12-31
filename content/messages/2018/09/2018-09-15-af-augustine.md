@@ -30,7 +30,7 @@ spirits: []
 keywords: ["AREI conference", "afterlife research", "mind versus soul", "natural love", "soul truth", "science of the soul", "innovations", "emissaries", "God's plan", "salvation", "vindicated", "vilified", "patience", "God's timing", "ancient truth", "soul capacities"]
 questions:
   - "What is the difference between what the mind can know and what the soul can know?"
-  - "Why do even spiritually gifted people sometimes miss the deeper truths of God?"
+  - "Why do even spiritually gifted people sometimes miss the deeper Truths of God?"
   - "What is the science of the soul?"
   - "How do I stay loving and tolerant toward people who are spiritually sincere but in error?"
   - "Why does truth challenge people, even those who are seeking it?"
@@ -59,10 +59,10 @@ excerpt: >
 collections: ["Mind & Soul", "The Saints & Apostles Speak"]
 door: >
   You are the innovators, beloveds, even though this truth is ancient. You are bringing to these scientifically-inclined individuals a greater science, the science of the soul
-last_edited: 2026-10-29
+last_edited: 2026-12-31
 ---
 
-You have observed these many souls, gifted as they are, with their perspectives and understandings of the spirit world. It is interesting to note that much of their perspective comes from the mind and that they see things, their reality, their perception of truth, from the mind and the minds of those spirits who are with them. In this way, they present a powerful filter of truth. These mental perspectives allow them a measure of truth and understanding, but cannot fathom the deeper truths of God. They are not capable. For the mind is limited, though their words indicate that it is unlimited. From your earthly perspective, it may seem as such. But in truth, the mind's capacity to understand truth can only go so far. Even that of the spirit mind can only go so far. It is the soul that must be engaged, awakened, imbued with the Father's Love. In this way, there is no limit to understanding, to experiencing the truth of God's creation.
+You have observed these many souls, gifted as they are, with their perspectives and understandings of the spirit world. It is interesting to note that much of their perspective comes from the mind and that they see things, their reality, their perception of truth, from the mind and the minds of those spirits who are with them. In this way, they present a powerful filter of truth. These mental perspectives allow them a measure of truth and understanding, but cannot fathom the deeper Truths of God. They are not capable. For the mind is limited, though their words indicate that it is unlimited. From your earthly perspective, it may seem as such. But in truth, the mind's capacity to understand truth can only go so far. Even that of the spirit mind can only go so far. It is the soul that must be engaged, awakened, imbued with the Father's Love. In this way, there is no limit to understanding, to experiencing the truth of God's creation.
 
 The mind of the soul is something altogether different from the mind of which these spirits and mortals speak. Though they may have some inkling of truth, the rigidity of the mind cannot let them venture further and deeper into themselves in this way. They speak of love, but what they speak of is natural love. They speak of truth, but what they speak of is the truth of those souls that have ventured into the spheres of spirit and come up with certain conclusions and understandings.
 
@@ -80,4 +80,4 @@ Have faith beloveds. Have faith as you carry a great truth and in days to come y
 
 We must be patient and of great faith. We must continue to prepare ourselves to allow what is meant to be to come about in harmony and peace. For God loves all His children and He seeks to show them the way to their salvation, the awakening of their souls in Love. So it shall be, in accordance to God's Will and God's plan. So it shall be.
 
-God bless you beloveds. I am your teacher, Augustine. I love you dearly. Such loyal and gracious souls you are, ever seeking to serve, ever seeking to be within the Light of His Love, to speak always the Truth of His Love, to know and grow in the power and the glory of His Love. God bless you, my beloved friends. I am your teacher Augustine. I love you.
+God bless you beloveds. I am your teacher, Augustine. I love you dearly. Such loyal and gracious souls you are, ever seeking to serve, ever seeking to be within the light of His Love, to speak always the truth of His Love, to know and grow in the power and the glory of His Love. God bless you, my beloved friends. I am your teacher Augustine. I love you.

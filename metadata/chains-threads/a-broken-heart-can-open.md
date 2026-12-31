@@ -22,7 +22,7 @@
   be with God." 2018-08-27-af-augustine: Augustine shows that other sorrows
   can do this too. A person finds that much of what they believed was not
   true, and "it brings a deep sadness." But in the sadness "comes a cry from
-  your soul for God and this cry is powerful. It points the way to Truth."
+  your soul for God and this cry is powerful. It points the way to truth."
   2019-09-27-mc-elijah: Elijah says what a person can do with their sorrow.
   They can bring it to God just as it is, "Express your heart. Be
   transparent with God, for God knows already what is your sorrow and what

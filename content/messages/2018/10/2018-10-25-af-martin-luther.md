@@ -26,7 +26,7 @@ secondary_subjects:
   - "Walking the Divine Path"
 people: []
 spirits: []
-keywords: ["compassion", "self-compassion", "humility", "fear", "separation", "connection", "channel of Love", "soul", "awakening", "elixir", "disarming", "strength", "rainbow", "God's hand", "honesty", "vulnerability"]
+keywords: ["compassion", "self-compassion", "humility", "fear", "separation", "connection", "channel of Love", "soul", "awakening", "elixir", "disarming", "strength", "rainbow", "God's Hand", "honesty", "vulnerability"]
 questions:
   - "How do I develop compassion for others when I struggle to feel it for myself?"
   - "Why is self-compassion necessary before I can truly love others?"
@@ -61,7 +61,7 @@ collections: []
 last_edited: 2026-12-31
 ---
 
-God bless you beloved Souls and guten morgen. I come to speak about compassion. The ways of men in this world do not include compassion for others to any great extent. There is such a separation between each soul in your world. This separation comes from fear, comes from a desire to be safe and independent. Separation is sought after rather than connection with others. Where in this distance between each others there is a sense of personal power and control in one's life. To reveal one's self to another, to truly be honest, is something that is very difficult for those of you in your world and your culture. For it is often difficult even to reveal oneself to oneself, as one is inclined to wall off one's feelings, to separate again even within yourselves, to not truly be honest.
+God bless you beloved souls and guten morgen. I come to speak about compassion. The ways of men in this world do not include compassion for others to any great extent. There is such a separation between each soul in your world. This separation comes from fear, comes from a desire to be safe and independent. Separation is sought after rather than connection with others. Where in this distance between each others there is a sense of personal power and control in one's life. To reveal one's self to another, to truly be honest, is something that is very difficult for those of you in your world and your culture. For it is often difficult even to reveal oneself to oneself, as one is inclined to wall off one's feelings, to separate again even within yourselves, to not truly be honest.
 
 So how is one to be compassionate in the world if one is not even able to feel compassion for oneself? Compassion is an act of love. Compassion wells up from the soul and is a loving gesture to another, feeling connected, responsive, love for another, especially those who are in pain. But compassion truly is an expression of love, of acknowledgement towards oneself and towards others.
 

@@ -17,7 +17,7 @@ description: >
   a thread of light to God. She teaches that prayer need not be long or complicated,
   only heartfelt and soul-directed, and that as Divine Love accumulates within the
   soul, prayer becomes easier, awareness deepens, and the conscious knowing of
-  God's presence grows.
+  God's Presence grows.
 primary_subjects: "Prayer & Devotion"
 secondary_subjects:
   - "Receiving the Divine Love through Prayer"
@@ -27,7 +27,7 @@ secondary_subjects:
   - "Teaching & Sharing the Message"
 people: []
 spirits: []
-keywords: ["prayer", "heartfelt prayer", "language of the soul", "Law of Activation", "longing", "faith", "soul connection", "God's presence", "Divine Love", "thread of light", "soul longing", "distraction", "barriers", "teaching prayer", "example"]
+keywords: ["prayer", "heartfelt prayer", "language of the soul", "Law of Activation", "longing", "faith", "soul connection", "God's Presence", "Divine Love", "thread of light", "soul longing", "distraction", "barriers", "teaching prayer", "example"]
 questions:
   - "How do I pray in a way that truly reaches God?"
   - "Does God actually respond to prayer?"
@@ -59,7 +59,7 @@ excerpt: >
 collections: []
 door: >
   Prayer is your vehicle. Prayer opens the door. Prayer is the language of the soul
-last_edited: 2026-12-28
+last_edited: 2026-12-31
 ---
 
 I wish to speak upon the subject of prayer for prayer is the mainstay of those who walk this Divine Path. It is the vehicle that brings the blessings and the touch from God to your souls. It is the outpouring of your heart and your soul to God in earnest longing and desire to be at-one with your Creator.
@@ -74,13 +74,13 @@ In order to come to know your souls, my beloveds, you must be comfortable with p
 
 Truly knowing God requires your efforts, your experimentation, your faith and the true desires of your soul. This is expressed in prayer, all of these elements are a part of prayer. Prayer need not be complicated or long. It is not so much the words of a prayer that are important, but the feelings and longings that come with it as this truly reaches God.
 
-Yes, God awaits your prayers. God longs for your prayers. God longs for this relationship to unfold not only within your soul but within your minds, that you may truly know His presence and existence in a conscious way. So much awaits your longing prayers, beloved souls. So much can come from a moment of true prayer, pushing aside all the distractions and conditions of this world and reaching out to God, open to His touch and blessing upon you. Nothing can stop you from this relationship, other than your own wilful desire to be distant from God.
+Yes, God awaits your prayers. God longs for your prayers. God longs for this relationship to unfold not only within your soul but within your minds, that you may truly know His Presence and existence in a conscious way. So much awaits your longing prayers, beloved souls. So much can come from a moment of true prayer, pushing aside all the distractions and conditions of this world and reaching out to God, open to His Touch and blessing upon you. Nothing can stop you from this relationship, other than your own wilful desire to be distant from God.
 
 So many in your world do not know God and are content with the superficial life that does not include the knowing of one's own soul and the knowing of God. This is indeed a sad state of affairs, my friends. So much can come in great benefits and blessings to humanity if they but open the door to receive, to be awakened, to know God. Yet God is far away from those who busy their minds and place barriers to their hearts and yet they feel a longing, a deep longing within them and often their response is fear and sadness. Rather than exploring this longing, this empty place within them, they turn away and make greater distractions so that they may not face what is, in essence, an invitation from God to have a relationship with Him. The soul continues to long and will continue until it finds this relationship that makes a soul complete and brings harmony within.
 
 You all recognize the power of prayer, beloved souls. Though your approach may differ, your efforts and longings continue to hit its mark, to strike the chord and bring blessings forth. As you receive the Father's Divine Love, this change agent of the soul, prayer becomes easier, awareness brightens and deepens, joy emerges from the soul and a true sense of knowing, of being close to God comes in its stead.
 
-Beloved souls, teach the power of prayer. Be an example for others. Walk in the world with this true knowledge in the forefront of your life and you will create a beautiful light, you will express a powerful truth, you will bring God more fully into your lives as you continue to hone your ability to pray to God and bring the powerful responses of His deep touch upon your soul.
+Beloved souls, teach the power of prayer. Be an example for others. Walk in the world with this true knowledge in the forefront of your life and you will create a beautiful light, you will express a powerful truth, you will bring God more fully into your lives as you continue to hone your ability to pray to God and bring the powerful responses of His deep Touch upon your soul.
 
 Every soul instinctively knows how to pray, yet not every soul allows this intuitive understanding to come to the fore. Their minds make barriers. They do not trust or understand within their minds what it is that this longing brings. Such is the condition of your world. Yes, many pray by repeating particular words over and over again and this is not necessarily in error but without the feeling, the longing, accompanying these words there will be no response other than some comfort given from the promise of these words.
 
@@ -88,4 +88,4 @@ You, my beloveds, understand that a heartfelt prayer is a true prayer and you mu
 
 So, do not let another diminish your efforts, but merely say a prayer for them for they are often the ones most in need, the ones who resolutely stand alone and do not beseech God and befriend God. Many are in darkness and confusion. Many suffer the numbness of the heart and feel very little other than fear, confusion, and are alone and afraid in their lives. Yet you, my beloveds, have a richness of understanding, a bounty of blessings, a fullness in your life that continues to grow and draw in more and more light and blessings. How wise you are to recognize the power of prayer with all its blessings and benefits.
 
-May you continue upon this road. May your prayers become a constant desire to be with God and in this there will be a constant inflowing upon you, beloved souls. God bless you and keep you in His Grace and Love, peace and joy. I am with you. I am your friend and I love you. I am Keea Atta Kem. God bless you my beloveds. May your life be a prayer and may your life be full and rich. God bless you.
+May you continue upon this road. May your prayers become a constant desire to be with God and in this there will be a constant inflowing upon you, beloved souls. God bless you and keep you in His grace and Love, peace and joy. I am with you. I am your friend and I love you. I am Keea Atta Kem. God bless you my beloveds. May your life be a prayer and may your life be full and rich. God bless you.
