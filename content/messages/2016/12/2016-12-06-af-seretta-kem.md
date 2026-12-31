@@ -8,7 +8,7 @@ medium: Al Fike
 location:
   city: Oahu
   region: Hawaii
-  country: United States
+  country: United States of America
 gathering: ""
 message_type: ["Teaching"]
 description: >
@@ -61,7 +61,7 @@ excerpt: >
 collections: ["Healing Path"]
 door: >
   The gift of Divine Love received wordlessly in prayer is greater than any message from a spirit.
-last_edited: 2026-12-28
+last_edited: 2026-12-31
 ---
 
 Greetings to you, my fellow travellers upon the Divine Path. I am Seretta Kem and I wish today to talk on the subject of mediumships since many of you are interested in this particular subject and it is a blessing indeed to be able to communicate to you in words through a medium in this circle.

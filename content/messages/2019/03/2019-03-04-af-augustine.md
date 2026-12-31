@@ -8,7 +8,7 @@ medium: Al Fike
 location:
   city: New York
   region: New York
-  country: United States
+  country: United States of America
 gathering: ""
 message_type: ["Guidance"]
 description: >
@@ -51,7 +51,7 @@ excerpt: >
 door: >
   A bridge is set before you. God will not push you across it, and he will not stop waiting.
 collections: ["The Saints & Apostles Speak"]
-last_edited: 2026-07-03
+last_edited: 2026-12-31
 ---
 
 A bridge is set before each of you, beloved souls. It is up to your wish and desire to cross. God respects free will. God does not insist. God invites, and if you are willing to accept this invitation then other gifts and blessings that have been spoken of will be yours. But you must choose, you must decide to commit yourself to this way of knowing God. If you do so, I will promise you, beloveds, that angels will assist you upon that journey and help you to understand what that journey is. But the beginning, the first step and the greatest step, is to accept this truth of the awakening of the soul through the blessing of God's Love. With this all else follows and all else will be in compliance and in harmony with your particular journey. But without a clear understanding of this truth, none of what we speak of is possible. The soul remains at its beginning point and does not change to any great degree. Yet you may fill your minds with many things, you may have many experiences in life and journey upon certain paths that will satisfy the desires of the mind, but the soul needs this nurturing of love to awaken. So you must commit yourself to this one truth.

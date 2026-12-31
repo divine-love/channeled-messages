@@ -8,7 +8,7 @@ medium: Al Fike
 location:
   city: Oahu
   region: Hawaii
-  country: United States
+  country: United States of America
 gathering: ""
 message_type: ["Guidance"]
 description: >
@@ -57,7 +57,7 @@ excerpt: >
 door: >
   Your communion with God is not selfish. It is what God craves.
 collections: ["The Saints & Apostles Speak"]
-last_edited: 2026-12-28
+last_edited: 2026-12-31
 ---
 
 Our Master has given you a powerful blessing. He brings his love to encourage you upon your journey and in your efforts to work together in light. It is indeed good to pray for others, to give your loving support to many and have we not provided you with a vehicle to pray for others in the form of the prayer bowl? In this way you may write down their names, bring them into your consciousness and put them within this vessel.

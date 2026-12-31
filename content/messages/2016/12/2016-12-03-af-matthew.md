@@ -8,7 +8,7 @@ medium: Al Fike
 location:
   city: "Punalu'u"
   region: Hawaii
-  country: United States
+  country: United States of America
 gathering: ""
 message_type: ["Guidance"]
 description: >
@@ -51,7 +51,7 @@ excerpt: >
 door: >
   No one can describe it to you. You have to let it touch you.
 collections: ["The Saints & Apostles Speak"]
-last_edited: 2026-12-28
+last_edited: 2026-12-31
 ---
 
 Thank you for gathering here this day. Thank you for saying the prayer for the Father’s Love, for indeed, you all are the objects of the tenderest care and ministrations and I would ask you all to seek love above all else and to bring within your beings, your souls that touch of Divine Love.

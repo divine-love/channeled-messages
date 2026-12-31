@@ -8,7 +8,7 @@ medium: Al Fike
 location:
   city: ""
   region: Hawaii
-  country: United States
+  country: United States of America
 gathering: ""
 message_type: ["Guidance"]
 description: >
@@ -56,7 +56,7 @@ excerpt: >
 door: >
   You do not have to convince anyone. You only have to be there, and be the Love.
 collections: ["The Saints & Apostles Speak", "Mind & Soul", "Service & Mission"]
-last_edited: 2026-12-28
+last_edited: 2026-12-31
 ---
 
 It’s Augustine.

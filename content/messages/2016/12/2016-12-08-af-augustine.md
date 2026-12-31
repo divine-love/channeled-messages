@@ -8,7 +8,7 @@ medium: Al Fike
 location:
   city: ""
   region: Hawaii
-  country: United States
+  country: United States of America
 gathering: ""
 message_type: ["Teaching"]
 description: >
@@ -58,7 +58,7 @@ excerpt: >
 door: >
   What the soul glimpses dimly now, the awakened soul will one day see plainly.
 collections: ["The Saints & Apostles Speak", "Prism of the Soul", "Awakening Humanity"]
-last_edited: 2026-12-28
+last_edited: 2026-12-31
 ---
 
 God bless you my students, it is your teacher Augustine.

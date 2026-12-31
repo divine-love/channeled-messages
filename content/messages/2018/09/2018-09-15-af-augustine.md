@@ -8,8 +8,8 @@ medium: Al Fike
 location:
   city: Phoenix
   region: AZ
-  country: USA
-gathering:
+  country: United States of America
+gathering: ""
 message_type: ["Teaching"]
 description: >
   Augustine reflects on the circle's experience at the AREI conference,
@@ -42,23 +42,23 @@ questions:
   - "How do I handle being vilified for the truth I carry?"
   - "What is the AREI conference and how does it relate to the Divine Love path?"
 related_messages:
-  - 2018-09-14-af-seretta-kem
-  - 2018-09-14-af-confucius
   - 2016-08-17-af-james-padgett
+  - 2018-09-14-af-confucius
+  - 2018-09-14-af-seretta-kem
 audio_url: ""
 canonical_url: "https://divinelovesanctuary.com/augustine-comments-on-the-perspective-of-many-who-attended-the-arei-conference/"
 notes: >
-  Delivered following attendance at the AREI (Afterlife Research and Education
-  Institute) conference in Phoenix, Arizona.
+  Given after the circle attended the Afterlife Research and Education Institute
+  (AREI) conference in Phoenix, Arizona.
 essential_teachings: []
 language: en
 excerpt: >
-  You are the innovators, beloveds, even though this truth is ancient. You are
-  bringing to these scientifically-inclined individuals a greater science, the
-  science of the soul.
+  You are the innovators, bringing to these scientifically-inclined individuals,
+  a greater science, the science of the soul.
 collections: ["Mind & Soul", "The Saints & Apostles Speak"]
 door: >
-  You are the innovators, beloveds, even though this truth is ancient. You are bringing to these scientifically-inclined individuals a greater science, the science of the soul
+  The mind can only go so far. What you carry is older and greater: the science
+  of the soul.
 last_edited: 2026-12-31
 ---
 

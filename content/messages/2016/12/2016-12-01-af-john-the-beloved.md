@@ -8,7 +8,7 @@ medium: Al Fike
 location:
   city: ""
   region: Hawaii
-  country: United States
+  country: United States of America
 gathering: ""
 message_type: ["Guidance"]
 description: >
@@ -51,7 +51,7 @@ excerpt: >
 door: >
   There is no turning back to the darkness. Each year the light grows brighter.
 collections: ["The Saints & Apostles Speak"]
-last_edited: 2026-12-28
+last_edited: 2026-12-31
 ---
 
 God will lift your burdens, free you of your pain and bring you into the freedom and glory of His loving Light.

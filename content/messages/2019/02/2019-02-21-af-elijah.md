@@ -8,7 +8,7 @@ medium: Al Fike
 location:
   city: Homosassa Springs
   region: Florida
-  country: United States
+  country: United States of America
 gathering: ""
 message_type: ["Guidance"]
 description: >

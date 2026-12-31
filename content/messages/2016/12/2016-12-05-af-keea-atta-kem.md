@@ -8,7 +8,7 @@ medium: Al Fike
 location:
   city: ""
   region: Hawaii
-  country: United States
+  country: United States of America
 gathering: ""
 message_type: ["Teaching"]
 description: >
@@ -58,7 +58,7 @@ excerpt: >
 door: >
   The world has studied everything but the soul. That research is yours.
 collections: ["Prism of the Soul", "Mind & Soul", "Service & Mission"]
-last_edited: 2026-12-28
+last_edited: 2026-12-31
 ---
 
 It is Keea Atta Kem.

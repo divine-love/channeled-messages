@@ -8,7 +8,7 @@ medium: Al Fike
 location:
   city: ""
   region: Hawaii
-  country: United States
+  country: United States of America
 gathering: ""
 message_type: ["Guidance"]
 description: >
@@ -57,7 +57,7 @@ door: >
   When the obvious errors are gone, the hidden ones rise. That is the Love
   working, not failing.
 collections: ["Mind & Soul", "Service & Mission"]
-last_edited: 2026-12-28
+last_edited: 2026-12-31
 ---
 
 It is Confucius.

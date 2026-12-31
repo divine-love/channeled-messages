@@ -39,20 +39,18 @@ related_messages: []
 audio_url: ""
 canonical_url: "https://divinelovesanctuary.com/gods-love-will-nurture-your-soul/"
 notes: >
-  Received at First United Spiritualist Church, Burnaby, BC. Keea Atta Kem
-  says she "resided in Egypt many thousands of years ago" and was "daughter to
-  Ramses the Second, one of many of his daughters."
+  Received at the First United Spiritualist Church, Burnaby, BC.
 essential_teachings: []
 language: en
 excerpt: >
   A great ocean of Love awaits each who wishes to be bathed within it, to be
-  refreshed by these living waters, anointed, cleansed, uplifted.
+  refreshed by these Living Waters, anointed, cleansed, uplifted…
 door: >
   A great ocean of God's Love is waiting for you - and all you need to do
   is ask.
 collections:
   - "Healing Path"
-last_edited: 2026-12-28
+last_edited: 2026-12-31
 ---
 
 I am Keea Atta Kem and I am an inhabitant of the Celestial Kingdom, an angel who possesses a soul transformed by the Love of God. Nurture your tender souls, beloveds. Nurture that deep place within you. Seek the soothing balm of God's Love for your souls and bring this blessing into your lives, into your consciousness, into all aspects of your being. For this Love, this gift, is meant to heal all within you and bring harmony about you. Beloved souls, there is no higher gift, no greater effect and blessing than this. God eagerly awaits your penitent prayers to receive this gift. A great ocean of Love awaits each who wishes to be bathed within it, to be refreshed by these Living Waters, anointed, cleansed, uplifted, that the peace that passes all understanding will come, that all those worries and cares of your life may dissolve in Love, that you may be carried away in this great light and peace and joy. Beloveds, God loves each and every one of you beyond your capacity to understand. Come to know this Love. Come to know how loved you are and how beautiful is your soul. It is free to every soul who asks, no matter their condition and place in your world. It is given freely to every soul who wishes to receive this gift. May God bless you mightily in this flow, in this benediction of Love.

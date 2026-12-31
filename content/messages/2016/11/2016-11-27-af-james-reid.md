@@ -8,7 +8,7 @@ medium: Al Fike
 location:
   city: ""
   region: Hawaii
-  country: United States
+  country: United States of America
 gathering: ""
 message_type: ["Guidance"]
 description: >
@@ -52,7 +52,7 @@ door: >
   Ask of every new idea only this: does it increase the love in my life? The
   rest is clutter.
 collections: ["Mind & Soul"]
-last_edited: 2026-12-28
+last_edited: 2026-12-31
 ---
 
 My friends, it is James, James Reid.

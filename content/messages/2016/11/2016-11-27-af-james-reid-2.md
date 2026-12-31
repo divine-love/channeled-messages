@@ -8,7 +8,7 @@ medium: Al Fike
 location:
   city: ""
   region: Hawaii
-  country: United States
+  country: United States of America
 gathering: ""
 message_type: ["Guidance"]
 description: >
@@ -50,7 +50,7 @@ excerpt: >
 door: >
   The gathering you can see is the smaller half of it.
 collections: []
-last_edited: 2026-11-23
+last_edited: 2026-12-31
 ---
 
 Your brother James [Reid] is very happy, very happy indeed to be a part of these efforts. To continue his work to bring the truth to mankind and so we gather many souls on our side of life, vastly more than are in the flesh. Remember this, beloved souls, there are many involved in these efforts and are touched by your gatherings and prayers together. Much is accomplished.

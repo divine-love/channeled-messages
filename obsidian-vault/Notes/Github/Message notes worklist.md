@@ -8,7 +8,7 @@ Status, 2026-12-31: the notes settled with the curator are done (listed at the e
 |Action|Notes|What happens|
 |---|---|---|
 |Keep|30|The note stays as it is, for readers|
-|Rewrite|33|The note stays for readers, in shorter, plainer words|
+|Rewrite|25|The note stays for readers, in shorter, plainer words|
 |Move|8|What the note says goes into a field or a spirit or medium file, and the note goes|
 |Cut|119|Already recorded elsewhere, or not needed|
 
@@ -57,40 +57,6 @@ All settled 2026-12-28. The answers are in the messages, and the list is under D
 ## 3. Rewrite
 
 Old note, then the new note a reader would see.
-
-**2018-06-26-af-matthew**, Release Judgment, Embrace Love  
-Old: Direct continuation of themes from 2018-06-24-af-luke, addressed to the same circle the following day.  
-New: Carries on from 2018-06-24-af-luke.
-
-**2018-07-08-af-andrew**, Choose to Awaken Your Soul Through Prayer for Divine Love  
-Old: Andrew opens by identifying himself as Al Fike's personal guide of many years. Message delivered at the First United Spiritualist Church in Burnaby, BC.  
-New: Received at the First United Spiritualist Church, Burnaby, BC.  
-Also: Andrew as Al Fike's guide is already in his spirit file.
-
-**2018-07-14-af-seretta-kem**, Soul Expiation Through Pursuit of Truth, Release of Error  
-Old: Seretta Kem opens by acknowledging a female medium in the circle who has been used as an instrument. He closes by addressing her directly about Direct Voice development, indicating that her gifts are being utilized when the circle prays for this gift.  
-New: Seretta Kem speaks to a woman in the circle who serves as a medium, about her part in the circle's prayer for Direct Voice.
-
-**2018-09-02-af-andrew**, Seek to Know God's Love  
-Old: Delivered at the First United Spiritualist Church, Burnaby, BC. The location is abbreviated as "FUSC Burnaby" in the source.  
-New: Delivered at the First United Spiritualist Church, Burnaby, BC.
-
-**2018-09-15-af-augustine**, Augustine Comments on the Perspective of Many Who Attended the AREI Conference  
-Old: Delivered following attendance at the AREI (Afterlife Research and Education Institute) conference in Phoenix, Arizona.  
-New: Given after the circle attended the Afterlife Research and Education Institute (AREI) conference in Phoenix, Arizona.
-
-**2018-09-22-af-jesus**, I Am with You As You Do the Father's Work  
-Old: Message addressed personally to the medium. Questions reframed universally per archive convention.  
-New: Jesus speaks personally to the medium.
-
-**2018-11-04-af-keea-atta-kem**, God's Love Will Nurture Your Soul  
-Old: Received at First United Spiritualist Church, Burnaby, BC. Keea Atta Kem says she "resided in Egypt many thousands of years ago" and was "daughter to Ramses the Second, one of many of his daughters."  
-New: Received at First United Spiritualist Church, Burnaby, BC.  
-Also: Her Egypt and Ramses facts are already in her spirit file.
-
-**2018-11-14-af-seretta-kem**, Open Your Minds and Souls to God's Guidance  
-Old: Message addressed to three specific individuals gathered in Sydney, including a reference to "your beloved brother" continuing a prayer vigil there. Seretta Kem describes the group's efforts as creating a node of light and portal of light in Sydney for future use. Questions reframed for universal applicability.  
-New: Seretta Kem speaks to three people gathered in Sydney.
 
 **2018-11-15-af-confucius**, Have Faith That Your Soul Awakens  
 Old: Message addressed to a small group of men gathered in Sydney, referred to throughout as "beloved brothers."  
@@ -485,6 +451,14 @@ The 2018 notes, with their excerpts and doors, 2026-12-31:
 - **2018-05-04-af-yogananda**
 - **2018-06-09-af-john-the-beloved**, note cut
 - **2018-06-24-af-luke**, note cut
+- **2018-06-26-af-matthew**, note cut
+- **2018-07-08-af-andrew**
+- **2018-07-14-af-seretta-kem**, note cut
+- **2018-09-02-af-andrew**
+- **2018-09-15-af-augustine**
+- **2018-09-22-af-jesus**
+- **2018-11-04-af-keea-atta-kem**
+- **2018-11-14-af-seretta-kem**, note cut
 
 Found already done: 2015-01-05-af-mary, 2015-03-23-af-goldie and 2018-06-04-af-augustine.
 

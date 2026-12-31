@@ -8,7 +8,7 @@ medium: Al Fike
 location:
   city: ""
   region: Hawaii
-  country: United States
+  country: United States of America
 gathering: ""
 message_type: ["Guidance"]
 description: >
@@ -54,7 +54,7 @@ excerpt: >
 door: >
   You think you are a few people praying in a room. The room is full.
 collections: ["Awakening Humanity", "Service & Mission"]
-last_edited: 2026-12-28
+last_edited: 2026-12-31
 ---
 
 Blessings to you beloveds, I am Seretta Kem.

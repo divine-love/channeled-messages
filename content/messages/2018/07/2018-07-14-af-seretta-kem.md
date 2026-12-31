@@ -49,11 +49,7 @@ related_messages:
   - 2019-03-03-mc-keea-atta-kem
 audio_url: ""
 canonical_url: "https://divinelovesanctuary.com/soul-expiation-through-pursuit-of-truth-release-of-error/"
-notes: >
-  Seretta Kem opens by acknowledging a female medium in the circle who has
-  been used as an instrument. He closes by addressing her directly about
-  Direct Voice development, indicating that her gifts are being utilized when
-  the circle prays for this gift.
+notes: ""
 essential_teachings: ["Core Teaching"]
 language: en
 excerpt: >

@@ -8,7 +8,7 @@ medium: Al Fike
 location:
   city: Meyersdale
   region: Pennsylvania
-  country: United States
+  country: United States of America
 gathering: ""
 message_type: ["Guidance"]
 description: >

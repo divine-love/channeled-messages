@@ -8,7 +8,7 @@ medium: Al Fike
 location:
   city: ""
   region: Hawaii
-  country: United States
+  country: United States of America
 gathering: ""
 message_type: ["Guidance"]
 description: >
@@ -50,7 +50,7 @@ excerpt: >
 door: >
   You were not meant to walk this alone. You need one another.
 collections: []
-last_edited: 2026-12-28
+last_edited: 2026-12-31
 ---
 
 Beloved souls, it is Confucius.

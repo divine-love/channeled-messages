@@ -51,9 +51,7 @@ related_messages:
   - 2018-07-22-af-seretta-kem
 audio_url: ""
 canonical_url: "https://divinelovesanctuary.com/release-judgment-embrace-love/"
-notes: >
-  Direct continuation of themes from 2018-06-24-af-luke, addressed to the
-  same circle the following day.
+notes: ""
 essential_teachings: ["Core Teaching"]
 language: en
 excerpt: >

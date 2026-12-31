@@ -8,7 +8,7 @@ medium: Al Fike
 location:
   city: Oahu
   region: Hawaii
-  country: United States
+  country: United States of America
 gathering: ""
 message_type: ["Teaching"]
 description: >

@@ -9,16 +9,16 @@ location:
   city: Gibsons
   region: BC
   country: Canada
-gathering:
+gathering: ""
 message_type: ["Teaching"]
 description: >
-  Matthew speaks to a gathering that includes newcomers, teaching that though
+  Matthew speaks to people who have come from far and wide, teaching that though
   each person may have a different mental explanation for why they have come,
   the truth is that the soul itself has drawn them - quietly seeking the Source
-  of all, compelled by a longing so deep the mind often cannot name it. He
-  urges those gathered to recognize this longing, nurture it consciously in
-  prayer, and trust that seeking God above all else will bring every other
-  blessing in its wake.
+  of all, compelled by a longing so deep the mind often cannot name it. He urges
+  those gathered to recognize this longing, nurture it consciously in prayer,
+  and trust that seeking God above all else will bring every other blessing in
+  its wake.
 primary_subjects: "Receiving the Divine Love through Prayer"
 secondary_subjects:
   - "Soul Awakening"

@@ -8,7 +8,7 @@ medium: Jimbeau Walsh
 location:
   city: "Punalu'u"
   region: Hawaii
-  country: United States
+  country: United States of America
 gathering: ""
 message_type: ["Guidance"]
 description: >

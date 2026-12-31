@@ -8,7 +8,7 @@ medium: Al Fike
 location:
   city: "Punalu'u"
   region: Hawaii
-  country: United States
+  country: United States of America
 gathering: ""
 message_type: ["Guidance"]
 description: >
@@ -45,7 +45,7 @@ excerpt: >
 door: >
   Come together to pray, and leave a little lighter than you came.
 collections: ["Healing Path"]
-last_edited: 2026-10-18
+last_edited: 2026-12-31
 ---
 
 It is Confucius.

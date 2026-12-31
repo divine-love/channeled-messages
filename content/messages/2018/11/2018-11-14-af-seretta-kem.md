@@ -41,12 +41,7 @@ questions:
 related_messages: []
 audio_url: ""
 canonical_url: "https://divinelovesanctuary.com/open-your-minds-and-souls-to-gods-guidance/"
-notes: >
-  Message addressed to three specific individuals gathered in Sydney,
-  including a reference to "your beloved brother" continuing a prayer vigil
-  there. Seretta Kem describes the group's efforts as creating a node of
-  light and Portal of Light in Sydney for future use. Questions reframed
-  for universal applicability.
+notes: ""
 essential_teachings: []
 language: en
 excerpt: >
