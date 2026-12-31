@@ -39,10 +39,7 @@ questions:
 related_messages: []
 audio_url: ""
 canonical_url: "https://divinelovesanctuary.com/the-wondrous-expressions-of-your-soul-and-lifes-challenges/"
-notes: >
-  Received on the same day as the Augustine message. Faith reflects on her own
-  Earth life, noting she lived God's Love but did not articulate the truth of
-  Divine Love clearly due to the indoctrinations of her time.
+notes: ""
 essential_teachings: []
 door: >
   God is never disappointed in you. Only your own expectations disappoint you.

@@ -42,8 +42,7 @@ related_messages:
   - 2019-01-05-af-mark
 audio_url: ""
 canonical_url: "https://divinelovesanctuary.com/be-an-instrument-of-gods-love-as-he-provides-opportunities-to-step-forth-in-light/"
-notes: >
-  Delivered at the same gathering as 2019-01-04-af-augustine and 2019-01-04-af-mark.
+notes: ""
 essential_teachings: []
 language: en
 excerpt: >
@@ -52,7 +51,7 @@ excerpt: >
 door: >
   Years of prayer have been building toward this: the moment you step out the door and meet the world.
 collections: ["The Saints & Apostles Speak", "Service & Mission"]
-last_edited: 2026-12-28
+last_edited: 2026-12-31
 ---
 
 As you continue to venture out into the world in a deep desire to serve God, so God continues to open doors and blessings, often unexpected, sometimes unwanted, but nonetheless opportunities to serve and bring greater light, not only to those you serve, but to yourself. As you meet the challenges that God puts before you, as you are strong enough to put aside your reluctance and that sense and need for comfort and peace in your daily life, instead to be replaced by the heart of the lion. The lion that brings love, strong and forceful, gentle and wise, there is the opportunity to scatter the darkness and bring light and truth to humanity.

@@ -49,9 +49,7 @@ related_messages:
   - 2019-01-30-af-jesus
 audio_url: ""
 canonical_url: "https://divinelovesanctuary.com/mediumship-gifts-being-a-channel-of-love/"
-notes: >
-  Opens with a direct reassurance regarding the accuracy of messages received
-  through this instrument.
+notes: ""
 essential_teachings: []
 language: en
 excerpt: >

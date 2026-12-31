@@ -41,9 +41,7 @@ related_messages:
   - 2020-01-07-jw-yogananda
 audio_url: ""
 canonical_url: ""
-notes: >
-  A transcriber's parenthetical note prefaces the source text and is kept out of the message body per the medium's-editorial-notes convention, preserved here
-  verbatim: "(From this day forward I plan to reduce the heavy use of “my beloveds” after someone pointed out that its Al Fike's trademark.)"
+notes: ""
 essential_teachings: []
 language: en
 excerpt: >
@@ -52,7 +50,7 @@ door: >
   The stronger your light, the more you are worth pulling down. Build the
   fortress before you need it.
 collections: ["Letters from History"]
-last_edited: 2026-12-28
+last_edited: 2026-12-31
 ---
 
 Dear, beloved and precious souls, I am Confucius. Each of you have been drawn here because your souls wish to unite together in prayer, to know this fellowship and to be in this light. Always acknowledge the power of your soul’s desires, my beautiful souls, and acknowledge the power of God in your lives and how you may be touched by this powerful hand of Love and healing and peace. And each soul, no matter the conditions which they find themselves in or must deal with in this world, has the possibility to ascend into light, to receive the healing that they need and to bring the wisdom required, to bring harmony into their lives and the potential to bring harmony into the lives of those around them. But it is important, my beloveds, to set your intention for light, to be an example of light, to be strong within your souls, to be close to God always. For in this relationship with the Creator, in this beautiful flow of Love that comes from God, you are able to surmount all difficulties, to not allow the human condition that is so difficult and heavy, negative and chaotic to overwhelm you when you are in the flow of God’s Love, and when you are open to this gift of His Presence within you and about you.

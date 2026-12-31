@@ -44,8 +44,7 @@ related_messages:
   - 2016-10-24-af-confucius
 audio_url: ""
 canonical_url: ""
-notes: >
-  Comma removed after "judgments" in the sentence beginning "All of these emotions and thoughts and judgments can be turned into opportunities."
+notes: ""
 essential_teachings: []
 language: en
 excerpt: >

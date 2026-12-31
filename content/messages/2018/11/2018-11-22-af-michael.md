@@ -9,7 +9,7 @@ location:
   city: Sydney
   region: NSW
   country: Australia
-gathering:
+gathering: ""
 message_type: ["Teaching"]
 description: >
   Michael, a Celestial spirit who describes himself as a man who struggled greatly in life but found his way to God, teaches that the root of humanity's disharmony lies in its reverence of the mind over the soul. He calls those gathered to speak simply and directly of the power of prayer and the soul's relationship with God as the one key that opens transformation, healing, and alignment with the Creator.
@@ -37,8 +37,7 @@ questions:
 related_messages: []
 audio_url: ""
 canonical_url: "https://divinelovesanctuary.com/speak-of-simple-truth/"
-notes: >
-  Michael identifies himself as a Celestial Kingdom inhabitant who had many struggles in his Earth life but found his way to God. Delivered in Sydney, Australia, likely during a visit or outreach gathering. Message is addressed to two men ("my dear brothers").
+notes: ""
 essential_teachings: []
 language: en
 excerpt: >

@@ -49,9 +49,7 @@ related_messages:
   - 2017-04-20-af-augustine
 audio_url: ""
 canonical_url: "https://divinelovesanctuary.com/free-will-versus-gods-will/"
-notes: >
-  Possible transcription artifact: 'the answers that what they do in the world',
-  left as-is; may reflect spoken cadence.
+notes: ""
 essential_teachings: ["Core Teaching"]
 language: en
 excerpt: >
@@ -62,7 +60,7 @@ collections: ["Mind & Soul", "The Saints & Apostles Speak"]
 door: >
   You cannot know God's Will from your mind. You can only know it from your
   soul.
-last_edited: 2026-12-28
+last_edited: 2026-12-31
 ---
 
 God bless you beloveds, it is your teacher Augustine.

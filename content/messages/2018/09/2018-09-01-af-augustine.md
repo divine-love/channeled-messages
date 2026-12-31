@@ -48,9 +48,7 @@ related_messages:
   - 2018-10-23-af-andrew
 audio_url: ""
 canonical_url: "https://divinelovesanctuary.com/the-awakening-of-your-souls-brings-the-message-of-truth-to-humanity/"
-notes: >
-  Website title contained a grammatical error ("Your Soul's Brings"). Corrected
-  to "The Awakening of Your Souls Brings the Message of Truth to Humanity."
+notes: ""
 essential_teachings: ["Core Teaching"]
 language: en
 excerpt: >

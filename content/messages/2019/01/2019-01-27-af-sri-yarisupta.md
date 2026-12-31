@@ -9,7 +9,7 @@ location:
   city: Gibsons
   region: BC
   country: Canada
-gathering:
+gathering: ""
 message_type: ["Guidance"]
 description: >
   Sri Yarisupta clarifies a question about his name, explaining that Sri Yarigupta is his formal name while Sri Yarisupta is a childhood familiar name he chose to use as a sign of friendship. He teaches that names are not particularly important in the spirit realms where souls know one another by their presence, and graciously excuses any confusion arising from the medium's difficulty with unfamiliar names.
@@ -27,8 +27,7 @@ related_messages:
   - 2019-01-26-af-sri-yarisupta
 audio_url: ""
 canonical_url: "https://divinelovesanctuary.com/whats-in-a-name/"
-notes: >
-  Sri Yarisupta clarifies that his formal name is Sri Yarigupta; Sri Yarisupta is a childhood familiar name. Both are correct. Spirit file updated accordingly.
+notes: ""
 essential_teachings: []
 language: en
 excerpt: >

@@ -54,11 +54,7 @@ door: >
   The man who spoke to the birds did not begin holy. He began wealthy, restless, and hungry for something he could not name.
 collections: ["Letters from History", "The Saints & Apostles Speak"]
 essential_teachings: ["Spirit Biography"]
-notes: >
-  Francis of Assisi gives first-person testimony of his Earth life: communing with
-  animals and plants, and walking to many places reaching out to many souls in a
-  humble life. He names Jesus as head of the Celestial Heavens. Transcription
-  artifact corrected silently: "to each one., eEach" to "to each one. Each".
+notes: ""
 last_edited: 2026-12-31
 ---
 

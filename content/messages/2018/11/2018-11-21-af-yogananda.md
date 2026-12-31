@@ -40,11 +40,7 @@ related_messages:
   - 2019-02-12-af-osho-bhagwan
 audio_url: ""
 canonical_url: "https://divinelovesanctuary.com/being-a-channel-of-gods-love-requires-taming-the-mind-and-exemplifying-the-soul/"
-notes: >
-  Message addressed to a small group in Sydney. Yogananda references his
-  own Earth life struggles with spiritual harmony. He expresses a desire
-  to speak through Direct Voice mediumship in a future time. Biblical
-  reference to Pentecost (Acts 2) included in the message text.
+notes: ""
 essential_teachings: []
 language: en
 excerpt: >

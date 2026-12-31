@@ -49,9 +49,7 @@ related_messages:
   - 2018-11-05-af-andrew
 audio_url: ""
 canonical_url: "https://divinelovesanctuary.com/circles-of-light/"
-notes: >
-  Spirit's name appears as "Kea Atta Kem" in the opening salutation. Standardised
-  to established form Keea Atta Kem throughout.
+notes: ""
 essential_teachings: ["Core Teaching"]
 language: en
 excerpt: >

@@ -40,8 +40,7 @@ related_messages:
   - 2016-03-18-af-john-the-beloved
 audio_url: ""
 canonical_url: ""
-notes: >
-  John identifies himself simply as "John" but is confirmed as John the Beloved.
+notes: ""
 essential_teachings: []
 language: en
 excerpt: >
@@ -51,7 +50,7 @@ excerpt: >
 collections: ["The Saints & Apostles Speak"]
 door: >
   Your purpose in this gathering is to teach the prayer practice. This is but a small portion of what is to come
-last_edited: 2026-12-28
+last_edited: 2026-12-31
 ---
 
 And a blessing upon you, my beloveds, for your efforts to bring light into this place, to draw the lost souls together so that they may be nurtured and given shelter and love and comfort. Blessings to you, my beloveds, for your prayers for them and your prayers for yourselves and for this world. Yes indeed this world is in need of prayer and every soul upon it may benefit from this. And you will teach the prayer, how to pray, how to focus, how to reach out for the Love of God, and this, my beloveds, is your purpose in this gathering. And in between those times of prayer you may talk about your experiences with God and the growing of your souls and the opening of your consciousness to the laws of God, to the Laws of Love, and be a testimony towards these truths.

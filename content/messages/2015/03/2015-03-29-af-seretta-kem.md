@@ -9,7 +9,7 @@ location:
   city: New York
   region: NY
   country: United States of America
-gathering:
+gathering: ""
 message_type: ["Teaching"]
 description: >
   Seretta Kem, a healer from ancient Egypt now inhabiting the Celestial Kingdom,
@@ -51,10 +51,7 @@ related_messages:
   - 2017-12-12-af-seretta-kem
 audio_url: ""
 canonical_url: ""
-notes: >
-  Seretta Kem identifies himself as having lived in Egypt many generations ago
-  when the culture was at its peak, confirms he walks the Divine Path and
-  inhabits the Celestial Kingdom. Delivered in New York, NY.
+notes: ""
 essential_teachings: ["Core Teaching", "Spirit Biography"]
 language: en
 excerpt: >
@@ -65,7 +62,7 @@ excerpt: >
 collections: ["Healing Path"]
 door: >
   The greatest healing of all is obtained through the inflowing of God's Essence. Every cell, every energy, every aspect of your mind is transformed
-last_edited: 2026-11-14
+last_edited: 2026-12-31
 ---
 
 Beloved souls, I am Seretta Kem. When I was on Earth, I lived in what you call Egypt, many, many generations ago when my country and culture was at its peak, and I have studied the art of healing for a very long time and I walk upon the Divine Path and I inhabit the Celestial Kingdom.

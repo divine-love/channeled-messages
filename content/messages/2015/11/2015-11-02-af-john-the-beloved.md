@@ -35,10 +35,7 @@ questions:
 related_messages: ["2015-11-02-af-augustine"]
 audio_url: ""
 canonical_url: "https://divinelovesanctuary.com/release-the-yolk-of-error-and-lack-of-self-love/"
-notes: >
-  The website title and message body used 'yolk', corrected to 'yoke' (a burden
-  or chain) throughout. A missing closing quotation mark was also added after 'I
-  am in it.'
+notes: ""
 essential_teachings: []
 door: >
   The yoke you are carrying was never meant for you. It can be laid down.

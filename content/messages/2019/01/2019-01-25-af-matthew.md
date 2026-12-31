@@ -9,7 +9,7 @@ location:
   city: Gibsons
   region: BC
   country: Canada
-gathering:
+gathering: ""
 message_type: ["Guidance"]
 description: >
   Matthew welcomes the gathering and invites those present to consider what questions their souls are truly seeking answers to, teaching that intention and free will shape what can come through in spirit communication. He encourages the group to seek the highest truth together, promising that as they harmonize in prayer and openness, truth will flow in ways that bring unity, clarity, and deep joy.
@@ -33,8 +33,7 @@ questions:
 related_messages: []
 audio_url: ""
 canonical_url: "https://divinelovesanctuary.com/what-is-the-desire-of-your-soul-in-terms-of-truth/"
-notes: >
-  Matthew welcomes a specific woman referred to as "dear daughter (L)" to the circle. Delivered at the same gathering as 2019-01-25-af-jesus, 2019-01-25-af-victoria, 2019-01-25-af-albert-einstein, and 2019-01-25-af-goldie.
+notes: ""
 essential_teachings: []
 language: en
 excerpt: >

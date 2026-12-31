@@ -45,9 +45,7 @@ related_messages:
   - 2019-04-08-jw-yogananda
 audio_url: ""
 canonical_url: ""
-notes: >
-  "(2019 Personal)" in the source header is a filing annotation and is
-  not part of the title.
+notes: ""
 essential_teachings: ["Spirit Biography"]
 language: en
 excerpt: >

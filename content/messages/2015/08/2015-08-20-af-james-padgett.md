@@ -49,10 +49,7 @@ related_messages:
   - 2018-11-05-af-john-wesley
 audio_url: ""
 canonical_url: "https://divinelovesanctuary.com/express-the-truth-to-others-padgett-talks-of-why-this-is-so-important/"
-notes: >
-  Padgett describes the work as begun by "one man who was filled with doubts
-  and grief for the loss of his wife," and speaks of having been fearful for
-  his career, his reputation, and his standing in the community.
+notes: ""
 essential_teachings: ["Historical", "Spirit Biography"]
 language: en
 excerpt: >
@@ -61,7 +58,7 @@ excerpt: >
 door: >
   The truth you carry is needed, and the world cannot hear it if you keep it to yourself.
 collections: ["Letters from History", "Service & Mission"]
-last_edited: 2026-12-28
+last_edited: 2026-12-31
 ---
 
 Beloved souls, I am Padgett, James Padgett. I have been asked to speak to you and it is my honour and privilege to do so in this gathering of beautiful souls. The light that you have created by your presence and prayers is tremendous. It reverberates far out into the spheres of spirit. It creates a place where many spirits are drawn and seek the light. You do a great service, my friends, in your prayers, in your efforts to reach the highest, to reach for God's Love.

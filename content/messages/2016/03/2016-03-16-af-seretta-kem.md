@@ -9,7 +9,7 @@ location:
   city: Selah
   region: WA
   country: United States of America
-gathering:
+gathering: ""
 message_type: ["Guidance"]
 description: >
   Seretta Kem affirms that Jesus loves each soul in the circle and holds them close, and promises to return through the instrument to bring greater knowledge. Humbled by the light of their prayer together, he tells them they are truly beautiful souls and expresses his hope that they will one day fully accept this and learn to love themselves with great joy.
@@ -31,8 +31,7 @@ questions:
 related_messages: []
 audio_url: ""
 canonical_url: ""
-notes: >
-  Seretta Kem refers to an earlier message the group was taken with and promises to reiterate it through the instrument at a future time.
+notes: ""
 essential_teachings: []
 language: en
 excerpt: >

@@ -9,10 +9,10 @@ location:
   city: West Vancouver
   region: BC
   country: Canada
-gathering:
+gathering: ""
 message_type: ["Guidance"]
 description: >
-  Augustine reassures a West Vancouver gathering that each person present is woven into God's plan, even when they cannot see the results of their efforts. He speaks of the medium's work on other planes during sleep states, helping to build the Lattice of Light around the world, and calls all present to release future-focused planning and instead walk each day in the flow of God's Love.
+  Augustine reassures a West Vancouver gathering that each person present is woven into God's plan, even when they cannot see the results of their efforts. He speaks of a beloved instrument's work on other planes during sleep states, helping to build the Lattice of Light around the world, and calls all present to release future-focused planning and instead walk each day in the flow of God's Love.
 primary_subjects: "Surrender to God's Will"
 secondary_subjects:
   - "Lattice of Light & Global Prayer Network"
@@ -31,8 +31,7 @@ questions:
 related_messages: []
 audio_url: ""
 canonical_url: "https://divinelovesanctuary.com/you-are-all-part-of-gods-plan/"
-notes: >
-  Augustine mentions the medium's soul travelling and working on other planes during sleep states, building connections around the world and contributing to the Lattice of Light.
+notes: ""
 essential_teachings: []
 language: en
 excerpt: >

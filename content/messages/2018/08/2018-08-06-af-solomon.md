@@ -9,7 +9,7 @@ location:
   city: Gibsons
   region: BC
   country: Canada
-gathering:
+gathering: ""
 message_type: ["Guidance"]
 description: >
   Solomon addresses a soul whose keen intellectual hunger has outpaced his trust
@@ -46,8 +46,7 @@ related_messages:
   - 2018-08-27-af-augustine
 audio_url: ""
 canonical_url: "https://divinelovesanctuary.com/trust-in-the-wisdom-of-the-soul/"
-notes: >
-  Message addressed personally to an individual identified only by initial.
+notes: ""
 essential_teachings: []
 language: en
 excerpt: >
@@ -58,7 +57,7 @@ door: >
 last_edited: 2026-12-31
 ---
 
-I am Solomon and I have come to speak to you my son ( R………..), for you are in need of my guidance and indeed, I do guide you in your life.
+I am Solomon and I have come to speak to you my son [name-removed], for you are in need of my guidance and indeed, I do guide you in your life.
 
 Your mind speculates on many things. You have a deep craving to know from the intellectual faculties of your mind the truth. You have explored many things and ruminated upon many ideas and yet you are not satisfied with the answers you have obtained in this way. In parallel with this, your soul continues to grow in the Father's Love. Your soul becomes awakened by God's Touch. You have been told this many times and you understand with your mind, the truth comes with the awakening of your soul. For it is your soul mind that will truly understand and know as God feeds you the truth with His Love. As your connection grows, your love for God grows in prayer.
 

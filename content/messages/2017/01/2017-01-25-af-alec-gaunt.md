@@ -40,9 +40,7 @@ related_messages:
   - 2019-02-02-af-andrew
 audio_url: ""
 canonical_url: "https://divinelovesanctuary.com/building-a-foundation-of-spiritual-growth-and-development/"
-notes: >
-  Alec speaks of having come to this church many times, in the flesh and in
-  spirit, and of having worked with many of those present.
+notes: ""
 essential_teachings: []
 language: en
 excerpt: >

@@ -36,9 +36,7 @@ questions:
 related_messages: []
 audio_url: ""
 canonical_url: "https://divinelovesanctuary.com/yogananda-message-from-oz/"
-notes: >
-  Message received in Sydney, Australia. Yogananda promises to return and
-  speak further about his earthly efforts and motivations.
+notes: ""
 essential_teachings: []
 language: en
 excerpt: >

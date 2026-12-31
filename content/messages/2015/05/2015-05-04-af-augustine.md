@@ -9,7 +9,7 @@ location:
   city: Gibsons
   region: BC
   country: Canada
-gathering:
+gathering: ""
 message_type: ["Guidance"]
 description: >
   Augustine impresses upon the circle how closely they are watched and how much is entrusted to them as a force for light in the world. He urges each one to be conscious of every step, word, and feeling, choosing light over the negative conditions that conspire to create disharmony, and assures them that God's Love and protection are always available for the asking.
@@ -37,8 +37,7 @@ related_messages:
   - 2015-05-27-af-confucius
 audio_url: ""
 canonical_url: ""
-notes: >
-  Received on the same day as the Andrew message 2015-05-04-af-andrew.
+notes: ""
 essential_teachings: []
 language: en
 excerpt: >
@@ -46,7 +45,7 @@ excerpt: >
 collections: ["The Saints & Apostles Speak"]
 door: >
   You must all be aware of each step that you take, each word that you speak, each feeling that you feel
-last_edited: 2026-12-28
+last_edited: 2026-12-31
 ---
 
 Your teacher Augustine is here. I am so very pleased that you have taken the time to come together in this way. And please do not feel that this time is wasted or problematic in any way, for it is important for all of you to come together in harmony, and that your thoughts harmonize with one another, and you become aware of that which is not in harmony within you, and about you, and amongst you.

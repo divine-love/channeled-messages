@@ -39,9 +39,7 @@ related_messages:
   - 2016-07-10-af-augustine
 audio_url: ""
 canonical_url: "https://divinelovesanctuary.com/the-awakened-soul/"
-notes: >
-  Appears to be addressed to a new or smaller circle: 'welcome to this little
-  Circle of Light.'
+notes: ""
 essential_teachings: []
 language: en
 excerpt: >
@@ -50,7 +48,7 @@ excerpt: >
 collections: ["Mind & Soul"]
 door: >
   The awakened soul understands truth in ways the mind simply cannot.
-last_edited: 2026-12-28
+last_edited: 2026-12-31
 ---
 
 God bless you, precious souls, I am Confucius and I come to bless you as you gather together in your desire to understand this truth of Love, this redeeming touch from God. Beloved souls, ask your questions, speak your truth, come to know your true selves, that place within you that is your soul. Plummet deep within this place, for you are drawn to this light that shall open the doors of truth, of true understanding and come to a place where you can truly love yourselves and all within your world.

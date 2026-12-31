@@ -36,14 +36,12 @@ questions:
 related_messages: []
 audio_url: ""
 canonical_url: "https://divinelovesanctuary.com/take-time-to-come-to-firmer-ground/"
-notes: >
-  Received on the same day as the Augustine message about the newborn soul. Both
-  address the post-retreat experience of inner shifting and uncertainty.
+notes: ""
 essential_teachings: []
 door: >
   Stillness is not inaction. It is the foundation from which all true action
   comes.
-last_edited: 2026-12-28
+last_edited: 2026-12-31
 ---
 
 Continue to pray together, my beloveds, to form this bond of Love in this Circle of Light. For as you do so you open the perceptions of your souls, you come to a clear understanding of God's Will, and you receive ever more of His Love. Remember, my beloveds, to take time each day to pray for God's Love. This is so crucial in the opening and development of your souls. It is the very foundation of this journey. Long for this Love; long for this Love. Drink it in at every opportunity.

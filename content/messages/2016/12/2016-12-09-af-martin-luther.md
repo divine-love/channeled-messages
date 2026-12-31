@@ -45,9 +45,7 @@ related_messages:
   - 2018-11-05-af-john-wesley
 audio_url: ""
 canonical_url: ""
-notes: >
-  Martin Luther gives a prayer to say each day, kept as a practice file
-  (prayer-2016-12-09-af-martin-luther).
+notes: ""
 essential_teachings: []
 language: en
 excerpt: >

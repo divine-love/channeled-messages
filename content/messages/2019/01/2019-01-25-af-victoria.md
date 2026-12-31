@@ -31,8 +31,7 @@ questions:
 related_messages: []
 audio_url: ""
 canonical_url: "https://divinelovesanctuary.com/continue-your-efforts/"
-notes: >
-  Victoria identifies herself as "once the Queen of England" and references having participated in spirit circles during her Earth life, though she describes them as of lower calibre than this one. Delivered at the same gathering as 2019-01-25-af-jesus.
+notes: ""
 essential_teachings: []
 language: en
 excerpt: >

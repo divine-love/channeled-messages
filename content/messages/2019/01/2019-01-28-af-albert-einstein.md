@@ -36,8 +36,7 @@ related_messages:
   - 2019-01-25-af-albert-einstein
 audio_url: ""
 canonical_url: "https://divinelovesanctuary.com/how-can-we-help-approach-scientists/"
-notes: >
-  Einstein references Augustine by name. Delivered at the same gathering as 2019-01-28-af-augustine and 2019-01-28-af-matthew-2.
+notes: ""
 essential_teachings: []
 language: en
 excerpt: >

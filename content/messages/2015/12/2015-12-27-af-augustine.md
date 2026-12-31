@@ -39,10 +39,7 @@ related_messages:
   - 2016-01-04-af-confucius
 audio_url: ""
 canonical_url: "https://divinelovesanctuary.com/awakening-of-the-soul-mind/"
-notes: >
-  Transcription artifact corrected: comma added after 'understandings':
-  'understandings knowledge of truth' changed to 'understandings, knowledge of
-  truth'.
+notes: ""
 essential_teachings: []
 language: en
 excerpt: >
@@ -51,7 +48,7 @@ collections: ["Mind & Soul", "The Saints & Apostles Speak"]
 door: >
   The soul mind is awakening within you, like a newborn whose vision is blurry
   but becoming clear.
-last_edited: 2026-12-28
+last_edited: 2026-12-31
 ---
 
 Your teacher Augustine here, my beloveds. Each of you have received the blessing of God's Love, the blessing of God's healing and peace lay upon you, beloved souls. And you have been given a gift to help strengthen your ability to delineate between what is happening within your souls and what is within your minds. You will come to see the difference, you will come to see how the operations of the soul are so very different from that of the mind, and you will come to know your soul mind, my beloveds. It will come clear like a newborn whose vision is blurry and indistinct. You will come to know this part of you, it will come into focus and you will see and know the difference between these two parts of your being which motivates you in different ways and creates different realities.

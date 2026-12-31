@@ -9,7 +9,7 @@ location:
   city: Gibsons
   region: BC
   country: Canada
-gathering:
+gathering: ""
 message_type: ["Teaching"]
 description: >
   John Wesley, founder of Methodism and now an inhabitant of the Celestial
@@ -45,9 +45,7 @@ related_messages:
   - 2018-05-28-af-matthew
 audio_url: ""
 canonical_url: "https://divinelovesanctuary.com/all-truth-begins-with-the-soul-awakened-in-love/"
-notes: >
-  Wesley identifies himself at the close as the founder of Methodism and a
-  current inhabitant of the Celestial Kingdom.
+notes: ""
 essential_teachings: ["Core Teaching", "Historical", "Spirit Biography"]
 language: en
 excerpt: >

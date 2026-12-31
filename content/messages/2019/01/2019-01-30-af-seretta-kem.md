@@ -9,7 +9,7 @@ location:
   city: Gibsons
   region: BC
   country: Canada
-gathering:
+gathering: ""
 message_type: ["Teaching"]
 description: >
   Seretta Kem adds to a prior teaching on mediumship, addressing the mistaken belief that Jesus can be summoned to speak on demand and that any individual can claim him as their exclusive guide. He teaches that Jesus assigns guides from the Celestial Kingdom to work with mortals, that this is done in accordance with God's Will, and that humility and openness, rather than expectation, are the conditions for genuine angelic communication.
@@ -38,9 +38,7 @@ related_messages:
   - 2019-02-18-af-augustine
 audio_url: ""
 canonical_url: "https://divinelovesanctuary.com/jesus-assigns-spirit-guides/"
-notes: >
-  Seretta Kem opens by referring to a prior teaching by "the beloved Master"
-  on mediumship.
+notes: ""
 essential_teachings: ["Core Teaching"]
 language: en
 excerpt: >

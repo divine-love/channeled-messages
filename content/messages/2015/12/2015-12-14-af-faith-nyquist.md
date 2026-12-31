@@ -9,7 +9,7 @@ location:
   city: Gibsons
   region: BC
   country: Canada
-gathering:
+gathering: ""
 message_type: ["Guidance"]
 description: >
   Faith tenderly encourages the circle as they grow together in prayer, assuring
@@ -41,16 +41,14 @@ related_messages:
   - 2016-01-09-af-faith-nyquist
 audio_url: ""
 canonical_url: "https://divinelovesanctuary.com/the-emerging-growth-of-your-souls/"
-notes: >
-  Received same evening as the Augustine message 2015-12-14-af-augustine. Spacing
-  artifact corrected: double space before 'can' in second paragraph.
+notes: ""
 essential_teachings: []
 language: en
 excerpt: "You cannot turn back, beloveds, but only move forward, move forward in Love."
 collections: []
 door: >
   You cannot turn back. You can only move forward in Love
-last_edited: 2026-12-28
+last_edited: 2026-12-31
 ---
 
 God bless you, my beloveds, this is Faith and I love you.

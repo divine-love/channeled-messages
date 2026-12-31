@@ -9,7 +9,7 @@ location:
   city: West Vancouver
   region: BC
   country: Canada
-gathering:
+gathering: ""
 message_type: ["Guidance"]
 description: >
   Augustine speaks at Christmas time, encouraging the group to take full advantage of the season's openness in the world to be channels of Love. He warns of great and surprising changes coming and calls them to hold firm to their path without compromise, letting love inform every thought, word, and action.
@@ -31,8 +31,7 @@ questions:
 related_messages: []
 audio_url: ""
 canonical_url: ""
-notes: >
-  Delivered at Christmas time; Augustine references the Christmas season and the birth of Jesus.
+notes: ""
 essential_teachings: []
 language: en
 excerpt: >

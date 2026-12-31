@@ -45,8 +45,7 @@ related_messages:
   - 2018-01-21-af-professor-salyards
 audio_url: ""
 canonical_url: "https://divinelovesanctuary.com/tesla-talks-about-the-power-of-love/"
-notes: >
-  Tesla tells the circle that many in spirit know of their work: "You are causing quite a stir in spirit."
+notes: ""
 essential_teachings: ["Spirit Biography", "Historical"]
 language: en
 excerpt: >

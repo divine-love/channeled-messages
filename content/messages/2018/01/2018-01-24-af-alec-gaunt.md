@@ -9,7 +9,7 @@ location:
   city: Gibsons
   region: BC
   country: Canada
-gathering:
+gathering: ""
 message_type: ["Guidance"]
 description: >
   Alec Gaunt speaks to a group all standing on the threshold of change, assuring
@@ -42,7 +42,7 @@ related_messages:
   - 2017-01-25-af-alec-gaunt
 audio_url: ""
 canonical_url: "https://divinelovesanctuary.com/new-thresholds-new-life/"
-notes: "Punctuation corrected: 'challenges that will come/ You' corrected to 'challenges that will come. You'."
+notes: ""
 essential_teachings: []
 language: en
 excerpt: >

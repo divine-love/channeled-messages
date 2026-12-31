@@ -1,203 +1,16 @@
 
 Made 2026-11-24. The rule: a reader sees a note only when it brings deeper understanding of the message. Everything else is recorded in another place, or it goes.
 
-Status, 2026-12-31: the notes settled with the curator are done (listed at the end). Everything else waits for her review: mark up anything to change, and once she approves, the changes come as one zip built on her latest commit.
+Status, 2026-12-31: finished. Every note in the archive has been reviewed with the curator, and the changes are listed below.
 
-## The count
-
-|Action|Notes|What happens|
-|---|---|---|
-|Keep|30|The note stays as it is, for readers|
-|Rewrite|0|The note stays for readers, in shorter, plainer words|
-|Move|8|What the note says goes into a field or a spirit or medium file, and the note goes|
-|Cut|119|Already recorded elsewhere, or not needed|
-
-Where a note says the same thing as another field (location, gathering, spirit, medium), or a spirit file already holds it, the note is simply cut. A few rewrites also carry a move or a question; those are marked.
-
-## 1. Questions for you
+## Questions answered
 
 All settled 2026-12-28. The answers are in the messages, and the list is under Done.
 
 - **Gatherings.** A gathering is never made up from an old note. 2015-08-15-af-augustine, 2015-08-15-af-mary, 2015-08-20-af-andrew and 2015-08-20-af-martin-luther stay blank. Only 2019-01-30-af-matthew is known to belong to the Angel's Q&A Retreat. The messages of 2019-02-21 to 2019-02-23 keep "Western Caribbean Cruise".
 - **Square brackets.** How This Archive Is Organized now explains them, so the notes that only explain brackets can go with the rest of section 5.
 
-## 2. Keep as is
-
-- **2016-01-25-af-peter**: Received at Unity Church, Kailua, Hawaii.
-- **2016-03-12-af-james**: Given during a work party preparing a home in Selah.
-- **2016-03-25-af-mary**: Delivered on Good Friday.
-- **2016-08-25-af-brother-mandus**: Received at Brother Mandus's former home in Blackpool, which he calls his house and the sanctuary.
-- **2016-12-03-af-matthew**: Matthew echoes the Prayer for Divine Love that the circle had just said, in which they call themselves "the objects of Thy great Soul's love and tenderest care."
-- **2016-12-21-af-alec-gaunt**: Alec confirms guidance about coming changes in the world that the medium, Al Fike, had received; the guidance itself is not part of the message.
-- **2016-12-29-af-matthew**: Matthew came because Al Fike had read one of his messages in the Padgett Messages book Judas of Kerioth.
-- **2017-01-04-af-james**: Addressed to one man who came with questions from firm beliefs about the spiritual; the closing turns to the whole circle.
-- **2017-01-15-af-peter**: Received at DLSF AGM.
-- **2017-02-23-af-andrew**: Received at the First United Spiritualist Church, Burnaby, BC.
-- **2017-03-27-af-james**: The closing paragraph is addressed to one man.
-- **2017-05-13-af-yogananda**: Received at the Self-Realization Fellowship sanctuary in Encinitas, California.
-- **2017-06-15-af-augustine**: Message given at the group's request on the subject of judgment.
-- **2017-06-28-af-augustine**: Received at the First United Spiritualist Church, Burnaby, BC.
-- **2017-06-28-af-peter**: Received at the First United Spiritualist Church, Burnaby, BC.
-- **2017-07-09-af-matthew**: The members of the circle are named in the transcript by initials only (J1, J2, B, H and G).
-- **2017-07-16-af-goldie**: Two spirits spoke in sequence: Goldie delivered the opening portion, followed by Keea Atta Kem.
-- **2017-08-06-af-goldie**: Given in a sing-song voice.
-- **2017-08-06-af-jesus**: Received at the First United Spiritualist Church, Burnaby, BC. Jesus speaks of giving this message in 2017-08-06-af-jesus-2.
-- **2017-08-06-af-jesus-2**: The church Jesus speaks of is the First United Spiritualist Church, Burnaby, BC, where he gave 2017-08-06-af-jesus.
-- **2018-08-01-af-andrew**: Closing includes a personal birthday blessing directed at one member of the circle.
-- **2018-08-05-af-mark**: Delivered at the First United Spiritualist Church, Burnaby, BC. Mark identifies himself as the guardian spirit of this church.
-- **2018-08-06-af-solomon**: Message addressed personally to an individual identified only by initial.
-- **2018-08-29-af-isaiah**: Al Fike's note: "This message was a powerful declaration from Isaiah. The spiritual power in the room was extraordinary and those present felt it keenly. My hope is that the reader will also feel the power and beauty of this declaration for the end of the era of darkness brought on by our inhumanity towards each other."
-- **2018-09-29-af-goldie**: Delivered at a memorial service for a woman named Vicky.
-- **2018-11-04-af-augustine**: Received at First United Spiritualist Church, Burnaby, BC.
-- **2018-11-04-af-goldie**: Received at First United Spiritualist Church, Burnaby, BC.
-- **2018-11-14-af-lotus-blossom**: Message addressed to specific individuals in Sydney. "Oz" in the title is an informal reference to Australia.
-- **2019-02-18-af-andrew**: Delivered while the circle was travelling aboard a cruise ship off Florida, among "a great variation of the human condition."
-- **2019-04-08-mc-mary**: Mary speaks on behalf of the newly passed Kay Dunbar, addressing her caregivers and family. Kay is the mother of Jeanne Fike (wife of medium Al Fike) and Judy Dunbar; "Jeannie" and "Jeanne" in the message are Jeanne Fike, and "Judy" is Judy Dunbar. Kay speaks of coming again through "her dear Albert," referring to Al Fike, her son-in-law. Received the same day as the companion message 2019-04-08-jw-yogananda (Realms of Light), which refers to this message.
-
-## 3. Rewrite
-
-Old note, then the new note a reader would see.
-
-## 4. Move
-
-The note goes; what it says is kept here instead.
-
-- **2015-08-15-af-augustine**: The gathering stays blank. Keep only this in the note, since no field records it: Given during an international Divine Love retreat.
-- **2015-08-20-af-andrew**: The gathering stays blank. Keep only this in the note, since no field records it: Given during an international retreat in August 2015.
-- **2015-08-20-af-martin-luther**: The gathering stays blank. Keep only this in the note, since no field records it: Given during an international retreat in August 2015. The rest is a summary.
-- **2015-09-27-af-faith-nyquist**: Move to spirits/faith-nyquist.yml, citing this message: she lived God's Love in her Earth life but did not speak the Truth of Divine Love clearly, because of the teachings of her time. Then cut the note.
-- **2017-09-13-af-keea-atta-kem**: Move to mediums/al-fike.yml, citing this message: Keea Atta Kem says he has seen in vision some things that are coming. Then cut the note.
-- **2018-11-21-af-james**: Move to mediums/al-fike.yml, citing this message: James says the medium has seen in vision many portals being set up around the world. Then cut the note.
-- **2019-01-13-af-augustine**: Move to mediums/al-fike.yml, citing this message: Augustine says the medium's soul travels and works on other planes while he sleeps, building connections around the world. Then cut the note.
-- **2019-01-30-af-jesus**: Move to mediums/al-fike.yml, citing this message: Jesus names him a chosen channel, with a higher soul development than James Padgett had when Padgett began. Then cut the note.
-- **2018-03-02-af-andrew** (with its rewrite or question): move to spirits/andrew.yml, citing this message: his journey from the Celestial Heavens to help Judas in the Hells after Judas passed into spirit.
-- **2019-01-27-af-john-the-beloved** (with its rewrite or question): move to mediums/al-fike.yml, citing this message: John says the medium has been used as an instrument for celestial angels while asleep, without knowing it.
-
-## 5. Cut
-
-The note goes. The reason is given so you can catch any you would keep.
-
-- **2015-01-05-af-andrew**: archive process. Old: This is a complete version of the message. An earlier partial transcription beginning mid-sentence was replaced by this file.
-- **2015-01-05-xx-jesus**: the anonymous medium file already says it. Old: Medium requested anonymity.
-- **2015-03-23-af-augustine**: the location field shows it; the rest is a guess. Old: Delivered in New York, NY — Al Fike appears to have been visiting or on a trip. "This building" refers to a specific venue in New York whose identity is not recorded.
-- **2015-03-23-af-john-the-beloved**: the spirit file already has it. Old: John identifies himself simply as "John" but is confirmed as John the Beloved.
-- **2015-03-24-af-augustine**: the location field shows it. Old: Delivered in New York, NY — the day following the March 23 New York gathering.
-- **2015-03-27-af-andrew**: the location field shows it. Old: Delivered in New York, NY.
-- **2015-03-27-af-peter**: the location field shows it. Old: Delivered in New York, NY.
-- **2015-03-28-af-augustine**: the spirit file already has it; the location field shows it. Old: Augustine identifies himself as the former bishop of Hippo and acknowledges his role in spreading erroneous beliefs during his Earth life. He describes his own ascension through the spirit spheres into the Celestial Kingdom through Divine Love. Delivered in New York, NY.
-- **2015-03-28-af-jesus**: the location field shows it. Old: Delivered in New York, NY.
-- **2015-03-29-af-mary**: the location field shows it. Old: Delivered in New York, NY.
-- **2015-03-29-af-seretta-kem**: the spirit file already has it; the location field shows it. Old: Seretta Kem identifies himself as having lived in Egypt many generations ago when the culture was at its peak, confirms he walks the Divine Path and inhabits the Celestial Kingdom. Delivered in New York, NY.
-- **2015-05-03-af-confucius**: a correction to the text or title; GitHub's history keeps it. Old: Comma removed after "judgments" in the sentence beginning "All of these emotions and thoughts and judgments can be turned into opportunities."
-- **2015-05-04-af-augustine**: same day or same gathering; dates and the gathering field show it. Old: Received on the same day as the Andrew message 2015-05-04-af-andrew.
-- **2015-05-04-af-seretta-kem**: same day or same gathering; dates and the gathering field show it. Old: Closing blessing of an evening gathering, received on the same day as the Andrew and Augustine messages.
-- **2015-05-18-af-augustine-2**: an order claim. Old: Second Augustine message received on this date.
-- **2015-06-29-af-goldie**: same day or same gathering; dates and the gathering field show it; "(laughs)" explains itself. Old: Closing blessing following the Confucius message of the same date. The opening "(laughs)" is preserved as part of the original transmission.
-- **2015-08-16-af-augustine**: a summary; the description does this. Old: Augustine gives a practical discernment exercise to retreat participants.
-- **2015-08-16-af-jesus**: the gathering field shows it. Old: Delivered during the August 2015 Gibsons Retreat.
-- **2015-08-17-af-jesus**: points to the practice file, which already names its message; the gathering field shows it. Old: Given during the August 2015 international retreat. Closes with a prayer to the Heavenly Father on behalf of the gathered souls, kept as a practice file (prayer-2015-08-17-af-jesus).
-- **2015-08-19-af-augustine**: a correction to the text or title; GitHub's history keeps it. Old: Grammatical fragment corrected in paragraph 1: "the power of your prayer is the power of the longing of your souls will change the world" amended to "...and will change the world" to restore the likely intended meaning.
-- **2015-08-19-af-seretta-kem**: the spirit file already has it. Old: Seretta Kem says he is from Egypt and lived "approximately 4000 years ago," at a time "when Egypt was a great nation and we had a beautiful culture."
-- **2015-08-20-af-faith-nyquist**: the spirit file already has it. Old: Faith Nyquist provides biographical detail: she walked the Earth "not too long ago," dedicated her life to following God's Will on a great and beautiful journey of Love, but did not understand the power of Divine Love as fully as the current circle does. She confirms she now resides in the Celestial Kingdom. Spirit file updated with source message cited.
-- **2015-08-20-af-francis-of-assisi**: the spirit file already has it. Old: Francis of Assisi confirms key biographical details: he walked away from material wealth and comfort to follow God's Will, going from wealth to poverty and from power to innocence, gaining contentment and joy. His gifts flourished and he came to know God deeply. Spirit file updated with source message cited.
-- **2015-08-20-af-james-padgett**: the spirit file already has it. Old: Padgett describes the work as begun by "one man who was filled with doubts and grief for the loss of his wife," and speaks of having been fearful for his career, his reputation, and his standing in the community.
-- **2015-08-20-bd-jesus**: the medium and gathering fields show it. Old: Received through medium Barb Davies during the August 2015 Gibsons Retreat.
-- **2015-08-22-af-augustine-2**: an order claim. Old: Second message from Augustine on August 22, 2015.
-- **2015-09-07-af-confucius**: same day or same gathering; dates and the gathering field show it; a summary; the description does this. Old: Received on the same day as the Augustine message about the newborn soul. Both address the post-retreat experience of inner shifting and uncertainty.
-- **2015-09-30-af-augustine**: a guess; the opening "And" is ordinary speech. Old: Message opens with "And it gives us great joy," suggesting the transcript may begin mid-sentence or mid-thought.
-- **2015-10-19-af-augustine**: the gathering field shows it. Old: Delivered at a DLSF board meeting. Message is addressed to a specific group; questions reframed universally.
-- **2015-10-19-af-jesus**: same day or same gathering; dates and the gathering field show it. Old: Delivered at the same DLSF Board Meeting as 2015-10-19-af-augustine. Jesus refers to himself as "your brother and your friend."
-- **2015-10-26-af-aman**: the spirit file already has it; an order claim. Old: Aman identifies himself as the first parent of humanity and says he has not spoken through this instrument before.
-- **2015-10-26-af-seretta-kem**: a correction to the text or title; GitHub's history keeps it. Old: Seretta Kem's name was misspelled as 'Serreta Kem' in the opening line of the source text. Corrected.
-- **2015-11-02-af-john-the-beloved**: a correction to the text or title; GitHub's history keeps it. Old: The website title and message body used 'yolk' — corrected to 'yoke' (a burden or chain) throughout. A missing closing quotation mark was also added after 'I am in it.'
-- **2015-11-23-af-jesus**: a judgment of importance and a rank claim; the essential teachings carry significance. Old: Doctrinally and historically significant: Jesus speaks of his own Earth life struggles and declares that the message of Divine Love will spread from the West to encompass the world. One of the clearest prophetic statements about the global reach of the Divine Love movement.
-- **2015-11-30-af-augustine**: time of day, which by your ruling is not noted. Old: Delivered at a small morning prayer gathering.
-- **2015-11-30-af-jesus**: a correction to the text or title; GitHub's history keeps it. Old: The title on the website contains a grammatical error — 'Consecration of the your journey to God' — corrected to 'Consecration of Your Journey to God'.
-- **2015-12-07-af-john-the-beloved**: a correction to the text or title; GitHub's history keeps it. Old: Two corrections from source text: 'I heed you all' changed to 'I urge you all'; 'given a as a great blessing' changed to 'given as a great blessing'.
-- **2015-12-14-af-augustine**: a transcription question already settled. Old: Possible transcription artifact: 'the answers that what they do in the world' — left as-is; may reflect spoken cadence.
-- **2015-12-14-af-faith-nyquist**: same day or same gathering; dates and the gathering field show it; a correction to the text or title; GitHub's history keeps it. Old: Received same evening as the Augustine message 2015-12-14-af-augustine. Spacing artifact corrected: double space before 'can' in second paragraph.
-- **2015-12-21-af-augustine**: the date shows it; the message itself says it. Old: Delivered at Christmas time; Augustine references the Christmas season and the birth of Jesus.
-- **2015-12-27-af-augustine**: a correction to the text or title; GitHub's history keeps it. Old: Transcription artifact corrected: comma added after 'understandings' — 'understandings knowledge of Truth' changed to 'understandings, knowledge of Truth'.
-- **2015-12-30-af-alec-gaunt**: the date shows it. Old: Delivered at year's end, looking ahead to the new year.
-- **2016-01-26-af-john-the-beloved**: a summary; the description does this. Old: John the Beloved names Jesus as leading the way.
-- **2016-01-28-af-francis-of-assisi**: the spirit file already has it; a correction to the text or title; GitHub's history keeps it. Old: Francis of Assisi gives first-person testimony of his Earth life: communing with animals and plants, and walking to many places reaching out to many souls in a humble life. He names Jesus as head of the Celestial Heavens. Transcription artifact corrected silently: "to each one., eEach" to "to each one. Each".
-- **2016-03-16-af-seretta-kem**: the message itself says it. Old: Seretta Kem refers to an earlier message the group was taken with and promises to reiterate it through the instrument at a future time.
-- **2016-03-25-af-augustine**: a rank claim and chains material, which the chains log holds. Old: Augustine refers to the circle's prayer as "this channel, this portal of Light in the world," an early and informal use of portal language; the detailed teaching on Portals of Light as concentrated mechanisms built by spirit teams comes in later messages.
-- **2016-03-28-af-joseph**: the spirit file already has it. Old: Joseph identifies himself as the earthly father of Jesus and reflects on his own difficulty, during his Earth life, in committing to his son's mission.
-- **2016-03-30-af-augustine**: the spirit file already has it; a rank claim. Old: Augustine's most biographical message in the archive. He confesses candidly that he taught error in his Earth life that still persists in the church today, and that he resisted the inclinations of his soul in favour of power and control.
-- **2016-03-31-af-mary**: a guess; the message itself says it. Old: Mary addresses "my precious daughters," suggesting the gathering was predominantly or entirely women.
-- **2016-04-04-af-jesus**: same day or same gathering; dates and the gathering field show it. Old: Received same circle as 2016-04-04-af-keea-atta-kem.
-- **2016-04-13-af-seretta-kem**: a correction to the text or title; GitHub's history keeps it. Old: Transcription artifact corrected: 'the power of God's Love is the greatest healing energy of all is God's Divine Love ense, beyond measure' changed to 'the power of God's Love is the greatest healing energy of all: God's Divine Love, His Essence, beyond measure'.
-- **2016-04-14-af-john-the-beloved**: explains brackets; one line on the site's How This Archive Is Organized page could cover all of these. Old: Transcriber insertions rendered in square brackets throughout: [prayer circle in Abbotsford], [have], [who].
-- **2016-05-29-af-aman**: a judgment of importance; a summary; the description does this. Old: A rare and extraordinary first-person account of the Fall and humanity's original state. Jesus mentioned in context of reopening the door to Divine Love after the Fall.
-- **2016-06-04-af-confucius**: a transcriber's aside about the medium's habit of saying "my beloveds"; it adds nothing to the message. Old: A transcriber's parenthetical note prefaces the source text and is kept out of the message body per the medium's-editorial-notes convention, preserved here verbatim: "(From this day forward I plan to reduce the heavy use of “my beloveds” after someone pointed out that its Al Fike's trademark.)"
-- **2016-06-06-af-john-the-beloved**: points to a prayer in the text. Old: Contains a spoken prayer for the Divine Love within the message body.
-- **2016-07-09-af-confucius**: a guess; the message itself says it. Old: Appears to be addressed to a new or smaller circle — 'welcome to this little Circle of Light.'
-- **2016-07-10-af-augustine**: a correction to the text or title; GitHub's history keeps it. Old: Two corrections from source text: typo 'Iit' corrected to 'It'; paragraph break added after 'to bring true healing to you' for readability.
-- **2016-08-15-af-jesus**: explains the -2 suffix, which schema.md explains. Old: One of two messages from Jesus received on this date; the companion message carries the id 2016-08-15-af-jesus-2, and the suffix does not indicate the order in which the two were spoken.
-- **2016-08-15-af-jesus-2**: explains the -2 suffix, which schema.md explains. Old: One of two messages from Jesus received on this date; the `-2` suffix distinguishes the ids and does not indicate the order in which the two were spoken.
-- **2016-08-15-af-mary**: a correction to the text or title; GitHub's history keeps it; the bracket in the text explains itself. Old: Transcription correction: 'All will blessed' corrected to 'All will be blessed'. The phrase 'for each one and you, my beloved souls' preserved as received — may be spoken cadence. Square brackets used for transcriber insertion [Al & Jeanne's 40th wedding anniversary].
-- **2016-08-16-af-james**: a guess; a correction to the text or title; GitHub's history keeps it. Old: James closes by noting he came because 'my beloved charge, who is in that far off land, has prayed for me to come' — the 'far off land' appears to be England, consistent with the World Healing Centre connection in 2016-06-27-af-brother-mandus. Double space before 'which lies within your souls' corrected.
-- **2016-08-17-af-james-padgett**: the spirit file already has it. Old: Padgett says that when the truth of Divine Love came to him he was afraid for his reputation and wanted to keep it a secret, "only letting in those very few that I trusted."
-- **2016-09-01-af-seretta-kem**: the message itself says it. Old: Seretta Kem invites those present to call on him by name when they need help.
-- **2016-09-02-af-andrew**: word count; explains brackets; one line on the site's How This Archive Is Organized page could cover all of these. Old: A very short message of roughly seventy-five words. The bracketed opening, [Standing], is a transcriber's note recording that the speaker was standing; it is not part of the spoken message.
-- **2016-09-02-af-confucius**: an inference; the message itself says it. Old: Confucius refers to "this time of prayer and teaching", placing the message after a teaching session within the same gathering.
-- **2016-09-04-af-unnamed-spirit**: the spirit field shows it. Old: The communicator does not give a name; the source header records the spirit as "Anonymous".
-- **2016-09-06-af-joseph**: the spirit file already has it. Old: Joseph identifies himself as the father of Jesus at the opening.
-- **2016-09-09-af-andrew**: the location field shows it (Belgrade, Serbia); the message itself says it. Old: Andrew opens by characterizing the condition of the country the circle is meeting in, "a nation without trust", and returns to it as "generations of mistrust".
-- **2016-09-10-af-andrew**: an inference; the message itself says it. Old: Andrew refers to "this connection that you made this night", placing the message at the close of an evening circle.
-- **2016-09-10-af-augustine**: the spirit file already has it. Old: Augustine identifies himself as the former Bishop of Hippo and as responsible for establishing many of the tenets of the churches.
-- **2016-09-11-af-francis-of-assisi**: the spirit file already has it. Old: Francis speaks of the beginning of his own ministry, when he was shunned and thought unsound of mind, and of persisting in intense prayer rather than attending to the judgments of others.
-- **2016-09-12-af-jerome**: the spirit file already has it. Old: Jerome states that he was martyred many years ago, that he is now an inhabitant of the Celestial Kingdom, and that he walked the streets with his truth during his Earth life. A prayer is given for the seeker to say.
-- **2016-11-27-af-james-reid-2**: same day or same gathering; dates and the gathering field show it. Old: Received the same day as 2016-11-27-af-james-reid.
-- **2016-11-28-af-moses**: the spirit file already has it. Old: Moses states that he was charged by God to bring together the Jews, his people, and that there was strife within that family much larger than the circle's own, which they nonetheless overcame.
-- **2016-12-02-af-goldie**: explains brackets; one line on the site's How This Archive Is Organized page could cover all of these. Old: One word in the closing line is marked [unintelligible] in the transcript.
-- **2016-12-07-af-andrew**: a correction to the text or title; GitHub's history keeps it. Old: Text corrections: 'loosing' corrected to 'losing'; 'released their fears' corrected to 'release their fears'; 'posses' corrected to 'possess'; spacing artifacts silently corrected.
-- **2016-12-09-af-martin-luther**: points to the practice file, which already names its message. Old: Martin Luther gives a prayer to say each day, kept as a practice file (prayer-2016-12-09-af-martin-luther).
-- **2017-01-25-af-alec-gaunt**: the message itself says it. Old: Alec speaks of having come to this church many times, in the flesh and in spirit, and of having worked with many of those present.
-- **2017-03-05-af-luke**: the message itself says it. Old: Luke refers to a gathering with singing and celebration the night before.
-- **2017-04-10-af-james**: the message itself says it. Old: James opens by referring to the circle's conversations on the Will of God and their own will.
-- **2017-08-21-af-matthew**: the message itself says it. Old: Matthew opens by referencing a reading the group had been discussing.
-- **2017-09-12-af-martin-luther**: the message itself says it. Old: Martin Luther opens by referring to the group's conversation that evening.
-- **2017-11-03-af-nikola-tesla**: the message itself says it. Old: Tesla tells the circle that many in spirit know of their work: "You are causing quite a stir in spirit."
-- **2018-01-24-af-alec-gaunt**: a correction to the text or title; GitHub's history keeps it. Old: Punctuation corrected: 'challenges that will come/ You' corrected to 'challenges that will come. You'.
-- **2018-05-09-af-alec-gaunt**: the spirit file already has it; a rank claim. Old: Alec reveals that in his Earth life his desires were stronger than God's Will, and that he passed into spirit sooner than he should have because he pushed so hard. This is his most biographical message in the archive.
-- **2018-05-11-af-augustine**: guesses; the message itself says it. Old: Augustine opens by referencing the presence of "the master" in the circle, suggesting Jesus or another high celestial spirit had recently been present. The blessed refuge appears to refer to a specific physical gathering place, likely in Gibsons, BC.
-- **2018-05-12-af-luke**: the message itself says it. Old: Luke opens by referencing ongoing discussions among the group's friends about the Law of Compensation.
-- **2018-06-06-af-jesus**: a summary; the description does this. Old: Jesus announces a specific spiritual gift of a shield of white and golden Light that has already been with the circle for some time and is now being formally named and affirmed.
-- **2018-06-09-af-john-wesley**: the spirit file already has it. Old: Wesley identifies himself at the close as the founder of Methodism and a current inhabitant of the Celestial Kingdom.
-- **2018-07-17-af-mary**: a guess; the message itself says it. Old: Mary opens by addressing "my beloved daughters," suggesting the gathering was predominantly or entirely women.
-- **2018-08-30-af-keea-atta-kem**: a correction to the text or title; GitHub's history keeps it. Old: Spirit's name appears as "Kea Atta Kem" in the opening salutation. Standardised to established form Keea Atta Kem throughout.
-- **2018-09-01-af-augustine**: a correction to the text or title; GitHub's history keeps it. Old: Website title contained a grammatical error ("Your Soul's Brings"). Corrected to "The Awakening of Your Souls Brings the Message of Truth to Humanity."
-- **2018-10-08-af-andrew**: archive process. Old: The canonical URL slug ends in -2, indicating another message in the archive shares this title.
-- **2018-11-14-af-yogananda**: the location field shows it; the message itself says it. Old: Message received in Sydney, Australia. Yogananda promises to return and speak further about his earthly efforts and motivations.
-- **2018-11-20-af-professor-salyards**: a guess; the message itself says it. Old: Received in Sydney, Australia. Professor Salyards explicitly states he has been studying this subject and was asked to address the group on it, suggesting the message was prepared in advance by spirit researchers.
-- **2018-11-21-af-yogananda**: the spirit file already has it; the message itself says it; a biblical annotation, which your rule keeps out. Old: Message addressed to a small group in Sydney. Yogananda references his own Earth life struggles with spiritual harmony. He expresses a desire to speak through Direct Voice mediumship in a future time. Biblical reference to Pentecost (Acts 2) included in the message text.
-- **2018-11-22-af-michael**: the spirit file already has it; the rest is a guess. Old: Michael identifies himself as a Celestial Kingdom inhabitant who had many struggles in his Earth life but found his way to God. Delivered in Sydney, Australia, likely during a visit or outreach gathering. Message is addressed to two men ("my dear brothers").
-- **2018-12-16-af-seretta-kem**: an inference; the message itself says it. Old: Seretta Kem references Confucius by name, indicating this message followed or was given in the same context as 2018-12-16-af-confucius.
-- **2018-12-17-af-mary**: same day or same gathering; dates and the gathering field show it. Old: Delivered at the same gathering as 2018-12-17-af-augustine.
-- **2018-12-30-af-seretta-kem**: the date shows it; the message itself says it. Old: Year-end message delivered December 30, 2018. Seretta Kem opens by acknowledging the post-Christmas season and the spiritual numbness he observes in the world.
-- **2019-01-04-af-mark**: same day or same gathering; dates and the gathering field show it. Old: Delivered at the same gathering as 2019-01-04-af-augustine. Mark refers to Jesus as "our beloved brother" and "your elder brother."
-- **2019-01-04-af-matthew**: same day or same gathering; dates and the gathering field show it. Old: Delivered at the same gathering as 2019-01-04-af-augustine and 2019-01-04-af-mark.
-- **2019-01-13-af-andrew**: the location field shows it; the spirit file already has it. Old: Delivered at a Burnaby gathering, distinct from the West Vancouver circle addressed in 2019-01-13-af-augustine. Andrew identifies himself as an inhabitant of the Celestial Kingdom and a disciple of Jesus.
-- **2019-01-19-af-augustine**: a correction to the text or title; GitHub's history keeps it; the message itself says it. Old: Augustine opens with a typo in the source ("Augustine.t is good") corrected to "Augustine. It is good." He references a specific individual referred to as "M" who has been guided to pray for the portals.
-- **2019-01-21-af-augustine**: a correction to the text or title; GitHub's history keeps it. Old: Typo in source corrected: "Tust" to "Trust" in second-to-last paragraph.
-- **2019-01-25-af-albert-einstein**: same day or same gathering; dates and the gathering field show it; the spirit file already has it. Old: Delivered at the same gathering as 2019-01-25-af-jesus and 2019-01-25-af-victoria. Einstein identifies himself as part of a group of scientists in spirit working collaboratively on spirit-to-world communication.
-- **2019-01-25-af-goldie**: same day or same gathering; dates and the gathering field show it. Old: Delivered at the same gathering as 2019-01-25-af-jesus, 2019-01-25-af-victoria, and 2019-01-25-af-albert-einstein.
-- **2019-01-25-af-matthew**: same day or same gathering; dates and the gathering field show it; the message itself says it. Old: Matthew welcomes a specific woman referred to as "dear daughter (L)" to the circle. Delivered at the same gathering as 2019-01-25-af-jesus, 2019-01-25-af-victoria, 2019-01-25-af-albert-einstein, and 2019-01-25-af-goldie.
-- **2019-01-25-af-victoria**: same day or same gathering; dates and the gathering field show it; the spirit file already has it. Old: Victoria identifies herself as "once the Queen of England" and references having participated in spirit circles during her Earth life, though she describes them as of lower calibre than this one. Delivered at the same gathering as 2019-01-25-af-jesus.
-- **2019-01-26-af-seretta-kem**: chains material and a summary. Old: Seretta Kem discloses specific details about portals at two locations known to people in the gathering. Details kept general. He confirms that Jesus ignited the foundation of each portal as a gift.
-- **2019-01-27-af-sri-yarisupta**: the spirit file already has it. Old: Sri Yarisupta clarifies that his formal name is Sri Yarigupta; Sri Yarisupta is a childhood familiar name. Both are correct. Spirit file updated accordingly.
-- **2019-01-28-af-albert-einstein**: same day or same gathering; dates and the gathering field show it; the message itself says it. Old: Einstein references Augustine by name. Delivered at the same gathering as 2019-01-28-af-augustine and 2019-01-28-af-matthew-2.
-- **2019-01-28-af-matthew**: a correction to the text or title; GitHub's history keeps it. Old: Location in source given as "Gibson, BC" — standardised to "Gibsons, BC."
-- **2019-01-28-af-matthew-2**: the message itself says it. Old: Matthew indicates this message opens a Q&A session, closing with "I await your questions, beloved souls." He references a prior teaching about the Pentecost and the conditions required to receive that level of Divine Love inflowing.
-- **2019-01-30-af-seretta-kem**: the message itself says it. Old: Seretta Kem opens by referring to a prior teaching by "the beloved Master" on mediumship.
-- **2019-02-12-af-osho-bhagwan**: the spirit file already has it; the message itself says it. Old: Osho Bhagwan's message in the archive; his spirit file was created from it. He states he has not yet entered the Celestial Spheres and speaks as a soul still seeking Divine Love. He closes by noting that the instrument's mind was reluctant to allow him to speak, but his soul permitted it.
-- **2019-02-15-af-matthew**: a summary; the description does this. Old: Matthew gives a first-person eyewitness account of the Pentecost, describing it as those present experienced it.
-- **2019-04-01-jw-yogananda**: archive process. Old: "(2019 Personal)" in the source header is a filing annotation and is not part of the title.
-- **2019-04-05-af-augustine**: the message itself says it. Old: Opens with a direct reassurance regarding the accuracy of messages received through this instrument.
-
-## 6. Done
+## Done
 
 Changed 2026-11-27, with last_edited set to that date:
 
@@ -392,3 +205,172 @@ Found already done: 2015-01-05-af-mary, 2015-03-23-af-goldie and 2018-06-04-af-a
 Gathering only, with the note still to be reviewed: 2019-01-04-af-mark, 2019-01-04-af-matthew, 2019-02-18-af-andrew and 2019-02-18-af-augustine.
 
 Done before: 2015-03-29-af-confucius (its note is empty) and 2015-08-15-af-jesus.
+
+Changed 2026-12-31, the last of the notes:
+
+Notes cut, because the message, its details or a spirit file already say it:
+
+- **2015-01-05-xx-jesus**
+- **2015-03-23-af-john-the-beloved**
+- **2015-03-27-af-andrew**
+- **2015-03-27-af-peter**
+- **2015-03-28-af-augustine**
+- **2015-03-28-af-jesus**
+- **2015-03-29-af-seretta-kem**
+- **2015-05-03-af-confucius**
+- **2015-05-04-af-augustine**
+- **2015-05-04-af-seretta-kem**
+- **2015-05-18-af-augustine-2**
+- **2015-06-29-af-goldie**
+- **2015-08-16-af-augustine**
+- **2015-08-16-af-jesus**
+- **2015-08-17-af-jesus**
+- **2015-08-19-af-augustine**
+- **2015-08-19-af-seretta-kem**
+- **2015-08-20-af-faith-nyquist**
+- **2015-08-20-af-francis-of-assisi**
+- **2015-08-20-af-james-padgett**
+- **2015-08-20-bd-jesus**
+- **2015-08-22-af-augustine-2**
+- **2015-09-07-af-confucius**
+- **2015-09-30-af-augustine**
+- **2015-10-19-af-augustine**
+- **2015-10-19-af-jesus**
+- **2015-10-26-af-aman**
+- **2015-10-26-af-seretta-kem**
+- **2015-11-02-af-john-the-beloved**
+- **2015-11-23-af-jesus**
+- **2015-11-30-af-augustine**
+- **2015-11-30-af-jesus**
+- **2015-12-07-af-john-the-beloved**
+- **2015-12-14-af-augustine**
+- **2015-12-14-af-faith-nyquist**
+- **2015-12-21-af-augustine**
+- **2015-12-27-af-augustine**
+- **2015-12-30-af-alec-gaunt**
+- **2016-01-26-af-john-the-beloved**
+- **2016-01-28-af-francis-of-assisi**
+- **2016-03-16-af-seretta-kem**
+- **2016-03-25-af-augustine**
+- **2016-03-28-af-joseph**
+- **2016-03-30-af-augustine**
+- **2016-03-31-af-mary**
+- **2016-04-04-af-jesus**
+- **2016-04-13-af-seretta-kem**
+- **2016-04-14-af-john-the-beloved**
+- **2016-05-29-af-aman**
+- **2016-06-04-af-confucius**
+- **2016-06-06-af-john-the-beloved**
+- **2016-07-09-af-confucius**
+- **2016-08-15-af-jesus**
+- **2016-08-15-af-jesus-2**
+- **2016-08-15-af-mary**
+- **2016-08-16-af-james**
+- **2016-08-17-af-james-padgett**
+- **2016-09-01-af-seretta-kem**
+- **2016-09-02-af-andrew**
+- **2016-09-02-af-confucius**
+- **2016-09-04-af-unnamed-spirit**
+- **2016-09-06-af-joseph**
+- **2016-09-09-af-andrew**
+- **2016-09-10-af-andrew**
+- **2016-09-10-af-augustine**
+- **2016-09-11-af-francis-of-assisi**
+- **2016-09-12-af-jerome**
+- **2016-11-27-af-james-reid-2**
+- **2016-11-28-af-moses**
+- **2016-12-02-af-goldie**
+- **2016-12-07-af-andrew**
+- **2016-12-09-af-martin-luther**
+- **2017-01-25-af-alec-gaunt**
+- **2017-03-05-af-luke**
+- **2017-04-10-af-james**
+- **2017-09-12-af-martin-luther**
+- **2017-11-03-af-nikola-tesla**
+- **2018-01-24-af-alec-gaunt**
+- **2018-05-09-af-alec-gaunt**
+- **2018-05-11-af-augustine**
+- **2018-05-12-af-luke**
+- **2018-06-06-af-jesus**
+- **2018-06-09-af-john-wesley**
+- **2018-07-17-af-mary**
+- **2018-08-30-af-keea-atta-kem**
+- **2018-09-01-af-augustine**
+- **2018-10-08-af-andrew**
+- **2018-11-14-af-yogananda**
+- **2018-11-20-af-professor-salyards**
+- **2018-11-21-af-yogananda**
+- **2018-11-22-af-michael**
+- **2018-12-16-af-seretta-kem**
+- **2018-12-17-af-mary**
+- **2018-12-30-af-seretta-kem**
+- **2019-01-04-af-mark**
+- **2019-01-04-af-matthew**
+- **2019-01-13-af-andrew**
+- **2019-01-19-af-augustine**
+- **2019-01-21-af-augustine**
+- **2019-01-25-af-albert-einstein**
+- **2019-01-25-af-goldie**
+- **2019-01-25-af-matthew**
+- **2019-01-25-af-victoria**
+- **2019-01-26-af-seretta-kem**
+- **2019-01-27-af-sri-yarisupta**
+- **2019-01-28-af-albert-einstein**
+- **2019-01-28-af-matthew**
+- **2019-01-28-af-matthew-2**
+- **2019-01-30-af-seretta-kem**
+- **2019-02-12-af-osho-bhagwan**
+- **2019-02-15-af-matthew**
+- **2019-04-01-jw-yogananda**
+- **2019-04-05-af-augustine**
+- **2017-01-04-af-james**
+- **2017-03-27-af-james**
+- **2017-06-15-af-augustine**
+- **2017-07-16-af-goldie**
+- **2018-08-01-af-andrew**
+- **2018-08-06-af-solomon**
+- **2019-02-18-af-andrew**
+
+Notes cut, and what they said moved to the files for Al Fike, James Padgett and Faith Nyquist:
+
+- **2015-09-27-af-faith-nyquist**
+- **2017-09-13-af-keea-atta-kem**
+- **2018-11-21-af-james**
+- **2019-01-30-af-jesus**
+
+Notes cut because the message does not support them (2019-01-13-af-augustine speaks of an instrument called "she", so it is not about Al Fike; the retreat claims came from old notes):
+
+- **2019-01-13-af-augustine**
+- **2015-08-15-af-augustine**
+- **2015-08-20-af-andrew**
+- **2015-08-20-af-martin-luther**
+
+Notes shortened:
+
+- **2018-08-05-af-mark**
+- **2018-11-04-af-augustine**
+- **2018-11-04-af-goldie**
+- **2018-11-14-af-lotus-blossom**
+- **2019-04-08-mc-mary**
+
+Notes kept as they were:
+
+- **2016-01-25-af-peter**
+- **2016-03-12-af-james**
+- **2016-03-25-af-mary**
+- **2016-08-25-af-brother-mandus**
+- **2016-12-03-af-matthew**
+- **2016-12-21-af-alec-gaunt**
+- **2016-12-29-af-matthew**
+- **2017-01-15-af-peter**
+- **2017-02-23-af-andrew**
+- **2017-05-13-af-yogananda**
+- **2017-06-28-af-augustine**
+- **2017-06-28-af-peter**
+- **2017-07-09-af-matthew**
+- **2017-08-06-af-goldie**
+- **2017-08-06-af-jesus**
+- **2017-08-06-af-jesus-2**
+- **2018-08-29-af-isaiah**
+- **2018-09-29-af-goldie**
+- **2015-03-23-af-augustine**

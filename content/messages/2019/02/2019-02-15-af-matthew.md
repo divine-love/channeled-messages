@@ -9,7 +9,7 @@ location:
   city: Gibsons
   region: BC
   country: Canada
-gathering:
+gathering: ""
 message_type: ["Teaching"]
 description: >
   Asked to describe the Pentecost, Matthew gives a first-person account: it came suddenly and powerfully, in great light and heat like a fire that did not burn but healed and changed them, bringing relief, joy, and a closeness with God they had not known. He then teaches that many seekers yearn for this instantaneous awakening rather than the incremental and sometimes difficult journey of cleansing they have chosen, and assures them that freedom from their burdens will come. He urges them to go within for their answers and to listen to the beating of their souls, which yearns for God.
@@ -38,8 +38,7 @@ related_messages:
   - 2017-08-21-af-matthew
 audio_url: ""
 canonical_url: "https://divinelovesanctuary.com/the-experience-of-pentecost/"
-notes: >
-  Matthew gives a first-person eyewitness account of the Pentecost, describing it as those present experienced it.
+notes: ""
 essential_teachings: ["Core Teaching", "Spirit Biography"]
 language: en
 excerpt: >

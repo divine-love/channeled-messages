@@ -32,8 +32,7 @@ questions:
 related_messages: []
 audio_url: ""
 canonical_url: ""
-notes: >
-  Delivered at year's end, looking ahead to the new year.
+notes: ""
 essential_teachings: []
 language: en
 excerpt: >
@@ -42,7 +41,7 @@ excerpt: >
 door: >
   Surprises, challenges, and deeper communion with God. The year ahead has all three.
 collections: []
-last_edited: 2026-12-28
+last_edited: 2026-12-31
 ---
 
 Yes, you have accomplished much in this past year and you've taken new steps forward, made efforts to bring in many souls within your grasp to teach this truth of God's Love where you might and wherever you go, and the coming year will bring many more opportunities, my friends, and challenges and blessings and it is for you at this time to redouble your efforts to pray for God's Love, to prepare yourselves for what is to come, for God will need you more than ever, my beloveds. There is so much work awaiting you and many doors will open for you, doors that you had not anticipated will be surprising and some you will be delighted with and others you will be very challenged by, but all will be opened by God for a reason, for each one of you continues to grow within your souls, each one of you requires these experiences, these opportunities to grow in your souls.

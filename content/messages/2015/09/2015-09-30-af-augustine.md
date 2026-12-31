@@ -9,7 +9,7 @@ location:
   city: Gibsons
   region: BC
   country: Canada
-gathering:
+gathering: ""
 message_type: ["Guidance"]
 description: >
   Augustine urges the group to keep building their Circle of Light as a place of sanctuary and welcome, teaching that their example of love and peace in the world quietly draws seeking souls toward God. He speaks of the coming times when such circles will be a necessity, and calls them to embrace every opportunity to share the key of Divine Love prayer with those who long for something they cannot name.
@@ -34,8 +34,7 @@ questions:
 related_messages: []
 audio_url: ""
 canonical_url: ""
-notes: >
-  Message opens with "And it gives us great joy," suggesting the transcript may begin mid-sentence or mid-thought.
+notes: ""
 essential_teachings: []
 collections: ["Service & Mission", "Awakening Humanity", "The Saints & Apostles Speak"]
 language: en
@@ -43,7 +42,7 @@ excerpt: >
   You each hold the key that will save many souls from anguish and pain, darkness and suffering. Shout your joy, my beloveds, and say, I know what it is you long for.
 door: >
   Keep your arms open. The world is going to need these places of refuge.
-last_edited: 2026-12-28
+last_edited: 2026-12-31
 ---
 
 And it gives us great joy when you embrace one another in Love, to open your arms and your hearts to those who come and want to join you in this loving prayer. And there will be many more, my beloveds, who seek the sanctuary of this Circle of Light. For this is what you build, my beloveds, a Circle of Light, a place of peace, a place of respite, a place where the soul is nurtured in the flow of our Heavenly Father's Love. Continue to open your arms, my beloveds, to accept and embrace those who draw close to you and invite them into this circle, for many, many souls seek respite and are seeking truth and they know not from where this truth may come, and you, my beloveds, must say, I know, I have a key for you, a key that is the Father's Love. I will teach you to pray for this. I will give you this gift of knowledge and my love and support as you open yourselves to this benediction of Love and light, healing and peace.

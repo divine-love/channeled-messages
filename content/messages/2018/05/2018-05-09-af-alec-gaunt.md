@@ -9,7 +9,7 @@ location:
   city: Gibsons
   region: BC
   country: Canada
-gathering:
+gathering: ""
 message_type: ["Teaching"]
 description: >
   Alec Gaunt teaches that knowing God's Will requires not effort and exertion
@@ -45,10 +45,7 @@ related_messages:
   - 2018-01-24-af-alec-gaunt
 audio_url: ""
 canonical_url: "https://divinelovesanctuary.com/walk-in-harmony-with-gods-will/"
-notes: >
-  Alec reveals that in his Earth life his desires were stronger than God's Will,
-  and that he passed into spirit sooner than he should have because he pushed
-  so hard. This is his most biographical message in the archive.
+notes: ""
 essential_teachings: ["Core Teaching", "Spirit Biography"]
 language: en
 excerpt: >

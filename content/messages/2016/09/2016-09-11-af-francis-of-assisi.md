@@ -45,10 +45,7 @@ related_messages:
   - 2016-09-09-af-francis-of-assisi
 audio_url: ""
 canonical_url: ""
-notes: >
-  Francis speaks of the beginning of his own ministry, when he was shunned
-  and thought unsound of mind, and of persisting in intense prayer rather
-  than attending to the judgments of others.
+notes: ""
 essential_teachings: []
 language: en
 excerpt: >
@@ -58,7 +55,7 @@ door: >
   They thought he was out of his mind too. Only God could hear what his soul
   was longing for, and only God can hear yours.
 collections: ["Letters from History", "Service & Mission", "The Saints & Apostles Speak"]
-last_edited: 2026-12-28
+last_edited: 2026-12-31
 ---
 
 Bless you, beloveds. You did well with the gathering [in Frankfurt] for you planted seeds within those souls who attended and I must tell you that there were many spirits with you at that time in which seeds were planted. In this simple way you do God’s work. You bring the truth, you speak the truth, you pray the truth, and you sit listening in a Circle of Light for God to respond, and indeed God did respond and touch each soul. It is not for you to determine their fate, their choice, but you, in a loving way, offered the truth as simply and powerfully as you could. Therefore, you have done God’s Will and you need not question your endeavours in any way but to continue to seek inspiration and guidance, to touch the souls you feel drawn to and who are drawn to you and to offer this experience for those who may be interested. Circles of Light, beloveds. Yes, Circles of Light. They form in accordance to God’s Will and the desire of others who are drawn. You will be inspired. You will continue to bring together souls who are curious, souls who are longing, souls who desire comfort, souls who desire truth. This will continue.

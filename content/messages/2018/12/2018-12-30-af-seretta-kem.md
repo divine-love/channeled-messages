@@ -37,8 +37,7 @@ related_messages:
   - 2018-11-29-af-augustine
 audio_url: ""
 canonical_url: "https://divinelovesanctuary.com/meet-the-coming-changes-in-the-world-with-prayer/"
-notes: >
-  Year-end message delivered December 30, 2018. Seretta Kem opens by acknowledging the post-Christmas season and the spiritual numbness he observes in the world.
+notes: ""
 essential_teachings: ["Prophecy"]
 language: en
 excerpt: >

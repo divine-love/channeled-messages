@@ -38,11 +38,7 @@ related_messages:
   - 2016-04-19-af-augustine
 audio_url: ""
 canonical_url: "https://divinelovesanctuary.com/this-is-a-place-of-refuge/"
-notes: >
-  Augustine opens by referencing the presence of "the Master" in the circle,
-  suggesting Jesus or another high Celestial spirit had recently been present.
-  The blessed refuge appears to refer to a specific physical gathering place,
-  likely in Gibsons, BC.
+notes: ""
 essential_teachings: []
 language: en
 excerpt: >

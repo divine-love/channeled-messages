@@ -40,8 +40,7 @@ related_messages:
   - 2016-09-04-af-john-the-beloved
 audio_url: ""
 canonical_url: ""
-notes: >
-  Received the same day as 2016-11-27-af-james-reid.
+notes: ""
 essential_teachings: []
 language: en
 excerpt: >

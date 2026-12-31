@@ -37,8 +37,7 @@ related_messages:
   - 2019-02-03-af-andrew
 audio_url: ""
 canonical_url: ""
-notes: >
-  Delivered at a small morning prayer gathering.
+notes: ""
 essential_teachings: []
 language: en
 excerpt: >
@@ -47,7 +46,7 @@ excerpt: >
 door: >
   God placed your purpose within you before you were born. It is still there, waiting.
 collections: ["Prism of the Soul", "The Saints & Apostles Speak"]
-last_edited: 2026-12-28
+last_edited: 2026-12-31
 ---
 
 God bless you, your teacher Augustine is with you in your morning prayers in your small gathering of Love.

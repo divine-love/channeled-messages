@@ -9,7 +9,7 @@ location:
   city: Gibsons
   region: BC
   country: Canada
-gathering:
+gathering: ""
 message_type: ["Blessing"]
 description: >
   Seretta Kem closes an evening of healing and prayer with a tender blessing, affirming that the group's efforts to bare their souls and reach for something higher have been witnessed and celebrated in spirit. He assures them that the next steps lie easily within their grasp and that God's Love will continue to change them and unfold their gifts.
@@ -33,8 +33,7 @@ related_messages:
   - 2015-05-04-af-andrew
 audio_url: ""
 canonical_url: ""
-notes: >
-  Closing blessing of an evening gathering, received on the same day as the Andrew and Augustine messages.
+notes: ""
 essential_teachings: []
 language: en
 excerpt: >

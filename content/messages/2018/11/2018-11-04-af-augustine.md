@@ -42,7 +42,7 @@ related_messages:
 audio_url: ""
 canonical_url: "https://divinelovesanctuary.com/god-invites-you-to-awaken-in-his-love/"
 notes: >
-  Received at First United Spiritualist Church, Burnaby, BC.
+  Received at the First United Spiritualist Church, Burnaby, BC.
 essential_teachings: []
 language: en
 excerpt: >

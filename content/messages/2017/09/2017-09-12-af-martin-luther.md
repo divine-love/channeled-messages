@@ -46,8 +46,7 @@ related_messages:
   - 2017-12-18-af-martin-luther
 audio_url: ""
 canonical_url: "https://divinelovesanctuary.com/understanding-the-laws-of-love-and-the-regeneration-of-our-souls/"
-notes: >
-  Martin Luther opens by referring to the group's conversation that evening.
+notes: ""
 essential_teachings: ["Core Teaching"]
 language: en
 excerpt: >

@@ -31,8 +31,7 @@ related_messages:
   - 2019-01-28-af-albert-einstein
 audio_url: ""
 canonical_url: "https://divinelovesanctuary.com/many-scientists-in-spirit-are-working-to-forge-greater-communications-between-worlds/"
-notes: >
-  Delivered at the same gathering as 2019-01-25-af-jesus and 2019-01-25-af-victoria. Einstein identifies himself as part of a group of scientists in spirit working collaboratively on spirit-to-world communication.
+notes: ""
 essential_teachings: []
 language: en
 excerpt: >

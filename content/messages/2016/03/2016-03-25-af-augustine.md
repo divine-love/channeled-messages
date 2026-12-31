@@ -9,7 +9,7 @@ location:
   city: Gibsons
   region: BC
   country: Canada
-gathering:
+gathering: ""
 message_type: ["Guidance"]
 description: >
   Augustine encourages the circle to keep gathering souls together in prayer, teaching that every sincere prayer strikes its mark and brings a response from God, with real effects in the world. He assures them that each time they pray together they strengthen the light, grow their souls, and clarify the purpose God has placed within them, and urges them to act whenever they feel prompted to pray or to draw others into prayer.
@@ -35,8 +35,7 @@ related_messages:
   - 2016-01-23-af-augustine
 audio_url: ""
 canonical_url: ""
-notes: >
-  Augustine refers to the circle's prayer as "this channel, this Portal of Light in the world," an early and informal use of portal language; the detailed teaching on Portals of Light as concentrated mechanisms built by spirit teams comes in later messages.
+notes: ""
 essential_teachings: []
 language: en
 excerpt: >
@@ -44,7 +43,7 @@ excerpt: >
 door: >
   You wonder if your prayers reach Him. Augustine says every sincere one strikes the mark.
 collections: ["Service & Mission", "The Saints & Apostles Speak"]
-last_edited: 2026-12-28
+last_edited: 2026-12-31
 ---
 
 Beloved souls, it is your teacher Augustine here.

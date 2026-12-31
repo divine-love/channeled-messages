@@ -9,7 +9,7 @@ location:
   city: Gibsons
   region: BC
   country: Canada
-gathering:
+gathering: ""
 message_type: ["Teaching"]
 description: >
   Keea Atta Kem delivers a wide-ranging prophetic teaching on the intensifying
@@ -59,8 +59,7 @@ related_messages:
   - 2019-03-13-af-stephen
 audio_url: ""
 canonical_url: "https://divinelovesanctuary.com/make-love-guiding-truth-earth-changes/"
-notes: >
-  Keea Atta Kem mentions that Al Fike has seen some things that are coming in vision.
+notes: ""
 essential_teachings: ["Core Teaching", "Prophecy"]
 language: en
 excerpt: >

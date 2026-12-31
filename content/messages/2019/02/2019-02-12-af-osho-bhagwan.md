@@ -9,7 +9,7 @@ location:
   city: Gibsons
   region: BC
   country: Canada
-gathering:
+gathering: ""
 message_type: ["Teaching"]
 description: >
   Osho speaks from the spirit world, reflecting on his Earth life as a guru who taught the liberation of human passions and the awakening of human potential. He acknowledges that taming the passions is only one part of the journey, that he neglected to allow the Divine to truly guide him, and that his mission was partially successful but never complete. Having not yet entered the Celestial Spheres, his soul now yearns for the gift of Divine Love and he recognizes love as the true passion of the soul. He urges the circle not to hold back in awakening humanity to true liberation of the soul.
@@ -37,8 +37,7 @@ related_messages:
   - 2018-11-21-af-yogananda
 audio_url: ""
 canonical_url: "https://divinelovesanctuary.com/gods-love-is-the-true-way-to-liberation/"
-notes: >
-  Osho Bhagwan's message in the archive; his spirit file was created from it. He states he has not yet entered the Celestial Spheres and speaks as a soul still seeking Divine Love. He closes by noting that the instrument's mind was reluctant to allow him to speak, but his soul permitted it.
+notes: ""
 essential_teachings: ["Spirit Biography"]
 language: en
 excerpt: >
@@ -46,7 +45,7 @@ excerpt: >
 door: >
   A guru who spent his life teaching liberation now says he missed the real one. Love was the passion he was looking for all along.
 collections: ["Letters from History"]
-last_edited: 2026-12-28
+last_edited: 2026-12-31
 ---
 
 I am the one who you call Osho. I have come to greet my friend, who I have known and he knows me. I have learned much in this time that I dwell in the spirit body, and I wish to comment on my life.

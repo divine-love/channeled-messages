@@ -35,9 +35,7 @@ questions:
 related_messages: []
 audio_url: ""
 canonical_url: ""
-notes: >
-  The communicator does not give a name; the source header records the spirit
-  as "Anonymous".
+notes: ""
 essential_teachings: []
 language: en
 excerpt: >

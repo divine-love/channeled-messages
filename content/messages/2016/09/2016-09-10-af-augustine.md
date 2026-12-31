@@ -45,9 +45,7 @@ related_messages:
   - 2016-04-02-af-jesus
 audio_url: ""
 canonical_url: ""
-notes: >
-  Augustine identifies himself as the former Bishop of Hippo and as
-  responsible for establishing many of the tenets of the churches.
+notes: ""
 essential_teachings: ["Core Teaching"]
 language: en
 excerpt: >
@@ -58,7 +56,7 @@ door: >
   The man who helped write the doctrine has come back to say the truth was
   always simple, and always within your reach.
 collections: ["Letters from History", "The Saints & Apostles Speak"]
-last_edited: 2026-12-28
+last_edited: 2026-12-31
 ---
 
 I am Augustine, I was once Bishop of Hippo when I walked this Earth and I am responsible for establishing many of the tenets of your churches. Unfortunately, this does not give me a great deal of satisfaction, for much of what I established and the teachings of the church was incorrect and when I ventured into spirit I realized my great error and now I come back to all of the souls in this world who are willing to listen to teach the truth, the simple truth.

@@ -45,11 +45,7 @@ related_messages:
   - 2016-07-25-af-seretta-kem
 audio_url: ""
 canonical_url: "https://divinelovesanctuary.com/the-greatest-healing-energy-of-all-is-gods-divine-love/"
-notes: >
-  Transcription artifact corrected: 'the power of God's Love is the greatest
-  healing energy of all is God's Divine Love ense, beyond measure' changed to
-  'the power of God's Love is the greatest healing energy of all: God's Divine
-  Love, His Essence, beyond measure'.
+notes: ""
 essential_teachings: ["Core Teaching", "Divine Healing"]
 language: en
 excerpt: >
@@ -58,7 +54,7 @@ excerpt: >
 door: >
   One blessing cannot be passed from person to person. It must come directly from God.
 collections: ["Healing Path"]
-last_edited: 2026-12-28
+last_edited: 2026-12-31
 ---
 
 I am Seretta Kem and I am an inhabitant of the Celestial Kingdom where we are close to God and know His Love well. We know His Love and we have our lives within His Love, and our souls ever expand and grow in His Love. And I see amongst this Circle of Light those who use the healing of the Earth, the energies of this Earth, which is often called the magnetic forces of healing, to help others. And I see many of you do various exercises within your bodies to increase the energy flows of your body and your spirit, and yes, there are many elements of energy, many different types of energy that can be utilized for your well-being. And great blessings from God and His healing can be given through your desires and prayers for another and for yourselves.

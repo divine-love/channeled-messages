@@ -9,7 +9,7 @@ location:
   city: Gibsons
   region: BC
   country: Canada
-gathering:
+gathering: ""
 message_type: ["Guidance"]
 description: >
   Augustine tells the circle that each one of them is being prepared to give a
@@ -41,7 +41,7 @@ related_messages:
   - 2016-04-04-af-keea-atta-kem
 audio_url: ""
 canonical_url: ""
-notes: "Second Augustine message received on this date."
+notes: ""
 essential_teachings: []
 language: en
 excerpt: >

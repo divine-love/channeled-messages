@@ -43,9 +43,7 @@ related_messages:
   - 2018-08-28-af-seretta-kem
 audio_url: ""
 canonical_url: ""
-notes: >
-  Seretta Kem says he is from Egypt and lived "approximately 4000 years ago,"
-  at a time "when Egypt was a great nation and we had a beautiful culture."
+notes: ""
 essential_teachings: ["Spirit Biography"]
 language: en
 excerpt: >
@@ -58,7 +56,7 @@ door: >
 collections:
   - "Healing Path"
   - "Prism of the Soul"
-last_edited: 2026-12-28
+last_edited: 2026-12-31
 ---
 
 I am Seretta Kem and I am from Egypt. I lived in this world approximately 4000 years ago. I lived at the time when Egypt was a great nation and we had a beautiful culture, and much is not truly known of how we lived and how we thought, for we did indeed revere the Creator and now I revere the Creator in a different way, through my soul. I love my God who truly loves me and loves all of you deeply, endlessly and completely.

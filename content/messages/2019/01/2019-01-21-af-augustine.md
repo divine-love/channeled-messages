@@ -41,8 +41,7 @@ related_messages:
   - 2018-05-12-af-luke
 audio_url: ""
 canonical_url: "https://divinelovesanctuary.com/divine-love-path-natural-love-path/"
-notes: >
-  Typo in source corrected: "Tust" to "Trust" in second-to-last paragraph.
+notes: ""
 essential_teachings: ["Core Teaching"]
 language: en
 excerpt: >

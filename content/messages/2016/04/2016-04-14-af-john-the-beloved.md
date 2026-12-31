@@ -43,9 +43,7 @@ related_messages:
   - 2017-05-22-af-andrew
 audio_url: ""
 canonical_url: "https://divinelovesanctuary.com/each-day-has-the-potential-to-bring-light-given-the-right-intentions/"
-notes: >
-  Transcriber insertions rendered in square brackets throughout: [prayer circle
-  in Abbotsford], [have], [who].
+notes: ""
 essential_teachings: []
 language: en
 excerpt: >

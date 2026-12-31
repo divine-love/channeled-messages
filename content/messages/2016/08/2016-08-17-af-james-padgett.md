@@ -50,10 +50,7 @@ related_messages:
   - 2017-09-19-af-samuel
 audio_url: ""
 canonical_url: "https://divinelovesanctuary.com/minds-men-hunger-reality-words-create-soul-hungers-love/"
-notes: >
-  Padgett says that when the truth of Divine Love came to him he was afraid
-  for his reputation and wanted to keep it a secret, "only letting in those
-  very few that I trusted."
+notes: ""
 essential_teachings: ["Core Teaching", "Spirit Biography"]
 language: en
 excerpt: >

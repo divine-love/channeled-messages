@@ -9,7 +9,7 @@ location:
   city: Gibsons
   region: BC
   country: Canada
-gathering:
+gathering: ""
 message_type: ["Teaching"]
 description: >
   Augustine delivers a deeply personal teaching on humility, confessing openly
@@ -46,11 +46,7 @@ related_messages:
   - 2018-06-24-af-luke
 audio_url: ""
 canonical_url: "https://divinelovesanctuary.com/lesson-power-humility/"
-notes: >
-  Augustine's most biographical message in the archive. He confesses candidly
-  that he taught error in his Earth life that still persists in the church today,
-  and that he resisted the inclinations of his soul in favour of power and
-  control.
+notes: ""
 essential_teachings: ["Core Teaching", "Spirit Biography"]
 language: en
 excerpt: >

@@ -35,9 +35,7 @@ related_messages:
   - 2015-10-19-af-john-the-beloved
 audio_url: ""
 canonical_url: "https://divinelovesanctuary.com/drink-deep-living-waters/"
-notes: >
-  Two corrections from source text: 'I heed you all' changed to 'I urge you all';
-  'given a as a great blessing' changed to 'given as a great blessing'.
+notes: ""
 language: en
 excerpt: >
   Drink deep these Living Waters and open yourselves wide, truly feel this Love
@@ -46,7 +44,7 @@ collections: ["The Saints & Apostles Speak"]
 door: >
   Drink deep these Living Waters and open yourselves wide. It is yours, a gift,
   a blessing, a touch.
-last_edited: 2026-12-28
+last_edited: 2026-12-31
 ---
 
 I am John.

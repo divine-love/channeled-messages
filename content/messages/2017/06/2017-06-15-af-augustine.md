@@ -47,8 +47,7 @@ related_messages:
   - 2018-07-22-af-seretta-kem
 audio_url: ""
 canonical_url: "https://divinelovesanctuary.com/lesson-on-judgement/"
-notes: >
-  Message given at the group's request on the subject of judgment.
+notes: ""
 essential_teachings: ["Core Teaching"]
 language: en
 excerpt: >

@@ -37,7 +37,7 @@ questions:
 related_messages: []
 audio_url: ""
 canonical_url: ""
-notes: "Augustine gives a practical discernment exercise to retreat participants."
+notes: ""
 essential_teachings: []
 language: en
 excerpt: >
@@ -49,7 +49,7 @@ door: >
 collections:
   - "Mind & Soul"
   - "The Saints & Apostles Speak"
-last_edited: 2026-12-28
+last_edited: 2026-12-31
 ---
 
 Good morning, it is your teacher Augustine. Today I wish for you to perform an exercise. When you speak your mind I want you to indicate, and to be honest, whether you feel this is a guidance that comes from your soul, or a thought that is of your mind. And I do not want you to feel or to judge that any of these words and thoughts that you speak are not of value. But if you list upon paper a synopsis of your thoughts; one paper shall have what is believed to be guidance and one will be what is believed to be of your thinking that originates from you alone. And I know this may feel a bit terrifying, but it is a good exercise so that you will come to recognize what truly is guidance and what truly is speculation. And I tell you, you will be surprised at what comes. You will feel within your hearts what is important and you will know that God is indeed influencing each one of you and very often the thoughts of your mind have within them the seeds of guidance and it is our hope that you will see what is indeed the seed and what is indeed the interpretation.

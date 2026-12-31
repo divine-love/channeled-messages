@@ -46,11 +46,7 @@ related_messages:
   - 2016-11-28-af-luke
 audio_url: ""
 canonical_url: ""
-notes: >
-  Augustine identifies himself as the former bishop of Hippo and acknowledges
-  his role in spreading erroneous beliefs during his Earth life. He describes
-  his own ascension through the spirit spheres into the Celestial Kingdom
-  through Divine Love. Delivered in New York, NY.
+notes: ""
 essential_teachings: ["Core Teaching", "Spirit Biography"]
 language: en
 excerpt: >
@@ -61,7 +57,7 @@ excerpt: >
 collections: ["Letters from History", "The Saints & Apostles Speak"]
 door: >
   Once I entered spirit and learned of this truth, I prayed earnestly to receive this Love and ascended into the Celestial Kingdom
-last_edited: 2026-12-28
+last_edited: 2026-12-31
 ---
 
 Bless you beautiful souls, I am Augustine, once the bishop of Hippo while on Earth. I played a great part in developing the church of Christ, and in so doing I encouraged many erroneous beliefs and understandings of Jesus' true message. And so today I work with souls on the Earth and souls in spirit to bring this truth and clarity, the truth of God's Love, which is the message that Jesus brought to the world. This simple truth of Love, the power of it, the redemption of it, the truth that shall set you free my beloved souls.

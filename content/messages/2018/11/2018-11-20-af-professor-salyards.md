@@ -42,10 +42,7 @@ questions:
 related_messages: []
 audio_url: ""
 canonical_url: "https://divinelovesanctuary.com/natural-love-versus-divine-love-soul-progression/"
-notes: >
-  Received in Sydney, Australia. Professor Salyards explicitly states he has
-  been studying this subject and was asked to address the group on it,
-  suggesting the message was prepared in advance by spirit researchers.
+notes: ""
 essential_teachings: ["Core Teaching"]
 language: en
 excerpt: >

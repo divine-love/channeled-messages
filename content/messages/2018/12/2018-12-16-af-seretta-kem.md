@@ -9,7 +9,7 @@ location:
   city: Gibsons
   region: BC
   country: Canada
-gathering:
+gathering: ""
 message_type: ["Guidance"]
 description: >
   Seretta Kem affirms that the growing online prayer circle is making a real impact on the conditions of the world, actively building the Lattice of Light through the love bonds and prayers of its participants. He encourages the group to consciously include the Lattice of Light in their prayers, asking to be part of its construction, and assures them that the interlacing light connecting each soul will strengthen their gifts and sustain them through the difficult times ahead.
@@ -36,8 +36,7 @@ related_messages:
   - 2019-01-08-af-matthew
 audio_url: ""
 canonical_url: "https://divinelovesanctuary.com/online-circle-helping-to-build-the-lattice-of-light/"
-notes: >
-  Seretta Kem references Confucius by name, indicating this message followed or was given in the same context as 2018-12-16-af-confucius.
+notes: ""
 essential_teachings: ["Historical"]
 language: en
 excerpt: >

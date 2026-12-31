@@ -44,8 +44,7 @@ related_messages:
   - 2019-02-01-af-confucius
 audio_url: ""
 canonical_url: "https://divinelovesanctuary.com/establishing-portals/"
-notes: >
-  Seretta Kem discloses specific details about portals at two locations known to people in the gathering. Details kept general. He confirms that Jesus ignited the foundation of each portal as a gift.
+notes: ""
 essential_teachings: ["Core Teaching"]
 language: en
 excerpt: >

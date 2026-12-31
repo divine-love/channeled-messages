@@ -42,9 +42,7 @@ related_messages:
   - 2018-05-10-af-gandhi
 audio_url: ""
 canonical_url: ""
-notes: >
-  Confucius refers to "this time of prayer and teaching", placing the
-  message after a teaching session within the same gathering.
+notes: ""
 essential_teachings: []
 language: en
 excerpt: >

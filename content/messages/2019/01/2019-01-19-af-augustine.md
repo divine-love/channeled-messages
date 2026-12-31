@@ -9,7 +9,7 @@ location:
   city: Gibsons
   region: BC
   country: Canada
-gathering:
+gathering: ""
 message_type: ["Guidance"]
 description: >
   Augustine confirms that praying for Portals of Light across the world is a specific and crucial aspect of this group's purpose, describing these portals as mechanisms through which God channels healing and love to many. He reassures those concerned about material resources that as their souls grow and their work deepens, every practical need will be provided for, and that many beautiful souls of like mind will be drawn to them through the Law of Attraction.
@@ -35,8 +35,7 @@ related_messages:
   - 2019-01-26-af-seretta-kem
 audio_url: ""
 canonical_url: "https://divinelovesanctuary.com/guidance-about-our-purpose-and-needs/"
-notes: >
-  Augustine opens with a typo in the source ("Augustine.t is good") corrected to "Augustine. It is good." He references a specific individual referred to as "M" who has been guided to pray for the portals.
+notes: ""
 essential_teachings: []
 language: en
 excerpt: >

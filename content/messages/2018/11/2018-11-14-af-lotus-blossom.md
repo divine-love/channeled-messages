@@ -35,8 +35,7 @@ related_messages:
 audio_url: ""
 canonical_url: "https://divinelovesanctuary.com/lotus-blossom-message-from-oz/"
 notes: >
-  Message addressed to specific individuals in Sydney. "Oz" in the title
-  is an informal reference to Australia.
+  "Oz" in the title is a friendly name for Australia.
 essential_teachings: []
 language: en
 excerpt: >
@@ -45,7 +44,7 @@ door: >
   The healing that begins in prayer does not stop when you sleep; spirits
   attend to you through the night.
 collections: []
-last_edited: 2026-06-26
+last_edited: 2026-12-31
 ---
 
 I will bring healing and the elements you require for your healing. Say your prayers as you bed down for the night and ask that the healing continues in your bodies and I will attend to you, one of many who will attend to your healing and health.

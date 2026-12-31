@@ -41,8 +41,7 @@ questions:
 related_messages: []
 audio_url: ""
 canonical_url: ""
-notes: >
-  Contains a spoken prayer for the Divine Love within the message body.
+notes: ""
 essential_teachings: []
 language: en
 excerpt: >
@@ -52,7 +51,7 @@ door: >
   Your longing did not go unheard. It is the very thing that drew an apostle
   to your side.
 collections: ["Service & Mission", "The Saints & Apostles Speak"]
-last_edited: 2026-12-28
+last_edited: 2026-12-31
 ---
 
 I am John, John the Beloved, and I have been drawn here because each of you have made an earnest prayer to receive Love. Your longings rise up from your souls to the Creator and though you come from many different places, many different cultures, many different ideas of what spirituality is, you each have a soul that resonates with this truth. You each long from that place deep within you to have your souls filled with light, to be an expression of light, to walk in this world as a light in service and love to others.
