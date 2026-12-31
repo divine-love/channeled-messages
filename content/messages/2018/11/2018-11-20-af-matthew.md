@@ -34,14 +34,13 @@ questions:
 related_messages: []
 audio_url: ""
 canonical_url: "https://divinelovesanctuary.com/rest-and-pray-to-replenish-yourself/"
-notes: >
-  Addressed to two men following a healing session. Matthew speaks of a local prayer partner who regularly prays at the Sydney location, helping to establish and maintain the conditions of light there. Questions reframed universally.
+notes: ""
 essential_teachings: []
 language: en
 excerpt: >
   Give over your time to allow the workings of the angels and the blessings of
   God to assist you in your soul growth and to be used as a channel of Love in
-  this world
+  this world…
 door: >
   Stop. Rest. Pray. It is the most productive thing you can do right now.
 collections: ["The Saints & Apostles Speak"]

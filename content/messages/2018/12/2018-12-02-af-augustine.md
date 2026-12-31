@@ -37,8 +37,7 @@ related_messages:
   - 2018-11-28-af-augustine
 audio_url: ""
 canonical_url: "https://divinelovesanctuary.com/all-truth-comes-from-the-soul-part-2/"
-notes: >
-  Explicit continuation of 2018-11-28-af-augustine (All Truth Comes from the Soul). Augustine opens by saying "I wish to add to our discourse."
+notes: ""
 essential_teachings: ["Core Teaching"]
 language: en
 excerpt: >

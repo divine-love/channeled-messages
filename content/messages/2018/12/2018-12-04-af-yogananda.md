@@ -9,7 +9,7 @@ location:
   city: Bayview
   region: NSW
   country: Australia
-gathering:
+gathering: ""
 message_type: ["Guidance"]
 description: >
   Yogananda arrives drawn by the group's loving conversation about him, affirming that each day lived in openness to God is a precious gift and an opportunity for service. He teaches that a quiet day of prayer may reach more souls than any overt outreach effort, and calls those gathered to release judgment and fear, allowing God to bring whomever He intends close so they may be touched by love.
@@ -33,12 +33,13 @@ questions:
 related_messages: []
 audio_url: ""
 canonical_url: "https://divinelovesanctuary.com/each-day-brings-opportunities-to-serve-in-love/"
-notes: >
-  Yogananda explains he was drawn to the gathering by the group's loving conversation about him. Addressed to two men. Questions reframed universally.
+notes: ""
 essential_teachings: []
 language: en
 excerpt: >
-  Each day is a precious gift from God. Each day brings another possibility of increased light within your souls and increased service and love and truth.
+  Remember this, beloved brothers, each day is a precious gift from God. Each
+  day brings another possibility of increased light within your souls and
+  increased service and love and truth.
 door: >
   Every ordinary day is full of God's work. You just have to stay open.
 collections: ["Letters from History"]

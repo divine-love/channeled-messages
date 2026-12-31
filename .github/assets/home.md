@@ -1,4 +1,4 @@
-# The Divine Love Messages Archive
+# An Archive of Divine Love Messages
 
 Within the human soul is a longing that nothing in this world satisfies, a poignant reminder that there is more to life
 than what the world gives us. Seekers in every age have felt it. Many search for purpose and meaning. However, very few

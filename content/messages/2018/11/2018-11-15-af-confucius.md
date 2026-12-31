@@ -39,9 +39,7 @@ questions:
 related_messages: []
 audio_url: ""
 canonical_url: "https://divinelovesanctuary.com/have-faith-that-your-soul-awakens/"
-notes: >
-  Message addressed to a small group of men gathered in Sydney, referred to
-  throughout as "beloved brothers."
+notes: ""
 essential_teachings: []
 language: en
 excerpt: >

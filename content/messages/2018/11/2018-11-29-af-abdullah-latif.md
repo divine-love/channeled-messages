@@ -9,7 +9,7 @@ location:
   city: Sydney
   region: NSW
   country: Australia
-gathering:
+gathering: ""
 message_type: ["Teaching"]
 description: >
   Abdullah Latif, a philosopher and mathematician from the Middle East now residing in the Celestial Kingdom, teaches that prayer is only as effective as the love, wisdom, and purity of intention behind it. He warns that prayers rooted in anger, fear, or the assumptions of the mind go no further than the breath, and calls those present to first come close to God and know their own souls before seeking to change the world through prayer.
@@ -37,12 +37,12 @@ related_messages:
   - 2019-02-06-af-francis-of-assisi
 audio_url: ""
 canonical_url: "https://divinelovesanctuary.com/the-power-of-prayer/"
-notes: >
-  Abdullah Latif opens by addressing a specific woman present from the Middle East. Questions reframed universally. Abdullah discloses he lived in the Middle East many years ago and was a philosopher, teacher, and mathematician with influence in the courts of his time. See abdullah-latif.yml.
+notes: ""
 essential_teachings: ["Core Teaching"]
 language: en
 excerpt: >
-  If you pray in anger and fear, concern and indignation, your prayers only go as high as your breath. You must pray with love. Seek the Wisdom of God within your hearts.
+  Foremost, you must come with peace in your heart for if you pray in anger and
+  fear, concern and indignation your prayers only go as high as your breath.
 door: >
   You cannot change the world from outside what you have not yet changed within.
 collections: ["Letters from History"]

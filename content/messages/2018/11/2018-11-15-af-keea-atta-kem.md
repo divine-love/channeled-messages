@@ -6,7 +6,7 @@ spirit_id: keea-atta-kem
 spirit_name: Keea Atta Kem
 medium: Al Fike
 location:
-  city: Sydney
+  city: Bayview
   region: NSW
   country: Australia
 gathering: ""
@@ -33,20 +33,17 @@ questions:
 related_messages: []
 audio_url: ""
 canonical_url: "https://divinelovesanctuary.com/blessings-come-when-you-pray-together/"
-notes: >
-  Received at Bayview, Sydney, Australia. Message addressed to a small group of
-  men. Keea Atta Kem signs off as "Keea", her shortened name used in informal
-  closings.
+notes: ""
 essential_teachings: []
 language: en
 excerpt: >
   So it is together we may help to encourage one another in this awakening, that
-  each indeed is gifted with insights and abilities
+  each indeed is gifted with insights and abilities…
 door: >
   When souls gather to pray, spirits gather too, and the gifts within each
   soul are quietly, carefully drawn open.
 collections: []
-last_edited: 2026-12-09
+last_edited: 2026-12-31
 ---
 
 Yes, we bring you together so that you may work together and also that we may accomplish further developments of your souls' awakenings. We may work with you to help you to further open and understand the potentials of your soul. So it is together we may help to encourage one another in this awakening, that each indeed is gifted with insights and abilities and even through your physical make-up and chemistry that we may blend and help to develop various gifts within you.

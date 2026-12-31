@@ -8,7 +8,7 @@ Status, 2026-12-31: the notes settled with the curator are done (listed at the e
 |Action|Notes|What happens|
 |---|---|---|
 |Keep|30|The note stays as it is, for readers|
-|Rewrite|25|The note stays for readers, in shorter, plainer words|
+|Rewrite|14|The note stays for readers, in shorter, plainer words|
 |Move|8|What the note says goes into a field or a spirit or medium file, and the note goes|
 |Cut|119|Already recorded elsewhere, or not needed|
 
@@ -57,50 +57,6 @@ All settled 2026-12-28. The answers are in the messages, and the list is under D
 ## 3. Rewrite
 
 Old note, then the new note a reader would see.
-
-**2018-11-15-af-confucius**, Have Faith That Your Soul Awakens  
-Old: Message addressed to a small group of men gathered in Sydney, referred to throughout as "beloved brothers."  
-New: Confucius speaks to a small group of men gathered in Sydney.
-
-**2018-11-15-af-keea-atta-kem**, Blessings Come When You Pray Together  
-Old: Received at Bayview, Sydney, Australia. Message addressed to a small group of men. Keea Atta Kem signs off as "Keea" — her shortened name used in informal closings.  
-New: Received at Bayview, Sydney, and spoken to a small group of men.
-
-**2018-11-18-af-michael**, How to Bring the Truth to New Souls  
-Old: Message addressed to two specific individuals on a prayer mission in Sydney. Michael identifies himself as guiding these two souls and describes spirit activity around their street outreach that day.  
-New: Michael speaks to two people on a prayer mission in Sydney, whom he guides, and of the spirit activity around their street outreach that day.
-
-**2018-11-18-mc-mary**, Divine Love Is the Link to Soul Awakening and Desire to Serve God  
-Old: Mary addresses a circle of seven gathered in Gibsons, BC.  
-New: Mary speaks to the circle of seven gathered in Gibsons.
-
-**2018-11-20-af-matthew**, Rest and Pray to Replenish Yourself  
-Old: Addressed to two men following a healing session. Matthew speaks of a local prayer partner who regularly prays at the Sydney location, helping to establish and maintain the conditions of light there. Questions reframed universally.  
-New: Given to two men after a healing session. Matthew speaks of a local prayer partner who often prays at the place in Sydney, keeping its light.
-
-**2018-11-21-af-gandhi**, Encouragement to Continue With Plans  
-Old: Message addressed to a small group of souls on a prayer mission in Sydney. Gandhi refers to their upcoming travel plans and encourages flexibility in following God's guidance.  
-New: Gandhi speaks to a small group on a prayer mission in Sydney, about their coming travels.
-
-**2018-11-26-af-jesus**, Clarification on the Existence of Jesus  
-Old: Jesus references a specific individual known to the group who channels in his name but does so with what Jesus calls a "disconnect of understanding." Details kept general; questions reframed universally. Significant doctrinal disclosures: Jesus confirms he will never return in the flesh, identifies himself as the first to enter the Celestial Kingdom, and teaches that spirit impersonation is widespread and often unintentional.  
-New: Jesus speaks of a person known to the group who channels in his name.
-
-**2018-11-28-af-augustine**, All Truth Comes from the Soul  
-Old: Delivered after a lively group discussion that Augustine describes as controversial. Augustine opens with gentle humour about the discussion causing "thunder."  
-New: Given after a lively discussion in the group, which Augustine calls controversial.
-
-**2018-11-29-af-abdullah-latif**, The Power of Prayer  
-Old: Abdullah Latif opens by addressing a specific woman present from the Middle East. Questions reframed universally. Abdullah discloses he lived in the Middle East many years ago and was a philosopher, teacher, and mathematician with influence in the courts of his time. See abdullah-latif.yml.  
-New: Abdullah Latif opens by speaking to a woman present from the Middle East.
-
-**2018-12-02-af-augustine**, All Truth Comes from the Soul: Part 2  
-Old: Explicit continuation of 2018-11-28-af-augustine (All Truth Comes from the Soul). Augustine opens by saying "I wish to add to our discourse."  
-New: Carries on from 2018-11-28-af-augustine; Augustine opens, "I wish to add to our discourse."
-
-**2018-12-04-af-yogananda**, Each Day Brings Opportunities to Serve in Love  
-Old: Yogananda explains he was drawn to the gathering by the group's loving conversation about him. Addressed to two men. Questions reframed universally.  
-New: Yogananda came because the group had been talking lovingly about him.
 
 **2019-01-08-af-matthew**, Matthew's Message of Reassurance to the Group  
 Old: Delivered to an online Circle of Light connected to Fitzroy Falls, NSW. The source document includes a "Lattice Collection" tag, indicating this message belongs in the Lattice of Light thematic collection.  
@@ -459,6 +415,17 @@ The 2018 notes, with their excerpts and doors, 2026-12-31:
 - **2018-09-22-af-jesus**
 - **2018-11-04-af-keea-atta-kem**
 - **2018-11-14-af-seretta-kem**, note cut
+- **2018-11-15-af-confucius**, note cut
+- **2018-11-15-af-keea-atta-kem**, note cut
+- **2018-11-18-af-michael**, note cut
+- **2018-11-18-mc-mary**, note cut
+- **2018-11-20-af-matthew**, note cut
+- **2018-11-21-af-gandhi**, note cut
+- **2018-11-26-af-jesus**, note cut
+- **2018-11-28-af-augustine**, note cut
+- **2018-11-29-af-abdullah-latif**, note cut
+- **2018-12-02-af-augustine**, note cut
+- **2018-12-04-af-yogananda**, note cut
 
 Found already done: 2015-01-05-af-mary, 2015-03-23-af-goldie and 2018-06-04-af-augustine.
 

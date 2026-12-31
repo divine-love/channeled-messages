@@ -9,7 +9,7 @@ location:
   city: Fitzroy Falls
   region: NSW
   country: Australia
-gathering:
+gathering: ""
 message_type: ["Teaching"]
 description: >
   Augustine addresses the group after a lively and controversial discussion, teaching that the spirit world is filled with spirits who have constructed their own realities through the power of thought and believe they have found complete truth. He distinguishes between the material mind's speculative grasp of truth and the soul mind's direct absorption of truth as a blessing of Divine Love, urging the group to test all ideas against the knowing of the soul rather than the constructs of the mind.
@@ -41,19 +41,19 @@ related_messages:
   - 2018-12-02-af-augustine
 audio_url: ""
 canonical_url: "https://divinelovesanctuary.com/all-truth-comes-from-the-soul/"
-notes: >
-  Delivered after a lively group discussion that Augustine describes as controversial. Augustine opens with gentle humour about the discussion causing "thunder."
+notes: ""
 essential_teachings: ["Core Teaching"]
 language: en
 excerpt: >
-  The mind of the soul absorbs truth. It does not work diligently to construct complex concepts and ideas of what it considers reality. Instead, the mind of the soul absorbs truth as a blessing that comes as you receive more of the Father's Love.
+  The mind of the soul absorbs truth. It does not work diligently to construct
+  complex concepts and ideas of what it considers reality.
 door: >
   The mind builds its own truth. The soul simply receives it. Only prayer opens the deeper channel.
 collections: ["Mind & Soul", "Two Paths", "The Saints & Apostles Speak"]
 last_edited: 2026-12-31
 ---
 
-I see that you have had a lively discussion this morning. One rather controversial in nature. One that has ruffled the feathers of a few, maybe even caused the clouds to collide to make thunder ( laughter). My dearly beloved brothers and sisters, you must realize that the multitude of spirits in the spirit world is vast and complex. Within that complexity are a great deal of perspectives and what you would call realities because the mind is a powerful tool that is expressed more readily within the world of spirit creating these realities in which many spirits abide by and live within, and believe that they have found truth. Indeed, they have found a truth that they have created of themselves and made a world real and substantial through their own creation.
+I see that you have had a lively discussion this morning. One rather controversial in nature. One that has ruffled the feathers of a few, maybe even caused the clouds to collide to make thunder [laughter]. My dearly beloved brothers and sisters, you must realize that the multitude of spirits in the spirit world is vast and complex. Within that complexity are a great deal of perspectives and what you would call realities because the mind is a powerful tool that is expressed more readily within the world of spirit creating these realities in which many spirits abide by and live within, and believe that they have found truth. Indeed, they have found a truth that they have created of themselves and made a world real and substantial through their own creation.
 
 You do not fully understand the power of your minds, the power of thought, the power of creation that you all possess. This is why in your world there are so many renditions of truth, because these spirits, fully in compliance with their concept of truth of which they own a part, believe that they have found the complete truth or a least a substantial part of it. Keep this in mind my friends if you continue to engage with many others, many who seek truth and have in their own way believe that they have found substantial truth. What you know within your souls, beloved friends, is the truth comes with a knowing from the soul, not a knowing from the mind. This is your signal to assess what another has said. If it resonates within your soul there is a familiar feeling, a gift that God has given you to know and sense that what you have taken into your mind through words and conversation, ideas and possibly experiences in prayer, rings of truth. If it does not ring of truth, it is not necessarily that your minds have blocked the truth. It is that your souls have recognized an untruth with the idea and knowing that truth is an expanding understanding. As your souls grow in the Father's Love, as you awaken in this Love, so truth is able to be received, not from the mind, and I stress this again my friends, not from the mind, at least the material mind, but from the mind of the soul. With each individual in their journey towards truth and understanding, the mind of the soul awakens and is able to grasp truth in a wholly different way than the material mind is able.
 

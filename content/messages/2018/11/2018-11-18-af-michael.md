@@ -12,9 +12,9 @@ location:
 gathering: ""
 message_type: ["Teaching"]
 description: >
-  Michael, a Celestial spirit guiding two souls on a prayer mission in Sydney,
-  teaches that the most powerful way to share Divine Love truth is through
-  simplicity, authenticity, and the soul's own light, not argument or
+  Michael, a Celestial spirit, speaks to friends who are about to meet a new
+  circle, teaching that the most powerful way to share Divine Love truth is
+  through simplicity, authenticity, and the soul's own light, not argument or
   persuasion. He encourages patience, humility, and trust that God does the work
   of touching souls.
 primary_subjects: "Teaching & Sharing the Message"
@@ -40,10 +40,7 @@ questions:
 related_messages: []
 audio_url: ""
 canonical_url: "https://divinelovesanctuary.com/how-to-bring-the-truth-to-new-souls/"
-notes: >
-  Message addressed to two specific individuals on a prayer mission in
-  Sydney. Michael identifies himself as guiding these two souls and
-  describes spirit activity around their street outreach that day.
+notes: ""
 essential_teachings: []
 language: en
 excerpt: >
