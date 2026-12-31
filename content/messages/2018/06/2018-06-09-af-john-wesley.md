@@ -49,7 +49,7 @@ notes: ""
 essential_teachings: ["Core Teaching", "Historical", "Spirit Biography"]
 language: en
 excerpt: >
-  All truth begins with Love. For Love is what makes the universe what it is.
+  …all truth begins with Love. For Love is what makes the universe what it is.
   It brings life. Understand this, and you come a long way to truly
   understanding yourselves and the nature of God's creation.
 collections: ["Letters from History", "Mind & Soul", "Awakening Humanity"]

@@ -44,8 +44,8 @@ notes: ""
 essential_teachings: []
 language: en
 excerpt: >
-  So we gather many souls on our side of life, vastly more than are in the
-  flesh.
+  To continue his work to bring the truth to mankind and so we gather many souls
+  on our side of life, vastly more than are in the flesh.
 door: >
   The gathering you can see is the smaller half of it.
 collections: []

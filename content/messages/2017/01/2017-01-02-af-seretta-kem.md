@@ -51,8 +51,9 @@ notes: ""
 essential_teachings: []
 language: en
 excerpt: >
-  God needs your instrumentality, my beloveds. It is a powerful vehicle to
-  bring light and healing, peace and love to this world.
+  God needs your instrumentality, my beloveds. It is a powerful vehicle to bring
+  light and healing, peace and love to this world - a world that is changing, a
+  world that is evolving.
 door: >
   They are already yearning for light. Your part is to stay close enough to God to let it through.
 collections: ["Service & Mission", "Healing Path"]

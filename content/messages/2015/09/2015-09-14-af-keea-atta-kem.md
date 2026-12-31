@@ -9,7 +9,7 @@ location:
   city: Gibsons
   region: BC
   country: Canada
-gathering:
+gathering: ""
 message_type: ["Guidance"]
 description: >
   Keea Atta Kem teaches that gratitude is a practical spiritual discipline that opens the soul, clears negative conditions, and allows God's Love and Light to flood consciousness. She encourages the group to walk through the world with a gracious, grateful attitude, becoming an infectious channel of light to all they encounter.
@@ -39,7 +39,10 @@ essential_teachings: []
 collections: []
 language: en
 excerpt: >
-  A grateful soul is an open soul. When you look at your lives in this way, when you seek the light, when you accentuate all that which is positive in your life, you are closer to God.
+  A grateful soul is an open soul. When you look at your lives in this way, when
+  you seek the light, when you accentuate all that which is positive in your
+  life, you are closer to God, you are closer to harmony and peace within
+  yourselves.
 door: >
   A grateful soul is an open soul. It is that simple.
 last_edited: 2026-12-31

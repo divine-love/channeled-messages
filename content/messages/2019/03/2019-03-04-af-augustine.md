@@ -47,7 +47,9 @@ notes: ""
 essential_teachings: []
 language: en
 excerpt: >
-  God respects free will. God does not insist. God invites.
+  God respects free will. God does not insist. God invites, and if you are
+  willing to accept this invitation then other gifts and blessings that have
+  been spoken of will be yours.
 door: >
   A bridge is set before you. God will not push you across it, and he will not stop waiting.
 collections: ["The Saints & Apostles Speak"]

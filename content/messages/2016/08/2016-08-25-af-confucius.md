@@ -44,12 +44,14 @@ notes: ""
 essential_teachings: []
 language: en
 excerpt: >
-  This caravan of hope taking you from one place to another, sowing the seeds of
-  truth.
+  And the means will be provided, the opportunities will be laid before you to
+  continue upon this journey, this caravan of hope taking you from one place to
+  another, sowing the seeds of truth, bringing Love, and comfort, and healing to
+  many.
 door: >
   So few in the world carry what you carry. That is why you are being sent.
 collections: ["Service & Mission"]
-last_edited: 2026-12-28
+last_edited: 2026-12-31
 ---
 
 I see my little birds have migrated back. Now, my beloved souls, you can not stay away from this place of light, though you look around and wonder, but I tell you this is a place of light and you are the custodians of the light, beloved souls.

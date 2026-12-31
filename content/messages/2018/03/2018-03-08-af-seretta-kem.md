@@ -9,7 +9,7 @@ location:
   city: Punaluu
   region: HI
   country: United States of America
-gathering:
+gathering: ""
 message_type: ["Guidance"]
 description: >
   Seretta Kem welcomes two new souls into the circle and speaks of the infinite
@@ -45,9 +45,9 @@ notes: ""
 essential_teachings: []
 language: en
 excerpt: >
-  We who have been in the Celestial Kingdom for a very long time do not know
-  all the wonders of God's Love. It continues to unfold for us as it does for
-  you. This journey is infinite.
+  We who have been in the Celestial Kingdom for a very long time do not know all
+  the wonders of God's Love. It continues to unfold for us as it does for you.
+  This journey is infinite…
 collections: ["Healing Path"]
 door: >
   Even those in the Celestial Kingdom do not know all the wonders of God's Love. It continues to unfold for them as it does for you

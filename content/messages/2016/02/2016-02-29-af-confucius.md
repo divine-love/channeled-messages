@@ -46,14 +46,14 @@ audio_url: ""
 canonical_url: ""
 language: en
 excerpt: >
-  You are never far from God – only within your mind – God is always there as
-  are we to accompany you and protect you.
+  But I tell you, you are never far from God – only within your mind – God is
+  always there as are we to accompany you and protect you.
 door: >
   The painful welling-up you are trying to push back down is not a setback. It is the cleansing itself.
 collections: ["Healing Path"]
 essential_teachings: []
 notes: ""
-last_edited: 2026-12-28
+last_edited: 2026-12-31
 ---
 
 My beloved children, it is your teacher and friend Confucius. I come to be with you in your prayers. Yes, you do struggle, my beloveds, at times you struggle, but you also make progress within your souls. At times the welling up from your souls is difficult and you find this painful, confusing. But I tell you, my beloveds, as you allow this cleansing of your souls to take place and you release within yourselves all the burdens and you give this to God, you are one step closer to the joy and happiness which our brother, Luke speaks about, and it becomes easier for you to rise above the conditions of this world. For yes, the soul generates a great energy within yourselves and each soul in this world generates a condition and that can be of light or darkness or something in between. And it is difficult because the power of what the soul generates in this world combined with the mind creates a reality, a condition which is difficult to navigate, and none of you are immune from the influence of the conditions of this world.

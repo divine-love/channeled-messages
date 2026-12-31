@@ -9,7 +9,7 @@ location:
   city: Gibsons
   region: BC
   country: Canada
-gathering:
+gathering: ""
 message_type: ["Guidance"]
 description: >
   Alec Gaunt speaks warmly to a loyal prayer circle, affirming that the global
@@ -49,8 +49,8 @@ notes: ""
 essential_teachings: []
 language: en
 excerpt: >
-  This network of light, these wonderful connections all around the world, which will
-  intensify and multiply, are a part of God's plan.
+  …this network of light, these wonderful connections all around the world,
+  which will intensify and multiply are a part of God's plan…
 collections: []
 door: >
   As one steps forward, you all step forward

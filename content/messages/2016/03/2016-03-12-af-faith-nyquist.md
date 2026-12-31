@@ -40,8 +40,8 @@ audio_url: ""
 canonical_url: ""
 language: en
 excerpt: >
-  You plant seeds, you plant many seeds with a new world and the harvest will be
-  great in time.
+  And you plant seeds, you plant many seeds with a new world and the harvest
+  will be great in time.
 door: >
   A door has opened. You cannot see the plan behind it, but your part is only to walk through in joy.
 notes: >

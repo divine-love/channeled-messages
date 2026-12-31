@@ -47,9 +47,9 @@ notes: ""
 essential_teachings: ["Core Teaching", "Prophecy"]
 language: en
 excerpt: >
-  There is no greater pursuit. There is no higher blessing than this and
-  it is yours for the taking, for the asking, for the receiving of this
-  gift which the Father gives and asks nothing in return.
+  …there is no greater pursuit. There is no higher blessing than this and it is
+  yours for the taking, for the asking, for the receiving of this gift which the
+  Father gives and asks nothing in return…
 door: >
   Augustine promises that those who carry the key of Divine Love will be
   needed when the world shakes; the time to become that person is now.

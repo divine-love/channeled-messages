@@ -51,8 +51,8 @@ notes: ""
 essential_teachings: []
 language: en
 excerpt: >
-  My little birds, you must take time each day to replenish your souls, to be
-  in this silence and light.
+  My little birds, you must take time each day to replenish your souls, to be in
+  this silence and light…
 door: >
   Everything you build in your mind is on loan. Only what your soul absorbs is
   yours to keep.

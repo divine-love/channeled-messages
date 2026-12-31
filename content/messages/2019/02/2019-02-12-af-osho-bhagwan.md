@@ -41,7 +41,9 @@ notes: ""
 essential_teachings: ["Spirit Biography"]
 language: en
 excerpt: >
-  I now recognize the power of love that is the true passion of the soul. I will continue to seek the transformative powers of Love, which comes from the Creator.
+  I now recognize the power of love that is the true passion of the soul. I will
+  continue to seek the transformative powers of Love, which comes from the
+  Creator…
 door: >
   A guru who spent his life teaching liberation now says he missed the real one. Love was the passion he was looking for all along.
 collections: ["Letters from History"]

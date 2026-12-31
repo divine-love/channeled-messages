@@ -51,7 +51,8 @@ essential_teachings: ["Spirit Biography"]
 language: en
 excerpt: >
   It is Love that is the great influence, far greater than anything else, far
-  more powerful in its effects.
+  more powerful in its effects, and brings outcomes in harmony with the laws of
+  the universe.
 door: >
   An astrologer from ancient Phoenicia comes to say the stars were never the great influence. Love is.
 collections: ["Letters from History"]

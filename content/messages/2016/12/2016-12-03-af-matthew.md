@@ -46,8 +46,8 @@ notes: >
 essential_teachings: []
 language: en
 excerpt: >
-  It is simple, it takes little time, it takes but a sincere effort and it will
-  indeed change your life.
+  …it is simple, it takes little time, it takes but a sincere effort and it will
+  indeed change your life…
 door: >
   No one can describe it to you. You have to let it touch you.
 collections: ["The Saints & Apostles Speak"]

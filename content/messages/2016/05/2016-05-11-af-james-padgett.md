@@ -46,13 +46,13 @@ notes: ""
 essential_teachings: []
 language: en
 excerpt: >
-  It is the condition of your souls, beloveds, that determine where you start
-  in spirit after you pass from this plane.
+  For it is the condition of your souls, beloveds, that determine where you
+  start in spirit after you pass from this plane.
 door: >
   Where you wake up in the next world is being settled by the choices you are
   making in this one.
 collections: ["Service & Mission", "Letters from History"]
-last_edited: 2026-12-28
+last_edited: 2026-12-31
 ---
 
 Beloved souls, I am Padgett, James Padgett. How wonderful it is to be blessed by the Master, to have the presence of Jesus in your midst. What a gift and this gift can come to many if they but pray in the right way, if they but create the conditions for this to be. And I applaud you, my friends, for your souls must have a deep longing, you must have a deep commitment for this to be possible.

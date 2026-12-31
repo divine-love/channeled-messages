@@ -35,7 +35,9 @@ notes: ""
 essential_teachings: []
 language: en
 excerpt: >
-  To do so in this way, having these beautiful and bright angelic spirits with you in your circle, is exciting indeed and something that is rare upon your Earth.
+  To do so in this way, having these beautiful and bright angelic spirits with
+  you in your circle is exciting indeed and something that is rare upon your
+  Earth.
 door: >
   She sat in séance rooms once. This is nothing like those rooms.
 collections: ["Letters from History"]

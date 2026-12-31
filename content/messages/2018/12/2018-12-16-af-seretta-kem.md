@@ -40,7 +40,9 @@ notes: ""
 essential_teachings: ["Historical"]
 language: en
 excerpt: >
-  This Lattice of Light built upon the love bonds and prayers that you continue to express is important. It will help to bring many blessings to souls that you do not know of but are indeed receptive to these ministrations.
+  This Lattice of Light built upon the love bonds and prayers that you continue
+  to express is important. It will help to bring many blessings to souls that
+  you do not know of but are indeed receptive to these ministrations…
 door: >
   Every prayer you send into this online circle is a thread. Together they will encircle the world.
 collections: ["Healing Path"]

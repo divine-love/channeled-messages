@@ -52,7 +52,8 @@ notes: ""
 essential_teachings: ["Core Teaching"]
 language: en
 excerpt: >
-  Each moment is a collaboration between yourself and God.
+  Beloved souls, I do not wish for you to indulge yourself in such thoughts, but
+  to realize that each moment is a collaboration between yourself and God.
 door: >
   You pray to be freed from the very thing you keep feeding. God is waiting for you to stop.
 collections: ["The Saints & Apostles Speak"]

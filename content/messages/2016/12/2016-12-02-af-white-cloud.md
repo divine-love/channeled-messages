@@ -54,8 +54,8 @@ notes: ""
 essential_teachings: []
 language: en
 excerpt: >
-  What will save the world? Not violence, not insistence, but love, and the
-  strongest man and woman is the one who can express love
+  …what will save the world? Not violence, not insistence, but love, and the
+  strongest man and woman is the one who can express love…
 door: >
   Love is not the soft option. It is the most powerful force in the universe.
 collections: ["Awakening Humanity"]

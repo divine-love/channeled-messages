@@ -49,8 +49,8 @@ notes: ""
 essential_teachings: ["Core Teaching"]
 language: en
 excerpt: >
-  It is the light that you carry that pushes back the darkness. Remember this,
-  beloved souls, no matter what situation you are in.
+  Though your walk may be gentle and quiet, it is the light that you carry that
+  pushes back the darkness.
 collections: ["Awakening Humanity"]
 door: >
   No matter what situation you are in in your life, it is the light that you carry and the light that builds within you that will have the greatest effect

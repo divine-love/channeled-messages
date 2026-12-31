@@ -47,7 +47,7 @@ notes: ""
 essential_teachings: []
 language: en
 excerpt: >
-  You carry this flame. Can you not feel the warmth of it?
+  Beloved souls, you carry this flame. Can you not feel the warmth of it?
 door: >
   The warmth in the room is not the room. It is the flame you carry, and God is asking you to feed it.
 collections: ["The Saints & Apostles Speak"]

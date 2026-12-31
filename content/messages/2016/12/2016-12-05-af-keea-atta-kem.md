@@ -54,7 +54,8 @@ essential_teachings: []
 language: en
 excerpt: >
   And you, my brothers and sisters, are scientists of the soul, it is your job,
-  your opportunity to research the development of the soul.
+  your opportunity to research the development of the soul, your own soul and
+  all the souls who are with you in this greater effort.
 door: >
   The world has studied everything but the soul. That research is yours.
 collections: ["Prism of the Soul", "Mind & Soul", "Service & Mission"]

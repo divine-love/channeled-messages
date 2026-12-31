@@ -50,13 +50,14 @@ notes: ""
 essential_teachings: []
 language: en
 excerpt: >
-  Awareness after awareness, knowing beyond knowing, Love beyond love, peace
-  beyond understanding, light, glorious light.
+  …all shall be revealed, given in this great flow, awareness after awareness,
+  knowing beyond knowing, Love beyond love, peace beyond understanding, light,
+  glorious light.
 door: >
   Something is moving in you, and it is not restlessness. It is the Love,
   changing you for all eternity.
 collections: []
-last_edited: 2026-12-28
+last_edited: 2026-12-31
 ---
 
 Bless you, my beloveds, Confucius is with you in your prayers.

@@ -48,8 +48,8 @@ essential_teachings: ["Spirit Biography"]
 language: en
 excerpt: >
   The soul is a wonderful thing. It is imbued with many magnificent abilities.
-  Do not ignore yourselves, my beloveds, but make that effort to discover
-  this aspect of your being.
+  Do not ignore yourselves, my beloveds, but make that effort to discover this
+  aspect of your being…
 door: >
   While you pray, angels are performing intricate work within and between
   your souls that you cannot see but will one day fully understand.

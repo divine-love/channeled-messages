@@ -39,7 +39,8 @@ notes: ""
 essential_teachings: []
 language: en
 excerpt: >
-  Each sincere prayer given to God will strike the mark and obtain a response from your Heavenly Father.
+  For each sincere prayer given to God will strike the mark and obtain a
+  response from your Heavenly Father.
 door: >
   You wonder if your prayers reach Him. Augustine says every sincere one strikes the mark.
 collections: ["Service & Mission", "The Saints & Apostles Speak"]

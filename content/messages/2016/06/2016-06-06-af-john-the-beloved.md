@@ -45,8 +45,8 @@ notes: ""
 essential_teachings: []
 language: en
 excerpt: >
-  This gift of Love is a key that shall open many doors of understanding, of
-  change within and change all around.
+  Continue in this longing and know that this gift of Love is a key that shall
+  open many doors of understanding, of change within and change all around.
 door: >
   Your longing did not go unheard. It is the very thing that drew an apostle
   to your side.

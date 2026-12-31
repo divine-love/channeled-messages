@@ -40,8 +40,8 @@ audio_url: ""
 canonical_url: ""
 language: en
 excerpt: >
-  Love will be the currency, the way in which you will communicate to many,
-  many beautiful souls who yearn, who long for fellowship.
+  …Love will be the currency, the way in which you will communicate to many,
+  many beautiful souls who yearn, who long for fellowship…
 door: >
   This year you will do the things you fear you cannot do, carried by a Love that
   asks no passport and speaks every language.

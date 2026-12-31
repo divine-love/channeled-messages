@@ -50,7 +50,7 @@ notes: ""
 essential_teachings: ["Core Teaching", "Spirit Biography"]
 language: en
 excerpt: >
-  The soul envelops truth, and truth envelops the soul.
+  No, the soul envelops truth, and truth envelops the soul.
 door: >
   The soul cannot awaken itself. What wakes it has to come from outside, and it
   has to be asked for.

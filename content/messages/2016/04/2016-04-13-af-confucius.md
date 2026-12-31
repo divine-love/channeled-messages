@@ -39,11 +39,12 @@ essential_teachings: []
 language: en
 excerpt: >
   Your souls have wings! You must spread these wings, open yourselves to this
-  gift of Love.
+  gift of Love and allow God to touch you deeply so that you may know of His
+  Love for you, and that you may know that your souls may soar within this Love.
 door: >
   You already have wings. The only question is whether you will open them.
 collections: ["Letters from History"]
-last_edited: 2026-12-28
+last_edited: 2026-12-31
 ---
 
 God bless you, precious souls. I am Confucius. Yes, I do reside within the kingdom of God’s Love, and I wish to address you fledgling birds to encourage you to spread your wings to fly, to soar to the Heavenly Father and find peace and joy in this place of Love. Yes, beloved beautiful birds, you have wings. Your souls have wings! You must spread these wings, open yourselves to this gift of Love and allow God to touch you deeply so that you may know of His Love for you, and that you may know that your souls may soar within this Love. Precious souls, open your wings and fly to God.

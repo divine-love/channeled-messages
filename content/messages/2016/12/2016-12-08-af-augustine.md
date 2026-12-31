@@ -52,9 +52,9 @@ notes: ""
 essential_teachings: ["Prophecy"]
 language: en
 excerpt: >
-  With greater faith and acknowledgement of the Love that resides within you
-  and an expansion of this Love, what is obscure and subtle today will be quite
-  evident in the future.
+  I tell you, my beloveds, with greater faith and acknowledgement of the Love
+  that resides within you and an expansion of this Love, what is obscure and
+  subtle today will be quite evident in the future.
 door: >
   What the soul glimpses dimly now, the awakened soul will one day see plainly.
 collections: ["The Saints & Apostles Speak", "Prism of the Soul", "Awakening Humanity"]

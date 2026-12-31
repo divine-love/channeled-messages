@@ -50,10 +50,10 @@ notes: ""
 essential_teachings: ["Core Teaching", "Spirit Biography"]
 language: en
 excerpt: >
-  Once I entered spirit and learned of this truth, I prayed with all my
-  earnestness to receive this Love within and indeed I found the power of
-  this Love and I ascended through the spheres of spirit and entered into
-  the Celestial Kingdom.
+  For once I entered spirit and learned of this truth, I prayed with all my
+  earnestness to receive this Love within and indeed I found the power of this
+  Love and I ascended through the spheres of spirit and entered into the
+  Celestial Kingdom.
 collections: ["Letters from History", "The Saints & Apostles Speak"]
 door: >
   Once I entered spirit and learned of this truth, I prayed earnestly to receive this Love and ascended into the Celestial Kingdom

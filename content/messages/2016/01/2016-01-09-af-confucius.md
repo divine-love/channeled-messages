@@ -40,8 +40,9 @@ audio_url: ""
 canonical_url: ""
 language: en
 excerpt: >
-  You will come to know these great treasures within you and to manifest these
-  wondrous gifts in this world, truly being God's instruments of light and change.
+  And you will come to know these great treasures within you and to manifest
+  these wondrous gifts in this world, truly being God's instruments of light and
+  change, of Love and beauty.
 door: >
   The gifts you are waiting to discover are already inside you, already eager to
   be found.

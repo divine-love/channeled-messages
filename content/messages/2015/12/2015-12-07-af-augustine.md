@@ -9,7 +9,7 @@ location:
   city: Vancouver
   region: BC
   country: Canada
-gathering:
+gathering: ""
 message_type: ["Guidance"]
 description: >
   Augustine calls the circle to carry the light they have received boldly into
@@ -38,8 +38,9 @@ canonical_url: "https://divinelovesanctuary.com/carry-this-light-into-the-darken
 notes: ""
 language: en
 excerpt: >
-  Carry it held high with Love, with the sure knowledge that God has touched your
-  souls deeply with His mighty Hand and Light and Love.
+  Do not hide it, do not forget it, but carry it held high with Love, with the
+  sure knowledge that God has touched your souls deeply with His mighty Hand and
+  Light and Love.
 collections: ["The Saints & Apostles Speak"]
 door: >
   Carry it held high with Love and with the sure knowledge that God has touched your souls

@@ -56,8 +56,8 @@ notes: ""
 essential_teachings: ["Core Teaching"]
 language: en
 excerpt: >
-  If within a message there is no mention of God's Love, that it is not about the
-  opening and flowering of the soul, it is not from an angel.
+  …if within a message there is no mention of God's Love, that it is not about
+  the opening and flowering of the soul, it is not from an angel…
 collections: ["Healing Path"]
 door: >
   The gift of Divine Love received wordlessly in prayer is greater than any message from a spirit.

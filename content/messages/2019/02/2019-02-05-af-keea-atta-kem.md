@@ -9,7 +9,7 @@ location:
   city: Gibsons
   region: BC
   country: Canada
-gathering:
+gathering: ""
 message_type: ["Teaching"]
 description: >
   Keea Atta Kem addresses why some souls feel the inflowing of Divine Love intensely while others barely sense it, explaining that years of living through the material mind can dull this sensitivity. She reassures the circle that not feeling the gift does not mean not receiving it, for the sincere yearning of the soul brings God's answer through the Law of Love. She promises that those who struggle with conscious awareness will, in time, be given some powerful experience or awakening that confirms the truth, for nothing can hold God from reaching a sincere soul.
@@ -41,7 +41,9 @@ notes: ""
 essential_teachings: ["Core Teaching"]
 language: en
 excerpt: >
-  For those who do not feel the inflowing of the Divine Love within their souls, this does not mean that they are not receiving this Love, for indeed they are.
+  But, for those who do not feel the inflowing of the Divine Love within their
+  souls, this does not mean that they are not receiving this Love, for indeed
+  they are.
 door: >
   You pray and feel nothing, and wonder if anything is happening. Keea Atta Kem says the not-feeling is no measure of the gift.
 collections: ["Healing Path"]

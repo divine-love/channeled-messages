@@ -49,8 +49,9 @@ notes: ""
 essential_teachings: ["Core Teaching", "Divine Healing"]
 language: en
 excerpt: >
-  There is only one blessing which cannot be given from one to another. For it to
-  enter your soul it must be given by God through your longing and prayers.
+  There is only one blessing which cannot be given from one to another. For it
+  to enter your soul it must be given by God through your longing and prayers
+  and openings between you and your Heavenly Father.
 door: >
   One blessing cannot be passed from person to person. It must come directly from God.
 collections: ["Healing Path"]

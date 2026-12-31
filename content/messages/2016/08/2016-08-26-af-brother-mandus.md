@@ -54,8 +54,8 @@ notes: ""
 essential_teachings: []
 language: en
 excerpt: >
-  It is the power of love, the simplicity of a simple hello, I love you, that
-  reaches the soul, that nurtures the heart.
+  …it is the power of love, the simplicity of a simple hello, I love you, that
+  reaches the soul, that nurtures the heart…
 door: >
   Your esoteric understanding falls at the feet of the person who walked in
   hurting. A simple hello goes further.

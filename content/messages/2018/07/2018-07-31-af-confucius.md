@@ -9,7 +9,7 @@ location:
   city: Gibsons
   region: BC
   country: Canada
-gathering:
+gathering: ""
 message_type: ["Blessing"]
 description: >
   Confucius blesses a group preparing to go out into the world, assuring them they
@@ -40,7 +40,8 @@ notes: ""
 essential_teachings: []
 language: en
 excerpt: >
-  You carry the waters of life and you shall quench the thirst of many in this world.
+  Yes, you carry the waters of life and you shall quench the thirst of many in
+  this world.
 collections: []
 door: >
   Many, many doors are opening. Walk willingly into this lighted passage of service and many blessings and miracles will follow in your stead

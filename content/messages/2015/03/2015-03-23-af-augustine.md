@@ -39,12 +39,12 @@ notes: >
 essential_teachings: ["Prophecy"]
 language: en
 excerpt: >
-  They will fill this building and the hosannas will rise to God. Guidance
+  And they will fill this building and the hosannas will rise to God. Guidance
   will be given concerning this place when the time is right.
 door: >
   A promise can be true long before you can see how it will come. Keep going,
   and the way will be shown when the time is right.
 collections: ["The Saints & Apostles Speak"]
-last_edited: 2026-12-28
+last_edited: 2026-12-31
 ---
 ...And they will fill this building and the hosannas will rise to God. Guidance will be given concerning this place when the time is right. Continue in your efforts, work towards this fulfilling of God's Will and purpose. You will find your way, my beloveds. This will come in short measure and in full measure. God bless you and keep you within the flow of His Love. I am Augustine and I love you, God bless you.

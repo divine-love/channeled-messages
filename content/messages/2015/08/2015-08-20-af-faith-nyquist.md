@@ -44,9 +44,9 @@ notes: ""
 essential_teachings: ["Spirit Biography"]
 language: en
 excerpt: >
-  God will provide the means, the buildings, the finances, all that is
-  required will be provided given your intention to work and support in
-  loving harmony the possibilities of creating these Centres.
+  God will provide the means, the buildings, the finances, all that is required
+  will be provided given your intention to work and support in loving harmony
+  the possibilities of creating these Centres…
 door: >
   Faith built her life around following God's Will without fully knowing
   Divine Love; she has come back to say the doors are opening and the

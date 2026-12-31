@@ -45,7 +45,9 @@ notes: ""
 essential_teachings: []
 language: en
 excerpt: >
-  You will be a steady hand in the middle of the storm.
+  Beloved souls, in this flow when you are aligned with God even though the
+  conditions of chaos and pain are all about you, you will be a steady hand in
+  the middle of the storm.
 door: >
   The stronger your light, the more you are worth pulling down. Build the
   fortress before you need it.

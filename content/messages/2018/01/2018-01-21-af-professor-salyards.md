@@ -43,7 +43,9 @@ notes: ""
 essential_teachings: ["Prophecy", "Historical"]
 language: en
 excerpt: >
-  How will the world change if not by this awakening of the soul, the faculties of the soul, the desires of the soul, the connection of the soul to God and God to the soul?
+  For how will the world change if not by this awakening of the soul, the
+  faculties of the soul, the desires of the soul, the connection of the soul to
+  God and God to the soul?
 collections: ["Service & Mission"]
 door: >
   The gift you are praying for is not the goal. It is one more way to wake a sleeping world.

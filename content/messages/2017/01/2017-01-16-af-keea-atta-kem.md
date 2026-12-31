@@ -51,8 +51,9 @@ notes: ""
 essential_teachings: []
 language: en
 excerpt: >
-  Just as upon a sunny day, at times the clouds obscure the sun and bring a
-  small shadow into your lives, these clouds will move on and the sun returns.
+  And know just as upon a sunny day, at times the clouds obscure the sun and
+  bring a small shadow into your lives, these clouds will move on and the sun
+  returns.
 collections: ["Prism of the Soul"]
 door: >
   Sensitivity is a sign of growth, not vulnerability, and the Love within you is stronger than anything you encounter outside.

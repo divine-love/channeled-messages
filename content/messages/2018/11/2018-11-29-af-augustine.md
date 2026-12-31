@@ -43,7 +43,9 @@ notes: ""
 essential_teachings: ["Prophecy"]
 language: en
 excerpt: >
-  In time, harmony will be struck. You will see and experience and witness in your own lifetime a miracle of the transformation of your world into greater light and harmony.
+  But in time, harmony will be struck. You will see and experience and witness
+  in your own life time, a miracle of the transformation of your world, into
+  greater light and harmony.
 door: >
   The bells are already pealing. Those walking in God's Love will find their way through.
 collections: ["Awakening Humanity", "The Saints & Apostles Speak"]

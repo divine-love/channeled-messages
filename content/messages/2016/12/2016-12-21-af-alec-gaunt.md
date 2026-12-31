@@ -56,12 +56,12 @@ notes: >
 essential_teachings: ["Prophecy"]
 language: en
 excerpt: >
-  As these coming storms approach, so God accelerates your growth, opens your
-  gifts, prepares you for what is to come.
+  And as these coming storms approach, so God accelerates your growth, opens
+  your gifts, prepares you for what is to come.
 door: >
   As the storm draws closer, God grows you faster.
 collections: ["Awakening Humanity", "Service & Mission"]
-last_edited: 2026-12-28
+last_edited: 2026-12-31
 ---
 
 Beautiful friends, it is Alec. May the light of God’s Love carry you forward my beloved friends. As you begin to open, your soul perceptions and awarenesses begin to flower and come forth in surprising ways, each of you feels a difference, an opening, the beginnings of something new within you. And as God’s Love ignites your gifts, the beautiful talents and abilities that lie within you, each unique, each powerful, full of promise, open up doors of perception, gifts of healing and communication and ways in which love may be expressed for the benefit of all you meet. Beloveds, you must expect this in your life that these new awarenesses and perceptions will come and bring a different perspective and bring many abilities of sight and wisdom and strength and perception and ways in which love can come and be manifest in your lives, within your beings, as God uses what He has implanted within you for the benefit of mankind.

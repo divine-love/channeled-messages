@@ -47,7 +47,7 @@ essential_teachings: []
 language: en
 excerpt: >
   You must become a light. You must allow the flame which God has placed within
-  you to burn bright.
+  you to burn bright…
 door: >
   God lit the spark without asking your permission. The only choice left to you
   is whether you resist what it burns away.

@@ -37,7 +37,8 @@ notes: ""
 essential_teachings: []
 language: en
 excerpt: >
-  You have great aspirations, my beloved beautiful souls, to be God's willing channels in the world of Love.
+  And you have great aspirations, my beloved beautiful souls, to be God's
+  willing channels in the world of Love.
 collections: []
 door: >
   Bless you, beloved souls, who reach eagerly for greater light and service

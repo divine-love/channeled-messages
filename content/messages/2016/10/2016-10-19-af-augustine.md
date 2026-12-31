@@ -46,12 +46,13 @@ essential_teachings: []
 language: en
 excerpt: >
   So many in this world drift and have no anchor which brings them clear
-  direction and understanding.
+  direction and understanding and it is important to secure yourselves with the
+  Heavenly Father.
 door: >
   Drifting is not a personality. It is what happens when nothing has been
   fastened to.
 collections: ["The Saints & Apostles Speak"]
-last_edited: 2026-12-28
+last_edited: 2026-12-31
 ---
 
 Your teacher Augustine is here with you in your prayer, encouraging you to seek God within your hearts, your minds, and your souls, for it is in this search for the Creator, the Source of all, that you will find a deep fulfilment and understanding, an acknowledgement of how loved you are, my beloved, beloved souls. For each soul here longs for that connection with God and each soul must open themselves to the inflowing of His Love, for in this the bond is created with God and that bond creates within you a great and deep strength, opens your awareness to many deep truths, brings meaning and purpose to your lives.

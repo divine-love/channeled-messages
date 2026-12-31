@@ -41,9 +41,9 @@ notes: >
 essential_teachings: []
 language: en
 excerpt: >
-  God will pour His Love within your souls, my beloveds, in great abundance.
-  His intention is for you to receive this mighty inflowing and you will not
-  doubt anymore, fear anymore, question anymore but to be secured in Love.
+  God will pour His Love within your souls, my beloveds, in great abundance. His
+  intention is for you to receive this mighty inflowing and you will not doubt
+  anymore, fear anymore, question anymore but to be secured in Love…
 door: >
   Every soul arriving at the gathering is already known and already expected;
   God has a purpose waiting for each one of them.

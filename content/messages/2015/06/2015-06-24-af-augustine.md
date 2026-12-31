@@ -9,7 +9,7 @@ location:
   city: Gibsons
   region: BC
   country: Canada
-gathering:
+gathering: ""
 message_type: ["Teaching"]
 description: >
   Augustine teaches that Divine Love is a singular truth fully understood by the
@@ -51,12 +51,12 @@ notes: ""
 essential_teachings: []
 language: en
 excerpt: >
-  The soul is made in the image of the Creator and the Divine Love is the Essence
-  of the Creator. So the image becomes the substance with this blessing.
+  …the soul is made in the image of the Creator, and the Divine Love is the
+  Essence of the Creator. So the image becomes the substance with this blessing…
 collections: ["Mind & Soul", "The Saints & Apostles Speak"]
 door: >
   The soul is made in the image of the Creator and the Divine Love is the Essence of the Creator. So the image becomes the substance with this blessing
-last_edited: 2026-12-28
+last_edited: 2026-12-31
 ---
 
 It is Augustine, your teacher.

@@ -41,8 +41,8 @@ notes: ""
 essential_teachings: []
 language: en
 excerpt: >
-  You will feel within your hearts what is important and you will know that
-  God is indeed influencing each one of you.
+  You will feel within your hearts what is important and you will know that God
+  is indeed influencing each one of you…
 door: >
   Augustine sets a simple task: write down what feels like guidance and what
   feels like thinking, and be honest; you will be surprised by what you find.

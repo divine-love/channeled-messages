@@ -51,7 +51,7 @@ language: en
 excerpt: >
   Every soul in this world has the capacity to know God. Every soul in this
   world can know great love, can understand great truth, for truth is not
-  complicated.
+  complicated, beloved souls.
 door: >
   The man who helped write the doctrine has come back to say the truth was
   always simple, and always within your reach.

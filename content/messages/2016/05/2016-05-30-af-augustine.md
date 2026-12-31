@@ -47,13 +47,14 @@ notes: ""
 essential_teachings: []
 language: en
 excerpt: >
-  With each choice for light you reinforce this path, you make it easier for
-  you to make this choice.
+  But, my beloveds, you continue to inch your way forward and with each choice
+  for light you reinforce this path, you make it easier for you to make this
+  choice.
 door: >
   Every choice for light lays track for the next one. That is why it gets
   easier, and why it never feels like it should.
 collections: ["The Saints & Apostles Speak"]
-last_edited: 2026-12-28
+last_edited: 2026-12-31
 ---
 
 Your teacher Augustine has come to speak to you in your prayers and in your longings to be in the light.

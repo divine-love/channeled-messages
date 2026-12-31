@@ -44,7 +44,9 @@ canonical_url: "https://divinelovesanctuary.com/the-emerging-growth-of-your-soul
 notes: ""
 essential_teachings: []
 language: en
-excerpt: "You cannot turn back, beloveds, but only move forward, move forward in Love."
+excerpt: >
+  And you cannot turn back, beloveds, but only move forward, move forward in
+  Love.
 collections: []
 door: >
   You cannot turn back. You can only move forward in Love

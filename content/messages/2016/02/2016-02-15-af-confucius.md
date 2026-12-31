@@ -37,14 +37,15 @@ audio_url: ""
 canonical_url: ""
 language: en
 excerpt: >
-  Do you not feel the warmth of the Father's Love flowing into your souls
+  Feel the longings within your souls, and on this winter's night, my beloveds,
+  do you not feel the warmth of the Father's Love flowing into your souls
   kindling that fire, that warmth, that glow of light within you?
 door: >
   On the coldest night, the warmth you are looking for is not in the room. It is waiting inside your own soul.
 collections: []
 essential_teachings: []
 notes: ""
-last_edited: 2026-12-28
+last_edited: 2026-12-31
 ---
 
 God bless you, my little birds, 'tis Confucius and I see you alight again in this little Circle of Light. You come for your nourishment to be together in this prayer for Love.

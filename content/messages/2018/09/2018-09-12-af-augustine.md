@@ -9,7 +9,7 @@ location:
   city: Phoenix
   region: AZ
   country: United States of America
-gathering:
+gathering: ""
 message_type: ["Guidance"]
 description: >
   Augustine blesses a gathering in Phoenix after a time of deep healing, affirming
@@ -48,7 +48,7 @@ notes: ""
 essential_teachings: []
 language: en
 excerpt: >
-  Allow these gifts that God has given you and will ignite within your soul to
+  Allow these gifts that God has given you and will ignite within your soul, to
   expand and be expressed and come awake within you, so that you may help to
   awaken mankind to the truth of His Love.
 collections: ["The Saints & Apostles Speak"]

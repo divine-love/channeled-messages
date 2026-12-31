@@ -46,13 +46,14 @@ canonical_url: ""
 language: en
 excerpt: >
   Remember to nourish your soul foremost, to be in alignment with the Heavenly
-  Father, to make this your focus, to make this your anchor.
+  Father, to make this your focus, to make this your anchor, to be ever closer
+  to God.
 door: >
   Before you can pour healing into another soul, there is one soul you must tend first, and that is your own.
 collections: ["Healing Path"]
 essential_teachings: ["Divine Healing"]
 notes: ""
-last_edited: 2026-12-28
+last_edited: 2026-12-31
 ---
 
 May the Father's Love flow into your souls in great abundance, my beloved souls. Each one of you have many gifts, great potentials within your souls which can be ignited by this Divine Essence, the Father's Love. And it touches you within your soul, it touches you and soothes you, and brings deep peace and joy, and you feel the Presence of the Heavenly Father within your midst as you pray for this Love. As you do your healing work, my daughters, remember to pray for God to touch that soul through you, to be in harmony with this great flow of Love which comes from the Creator. And with this simple prayer and intention you will find that deep healing can occur as you are in resonance and harmony with the Father's Love and you receive this gift within your soul, great openings and awakenings will ensue with this blessing, this touch from God.

@@ -46,8 +46,8 @@ notes: ""
 essential_teachings: []
 language: en
 excerpt: >
-  There will be no turning back to the darkness for any of you, my beloveds,
-  you will continue to move forward in the light and walk the path of truth.
+  There will be no turning back to the darkness for any of you, my beloveds, you
+  will continue to move forward in the light and walk the path of truth…
 door: >
   There is no turning back to the darkness. Each year the light grows brighter.
 collections: ["The Saints & Apostles Speak"]

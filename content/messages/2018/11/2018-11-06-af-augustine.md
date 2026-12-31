@@ -43,8 +43,9 @@ notes: ""
 essential_teachings: []
 language: en
 excerpt: >
-  The Love of God burns brightly within your souls. But it does indeed take
-  time for your minds to catch up with this progress within.
+  The Love of God burns brightly within your souls. But it does indeed take time
+  for your minds to catch up with this progress within, this beautiful condition
+  that you carry.
 door: >
   The soul already knows how to love; the lifelong work is teaching the mind
   to follow where the soul leads.

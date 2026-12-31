@@ -41,13 +41,14 @@ notes: >
 essential_teachings: []
 language: en
 excerpt: >
-  The great work has been made upon each one of you in preparation for
-  the work to come. And within you, you are all very much aware of this.
+  But I tell you, the great work has been made upon each one of you in
+  preparation for the work to come. And within you, you are all very much aware
+  of this.
 door: >
   God's preparation goes deeper than you know, right down to the cellular
   level; the work ahead has already begun within you.
 collections: ["The Saints & Apostles Speak"]
-last_edited: 2026-12-10
+last_edited: 2026-12-31
 ---
 
 It is Augustine here.

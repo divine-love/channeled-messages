@@ -43,14 +43,15 @@ audio_url: ""
 canonical_url: ""
 language: en
 excerpt: >
-  It is not you, my beloveds, that can change the world; it is God, and you must
-  accept this. God will change the world and He will do so through you.
+  Yet it is not you, my beloveds, that can change the world; it is God, and you
+  must accept this. God will change the world and He will do so through you, if
+  you so desire.
 door: >
   You gather hoping to change the world. Confucius gently corrects you: you are not the one who changes it.
 collections: ["Mind & Soul"]
 essential_teachings: []
 notes: ""
-last_edited: 2026-12-28
+last_edited: 2026-12-31
 ---
 
 God bless you, my beloveds, Confucius is with you. (Chuckles)  Ah, the power of your minds, my beloveds. Mortals are such a wilful lot are they not? For they are imbued with much power, the power of free will, the power of creative thought, the power to do as they will in this world. The results of this powerful influence upon this world, as the wilful mortals continue to exert themselves, often without love or wisdom, creates such a condition in this world, a burden upon this beautiful world. And it is for you, my beloveds, to show another way, the way the soul informs the mind, for the soul brings forth the expression of the individual in this world in harmony with God's Will.

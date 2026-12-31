@@ -53,7 +53,7 @@ notes: ""
 essential_teachings: ["Core Teaching"]
 language: en
 excerpt: >
-  As long as the longing from the soul and the aspirations of the soul are
+  …as long as the longing from the soul and the aspirations of the soul are
   released to God without being inhibited by the mind, then this gift will be
   bestowed into that individual's soul.
 door: >

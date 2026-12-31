@@ -44,8 +44,8 @@ notes: ""
 essential_teachings: []
 language: en
 excerpt: >
-  The truth that you know could change this world, could bring so much greater
-  happiness, joy, and truth to humanity.
+  Beloved souls, the truth that you know could change this world, could bring so
+  much greater happiness, joy, and truth to humanity.
 door: >
   The world is full of souls who do not know they have a soul, and you hold
   the key that could unlock their door.

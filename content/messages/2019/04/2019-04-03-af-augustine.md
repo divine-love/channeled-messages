@@ -50,8 +50,8 @@ notes: ""
 essential_teachings: []
 language: en
 excerpt: >
-  You have only touched the tip of the iceberg in terms of what you are
-  capable of.
+  Yet, in this great journey of life, you have only touched the tip of the
+  iceberg in terms of what you are capable of.
 door: >
   What you have become so far is a child barely aware of its surroundings. The awakening has only begun.
 collections: ["The Saints & Apostles Speak"]

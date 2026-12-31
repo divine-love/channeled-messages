@@ -49,7 +49,8 @@ notes: ""
 essential_teachings: ["Spirit Biography"]
 language: en
 excerpt: >
-  We are not so different, you and I.
+  We are not so different, you and I, although that thought has never occurred
+  to you until now because I am placing it in your brain.
 door: >
   The guru spent a lifetime teaching reincarnation. Death was where he learned it was never true.
 collections: ["Letters from History"]

@@ -35,7 +35,9 @@ notes: ""
 essential_teachings: []
 language: en
 excerpt: >
-  Jesus came to bring this message of Love and you, my children, have understood this message. Bring it to the world in your actions, your thoughts, your prayers, your speech.
+  …Jesus came to bring this message of Love and you my children have understood
+  this message. Bring it to the world in your actions, your thoughts, your
+  prayers, your speech…
 door: >
   The world's heart softens at Christmas. Step in.
 collections: ["The Saints & Apostles Speak"]

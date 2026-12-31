@@ -49,8 +49,8 @@ notes: ""
 essential_teachings: []
 language: en
 excerpt: >
-  You are worthy. You are beautiful. You are loved. And I would suggest that
-  you say these three things to yourself often.
+  You are worthy. You are beautiful. You are loved. And I would suggest that you
+  say these three things to yourself often…
 door: >
   They thought he was out of his mind too. Only God could hear what his soul
   was longing for, and only God can hear yours.

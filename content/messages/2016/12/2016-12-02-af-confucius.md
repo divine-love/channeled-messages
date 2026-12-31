@@ -45,8 +45,8 @@ notes: ""
 essential_teachings: []
 language: en
 excerpt: >
-  Continue to bond together in love for you need one another, and in this
-  beautiful fellowship will come many gifts.
+  …continue to bond together in love for you need one another, and in this
+  beautiful fellowship will come many gifts…
 door: >
   You were not meant to walk this alone. You need one another.
 collections: []

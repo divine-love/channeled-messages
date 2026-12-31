@@ -49,7 +49,8 @@ notes: ""
 essential_teachings: []
 language: en
 excerpt: >
-  For as a circle you become a portal for this to come.
+  For as a circle you become a portal for this to come and as you pray in this
+  way, we are able to be with you in powerful and effective ways.
 door: >
   A handful of people praying together is not a small thing. It is a door the
   angels come through.

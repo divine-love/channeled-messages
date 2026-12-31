@@ -9,7 +9,7 @@ location:
   city: Phoenix
   region: AZ
   country: United States of America
-gathering:
+gathering: ""
 message_type: ["Guidance"]
 description: >
   Seretta Kem teaches the circle how to navigate the magnetic pull of souls drawn
@@ -50,8 +50,8 @@ notes: ""
 essential_teachings: []
 language: en
 excerpt: >
-  Much of the work you do is hidden but goes very deep as you plant seeds of
-  truth, as God blesses many through you, soul to soul.
+  No, my beloveds, much of the work you do is hidden but goes very deep as you
+  plant seeds of truth, as God blesses many through you, soul to soul.
 collections: []
 door: >
   Much of the work you do is hidden but goes very deep as you plant seeds of truth, as God blesses many through you, soul to soul

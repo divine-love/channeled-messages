@@ -54,9 +54,9 @@ notes: ""
 essential_teachings: []
 language: en
 excerpt: >
-  That outward conscious manifestation of who you are is a sort of paper tiger.
-  It's an image brought about by many experiences of what you have been taught,
-  what you have absorbed in your life.
+  In fact, that outward conscious manifestation of who you are is a sort of
+  paper tiger. It's an image brought about by many experiences of what you have
+  been taught, what you have absorbed in your life.
 collections: ["Mind & Soul", "Healing Path"]
 door: >
   The outward self you cling to is a paper tiger. Your true self, with all its gifts and treasures, is waiting inside your soul.

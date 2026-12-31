@@ -50,8 +50,8 @@ notes: ""
 essential_teachings: ["Core Teaching", "Spirit Biography"]
 language: en
 excerpt: >
-  I taught error, and that error to some degrees still survives to this day
-  within the church. I did not listen to God. I listened to my own mind and
+  I taught error and that error to some degrees still survives to this day
+  within the church. I did not listen to God, I listened to my own mind and
   desire and fears, my own humanity.
 collections: ["Letters from History", "The Saints & Apostles Speak"]
 door: >

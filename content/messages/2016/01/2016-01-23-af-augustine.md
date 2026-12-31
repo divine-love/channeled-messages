@@ -52,8 +52,8 @@ audio_url: ""
 canonical_url: ""
 language: en
 excerpt: >
-  Not a prayer that is a recitation from your minds, but prayer that is a longing
-  from your soul.
+  And not a prayer that is a recitation from your minds, but prayer that is a
+  longing from your soul.
 door: >
   God does not answer the words. He answers the longing underneath them.
 collections: ["The Saints & Apostles Speak"]

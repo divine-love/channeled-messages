@@ -48,13 +48,13 @@ notes: ""
 essential_teachings: []
 language: en
 excerpt: >
-  Look to the soul. Do not consider too seriously what it is in the mind, for
+  …look to the soul. Do not consider too seriously what it is in the mind, for
   these things within the mind change in time.
 door: >
   The mind's labels change. What you are actually looking at, in anyone, is a
   soul that is either turning toward God or not.
 collections: ["Service & Mission"]
-last_edited: 2026-12-28
+last_edited: 2026-12-31
 ---
 
 God bless you, my friends, it is good to be with you in this Circle of Light, to pray with you and to see all of your beautiful faces coming together to receive in this way the blessing of God’s Love.

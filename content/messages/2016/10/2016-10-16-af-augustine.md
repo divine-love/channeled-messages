@@ -50,13 +50,13 @@ notes: ""
 essential_teachings: ["Core Teaching"]
 language: en
 excerpt: >
-  The mind of the soul has a greater capacity to understand truth, to see
-  beyond the shadows to something clearer, more powerful, more encompassing.
+  …the mind of the soul has a greater capacity to understand truth, to see
+  beyond the shadows to something clearer, more powerful, more encompassing…
 door: >
   Most of what you call your own thinking was put there by someone else, and
   you have been making your decisions out of it.
 collections: ["Mind & Soul", "Prism of the Soul", "The Saints & Apostles Speak"]
-last_edited: 2026-12-28
+last_edited: 2026-12-31
 ---
 
 My students, it is your teacher Augustine. I see that you begin to distinguish between the awareness of your mind and the awareness of your soul, that as God places His Love within your souls, bringing about the great awakening of your perceptions and consciousness that lie within, you see that there is a difference in how you perceive life, the world around you and the world within you and the great Creator.

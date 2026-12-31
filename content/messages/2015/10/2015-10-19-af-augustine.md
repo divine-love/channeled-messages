@@ -38,7 +38,9 @@ essential_teachings: []
 collections: ["The Saints & Apostles Speak"]
 language: en
 excerpt: >
-  You will know as you take each step forward what is the right thing to do, the right steps to take, for your souls will inform you and you will feel the joy of this, the rightness of this, the knowing of this.
+  …you will know as you take each step forward what is the right thing to do,
+  the right steps to take, for your souls will inform you and you will feel the
+  joy of this, the rightness of this, the knowing of this.
 door: >
   God will not tell you what to do. But your soul will confirm when you have chosen rightly.
 last_edited: 2026-12-31

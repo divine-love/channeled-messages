@@ -9,7 +9,7 @@ location:
   city: Gibsons
   region: BC
   country: Canada
-gathering:
+gathering: ""
 message_type: ["Guidance"]
 description: >
   Confucius speaks of God drawing together souls from many cultures, backgrounds, and spiritual traditions, urging the group to embrace all without judgment, fear, or preference. He teaches that differences between people are conditions of the material mind, while every soul equally longs for Love and is precious in God's eyes.
@@ -40,7 +40,9 @@ essential_teachings: []
 collections: ["Letters from History"]
 language: en
 excerpt: >
-  Every soul longs for Love, every soul must be given this opportunity to be in prayer together, to receive this Love and you must do so as God's channels of Love, not judging but embracing.
+  …every soul longs for Love, every soul must be given this opportunity to be in
+  prayer together, to receive this Love and you must do so as God's channels of
+  Love, not judging but embracing…
 door: >
   Every soul longs for the same thing. The differences are only in the mind.
 last_edited: 2026-12-31

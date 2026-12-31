@@ -35,7 +35,8 @@ notes: ""
 essential_teachings: []
 language: en
 excerpt: >
-  You are truly beautiful souls, each one of you, and I hope that someday you can truly accept this, how beautiful you are.
+  You are truly beautiful souls, each one of you, and I hope that someday you
+  can truly accept this, how beautiful you are…
 door: >
   The spirits keep telling you that you are beautiful. What would change if you finally believed them?
 collections: ["Healing Path"]

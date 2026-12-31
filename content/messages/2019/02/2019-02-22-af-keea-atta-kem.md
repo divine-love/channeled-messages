@@ -49,7 +49,8 @@ essential_teachings: []
 language: en
 excerpt: >
   Every struggle, every opportunity, every challenge is a blessing bringing you
-  to greater light, to deeper joy.
+  to greater light, to deeper joy, to a more fulfilling life that is awakened by
+  love.
 door: >
   The struggle you are enduring is not in the way of your awakening. It is the awakening.
 collections: []
