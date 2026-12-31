@@ -23,6 +23,8 @@ What it builds:
         searchable per-field ( ["primary_subject":Mind] ), browsable, and
         feeds the graph, without collapsing anything into tags
       - title property and alias so wikilinks display the human title
+      - the message's own note, when it has one, on a line under the byline;
+        any message_id in it becomes a link shown by that message's title
       - excerpt as an epigraph above the text (the spirit's own words as
         the threshold; the door stays on browse surfaces, not here), then
         the full message text, then the description as an afterword,
@@ -976,6 +978,21 @@ def quote_context(evidence, mid, messages, titles, notenames, public=False):
     return lines, len(passages) - len(missing), len(missing)
 
 
+def reader_note(text, titles, notenames):
+    """
+    A message's `notes` field as the one line shown under the byline. Each
+    known message_id becomes a link shown by that message's title, because
+    readers know messages by their titles and not by their ids. Returns ""
+    when there is no note.
+    """
+    text = " ".join(str(text or "").split())
+    if not text:
+        return ""
+    return "**Note:** " + MSGID_RE.sub(
+        lambda m: wiki(m.group(1), titles, notenames)
+        if m.group(1) in notenames else m.group(0), text)
+
+
 def linkify_ids(text, notenames):
     """
     Replace bare message_id strings in prose with wikilinks that jump to the
@@ -1721,8 +1738,14 @@ def main():
                  "",
                  byline,
                  ""]
-        # --- Reading order: excerpt, message, description, related, chains,
-        # questions. The door is deliberately NOT shown here: the message
+        # The note sits with the facts about the message, above the excerpt,
+        # so the spirit's own words are still the last thing read before the
+        # message begins.
+        note = reader_note(fm.get("notes"), titles, notenames)
+        if note:
+            lines += [note, ""]
+        # --- Reading order: note, excerpt, message, description, related,
+        # chains, questions. The door is deliberately NOT shown here: the message
         # page lets the text interpret itself (excerpt = the spirit's own
         # words as epigraph). Doors live on browse surfaces where the
         # invitation belongs.
