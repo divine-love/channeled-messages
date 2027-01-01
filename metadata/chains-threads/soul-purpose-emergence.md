@@ -84,6 +84,10 @@
   know it, "as you earnestly long to understand God's purpose for each one of
   you, you will find the answers"; 2015-07-25-af-andrew, the purpose found in
   living simply and in love, "in this you will find your true purpose";
+  2015-08-03-af-confucius, the gifts coming out as the Love comes in, "as you
+  receive the Father's Love these great and wondrous gifts shall leap into
+  life"; 2015-08-13-af-confucius, the soul coming to know its own work, "the
+  service which is uniquely yours as your gifts unfold";
   2015-09-21-af-mary has each soul
   carry a unique purpose and light, the gifts awaiting the transformation of
   consciousness into soul awareness, with God's Love flushing away whatever

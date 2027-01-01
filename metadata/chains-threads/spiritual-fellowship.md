@@ -117,6 +117,10 @@
   work, "to share with one another your innermost dreams and thoughts";
   2015-07-20-af-marjorie-fike, the circle as a place of rest for one who
   struggles, "You create an oasis, a place of respite for all";
+  2015-08-10-af-john-the-beloved, those who come told that they are not alone
+  on the road, "you are all indeed walking upon this path together";
+  2015-08-13-af-augustine, friends asked to share what is in their hearts, "It
+  is important to be open with one another";
   2015-12-14-af-faith-nyquist, "being
   together in prayer, can bring such comfort and peace, joy and fellowship";
   2016-01-04-af-confucius, the circle's wish to grow kept under its purpose,

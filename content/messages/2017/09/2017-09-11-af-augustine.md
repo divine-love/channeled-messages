@@ -40,6 +40,7 @@ questions:
   - "How does God's Love free me from worry and pain?"
   - "What does the Bible mean by Living Water?"
 related_messages:
+  - 2015-08-03-af-confucius
   - 2017-01-30-af-augustine
   - 2017-07-31-af-andrew
 audio_url: ""
@@ -53,7 +54,7 @@ door: >
   The greatest gift you will ever be offered waits for one thing: that you ask
   for it.
 collections: ["The Saints & Apostles Speak", "Healing Path"]
-last_edited: 2026-12-31
+last_edited: 2027-01-01
 ---
 God has given you a great gift. It is for you to accept this gift, the gift of His Love. For in order to receive it, you must acknowledge it. You must ask God to place this gift of His Love within your souls that it may flourish there and continue to flow into your hungering souls. This gift is one gift that shall never leave, never diminish. It may be forgotten if you so choose, but as long as you keep the lamplight burning within your soul, the awareness of the Father's Love, it shall comfort you for all eternity, my beloveds. It is the great gift of the Father's Essence, the Love of His Soul given to your soul. Do you wish for this gift? Do you pray for this gift? Do you long for this gift? For without a prayer and a desire, an opening of your soul to God, it cannot be received.
 

@@ -106,6 +106,8 @@
   readiness named, "You are ready, though I am sure that you feel that you are
   not"; 2015-07-25-af-john-the-beloved, God showing the way "through the
   tumult to a place of peace and strength and stability";
+  2015-08-03-af-augustine, getting ready for the many who will come, "I urge
+  you to prepare yourselves for those who come";
   2015-10-26-af-faith-nyquist, guidance given ahead of the work, "in subtle,
   yet powerful ways to help you along your path and the work that awaits you";
   2015-12-14-af-faith-nyquist, the shift within as the getting ready, "this is

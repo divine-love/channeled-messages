@@ -10,7 +10,7 @@ location:
   region: BC
   country: Canada
 gathering: ""
-message_type: ["Blessing"]
+message_type: ["Guidance"]
 description: >
   Alec Gaunt blesses a group preparing for a gathering, encouraging them
   to release anxiety and trust that God and the angels will guide every
@@ -19,10 +19,10 @@ description: >
   of beauty, grace, and fulfilling service.
 primary_subjects: "Surrender & Trust in God"
 secondary_subjects:
-  - "Beauty & Spiritual Joy"
   - "Circle of Light & Prayer Circles"
   - "God's Guidance"
   - "Spirit Guides & Angels"
+  - "Joyful Living"
 people: []
 spirits: []
 keywords: ["trust", "guidance", "joy", "fellowship", "laughter", "surrender", "angels", "willingness"]
@@ -34,7 +34,8 @@ questions:
   - "Is it possible to feel genuine joy and lightness on the spiritual path?"
   - "How do angels help guide us through life's decisions?"
   - "What does it mean to be fully alive in God's Love?"
-related_messages: []
+related_messages:
+  - 2015-07-27-af-augustine
 audio_url: ""
 canonical_url: ""
 notes: >
@@ -45,15 +46,15 @@ excerpt: >
   But when God guides you and leads you, you are never alone and the best and
   most beautiful course is set.
 door: >
-  You have done the preparing; now comes the part where you let go and let
-  God turn your plans into something better than you imagined.
+  Choosing alone is a heavy thing. Let God set the course, and feel the
+  relief.
 collections: []
-last_edited: 2026-12-31
+last_edited: 2027-01-01
 ---
 
 Your friend Alec here. God bless you, my brothers and sisters. So you have made all your preparations, you have had all your conversations, you have decided the course to take. Now it is time to allow God to manifest His Love in all that you do, to trust that with the help of the angels and with your own skills and sure knowledge of the roles that you are to play that all will be well and everything will fall into place. And with this understanding, I want you all to enjoy yourselves, to feel the joy of fellowship, to know the joy that you do all within the Father's Will, and in this there will be light and laughter, a joyful reunion, a loving benediction upon all who come together. Embrace your brothers and sisters, dance with your brothers and sisters, smile and laugh, and know that you are all God's children in the light of His Love and that your future bodes very bright, filled with promise, filled with service, filled with many surprises.
 
-You are being led, guided and surrounded by the angels, taken upon this path, led by the hand. And each of you has come to a place of willingness to follow, to allow God to lead you forward, to be humble upon your path, to allow God to set the course and in this I see that you are grateful and joyful and relieved because is there not great anxiety when you feel alone and must make your choices in this way? But when God guides you and leads you, you are never alone and the best and most beautiful course is set. And in your willingness to follow is the journey not full of beauty and grace and wonderment?
+You are being led, guided and surrounded by the angels, taken upon this path, led by the hand. And each of you has come to a place of willingness to follow, to allow God to lead you forward, to be humble upon your path, to allow God to set the course and in this I see that you are grateful and joyful and relieved, because is there not great anxiety when you feel alone and must make your choices in this way? But when God guides you and leads you, you are never alone and the best and most beautiful course is set. And in your willingness to follow is the journey not full of beauty and grace and wonderment?
 
 Follow the road that God has set before you, beloved souls. Take your steps, enjoy each moment, be fully engaged in life and be fully engaged in your relationship with your Heavenly Father and none can go wrong, no course will be off the chosen path, every experience will be a blessing, every soul you meet will be a gift and all that you do will be fulfilling, and bold, and rich as you serve in Love and walk the Path Divine, beloved beautiful souls.
 

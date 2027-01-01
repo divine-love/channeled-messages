@@ -39,7 +39,9 @@ questions:
   - "Can I really reach a point where I no longer doubt or fear rejection?"
   - "What does it mean to have a confidence born from the soul rather than the mind?"
   - "How does God's Love reorganize the way we think and understand?"
-related_messages: []
+related_messages:
+  - 2015-12-14-af-augustine
+  - 2016-01-04-af-confucius
 audio_url: ""
 canonical_url: ""
 notes: >
@@ -47,14 +49,14 @@ notes: >
 essential_teachings: []
 language: en
 excerpt: >
-  Little precious birds. You are growing into eagles with great wingspans
-  that will embrace the world in Love.
+  Little precious birds, you are growing into eagles with great wingspans that
+  will embrace the world in Love.
 door: >
-  God's Will is not a puzzle for the mind to solve; it is a knowing that
-  blooms in the soul the moment you stop trying to figure it out.
+  Stop trying to work out God's Will. Let your soul tell your mind what it
+  knows.
 collections:
   - "Mind & Soul"
-last_edited: 2026-12-28
+last_edited: 2027-01-01
 ---
 
 Did I not say that my precious birds will come together, to flock together? God draws you together, my beloveds, for a great purpose. And when these days are done you will know with surety and a powerful clarity what you must do, the steps you must take forward. In many ways you have tried to discern and decipher the Will of God through your minds and speculations. And I tell you, now comes the time to know the Will of God. But this, my beloveds, is not through your minds, it is through your souls. And we have made great preparations for you to come to this place of clarity, of awakening in this way so that your souls may come to understand your purpose, that road which God has placed you upon and the service which is uniquely yours as your gifts unfold, as the Love continues to pour within your souls. Long for this, my beloveds, this understanding, this soul awareness, this soul wisdom. You are ready to allow this awakening, to embrace it. And the dilemmas which you hold within your mind will melt away. And your mind will truly accept what will be given.
@@ -65,4 +67,4 @@ And you get glimpses of this, my beloveds. At times you feel this and know this,
 
 You are becoming different. You are very different from when you began. And you shall continue to evolve and walk this path discovering within yourselves many unique qualities and rather than hiding from this or rejecting this, or rationalizing, it will be expressed in purity and beauty and there will come a confidence not born from the mind, but born from the surety within your souls. And that strength, that strength will draw many to you.
 
-Little precious birds. You are growing into eagles with great wingspans that will embrace the world in Love. Ah the angels are so happy with your progress and your willingness to be the lights that God intends you to be. Carry on in your efforts, beautiful, beautiful souls, beautiful souls.
+Little precious birds, you are growing into eagles with great wingspans that will embrace the world in Love. Ah, the angels are so happy with your progress and your willingness to be the lights that God intends you to be. Carry on in your efforts, beautiful, beautiful souls, beautiful souls.

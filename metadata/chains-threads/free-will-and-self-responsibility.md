@@ -65,6 +65,9 @@
   2015-06-21-af-augustine, why crying out for the pain to go is not enough,
   "God cannot take from a soul their pain unless they receive His gift of
   Love, unless they are willing to change their ways";
+  2015-08-03-af-augustine, the choice left with each person, "It is but a
+  choice; it is but a prayer away and it always awaits you";
+  2015-08-03-af-john-the-beloved, "only you can decide what you receive";
   2016-08-26-af-augustine, the
   non-coercion stated as invitation, "God does not command you to love Him but
   God beseeches you to know His Love. It is your choice";

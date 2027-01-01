@@ -43,6 +43,7 @@ questions:
   - "How was Faith Nyquist healed?"
 related_messages:
   - 2015-06-12-af-faith-nyquist
+  - 2015-08-03-af-john-the-beloved
   - 2018-11-28-af-augustine
 audio_url: ""
 canonical_url: ""
@@ -58,7 +59,7 @@ door: >
   gains from its own experience of God, and it grows as you pray and receive
   His Love.
 collections: ["Prism of the Soul"]
-last_edited: 2026-12-31
+last_edited: 2027-01-01
 ---
 God bless you, beloveds. I am Faith. I have not spoken to you for some time, but my love for you continues to grow. I have been close, I have been close. I have come to talk to you on the subject from which I am named, that is of faith. I wish to speak of the power of faith.
 

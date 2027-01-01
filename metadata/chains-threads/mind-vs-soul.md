@@ -102,6 +102,10 @@
   go of what lives only in the mind a choice, "merely a decision that you
   will not continue to harbour these feelings anymore."
   Toward integration, which leads into the Chrysalis section.
+  2015-08-13-af-confucius, the mind's knowledge kept and put in a new order by
+  the soul, "a reorganizing of your intellect and the knowledge that you have
+  within you," by "an acceptance and an allowing of the changes within you"
+  rather than by effort;
   2016-01-04-af-confucius, the soul let into the mind until "there may be
   nothing between your mind and your soul," a merging that comes in "glimpses,
   flickerings" and that "The power of God's Love will clear the way" for;
@@ -276,6 +280,9 @@
   mind but fully understood by the soul";
   2015-07-06-af-augustine, "your minds may differ in their perceptions of what
   this means but your souls know";
+  2015-08-03-af-john-the-beloved, "your minds are incapable of such knowledge
+  that is eternal and is absolute," while "Truth comes with the awakening of
+  the soul";
   2016-09-02-af-augustine, the ineffability claim;
   2016-10-26-af-augustine, the soul as the image of God offered as the reason
   the recognition faculty sits there; 2016-11-29-af-andrew, seeing and knowing

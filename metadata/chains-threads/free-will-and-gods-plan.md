@@ -37,7 +37,16 @@
   overriding human will, "although the free will of man is strong and
   powerful, the Will of God is stronger," with the willing soul beyond the
   reach of other wills, "You walk within the Will of God, and this shall
-  always be true as long as you are willing"; 2015-12-14-af-augustine holds
+  always be true as long as you are willing";
+  2015-07-27-af-augustine says why the trust has to come before the seeing,
+  since the plan "is mighty and intricate and depends on precision and
+  timing," so the seeker is "to lay down those preconceptions and erroneous
+  beliefs and wilful desires and expectations" and say, "show me the way and I
+  will go"; 2015-08-10-af-alec-gaunt says how it feels to let God choose the
+  way, a relief from the "great anxiety when you feel alone and must make your
+  choices in this way," for when God leads "you are never alone and the best
+  and most beautiful course is set";
+  2015-12-14-af-augustine holds
   that God's Will cannot be known from the mind, only by a soul enlivened by
   Divine Love;
   2016-01-18-af-confucius applies the premise to the individual's inner
@@ -126,6 +135,10 @@
   able to choose wisely with this greater perception and soul knowing";
   2015-07-21-af-augustine, people's plans giving way to God's, "their efforts
   will be of naught, for God will orchestrate your gathering";
+  2015-08-13-af-augustine, God arranging and people saying yes, "God is
+  orchestrating these events and I know you are all willing to do God's work";
+  2015-08-13-af-confucius, how God's Will is known, "not through your minds,
+  it is through your souls";
   2015-08-20-af-keea-atta-kem, God's Will known in the soul, "the
   only way you can know God's Will is to be centred within your soul";
   2016-04-12-af-moses, the plan needing people who need not

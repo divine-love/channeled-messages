@@ -31,7 +31,8 @@ questions:
   - "How does self-love connect to loving others?"
   - "What is the value of a prayer circle?"
   - "How do I walk in faith and humility?"
-related_messages: []
+related_messages:
+  - 2015-08-03-af-john-the-beloved
 audio_url: ""
 canonical_url: "https://divinelovesanctuary.com/express-your-yearnings-to-god/"
 notes: ""
@@ -43,7 +44,7 @@ excerpt: >
 door: >
   Your longing is already a prayer and God hears it before you find the words.
 collections: ["The Saints & Apostles Speak"]
-last_edited: 2026-12-31
+last_edited: 2027-01-01
 ---
 
 God bless you, beloved souls, who come together in prayer, who come together because they desire fellowship, who come because their souls yearn for the Love of God. And in this yearning, you all express yourselves to God and create a light amongst you that is powerful and beautiful as God responds to your prayers, your soul longings and bring you fully into His Presence. Beloved souls, can you see how precious is this circle and how rare this is for mortals to come together in this way with this purity of intention, with this soul desire?

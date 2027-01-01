@@ -89,6 +89,10 @@
   2015-07-06-af-alec-gaunt, "you will be guided to be in places and with
   people in situations"; 2015-07-21-af-jesus, "you will travel and seek out
   many souls who desire the Touch of God";
+  2015-08-10-af-john-the-beloved, each one with a part in God's work, "to heal
+  this world, to bring greater Love"; 2015-08-13-af-confucius, a few going
+  ahead of the rest, "You are breaking the ground, you are showing them the
+  way";
   2016-08-11-af-alec-gaunt has it materializing in the present tense, "You
   will travel the world to bring these truths to mankind and now you see this
   coming about"; 2016-08-29-af-faith-nyquist asserts commission, release and

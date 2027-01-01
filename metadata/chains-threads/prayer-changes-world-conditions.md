@@ -68,6 +68,9 @@
   2015-07-06-af-augustine, love sent ahead to people on their way to a
   gathering, "you support all those who come"; 2015-07-25-af-andrew, prayer
   for the whole world, "pray for God's Love to heal this beautiful world";
+  2015-08-10-af-john-the-beloved, what goes out from a gathering, "waves of
+  Love, and change, and healing, and comfort will reverberate into this world
+  and into spirit";
   2015-10-26-af-faith-nyquist gives prayer as the thing to do instead of
   intervening, with the assurance that it lands, "your prayers...
   are answered and are always being answered as the angels draw close";

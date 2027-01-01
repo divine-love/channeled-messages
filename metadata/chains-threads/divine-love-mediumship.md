@@ -9,7 +9,12 @@
   incomplete and no medium is perfect; as the soul grows the channel clears.
   Everything else the thread argues rests on this, that reception quality is
   governed by soul development.
-  Elaborations. 2016-07-04-af-jesus sets the ceiling and reframes what falls
+  Elaborations.
+  2015-08-13-af-augustine says how deeply the instrument is made ready, "even
+  down to the cellular structure within him and within his brain," and that
+  the Love is what makes it possible, "none is possible without receiving the
+  great Love of God in him";
+  2016-07-04-af-jesus sets the ceiling and reframes what falls
   short of it, guidance through a medium being "an approximation of what is
   intended to be given" and explicitly not error, since "the complete truth
   cannot be given through a soul that is not entirely cleansed and purified

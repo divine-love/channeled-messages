@@ -47,6 +47,8 @@
   such change"; 2015-07-21-af-jesus, "Life will simplify and yet the work will
   intensify"; 2015-07-25-af-andrew, "live your lives as simply, and as
   gracefully, as humbly, and as effectively as you can";
+  2015-08-03-af-confucius, "It all revolves around this simple process, this
+  simple prayer, this simple gift";
   2015-08-15-af-jesus, "merely walk in this
   simple way, this powerful way of Love";
   2015-08-20-af-james-padgett, the truth to be given simply, "Can you do this,

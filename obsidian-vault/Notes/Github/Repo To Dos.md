@@ -1,17 +1,7 @@
 # Messages with no chains log entry
 
-## 2015 (107)
+## 2015 (97)
 
-- 2015-07-27-af-augustine | Guidance Regarding the Retreat That Is about to Take Place
-- 2015-07-27-af-jesus | Stand Up and Walk with Me
-- 2015-08-03-af-augustine | Release Those Conditions Within You That Hold You Back
-- 2015-08-03-af-confucius | Many Gifts Lie Within
-- 2015-08-03-af-john-the-beloved | Follow the Sweet Yearnings of the Soul So That You May Know Truth
-- 2015-08-10-af-alec-gaunt | Allow God to Manifest His Love in All That You Do
-- 2015-08-10-af-john-the-beloved | Gathering the Souls Under the Wings of Love
-- 2015-08-13-af-augustine | Preparation and Support for Al
-- 2015-08-13-af-confucius | Knowing God's Will Through Soul Awakening
-- 2015-08-13-af-goldie | Feel the Warmth of God's Love
 - 2015-08-14-af-augustine | Freedom Through the Activation of the Soul Mind
 - 2015-08-14-af-james | Blessings to Help Those Who Are Engaged in the Larger Circle of Light
 - 2015-08-15-af-augustine | Speaking to a Divine Love Retreat Group: Be Open to New Possibilities
@@ -323,7 +313,7 @@ date first.
 - 2019-02-05-af-keea-atta-kem
 - 2019-02-12-af-osho-bhagwan
 
-## Links that go one way only (389)
+## Links that go one way only (385)
 
 Each line names a message, then the messages that link to it and get no link
 back. For each link, decide whether the two messages truly share a subject. If
@@ -333,7 +323,7 @@ setting or general encouragement, take the link out of the other message.
 ### 2014
 
 - 2014-10-11-af-judas | linked from: 2016-05-02-af-andrew
-- 2014-12-01-af-john-the-beloved | linked from: 2015-08-03-af-john-the-beloved, 2015-08-22-af-john-the-beloved, 2018-06-09-af-john-the-beloved, 2018-06-09-af-matthew, 2018-07-30-af-keea-atta-kem
+- 2014-12-01-af-john-the-beloved | linked from: 2015-08-22-af-john-the-beloved, 2018-06-09-af-john-the-beloved, 2018-06-09-af-matthew, 2018-07-30-af-keea-atta-kem
 
 ### 2015
 
@@ -359,10 +349,10 @@ setting or general encouragement, take the link out of the other message.
 - 2015-06-12-af-faith-nyquist | linked from: 2015-06-15-af-faith-nyquist
 - 2015-06-21-af-martin-luther | linked from: 2015-08-20-af-martin-luther
 - 2015-06-29-af-confucius | linked from: 2018-09-01-af-seretta-kem
-- 2015-07-06-af-augustine | linked from: 2015-07-27-af-augustine, 2015-08-15-af-augustine
-- 2015-07-21-af-augustine | linked from: 2015-07-27-af-augustine, 2015-08-15-af-augustine
+- 2015-07-06-af-augustine | linked from: 2015-08-15-af-augustine
+- 2015-07-21-af-augustine | linked from: 2015-08-15-af-augustine
 - 2015-07-27-af-augustine | linked from: 2015-08-15-af-augustine
-- 2015-08-03-af-augustine | linked from: 2015-12-07-af-augustine, 2015-12-14-af-augustine
+- 2015-08-03-af-augustine | linked from: 2015-12-07-af-augustine
 - 2015-08-03-af-confucius | linked from: 2015-08-17-af-peter, 2016-04-04-af-keea-atta-kem, 2018-01-29-af-john-the-beloved
 - 2015-08-03-af-john-the-beloved | linked from: 2015-08-22-af-john-the-beloved
 - 2015-08-14-af-james | linked from: 2018-07-07-af-aaron

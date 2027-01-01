@@ -8,7 +8,7 @@ description: >
   file per thread. Companion to chains-log.md, which holds the rules for the
   chronological per-message evidence. This layer is NOT generated and NOT a
   schema. Nothing here is final.
-last_updated: 2026-12-31
+last_updated: 2027-01-01
 status: working notes only, do not generate from this file
 companion: chains-log.md
 ---
@@ -268,6 +268,8 @@ only stating it.
   2015-06-21-af-goldie, of a talk about garden bugs, "Whatever the theme and
   the place and the words, there is still an opportunity to be a channel of
   light in the world";
+  2015-07-27-af-augustine, plain food blessed when it is given in love, "even
+  the sip of water, the crust of bread, the piece of fruit will be blessed";
   2016-03-12-af-james;
   2016-03-16-af-jesus ("It matters not the task, my beloveds, but the love
   that goes into that task"), where it opens a commissioning into service;
@@ -399,6 +401,13 @@ only stating it.
   2015-07-25-af-andrew, "I am with you often," and of the man he guides, "He
   has been my charge for many, many years"; 2015-07-25-af-john-the-beloved,
   "each and every moment of your lives you are surrounded by angels";
+  2015-07-27-af-augustine, "I am with you as are so many";
+  2015-07-27-af-jesus, "when you are about to fall we will catch you";
+  2015-08-03-af-augustine, "We walk with you in joyful fellowship";
+  2015-08-03-af-confucius, those who walked the road before "will walk with
+  you, and guide you along the path"; 2015-08-10-af-alec-gaunt, "You are being
+  led, guided and surrounded by the angels"; 2015-08-10-af-john-the-beloved,
+  "We will be with you as you gather";
   2015-09-07-af-augustine, "we
   will walk with you, for we too have taken this road and know it well";
   2016-01-04-af-confucius, "aware that you are surrounded by the angels";
@@ -600,6 +609,9 @@ only stating it.
   is where faith begins," without saying how it grows.
   2015-06-08-af-joseph has faith come with the Love, "a Faith will grow within
   you that will be palpable," without saying what it is.
+  2015-08-03-af-john-the-beloved says where faith comes from, "True faith
+  comes with the infusion of the soul of the Father's Love," without saying
+  how it grows.
   Fenced from `mind-vs-soul`, which is
   which part of a person knows truth; from `soul-faculties`, which is what
   the awakened soul can do; and from `preparation-to-be-a-rock`, which is the
@@ -922,6 +934,9 @@ only stating it.
   differences make the truth fuller.
   2015-07-06-af-augustine has each one carry "many gifts and beauty that is
   unique to them," also without saying the differences make the truth fuller.
+  2015-08-13-af-confucius says that the Love is given "so that each unique
+  soul will flourish and express that uniqueness in the world," also without
+  saying the differences make the truth fuller.
   2017-05-13-af-yogananda, the differences as God's design, "This is how God
   created us all, is it not, with these differences? When we bring them
   together, we create truth, beautiful truth." 2017-08-16-af-confucius calls
@@ -1078,6 +1093,10 @@ Recurring observations recorded but not penned as candidate threads.
   2015-06-13-af-confucius has people joined to the circle touched by its
   prayers even when they are not praying, "Even when they are going about
   their business on Earth, they are affected."
+  2015-08-10-af-john-the-beloved has friends who live far apart joined by the
+  Love between them, "the bonds of Love that you create with this wonderful
+  gathering will draw the precious souls together in prayer, in thought, and
+  in deeds."
   2017-02-12-af-augustine gives
   the mechanism strand by strand: a strand formed by "this love, this
   connection, this soul recognition" between two people, reinforced by
@@ -1108,6 +1127,10 @@ Recurring observations recorded but not penned as candidate threads.
   2017-11-02-af-seretta-kem, "we are blending chemicals amongst you," with
   "many energies and elements involved in preparing you for the development
   of this gift."
+  2015-08-13-af-augustine has a medium made ready in his body to speak for the
+  spirits, "even down to the cellular structure within him and within his
+  brain," and says that the Love is what makes it possible. Read it with the
+  others.
   This is the body and the gift of Direct Voice, not the body and the Love,
   so it stays apart from the 2015 pattern
   note at 2015-03-29-af-seretta-kem, the body as a partner in soul work.

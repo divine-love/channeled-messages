@@ -145,6 +145,9 @@
   2015-07-21-af-augustine, the old ways "cracking and peeling and falling
   away," with the discomfort "well worth the pain that you feel";
   2015-07-25-af-andrew, the old hurts that "need to fall away. Let them go";
+  2015-08-03-af-augustine, the letting go made easier, "this will not be a
+  struggle but an acceptance," since what is held is "old conditions that are
+  no longer truly a part of you";
   2015-08-20-af-keea-atta-kem, the old things let go as a person
   goes to the soul with God, "a releasing of all of your wounds, and all
   that is in error";

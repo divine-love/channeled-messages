@@ -37,6 +37,8 @@ questions:
 related_messages:
   - 2015-06-14-af-augustine
   - 2015-07-21-af-augustine
+  - 2015-07-27-af-augustine
+  - 2015-08-10-af-john-the-beloved
   - 2016-03-30-af-alec-gaunt
 audio_url: ""
 canonical_url: "https://divinelovesanctuary.com/guidance-concerning-the-upcoming-retreat-embrace-all-who-are-coming/"
@@ -50,7 +52,7 @@ door: >
   Those who are further along the road are asked to turn around and hold out a
   hand.
 collections: ["The Saints & Apostles Speak"]
-last_edited: 2026-12-31
+last_edited: 2027-01-01
 ---
 
 It is your teacher, Augustine. May your souls open wide to the great inflowing of our Father's Divine Essence, the benediction of His Touch within you which will bring great change and transformation within your souls and lead you upon a path of light and enlightenment that shall carry you far and beyond and into the flow of all eternity. This Love, this path, this light shall carry you and show you the way to all that your souls desire, to all truth and all Love and all being that is in the grace of God.

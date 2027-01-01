@@ -39,6 +39,7 @@ questions:
   - "What does it mean to have the mind of the soul?"
 related_messages:
   - 2015-08-03-af-confucius
+  - 2015-08-13-af-confucius
   - 2015-12-14-af-augustine
   - 2015-12-27-af-augustine
   - 2018-10-09-af-seretta-kem
@@ -57,7 +58,7 @@ collections: ["Mind & Soul"]
 door: >
   As the soul and the mind come together, the eyes open to God's beauty and to
   the world's darkness too, and the Love within holds you steady.
-last_edited: 2026-12-31
+last_edited: 2027-01-01
 ---
 
 Every moment, every effort you make is an opportunity to learn and to grow within your souls, and your sincere desire to increase the channel of healing and Love in this world is beautiful to behold, my beloveds.

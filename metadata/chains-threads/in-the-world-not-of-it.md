@@ -60,7 +60,13 @@
   with God rather than your brothers and sisters in this world." What the
   soul leaves is not people but what is not loving, and it leaves it slowly,
   "you incrementally step away from these conditions that are not of love
-  and not of God." Section member, 2017-06-23-af-seretta-kem: Seretta Kem
+  and not of God."
+  Section member, 2015-08-03-af-augustine: Augustine clears the worry that
+  setting the world's ways aside means caring less for people, "I do not say
+  that you must be detached and unloving to others." A soul living in the
+  world's conditions finds that "God often feels distant," while one living in
+  God's Love "may be a loving channel for all your brothers and sisters."
+  Section member, 2017-06-23-af-seretta-kem: Seretta Kem
   clears the worry that a soul not of this world will not manage in it.
   "This is not to say that you are going to live in this world in a way that
   is so detached that you cannot function here." They will move in it "with

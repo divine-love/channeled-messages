@@ -59,6 +59,9 @@
   2015-07-06-af-alec-gaunt, "God gives what you require to be His instruments
   of light"; 2015-07-21-af-jesus, "all that is required will be given and
   given in abundance," with the need itself changing as the soul does;
+  2015-07-27-af-augustine, said in a prayer, "You, I know, will provide all
+  that is required for me to walk my path"; 2015-08-03-af-augustine, "You will
+  be given all that you require";
   2015-11-09-af-faith-nyquist encourages the same
   Centres of Light work through its setbacks, with the supply given as help
   rather than money, "you will be surprised at the insights and blessings and

@@ -75,6 +75,10 @@
   sure, "It is an incremental, but steady restoration from darkness to light";
   2015-06-29-af-alec-gaunt, the letting go as it really comes, "it is
   incremental, it is sporadic";
+  2015-07-27-af-jesus, each step in its turn, "You cannot walk until you
+  crawl, my beloveds, and you cannot run until you can walk";
+  2015-08-13-af-confucius, the knowing that comes and goes until it stays,
+  "these times will become more frequent until they become the norm for you";
   2016-01-04-af-confucius, "you will not fully step into this awareness
   immediately";
   2016-04-02-af-jesus, "This comes gradually";

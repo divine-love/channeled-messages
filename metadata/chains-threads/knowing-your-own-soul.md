@@ -67,11 +67,13 @@
   them they already know it when they pray, "You do so in your prayers, you
   feel this connection, this intimacy, this surety, that yes this is who I
   am."
-  Reframe, held as a candidate: 2017-09-11-af-augustine turns the road around
+  Reframe, held as a candidate: 2015-08-03-af-confucius turns the road around,
+  "you will find yourselves as you walk towards God," and says why few take
+  it, since they "do not understand the simple requirement to seek the
+  Father's Love." Section member: 2017-09-11-af-augustine makes the same turn
   in a prayer, from knowing God to knowing oneself, "Bring me close to You
   that I might know You and in so knowing You, know myself better, that true
-  self, my soul." A message that turns the idea around more fully would take
-  the role.
+  self, my soul."
   Capstone, presumptive anchor, 2015-08-20-af-keea-atta-kem: Keea says why
   knowing your own soul and knowing God are one: the soul is where the two
   meet. She calls it "the sacred place within you where you and He will meet
@@ -85,6 +87,8 @@
   once, "You will know God," and "you will know how very loved you are, how
   very precious and beautiful and glorious is your wondrous soul and being";
   2015-06-24-af-augustine, "seek to know your souls, who you truly are";
+  2015-08-10-af-john-the-beloved, the two knowings side by side, "to know Him
+  and to know yourselves";
   2015-08-17-af-peter gives the exclusive form, "knowing your souls
   you are able to know God... There is no other sure way to do this, my
   beloveds. There is no other way to at-onement with God," held at witness
