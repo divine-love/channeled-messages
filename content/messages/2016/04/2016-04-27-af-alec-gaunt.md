@@ -37,6 +37,7 @@ questions:
   - "How do I let go of old patterns and ways of thinking?"
   - "What is the relationship between change and spiritual growth?"
 related_messages:
+  - 2015-05-18-af-isaiah
   - 2015-05-27-af-alec-gaunt
   - 2016-04-19-af-augustine
   - 2016-05-12-af-alec-gaunt

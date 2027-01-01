@@ -39,10 +39,8 @@ questions:
   - "How does God's timing work?"
   - "What does it mean to be a vital part of God's work even when confined at home?"
 related_messages:
-  - 2015-05-04-af-andrew
-  - 2015-08-22-af-confucius
-  - 2015-11-28-af-seretta-kem
   - 2016-09-10-af-andrew
+  - 2016-12-21-af-jesus
 audio_url: ""
 canonical_url: ""
 notes: ""
@@ -53,7 +51,8 @@ excerpt: >
   which will intensify and multiply are a part of God's plan…
 collections: []
 door: >
-  As one steps forward, you all step forward
+  You may never leave your house, and still be part of God's work around the
+  world. When one of you steps forward, all of you do.
 last_edited: 2026-12-31
 ---
 
@@ -65,10 +64,10 @@ You walk in the world differently from most because you bring this condition wit
 
 Yes this network of light, these wonderful connections all around the world, which will intensify and multiply are a part of God's plan, and you eagerly and willingly comply with this wonderful intention that God may heal this world and save the souls of so many.
 
-The flow of this plan, the unfolding of God's Will, the enlivening of all this through God's Love. You are all a part of this. You are all a part. Even those of you who are at most times confined are a part, a vital part, and those of you who travel you bring with you the intentions of your fellow cohorts upon the Divine Path as one steps forward, you all step forward. And each makes their effort and has a role to play and gifts to share.
+The flow of this plan, the unfolding of God's Will, the enlivening of all this through God's Love. You are all a part of this. You are all a part. Even those of you who are at most times confined are a part, a vital part, and those of you who travel you bring with you the intentions of your fellow cohorts upon the Divine Path. As one steps forward, you all step forward. And each makes their effort and has a role to play and gifts to share.
 
 So much happens that you are not aware of, so many levels of reality which you are operating upon, but not in a conscious way, as God's channels and instruments of light. And as you grow in the Love and your souls open and gifts and faculties unfold, you will begin to see how beautiful and complex are the instruments of your souls in the flow of God's loving work.
 
-There is so much to understand, yet this should not to be your focus, my beloveds, your focus is to be with God, to be in harmony with God, to build such a powerful relationship with your Creator that His Love has a constant inflowing within you. And when the time is right, these wonderments will be recognized and unfold in your consciousnesses. First you must walk before you can run. And you all struggle to make those first steps, you want to run but if you run too quickly, too soon, you will fall. It is incremental. Growth is incremental, and you feel it is slow at times, but it is not. In the course of eternity it is very quick. And you will fulfil your purpose in this world, it is your true soul's desire. It is coming. It is unfolding as God's timing brings about the events, pulls together the souls, brings the higher level awareness, nurtures the soul with Love as all of these things are activated and active. The unfolding of God's plan for the salvation of mankind will push ever forward, and it will go to where it is meant to be.
+There is so much to understand, yet this should not be your focus, my beloveds, your focus is to be with God, to be in harmony with God, to build such a powerful relationship with your Creator that His Love has a constant inflowing within you. And when the time is right, these wonderments will be recognized and unfold in your consciousnesses. First you must walk before you can run. And you all struggle to make those first steps, you want to run but if you run too quickly, too soon, you will fall. It is incremental. Growth is incremental, and you feel it is slow at times, but it is not. In the course of eternity it is very quick. And you will fulfil your purpose in this world, it is your true soul's desire. It is coming. It is unfolding as God's timing brings about the events, pulls together the souls, brings the higher level awareness, nurtures the soul with Love as all of these things are activated and active. The unfolding of God's plan for the salvation of mankind will push ever forward, and it will go to where it is meant to be.
 
 My blessed friends, continue to come together as you have so loyally done. Continue to pray, to seek, to uncover the truths of God's Love, to be active instruments of God's Love in the world and we will be by your side and the great Love of God will expand your world exponentially. I love you, my beautiful friends who love God. God bless you, your friend Alec, who is ever with you. God bless you.

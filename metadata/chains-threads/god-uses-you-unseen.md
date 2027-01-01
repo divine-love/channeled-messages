@@ -25,7 +25,11 @@
   "it may be very subtle as God uses you to touch others, to touch their
   souls." And they do not need to know about it, "it is only that you
   rejoice in love and gratitude that you are His servant."
-  Witnesses. 2016-04-14-af-john-the-beloved, through what the circle
+  Witnesses.
+  2015-05-11-af-alec-gaunt, "So much happens that you are not aware of, so
+  many levels of reality which you are operating upon, but not in a conscious
+  way";
+  2016-04-14-af-john-the-beloved, through what the circle
   intends, "God can manifest many things that you are not consciously aware
   of but can be done through your intention and desire to be His channel in
   the world"; 2016-11-28-af-seretta-kem, of those who have told God they are

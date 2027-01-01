@@ -28,7 +28,12 @@
   is an element of chaos and changeability." It also describes the constraint
   as binding the angels, "we are limited in our efforts as well because of the
   power of free will."
-  Elaborations. 2015-06-21-af-martin-luther has God's Will prevail without
+  Elaborations.
+  2015-06-12-af-alec-gaunt says what God does when people block the way, "when
+  one road is blocked God will create another," so the plan may come by a
+  longer road but still comes, "if it must take a circuitous route then so be
+  it";
+  2015-06-21-af-martin-luther has God's Will prevail without
   overriding human will, "although the free will of man is strong and
   powerful, the Will of God is stronger," with the willing soul beyond the
   reach of other wills, "You walk within the Will of God, and this shall
@@ -113,7 +118,11 @@
   God," and it does not feel like a loss, "This does not feel like the choice
   of the individual is subverted. No, there is a sense of creating together,
   the soul of the individual with the great Soul of God."
-  Witnesses. 2015-08-20-af-keea-atta-kem, God's Will known in the soul, "the
+  Witnesses.
+  2015-06-12-af-faith-nyquist, God's plan going on when people block it, "even
+  through the maze and forest of these human conditions God will work and
+  bring His Will and purpose";
+  2015-08-20-af-keea-atta-kem, God's Will known in the soul, "the
   only way you can know God's Will is to be centred within your soul";
   2016-04-12-af-moses, the plan needing people who need not
   understand it; 2016-09-05-af-andrew, the willing soul as the means;

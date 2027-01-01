@@ -28,9 +28,7 @@ questions:
   - "How do I become a willing channel of God's Love?"
   - "What happens in my soul when I reach for something higher?"
   - "How do I trust that the next steps on my path will flow naturally?"
-related_messages:
-  - 2015-05-04-af-augustine
-  - 2015-05-04-af-andrew
+related_messages: []
 audio_url: ""
 canonical_url: ""
 notes: ""
@@ -41,7 +39,8 @@ excerpt: >
   willing channels in the world of Love.
 collections: []
 door: >
-  Bless you, beloved souls, who reach eagerly for greater light and service
+  The next step is closer than you think. Reach for the highest, and God will do
+  the rest.
 last_edited: 2026-12-31
 ---
 

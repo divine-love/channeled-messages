@@ -46,6 +46,9 @@
   2015-05-04-af-augustine, prayer as the way out when a person feels like a
   victim of the conditions, "you may be lifted out of these conditions into a
   place of harmony and Love";
+  2015-06-12-af-alec-gaunt, the time with God that makes a person strong in a
+  world of fear, "in these precious moments you gain the strength, the light,
+  the awareness";
   2015-08-15-af-jesus, standing in
   the light as what keeps the conditions off, "all the conditions of the
   world, all that would assail you cannot touch you";

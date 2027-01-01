@@ -68,6 +68,8 @@
   may feel at times tedious or slow, but you grow with each step... and that
   awakening, my beloveds, is swift in terms of the measure of eternity," and
   stands in the Foundation section;
+  2015-05-11-af-alec-gaunt, growth that feels slow and is not, "In the course
+  of eternity it is very quick";
   2016-01-04-af-confucius, "you will not fully step into this awareness
   immediately";
   2016-04-02-af-jesus, "This comes gradually";

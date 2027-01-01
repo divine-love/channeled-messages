@@ -1,0 +1,28 @@
+### welcoming-change
+
+- `welcoming-change`: running from change as a law that always comes, to why
+  pushing it away hurts, to change welcomed as a gift.
+  Foundation, presumptive anchor, 2016-04-27-af-alec-gaunt: Alec says why a
+  person should welcome change and not push it away. "Change is a law of the
+  universe," and what hurts is pushing against it, "For when you resist, then
+  comes the pain." Closeness to God gives "the strength, the stability to
+  weather any change in this world."
+  Elaboration. 2015-09-07-af-augustine: Augustine names fear as what pushes
+  back, "through your inner fear you may resist this change." He says that
+  peace comes with time, when "the skies will clear and the sun will shine."
+  Reframe, presumptive anchor, 2015-05-18-af-isaiah: Isaiah has change be "the
+  breath of God," a gift and not a storm to fear.
+  Witnesses. 2015-01-05-af-andrew, "accept with joy that God is changing you";
+  2015-05-27-af-alec-gaunt, "the more you resist the change within you and the
+  change all about you, the more difficult it will be for you";
+  2015-12-14-af-faith-nyquist, what to do with what holds back, "give that
+  which holds you back to God"; 2016-09-02-af-confucius, "Do not resist this
+  change within you, that which compels you to move forward";
+  2017-10-02-af-tahlia, "those who resist the changes that must happen will
+  feel a disruption within them."
+  Fences. Against `soul-expiation`: that thread is what the cleansing is and
+  how it works; this one is how a person meets the change it brings. Against
+  `fear-of-full-immersion`: that thread is the fear of the Love itself; this
+  one is the fear of changing. Against `earth-changes`: that thread is what is
+  happening to the Earth and why; this one is how a person meets any change,
+  inside or outside.

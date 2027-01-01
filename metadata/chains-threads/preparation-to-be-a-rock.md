@@ -101,6 +101,8 @@
   come to a great crossroads, a time of reckoning";
   2015-10-26-af-faith-nyquist, guidance given ahead of the work, "in subtle,
   yet powerful ways to help you along your path and the work that awaits you";
+  2015-12-14-af-faith-nyquist, the shift within as the getting ready, "this is
+  what you are being prepared for";
   2015-12-21-af-peter, the readying and the rock in a few sentences,
   "You will become important anchors in this world for God to utilize, to
   bring stability";

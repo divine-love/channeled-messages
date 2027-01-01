@@ -104,6 +104,9 @@
   which you share amongst you"; 2015-05-18-af-augustine-2, the giving going
   both ways, "as you gift others with this you will inspire them to gift you
   with their insights and their love";
+  2015-05-19-af-andrew, friends who walk one path in their own ways, "Accept
+  what you have to offer one another"; 2015-12-14-af-faith-nyquist, "being
+  together in prayer, can bring such comfort and peace, joy and fellowship";
   2016-01-04-af-confucius, the circle's wish to grow kept under its purpose,
   "do not neglect the very foundation of why you are there, my beloveds. You
   are not here to please others, you are here to please God";

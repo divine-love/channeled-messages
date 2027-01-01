@@ -50,7 +50,12 @@
   condition harmony rather than numbers in a single clause about a small
   gathering, "it does not require great numbers to bring love and light to
   this world, it requires a yearning soul in prayer in harmony with one
-  another"; 2015-06-21-af-martin-luther sets sincere prayer above every human
+  another";
+  2015-05-04-af-andrew, prayer for those on their way to a gathering, "to
+  clear away any obstacles within their path"; 2015-05-11-af-alec-gaunt,
+  prayer reaching people far away through the love between them, "great
+  benefits go to them, prayers are answered";
+  2015-06-21-af-martin-luther sets sincere prayer above every human
   obstruction, "this power can indeed change the conditions of this world";
   2015-10-26-af-faith-nyquist gives prayer as the thing to do instead of
   intervening, with the assurance that it lands, "your prayers...
@@ -115,7 +120,13 @@
   2019-02-06-af-francis-of-assisi states the argument strongly without
   developing it, "Prayer can change conditions. Prayer can change the behaviour
   of those who violate and are in ignorance and error."
-  Witnesses, prayer for one person. 2016-09-03-af-mary aims
+  Witnesses, prayer for one person.
+  2015-05-11-af-mary, prayer for one's own children answered with "the
+  comfort, and the protection, the love and the encouragement from the
+  angels." 2015-06-08-af-mary, holding a person in mind while praying opens
+  the way for the spirits to reach them, "you make it possible for we in
+  spirit to make the connections with these precious souls."
+  2016-09-03-af-mary aims
   intercession at one named person with protection rather than awakening as
   its object, "ask for the cloak of protection to surround her and those who
   are close to her." The same outward direction as the other members, at a

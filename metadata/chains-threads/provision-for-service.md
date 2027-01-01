@@ -43,6 +43,8 @@
   take place for you to arrive at this very moment, and the angels indeed are
   kept very busy to orchestrate many, many things in this world," spoken as
   gratitude rather than as teaching;
+  2015-05-04-af-andrew, what the work needs being gathered by the spirits, "we
+  are marshalling the resources required to begin this work";
   2015-06-01-af-augustine, work that goes easily as a sign that God is in it,
   "A sure sign that this is God's Will";
   2015-06-29-af-confucius, provision

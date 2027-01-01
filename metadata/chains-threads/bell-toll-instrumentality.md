@@ -88,7 +88,9 @@
   your brothers and sisters to prayer, stimulating that part of their souls
   that longs for God."
   Witnesses. 2015-01-05-af-andrew, 2015-01-05-af-mary, 2015-03-28-af-jesus,
+  2015-05-11-af-alec-gaunt,
   2015-05-18-af-jesus, 2015-05-27-af-james,
+  2015-06-08-af-joseph,
   2015-08-15-af-jesus,
   2015-10-26-af-faith-nyquist, 2016-03-31-af-judas, 2016-04-12-af-moses,
   2016-08-17-af-james-padgett, 2016-09-06-af-joseph,

@@ -76,7 +76,10 @@
   that place of peace and Love." He calls it "the most challenging
   invitation of all," and he tells them they can do it, "you are all capable
   of walking in this light."
-  Witnesses. 2015-11-02-af-augustine, what the soul belongs to instead, "to
+  Witnesses.
+  2015-06-12-af-alec-gaunt, living in the flow of God's Love as a gift, "to be
+  in this world but not of the world, to be servants of His Will";
+  2015-11-02-af-augustine, what the soul belongs to instead, "to
   be of the light, the Will of God, to be motivated and informed by the
   wisdom of your souls"; 2016-03-06-af-jesus, "you will be in this world but
   not of this world, a great and mighty channel of Love";

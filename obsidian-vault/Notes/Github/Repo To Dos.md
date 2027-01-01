@@ -1,22 +1,7 @@
-# Book file
-
-- *Living with the Divine Love* by Helge Mercker needs a file in `content/books/`. Wanted: year, publisher, ISBN, and a page where people can buy or read it.
-
-
 # Messages with no chains log entry
 
-## 2015 (139)
+## 2015 (127)
 
-- 2015-05-04-af-andrew | The Healing of This World Begins
-- 2015-05-04-af-seretta-kem | Reaching for Greater Light and Service
-- 2015-05-11-af-alec-gaunt | This Network of Light Is Part of God's Plan
-- 2015-05-11-af-mary | Comfort for Parents and Their Children
-- 2015-05-18-af-isaiah | The Breath of God
-- 2015-05-19-af-andrew | Harmony Through Love, Not Judgment
-- 2015-06-08-af-joseph | Joseph Speaks to Newcomers to the Prayer Circle
-- 2015-06-08-af-mary | As You Think of Your Loved Ones in Your Prayers, They Will Be Blessed
-- 2015-06-12-af-alec-gaunt | Understand and Follow the Will of God
-- 2015-06-12-af-faith-nyquist | Do Not Lose Faith in God's Plan
 - 2015-06-12-af-moses | Do Not Stand in the Way of Your Own True and Perfect Healing
 - 2015-06-13-af-confucius | The Many Benefits of Praying in a Circle of Light
 - 2015-06-14-af-augustine | Embrace Those That Are Coming and Embrace the Flow of God's Love
@@ -92,7 +77,6 @@
 - 2015-08-31-af-mary | Mary Assures the Group of Her Continuing Presence and Love
 - 2015-08-31-af-moses | It Is Important for You to Take Time Each Day in Prayer
 - 2015-08-31-af-seretta-kem | The World Is Changing and Needs Many Souls in Service to God's Will
-- 2015-09-07-af-augustine | Like a Newborn, the Eyes of Your Soul Begin to Open Bringing Shifts and Changes of Perception
 - 2015-09-07-af-confucius | Take Time to Come to Firmer Ground
 - 2015-09-14-af-confucius | Embrace All the Children of the World in Love
 - 2015-09-14-af-keea-atta-kem | A Grateful Soul Is an Open Soul
@@ -139,7 +123,6 @@
 - 2015-12-07-af-andrew | Be Open to God as a Flower Opens to the Sun
 - 2015-12-07-af-augustine | Carry This Light into the Darkened World
 - 2015-12-07-af-john-the-beloved | Drink Deep from the Living Waters
-- 2015-12-14-af-faith-nyquist | The Emerging Growth of Your Souls
 - 2015-12-21-af-augustine | Be a Channel of Love in a Changing World
 - 2015-12-27-af-alec-gaunt | Allow the Love in Your Souls to Open Many Doors
 - 2015-12-27-af-augustine | Awakening of the Soul Mind
@@ -147,7 +130,7 @@
 - 2015-12-28-af-keea-atta-kem | The Time Comes for You to Express These Gifts
 - 2015-12-30-af-alec-gaunt | Look Forward to New Opportunities in the Coming Year
 
-## 2016 (39)
+## 2016 (38)
 
 - 2016-01-09-af-augustine | You Are Gardeners in God's Beautiful Garden
 - 2016-01-09-af-confucius | Your Beautiful Souls Are Eager
@@ -179,7 +162,6 @@
 - 2016-04-13-af-confucius | Breath of God
 - 2016-04-14-af-mary | Nurture Those You Encounter
 - 2016-04-19-af-augustine | You Will Come Together Again
-- 2016-04-27-af-alec-gaunt | The Law of Change
 - 2016-05-11-af-jesus | Walk with Me in This Light
 - 2016-06-13-af-james | Breaking Free of the Shell Around Your Soul
 - 2016-06-27-af-brother-mandus | You Will Fulfil Your Mandate to Be a Channel of Love at My Home

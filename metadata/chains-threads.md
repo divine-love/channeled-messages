@@ -233,6 +233,7 @@ message_ids already carry the dates.
 | `the-gift-and-the-channel` | The gifts come second to the truth and wait on those who carry them | The gifts the circle prays for, Direct Voice among them, are a means of carrying the truth and come second to it → the work does not wait on the gift: the truth goes out with it or without it → the gift waits on the condition of those who would carry it: a clear and loving life and an example of the Love → because the gift's power comes through souls grown in the Love, and a group without that growth cannot bring it through → so the Love comes first, and the gift follows | Direct Voice Communication; Service & Mission |
 | `two-paths` | The natural love path and the Divine Love path are distinct, and the Divine path is swifter and higher | Every soul carries wounds requiring purification → two paths exist: natural love (long, by full conscious recompense) and Divine Love (swift, by God's transforming fire) → natural love is itself a gift from God and its road leads to real harmony and joy, so the roads differ in how far they reach, not in whether the love is good → Divine Love reaches the Celestial Heavens where natural love cannot → the choice is open to all | Two Paths; natural love Path vs Divine Love Path |
 | `vanguards-of-change` | The commission to mobile service | God has commissioned these souls as vanguards and will open the doors in His timing → answering the commission requires releasing material burdens to be free to go wherever guided → the release is operational, mobility at a moment's notice, and the fears blocking it are unfounded → the world changes through changed people walking through opened doors | Preparation for Earth Mission; Service & Mission |
+| `welcoming-change` | Change always comes, and welcoming it hurts less than pushing it away | Change is a law of creation, and it always comes → when God's Love comes into a soul, the soul changes → fear makes a person push the change away, and the pushing is what hurts → being close to God gives the strength to welcome it → change that is welcomed brings growth and joy | Soul Growth through Challenges; Surrender & Trust in God |
 | `who-jesus-was` | Correcting the record on Jesus' nature and relationships | Jesus was not God incarnate but a man who found the way to the Father's Love → what made him able was the soul he incarnated with, complete and purified by prior agreement with God → so the doctrines resting on his divinity fall with it: the birth record, the soulmate legend, and the worship of him → the record went wrong because those closest to him did not understand him while he lived → what he did was open the door to Divine Love for mankind and all spirits, and he lives still, which is why impersonation is possible | Jesus Speaks; Religious Error & Reformation |
 | `world-in-harmony-with-gods-laws` | The world comes to desire harmony with God's Laws of Love, and His Laws ensure that it will get there | The world runs on an order of man's making, not God's → the goal of God's plan is a world governed by a desire for harmony, and God's Laws of Harmony and Love ensure that a state of harmony will be reached: a world that desires to live in harmony with God's Laws of Love → God forces no one, so free will decides how long the road takes, and when the world is out of alignment the laws set a compensating effect in motion, meant in love to bring it back into harmony → the same order is made inside each person first, a life led by the soul and a soul in harmony with God, and changed people give rise to the new world → so harmony will come one way or another, through willing souls or through great struggle | Laws of Creation; Law of Compensation; Redemption of Humanity |
 
@@ -350,14 +351,24 @@ only stating it.
   2015-03-28-af-jesus, "I am with you, I am with you and I shall never leave
   you";
   2015-05-04-af-augustine, "We walk with you, and we pray for you, and pray
-  with you, and are ever by your side"; 2015-05-18-af-andrew, "we will be
+  with you, and are ever by your side";
+  2015-05-04-af-seretta-kem, "We are always with you in these efforts";
+  2015-05-11-af-alec-gaunt, "we are with you often as you face whatever lies
+  upon your path";
+  2015-05-18-af-andrew, "we will be
   there in loving support of you"; 2015-05-18-af-jesus, "we in spirit will
   surround each one of you and walk with you"; 2015-05-27-af-alec-gaunt, "your
   friend Alec will be by your side"; 2015-05-27-af-confucius, "many, many
   angels will accompany you upon this path"; 2015-06-01-af-jesus, "we walk
   together upon God's path of Love and we shall continue to do so for all
   eternity";
+  2015-06-08-af-joseph, "we walk with you on your journey and show you the way
+  that is the Divine Path"; 2015-06-12-af-alec-gaunt, "I will continue to
+  shepherd you upon the road and watch over you"; 2015-09-07-af-augustine, "we
+  will walk with you, for we too have taken this road and know it well";
   2016-01-04-af-confucius, "aware that you are surrounded by the angels";
+  2016-04-27-af-alec-gaunt, "I am with you and will be with you through any
+  and all changes and events in your lives";
   2016-07-10-af-augustine, "we will be with you to help you in your
   choices";
   2016-11-29-af-andrew, "we who love you and serve God
@@ -549,6 +560,8 @@ only stating it.
   obtaining this component of faith." 2016-07-10-af-augustine says where
   faith starts, when God touches the soul and it begins to understand, "This
   is where faith begins," without saying how it grows.
+  2015-06-08-af-joseph has faith come with the Love, "a Faith will grow within
+  you that will be palpable," without saying what it is.
   Fenced from `mind-vs-soul`, which is
   which part of a person knows truth; from `soul-faculties`, which is what
   the awakened soul can do; and from `preparation-to-be-a-rock`, which is the
@@ -854,7 +867,11 @@ only stating it.
   2015-03-27-af-confucius calls a gathering of "many different types of
   diversities and perspectives" one family and asks it to find what it shares,
   "it is for you to discover your commonalities of understanding," without
-  saying the differences make the truth fuller. 2017-05-13-af-yogananda, the differences as God's design, "This is how God
+  saying the differences make the truth fuller.
+  2015-05-19-af-andrew calls them "each unique and equally loved, each with
+  gifts which are to be honoured amongst you," also without saying the
+  differences make the truth fuller.
+  2017-05-13-af-yogananda, the differences as God's design, "This is how God
   created us all, is it not, with these differences? When we bring them
   together, we create truth, beautiful truth." 2017-08-16-af-confucius calls
   the differences "superficial" and still asks that they be loved,
@@ -999,7 +1016,10 @@ Recurring observations recorded but not penned as candidate threads.
   network joins people and is joined by praying. 2016-12-21-af-jesus adds a
   direction between the members, the blessing of those who travelled reaching
   those who stayed, "for when you step forward, you all step forward, my
-  beloveds. There is no distance between you." 2017-02-12-af-augustine gives
+  beloveds. There is no distance between you."
+  2015-05-11-af-alec-gaunt says nearly the same of those who travel and those
+  who stay at home, "as one steps forward, you all step forward."
+  2017-02-12-af-augustine gives
   the mechanism strand by strand: a strand formed by "this love, this
   connection, this soul recognition" between two people, reinforced by
   sitting together and by praying for the other "wherever they be in the
@@ -1095,12 +1115,11 @@ Larger structural questions to revisit when building begins.
   the `fear-of-full-immersion` roster as a Chrysalis-shaped sighting, with the
   reasoning there); the wording question is open.
 
-- **A possible `free-will-and-gods-plan` connection.**
-  2016-03-13-af-faith-nyquist ("Keep the Flame Burning") echoes the thread's
-  circuitous-route image, "God's Will will manifest. It may take a circuitous
-  route but it will be done." An encouraging echo rather than a development of
-  the argument, so not logged as a member; confirm or set aside when a message
-  develops the circuitous-route claim.
+- **A `free-will-and-gods-plan` witness to add.** 2016-03-13-af-faith-nyquist
+  ("Keep the Flame Burning") says, "God's Will will manifest. It may take a
+  circuitous route but it will be done." 2015-06-12-af-alec-gaunt develops
+  this claim and is an Elaboration, so the message joins as a witness when it
+  is logged.
 
 - **Messages that may need anchoring below the whole message.** Some long
   teaching messages move through several distinct ideas, which breaks the

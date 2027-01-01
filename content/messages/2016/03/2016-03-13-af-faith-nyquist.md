@@ -38,6 +38,7 @@ questions:
   - "Why does every loving choice strengthen me?"
   - "What does the Lord's Prayer mean by on Earth as it is in Heaven?"
 related_messages:
+  - 2015-06-12-af-alec-gaunt
   - 2016-03-12-af-faith-nyquist
 audio_url: ""
 canonical_url: ""

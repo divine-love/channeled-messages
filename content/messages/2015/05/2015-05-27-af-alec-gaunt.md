@@ -32,7 +32,8 @@ questions:
   - "How do I stay in the flow of God's Love?"
   - "What happens when we resist God's plan?"
   - "How do spirit guides help us in our mission?"
-related_messages: []
+related_messages:
+  - 2016-04-27-af-alec-gaunt
 audio_url: ""
 canonical_url: "https://divinelovesanctuary.com/after-all-your-preparations-it-is-time-to-step-forward/"
 notes: ""

@@ -69,7 +69,10 @@
   within it that are dry and inactive... Within each of these chambers are
   seeds," germinating as the Love reaches them, each soul unique as a
   snowflake, and the whole a kaleidoscope whose progression "is infinite."
-  Witnesses. 2015-10-12-af-augustine, the expansion without end, "This
+  Witnesses.
+  2015-06-08-af-joseph, the Love waking what the soul can do, "all of these
+  potentials and capacities and gifts are enlivened";
+  2015-10-12-af-augustine, the expansion without end, "This
   awareness, this consciousness goes on for all eternity";
   2015-03-27-af-peter, knowing God that can only be lived, "these things
   cannot be described, but experienced from that deep place from within you";

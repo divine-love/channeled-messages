@@ -9,7 +9,7 @@ location:
   city: Gibsons
   region: BC
   country: Canada
-message_type: ["Teaching"]
+message_type: ["Guidance"]
 description: >
   Alec Gaunt encourages his friends to be strong in the face of worldly
   conditions created by humanity's departure from God's Laws of Love, urging them
@@ -20,6 +20,7 @@ description: >
 primary_subjects: "Surrender & Trust in God"
 secondary_subjects:
   - "Surrender to God's Will"
+  - "Free Will & Human Error"
 people: []
 spirits: []
 keywords: ["God's Will", "free will", "surrender", "trust", "prayer", "fear", "ignorance", "channel of Love", "Divine Path", "light", "harmony", "angels", "choice", "obstructions"]
@@ -33,7 +34,9 @@ questions:
   - "Will God's Will always prevail over human will?"
   - "How do I find peace when the world is full of darkness?"
   - "What does it mean to enact God's Will on Earth?"
-related_messages: []
+related_messages:
+  - 2015-06-12-af-faith-nyquist
+  - 2016-03-13-af-faith-nyquist
 audio_url: ""
 canonical_url: "https://divinelovesanctuary.com/understand-follow-will-god/"
 notes: ""

@@ -9,7 +9,11 @@
   within... Whether that soul be in poverty and deprivation or in great
   wealth, there is need for healing," to the necessity of inner healing and
   the choice of road by which it comes.
-  Elaborations. 2015-10-12-af-augustine maps the fork onto the two minds, the
+  Elaborations.
+  2015-06-08-af-joseph gives the reason the natural road cannot reach a full
+  knowing of God: to know Him in this way "you must have this essence within
+  you," and it comes only by asking;
+  2015-10-12-af-augustine maps the fork onto the two minds, the
   natural path perfecting the mind already held, "they seek perfection of the
   material mind which, in essence, is the spiritual mind," the Divine path
   growing the other, and sets the comprehension ceiling, "those upon the

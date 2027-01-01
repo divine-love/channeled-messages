@@ -44,7 +44,10 @@
   reflexive responses towards you," and states the non-reciprocation rule, "Do
   not react in the way of anger to anger, judgment to judgment, fear to
   fear."
-  What lies beneath the impulse. 2018-06-26-af-matthew finds the hurt
+  What lies beneath the impulse.
+  2015-05-19-af-andrew finds the differences in the mind and not in the soul,
+  where "there are no barriers, there is only Love and acceptance";
+  2018-06-26-af-matthew finds the hurt
   underneath, "Beyond these feelings often lies a very deep feeling of being
   unloved and unrecognized in the world," with a daily test whose pass mark is
   recognizable: facing someone who has stirred the old feelings again and
@@ -95,6 +98,8 @@
   2015-05-27-af-confucius, judging let go for the sake of those who come,
   "seek the higher road, the road to harmony and loving embrace with each and
   every soul";
+  2015-06-12-af-faith-nyquist, compassion for someone who is failing in his
+  work, "Do not judge and condemn, but have compassion and Love";
   2015-06-15-af-faith-nyquist, judging others'
   behaviour as what diverts "the flow of God's Love";
   2016-01-04-af-confucius, judgment let fall before what repels, "that which

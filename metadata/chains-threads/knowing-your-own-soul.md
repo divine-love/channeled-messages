@@ -88,7 +88,10 @@
   you are able to know God... There is no other sure way to do this, my
   beloveds. There is no other way to at-onement with God," held at witness
   under the scope test because the claim is a clause inside a message arguing
-  purpose; 2016-03-29-af-james gives the value claim, "To know your souls, to
+  purpose;
+  2015-09-07-af-augustine, coming to know oneself and God together, "the
+  dawning of your true selves to yourselves";
+  2016-03-29-af-james gives the value claim, "To know your souls, to
   know who you truly are is the greatest of gifts to yourself";
   2016-09-16-af-john-the-beloved lists the knowing as a requirement inside a
   commission, "to truly know your souls, to truly know God's Soul," set among

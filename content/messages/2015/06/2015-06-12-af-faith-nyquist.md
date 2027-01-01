@@ -38,9 +38,7 @@ questions:
   - "What does the Bible mean when it says God's ways are not our ways?"
   - "How do I stay at peace when I cannot control the outcome of something important to me?"
 related_messages:
-  - 2015-03-24-af-augustine
-  - 2015-09-27-af-faith-nyquist
-  - 2015-12-14-af-faith-nyquist
+  - 2015-06-12-af-alec-gaunt
   - 2017-09-23-af-faith-nyquist
 audio_url: ""
 canonical_url: ""
@@ -54,7 +52,7 @@ collections: []
 door: >
   A closed door is not the end of God's plan. Keep loving, and leave the
   outcome with Him.
-last_edited: 2026-12-28
+last_edited: 2026-12-31
 ---
 
 So I see you have hit another roadblock and you are surprised with what has transpired, but I tell you, you will be surprised at the outcomes of what has transpired. Do not give up hope or your desire to be a channel of light in that place. For God's Will is and will manifest there. And it is true that the present minister has very little to give towards this outcome and this light. Of all that have gone before him, he is the least of them and it saddens us in spirit to see him supported as he is in a hollow ministry, with no true purpose, without God's guidance and Touch. And yet here before you sits a man with great desire to do God's Will and be a channel of His Love in this place.
