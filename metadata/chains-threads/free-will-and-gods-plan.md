@@ -122,6 +122,8 @@
   2015-06-12-af-faith-nyquist, God's plan going on when people block it, "even
   through the maze and forest of these human conditions God will work and
   bring His Will and purpose";
+  2015-06-14-af-augustine, the soul that sees better choosing better, "you are
+  able to choose wisely with this greater perception and soul knowing";
   2015-08-20-af-keea-atta-kem, God's Will known in the soul, "the
   only way you can know God's Will is to be centred within your soul";
   2016-04-12-af-moses, the plan needing people who need not

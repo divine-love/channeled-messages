@@ -15,6 +15,8 @@
   Witnesses. 2015-01-05-af-andrew, "accept with joy that God is changing you";
   2015-05-27-af-alec-gaunt, "the more you resist the change within you and the
   change all about you, the more difficult it will be for you";
+  2015-06-14-af-augustine, "Life is always changing," and it is for the seeker
+  "to accept the opportunities which lay before you";
   2015-12-14-af-faith-nyquist, what to do with what holds back, "give that
   which holds you back to God"; 2016-09-02-af-confucius, "Do not resist this
   change within you, that which compels you to move forward";

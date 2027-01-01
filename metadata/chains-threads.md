@@ -250,11 +250,25 @@ roster files are read in at this point.
 Candidate threads: arguments seen in the messages but not yet built into a
 chain. A candidate is minted when a message develops its argument rather than
 only stating it.
+- `a-circle-teaches-spirits-too`, when people pray together for God's Love,
+  spirits come to watch and to learn, so a circle helps souls on both sides of
+  life. Seen: 2015-06-13-af-confucius, who asks the seekers to be "a teaching
+  vehicle for all those spirits who watch you"; 2016-11-28-af-seretta-kem, the
+  ancestors of those prayed for "observing and being taught the way of God's
+  Love"; 2018-11-05-af-andrew, "some who seek to learn and to grow in love and
+  who pray with you." Fenced from `prayer-changes-world-conditions`, which is
+  what prayer sends out, and from `bell-toll-instrumentality`, which is the
+  light one person carries. Mint when a message develops what the spirits
+  receive and why.
 - `channel-of-love-in-the-material`, being a channel of Love is not limited to
   overtly spiritual acts: ordinary material work (cleaning, fixing, preparing
   a place) done in love carries out God's Will just as fully and becomes a
   blessing. What matters is the love, attitude, and intention brought to the
-  task, not whether the task looks "spiritual." Seen: 2016-03-12-af-james;
+  task, not whether the task looks "spiritual." Seen:
+  2015-06-21-af-goldie, of a talk about garden bugs, "Whatever the theme and
+  the place and the words, there is still an opportunity to be a channel of
+  light in the world";
+  2016-03-12-af-james;
   2016-03-16-af-jesus ("It matters not the task, my beloveds, but the love
   that goes into that task"), where it opens a commissioning into service;
   2016-06-27-af-faith-nyquist (intention as the criterion);
@@ -318,7 +332,12 @@ only stating it.
   2017-12-18-af-martin-luther, "You
   will receive all the assistance that you require if asked." Earnest prayer for the Love brings an
   angel close, one God assigns to each earnest soul and present when it prays,
-  not necessarily at other times: 2016-05-30-af-augustine, "when you earnestly
+  not necessarily at other times:
+  2015-06-13-af-confucius, "each one an angel to assist you in your prayers
+  this night"; 2015-06-14-af-augustine, going on in prayer, "this ensures that
+  His angels will always surround you"; 2015-06-14-af-jesus, "as you pray and
+  long, so shall the angels accompany you and pray with you";
+  2016-05-30-af-augustine, "when you earnestly
   long for the Father's Love and so you bring the angels close";
   2016-10-26-af-augustine, "as you are earnest and pray for this opening of
   Love"; 2016-12-28-af-alec-gaunt, "your angel friends will gather around
@@ -364,7 +383,13 @@ only stating it.
   eternity";
   2015-06-08-af-joseph, "we walk with you on your journey and show you the way
   that is the Divine Path"; 2015-06-12-af-alec-gaunt, "I will continue to
-  shepherd you upon the road and watch over you"; 2015-09-07-af-augustine, "we
+  shepherd you upon the road and watch over you";
+  2015-06-12-af-moses, "you walk with God and His angels always";
+  2015-06-21-af-goldie, "Your friend Goldie is with you often";
+  2015-06-24-af-augustine, "we shall walk with you, as we venture upon this
+  road for all eternity"; 2015-06-29-af-alec-gaunt, "your friend Alec is ever
+  by your side and prays with you";
+  2015-09-07-af-augustine, "we
   will walk with you, for we too have taken this road and know it well";
   2016-01-04-af-confucius, "aware that you are surrounded by the angels";
   2016-04-27-af-alec-gaunt, "I am with you and will be with you through any
@@ -545,7 +570,10 @@ only stating it.
   from `earth-changes` (the planet's cleansing) and from
   `earth-conditions-and-prayer` (the darkness met by prayer).
   2015-05-27-af-goldie, a garden message, is a joy blessing and only adjacent;
-  2016-09-13-af-goldie carries the image without the argument. Mint when a
+  2016-09-13-af-goldie carries the image without the argument.
+  2015-06-29-af-alec-gaunt has the ground give energies and blessings to a man
+  in his garden, rather than draw the hurt out of him.
+  Mint when a
   message says how the healing works.
 - `faith-of-the-soul`, faith is a knowing of the soul, not a belief of the
   mind: it is formed by the soul's own experience of God's Love, grows as the
@@ -573,7 +601,10 @@ only stating it.
   `two-paths`). Seen: 2016-09-08-af-jesus, which puts it as a formal question
   with two named alternatives, "Every soul must face this choice: Shall I be
   with God and come to know His Will and act upon this knowledge or Shall I
-  join the human condition and turn away?" 2016-07-10-af-augustine comes
+  join the human condition and turn away?"
+  2015-06-29-af-alec-gaunt says "There are two choices for humanity," without
+  saying what the two are, so it is not the minting case.
+  2016-07-10-af-augustine comes
   close to these words, "Do they serve God or do they serve the great power
   that humanity has accumulated," but as one question, and he goes on to two
   roads that both lead somewhere, so it is not the minting case.
@@ -622,6 +653,9 @@ only stating it.
   into our hearts," and "fell from grace quickly," regaining only long
   afterwards "our previous exalted state within the Sixth Sphere or natural
   Heavens." The Divine side is told to praying seekers as a promise:
+  2015-06-13-af-confucius, the Love that will "change you irrevocably and for
+  all eternity"; 2015-06-14-af-augustine, "You cannot go astray when you are
+  within this light," said of a soul that stays in the light;
   2015-11-02-af-seretta-kem, which comes nearest to a threshold by tying it to
   the strength of the touch, "when this touch is powerful within you, you
   cannot turn back"; 2015-12-14-af-faith-nyquist, "you cannot turn back,
@@ -960,6 +994,8 @@ only stating it.
   limit on what they can receive from God. Seen:
   2015-06-01-af-jesus, which says the worth without the gate, "know that you
   are truly loved, that you are worthy of His Love";
+  2015-06-14-af-jesus, which asks the seekers to "accept who you truly are and
+  how truly loved you are," also without the gate;
   2016-10-26-af-augustine, in a
   clause, "each and every one of you is worthy, is precious and beautiful.
   Each one of you is able to receive this gift as long as you allow this
@@ -1019,6 +1055,9 @@ Recurring observations recorded but not penned as candidate threads.
   beloveds. There is no distance between you."
   2015-05-11-af-alec-gaunt says nearly the same of those who travel and those
   who stay at home, "as one steps forward, you all step forward."
+  2015-06-13-af-confucius has people joined to the circle touched by its
+  prayers even when they are not praying, "Even when they are going about
+  their business on Earth, they are affected."
   2017-02-12-af-augustine gives
   the mechanism strand by strand: a strand formed by "this love, this
   connection, this soul recognition" between two people, reinforced by

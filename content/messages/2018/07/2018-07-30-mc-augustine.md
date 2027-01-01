@@ -41,6 +41,7 @@ questions:
   - "How does soul growth change the way I relate to other people?"
   - "What is the difference between soul awareness and mental awareness?"
 related_messages:
+  - 2015-06-24-af-augustine
   - 2015-12-27-af-augustine
   - 2016-01-04-af-confucius
 audio_url: ""

@@ -50,6 +50,8 @@
   step is to truly love yourselves";
   2015-05-18-af-augustine-2, seeing one's own gift as what leads "to love
   yourselves more fully," and then to seeing the beauty in others;
+  2015-06-29-af-alec-gaunt, loving oneself first, "and in so doing you will
+  love all those in the world";
   2016-08-26-af-brother-mandus, "when you
   love yourself completely you cannot but love all in this way";
   2017-06-15-af-augustine, "For a soul that truly loves itself and is embedded

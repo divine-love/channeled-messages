@@ -61,7 +61,11 @@
   it can live in the soul without the person knowing it. When many pray hard
   and nothing happens, a part of the person does not want the same thing,
   "Desire is not altogether in unison."
-  Witnesses, the offer side of the same law. 2016-08-26-af-augustine, the
+  Witnesses, the offer side of the same law.
+  2015-06-21-af-augustine, why crying out for the pain to go is not enough,
+  "God cannot take from a soul their pain unless they receive His gift of
+  Love, unless they are willing to change their ways";
+  2016-08-26-af-augustine, the
   non-coercion stated as invitation, "God does not command you to love Him but
   God beseeches you to know His Love. It is your choice";
   2016-09-10-af-augustine, the same spirit stating it again, recorded so the

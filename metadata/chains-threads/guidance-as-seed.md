@@ -28,7 +28,10 @@
   it, "One must listen and yearn to know. It does not shout, it is not
   insistent, but it is pure," so the seeker must "make time," "to be with
   God, to perk up your ears," and it "comes more readily" as they grow.
-  Witnesses. 2015-08-20-af-keea-atta-kem names the quiet of it, "His still
+  Witnesses.
+  2015-06-24-af-confucius has God speak quietly to the one who prays, "the
+  Heavenly Father speaks to you in that still voice."
+  2015-08-20-af-keea-atta-kem names the quiet of it, "His still
   voice guiding you."
   2016-09-02-af-confucius carries the instruction to act, "Listen
   to the desire of your soul. Listen to that truth that beats within you, each

@@ -33,7 +33,6 @@ questions:
   - "How long does the healing of the soul take?"
   - "How do I keep faith when pain and heartache are still present?"
 related_messages:
-  - 2015-06-13-af-confucius
   - 2015-11-28-af-seretta-kem
   - 2016-04-19-af-augustine
 audio_url: ""

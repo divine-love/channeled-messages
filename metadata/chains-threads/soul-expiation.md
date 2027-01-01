@@ -12,7 +12,17 @@
   Elaborations. 2015-03-29-af-seretta-kem states the ratio, that more Love
   means more visibility of what is wrong, "As more Love flows into your soul,
   it brings to your consciousness a greater awareness of that which is not in
-  harmony with this Love"; 2016-02-29-af-confucius reads the painful welling
+  harmony with this Love";
+  2015-06-21-af-augustine shows what holding on to a hurt does, with the
+  picture of a bruised apple: when a person "nurtures this bruise and holds
+  dear this pain," then "the bruise within the apple spreads," while praying
+  for the Love brings "more life and healing to who you are";
+  2015-06-29-af-alec-gaunt tells how a hurt is let go, step by step: ask God,
+  "take that long look, that hard look, that necessary look," "go with it,
+  release it, and allow God to heal you," "do not draw it back within
+  yourself," and then keep watch over the mind, so that it "does not return to
+  these old patterns";
+  2016-02-29-af-confucius reads the painful welling
   up as the cleansing itself rather than a setback; 2016-02-29-af-luke names
   the internal target, "the accumulation and detritus of a life," though that
   message's spine is the external earth-conditions argument;
@@ -106,6 +116,9 @@
   the confusion coming from the mind, which feels the change "and casts about
   seeking for reasons which it does not truly understand," while the soul
   "allows this expiation to happen."
+  2015-06-12-af-moses recasts the old things a person clings to as no longer
+  who they are, "This is not the real you, my beloveds, this is the old you,"
+  so that letting them go takes nothing away from the person.
   2016-03-17-af-alec-gaunt recasts the felt slowness: even when the mind
   cannot reach soul-awareness, "this does not mean that your soul is dormant
   or not growing, or that the encrustations are not falling away."

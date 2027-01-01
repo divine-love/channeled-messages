@@ -34,6 +34,7 @@ questions:
   - "How do I know when I am getting closer to expressing my true purpose?"
   - "Is my purpose something I can figure out with my mind or does it reveal itself through the soul?"
 related_messages:
+  - 2015-06-24-af-confucius
   - 2015-11-30-af-augustine
   - 2016-10-15-af-confucius
   - 2017-09-22-af-augustine

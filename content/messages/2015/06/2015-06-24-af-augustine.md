@@ -42,9 +42,11 @@ questions:
   - "What does it mean to walk with God for all eternity?"
 related_messages:
   - 2015-05-18-af-augustine
+  - 2016-03-31-af-judas
   - 2016-07-10-af-augustine
   - 2016-11-21-af-confucius
   - 2018-07-30-mc-augustine
+  - 2018-10-16-af-seretta-kem
 audio_url: ""
 canonical_url: ""
 notes: ""
@@ -53,9 +55,10 @@ language: en
 excerpt: >
   …the soul is made in the image of the Creator, and the Divine Love is the
   Essence of the Creator. So the image becomes the substance with this blessing…
-collections: ["Mind & Soul", "The Saints & Apostles Speak"]
+collections: ["Mind & Soul", "Prism of the Soul", "The Saints & Apostles Speak"]
 door: >
-  The soul is made in the image of the Creator and the Divine Love is the Essence of the Creator. So the image becomes the substance with this blessing
+  The soul is made in God's likeness. His Love is what brings the likeness to
+  life.
 last_edited: 2026-12-31
 ---
 

@@ -33,6 +33,7 @@ questions:
   - "How does coming together in fellowship increase the light?"
   - "How do I pray for those who will gather with me?"
 related_messages:
+  - 2015-06-14-af-augustine
   - 2016-03-30-af-alec-gaunt
 audio_url: ""
 canonical_url: "https://divinelovesanctuary.com/guidance-concerning-the-upcoming-retreat-embrace-all-who-are-coming/"
@@ -44,7 +45,7 @@ excerpt: >
 door: >
   Every soul who comes to you is sent. Receive them accordingly.
 collections: ["The Saints & Apostles Speak"]
-last_edited: 2026-12-28
+last_edited: 2026-12-31
 ---
 
 It is your teacher, Augustine. May your souls open wide to the great inflowing of our Father's Divine Essence, the benediction of His Touch within you which will bring great change and transformation within your souls and lead you upon a path of light and enlightenment that shall carry you far and beyond and into the flow of all eternity. This Love, this path, this light shall carry you and show you the way to all that your souls desire, to all truth and all Love and all being that is in the grace of God.

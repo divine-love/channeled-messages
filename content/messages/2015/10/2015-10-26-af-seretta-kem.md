@@ -37,6 +37,7 @@ questions:
   - "What unseen service do we perform when we pray for Divine Love?"
   - "How does our light in prayer attract spirits from darker spheres?"
 related_messages:
+  - 2015-06-13-af-confucius
   - 2015-08-24-af-seretta-kem
   - 2015-08-31-af-seretta-kem
   - 2017-05-19-af-laila

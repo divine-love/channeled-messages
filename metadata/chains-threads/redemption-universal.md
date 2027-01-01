@@ -42,7 +42,11 @@
   not that no soul is beyond reach but that every soul in fact arrives.
   Whether it should be demoted to witness is a judgment call for build; it
   states the claim in doctrinal form, which is an argument for keeping it.
-  Witnesses. 2016-04-12-af-moses, error delaying but not preventing arrival,
+  Witnesses.
+  2015-06-13-af-confucius, the Love given to anyone who asks, "even to the
+  very lowest it is given"; 2015-06-21-af-augustine, every soul reached in the
+  end, "in time God will touch every soul, restore that soul to purity";
+  2016-04-12-af-moses, error delaying but not preventing arrival,
   "though they have been shown a false path, and possibly will walk a
   circuitous route to truth, they will come to God in time";
   2016-09-10-af-augustine, the universality claim asserted without the

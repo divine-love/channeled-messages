@@ -35,7 +35,12 @@
   are superior," and adds what judging costs the work, that judgment shown in
   front of others means "you empower the minds of others to reject you and to
   reject the message that you give."
-  From the judged side. 2016-07-04-af-jesus locates the injury in the seeker's
+  From the judged side.
+  2015-06-21-af-augustine gives a reason from the seeker's own life: those who
+  hurt others "are acting from these hurtful places," and since each seeker
+  knows how slow healing is, "Each of you has experienced this process," they
+  "cannot expect others" to change "so readily and quickly";
+  2016-07-04-af-jesus locates the injury in the seeker's
   own consent, "It is only when you allow the criticism of others... to bruise
   you... that you allow negativity to enter into your being," with his own
   experience of ridicule attached; 2016-09-15-af-augustine diagnoses the

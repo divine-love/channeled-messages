@@ -22,6 +22,9 @@
   Witnesses.
   2015-05-18-af-andrew, joy as the sign that a piece of God's plan has been
   found, "do you not feel that joy within you, that rightness";
+  2015-06-21-af-goldie, a light, glad feeling as a sign, "When you feel a
+  lightness in your step and a joy in your heart I am with you and God is with
+  you";
   2016-09-02-af-andrew, peace as God's own mark, "when you feel
   this great and deep peace you know that God has touched you... for His mark
   is the peace that passes all understanding"; 2017-07-16-af-goldie, the

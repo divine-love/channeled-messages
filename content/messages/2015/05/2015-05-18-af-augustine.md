@@ -40,6 +40,7 @@ questions:
 related_messages:
   - 2015-05-18-af-andrew
   - 2015-05-18-af-augustine-2
+  - 2015-06-24-af-augustine
   - 2015-08-20-af-keea-atta-kem
   - 2016-08-26-af-augustine
 audio_url: ""

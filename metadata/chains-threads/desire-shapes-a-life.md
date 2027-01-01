@@ -22,7 +22,11 @@
   and harmony." It also shows the other side, the mind carrying the soul
   "into many experiences and conditions that are not necessarily in harmony
   with the desire of the soul."
-  Witnesses. 2016-04-14-af-john-the-beloved, the desire put as intention,
+  Witnesses.
+  2015-06-21-af-augustine, how soon a soul is healed resting on what it wants,
+  "dependent upon the desire of the soul, and the effort of the soul, and the
+  choice of the soul";
+  2016-04-14-af-john-the-beloved, the desire put as intention,
   seeking the highest as "a powerful intention" that "draws the angels to
   you," with the intentions of the soul and of the mind not yet "in
   harmony"; 2016-07-10-af-augustine, what a person wants deciding what

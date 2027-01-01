@@ -41,6 +41,7 @@ questions:
   - "Why do I need to heal myself before I can help others?"
   - "Why does my mind feel behind what my soul knows?"
 related_messages:
+  - 2015-06-21-af-augustine
   - 2016-12-08-af-confucius
   - 2017-01-23-af-alec-gaunt
   - 2017-09-18-af-seretta-kem

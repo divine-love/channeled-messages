@@ -47,6 +47,11 @@
   are marshalling the resources required to begin this work";
   2015-06-01-af-augustine, work that goes easily as a sign that God is in it,
   "A sure sign that this is God's Will";
+  2015-06-12-af-moses, the people a seeker loves looked after while the seeker
+  serves, "God will care for those you love, my beloveds, as you embark upon
+  your journeys"; 2015-06-29-af-alec-gaunt, what the work needs waiting to be
+  given, "God is waiting to give you what you require to do this work," with
+  "The only thing that stands in the way is yourselves";
   2015-06-29-af-confucius, provision
   promised to those who release their attachments to serve, "all you require
   will be provided... and you will not feel as if you are sacrificing and

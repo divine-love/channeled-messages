@@ -45,7 +45,13 @@
   sensitive, and new. You must nurture these parts, protect them, love them,"
   and says what they give, authority to "your perceptions and what you speak
   of."
-  Elaborations, which road opens them and how far. 2016-10-16-af-augustine
+  Elaborations, which road opens them and how far.
+  2015-06-24-af-augustine gives the reason the Love can wake them: the soul is
+  "made in the image of the Creator" and the Love is the Creator's Essence,
+  "So the image becomes the substance with this blessing," bringing
+  "attributes and abilities that could not be manifested without this gift of
+  Love";
+  2016-10-16-af-augustine
   removes the ceiling, the Celestial spirits themselves still growing, "we too
   are upon a journey of understanding just as you are but we are a little
   further ahead than you"; 2017-01-04-af-james gates the knowing of truth to
@@ -70,12 +76,15 @@
   seeds," germinating as the Love reaches them, each soul unique as a
   snowflake, and the whole a kaleidoscope whose progression "is infinite."
   Witnesses.
-  2015-06-08-af-joseph, the Love waking what the soul can do, "all of these
-  potentials and capacities and gifts are enlivened";
-  2015-10-12-af-augustine, the expansion without end, "This
-  awareness, this consciousness goes on for all eternity";
   2015-03-27-af-peter, knowing God that can only be lived, "these things
   cannot be described, but experienced from that deep place from within you";
+  2015-06-08-af-joseph, the Love waking what the soul can do, "all of these
+  potentials and capacities and gifts are enlivened";
+  2015-06-14-af-augustine, the soul's sight growing clearer with the Love, so
+  that the chances God gives "become clearer in your perceptions and your
+  understanding";
+  2015-10-12-af-augustine, the expansion without end, "This
+  awareness, this consciousness goes on for all eternity";
   2016-01-04-af-confucius, the faculties waiting to rise into awareness, "the
   mind of your soul, the vision of your soul, the wisdom of your soul and all
   the faculties which lay within bursting to come forth into your

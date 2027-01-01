@@ -84,6 +84,7 @@
   Witnesses. 2015-01-05-af-andrew has the cleansing lead to both knowings at
   once, "You will know God," and "you will know how very loved you are, how
   very precious and beautiful and glorious is your wondrous soul and being";
+  2015-06-24-af-augustine, "seek to know your souls, who you truly are";
   2015-08-17-af-peter gives the exclusive form, "knowing your souls
   you are able to know God... There is no other sure way to do this, my
   beloveds. There is no other way to at-onement with God," held at witness

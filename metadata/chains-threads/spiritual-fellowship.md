@@ -105,7 +105,13 @@
   both ways, "as you gift others with this you will inspire them to gift you
   with their insights and their love";
   2015-05-19-af-andrew, friends who walk one path in their own ways, "Accept
-  what you have to offer one another"; 2015-12-14-af-faith-nyquist, "being
+  what you have to offer one another";
+  2015-06-13-af-confucius, a fellowship that "brings within it great support
+  and a sharing of your struggles"; 2015-06-14-af-augustine, fellowship as a
+  gift that others go without, "many are not and long for what you have
+  experienced"; 2015-06-29-af-alec-gaunt, sharing as a needed part of the
+  work, "to share with one another your innermost dreams and thoughts";
+  2015-12-14-af-faith-nyquist, "being
   together in prayer, can bring such comfort and peace, joy and fellowship";
   2016-01-04-af-confucius, the circle's wish to grow kept under its purpose,
   "do not neglect the very foundation of why you are there, my beloveds. You

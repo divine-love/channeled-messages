@@ -21,7 +21,13 @@
   great purpose becomes a very powerful part of your motivations"; and the
   mind subordinated at the end, "clarity and surety, so powerful that even
   your minds will not contradict what you know within your souls."
-  Elaborations. 2016-03-29-af-james has the gifts already inherent in the soul
+  Elaborations.
+  2015-06-24-af-confucius says how a person comes to know the purpose, by
+  coming close to God and listening, "the Heavenly Father speaks to you in
+  that still voice as you seek Him in your prayers, and your quietness, and
+  your longings," with the gift "waiting for your acknowledgement and your
+  understanding";
+  2016-03-29-af-james has the gifts already inherent in the soul
   lit up and drawn out by the Love, "to know who you truly are is the greatest
   of gifts to yourself and the greatest gift of all is God's Love which
   ignites further aspects of your identity with the gifts inherent within your
@@ -71,6 +77,8 @@
   Witnesses, knowing arriving through growth.
   2015-05-18-af-augustine-2, "each soul has something unique to give to the
   world. Now is the time to discover that gift";
+  2015-06-24-af-augustine, the gifts in each soul waiting to come out, "to
+  discover what lies within you, eager to be expressed in the world";
   2015-09-21-af-mary has each soul
   carry a unique purpose and light, the gifts awaiting the transformation of
   consciousness into soul awareness, with God's Love flushing away whatever
@@ -203,7 +211,8 @@
   argument as written excludes. He adds two facets the argument as written
   does not name: prayer as the active instrument of discovery, "to put a
   prayer to your Heavenly Father, to know what you are meant to do in this
-  world," where the other members have the purpose surfacing unasked; and the
+  world," a step 2015-06-24-af-confucius gives too, while
+  2019-01-29-af-augustine has the purpose surface unasked; and the
   purpose directed outward, a task "to work on behalf of mankind," where the
   thread otherwise treats it as self-realization. Separately, the statements
   from the Frankfurt gathering do not bear on the Foundation choice: each

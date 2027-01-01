@@ -70,6 +70,11 @@
   stands in the Foundation section;
   2015-05-11-af-alec-gaunt, growth that feels slow and is not, "In the course
   of eternity it is very quick";
+  2015-06-14-af-augustine, "Incrementally you become in alignment and in
+  harmony with God's Will"; 2015-06-21-af-augustine, healing that is slow and
+  sure, "It is an incremental, but steady restoration from darkness to light";
+  2015-06-29-af-alec-gaunt, the letting go as it really comes, "it is
+  incremental, it is sporadic";
   2016-01-04-af-confucius, "you will not fully step into this awareness
   immediately";
   2016-04-02-af-jesus, "This comes gradually";

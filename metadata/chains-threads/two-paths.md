@@ -98,7 +98,11 @@
   the sixth-sphere ceiling; and the close on the open invitation.
   Witnesses. 2014-10-11-af-confucius, the two loves told apart by how each
   comes, natural love at birth and the Divine Love "a gift given to the souls
-  who ask the Father with desire to receive it"; 2015-10-26-af-aman, placing himself on the Divine road and naming
+  who ask the Father with desire to receive it";
+  2015-06-21-af-augustine, the two roads named, "the path that is natural or
+  the path that is Divine," and the Love taking the soul past purity, "to a
+  place that is at one with Him";
+  2015-10-26-af-aman, placing himself on the Divine road and naming
   what it opens; 2016-04-12-af-moses, both loves counting toward progression;
   2016-05-02-af-mary, the Love over-riding the Law of Compensation, given in
   the same circle as the Capstone;

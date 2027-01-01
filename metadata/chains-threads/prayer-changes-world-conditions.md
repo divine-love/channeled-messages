@@ -55,6 +55,9 @@
   clear away any obstacles within their path"; 2015-05-11-af-alec-gaunt,
   prayer reaching people far away through the love between them, "great
   benefits go to them, prayers are answered";
+  2015-06-13-af-confucius, the light of a circle carried to strangers, used by
+  the angels "to bring spiritual sustenance to many in the world whom you will
+  never know";
   2015-06-21-af-martin-luther sets sincere prayer above every human
   obstruction, "this power can indeed change the conditions of this world";
   2015-10-26-af-faith-nyquist gives prayer as the thing to do instead of

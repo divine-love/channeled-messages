@@ -99,6 +99,8 @@
   come";
   2015-05-27-af-alec-gaunt, the getting ready brought to its moment, "now you
   come to a great crossroads, a time of reckoning";
+  2015-06-29-af-alec-gaunt, the seekers asked "to prepare yourselves," with a
+  place that "will provide shelter for many";
   2015-10-26-af-faith-nyquist, guidance given ahead of the work, "in subtle,
   yet powerful ways to help you along your path and the work that awaits you";
   2015-12-14-af-faith-nyquist, the shift within as the getting ready, "this is

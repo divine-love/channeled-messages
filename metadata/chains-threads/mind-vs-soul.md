@@ -268,6 +268,8 @@
   with God"; and
   2019-01-21-af-augustine, the succession stated as humanity's next step, the
   same claim as 2016-08-31-af-martin-luther. How the soul knows:
+  2015-06-24-af-augustine, the Love as a truth "not readily understood by the
+  mind but fully understood by the soul";
   2016-09-02-af-augustine, the ineffability claim;
   2016-10-26-af-augustine, the soul as the image of God offered as the reason
   the recognition faculty sits there; 2016-11-29-af-andrew, seeing and knowing

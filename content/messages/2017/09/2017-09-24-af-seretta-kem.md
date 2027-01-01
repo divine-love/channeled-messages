@@ -45,6 +45,7 @@ questions:
   - "What is my birthright as a child of God?"
   - "What does the Bible mean by putting off the old self?"
 related_messages:
+  - 2015-06-12-af-moses
   - 2017-08-06-af-seretta-kem
   - 2017-09-17-af-seretta-kem
   - 2017-10-25-af-seretta-kem

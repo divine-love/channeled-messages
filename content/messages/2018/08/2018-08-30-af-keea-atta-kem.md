@@ -43,6 +43,7 @@ questions:
   - "How does praying together multiply the benefits beyond what one person can do alone?"
   - "What role do angels play in a prayer circle?"
 related_messages:
+  - 2015-06-13-af-confucius
   - 2015-08-22-af-confucius
   - 2015-10-26-af-seretta-kem
   - 2015-11-28-af-seretta-kem
