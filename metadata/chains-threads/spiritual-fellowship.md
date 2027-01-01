@@ -180,11 +180,16 @@
   circle is for people who are lost, "an oasis of light and comfort, healing
   and peace"; 2015-11-02-af-seretta-kem, what brings a circle together, "a
   pull within your souls which drew you together";
+  2015-11-28-af-alec-gaunt, "to share with one another in loving ways";
+  2015-11-28-af-jesus, a circle as "this oasis of light," where people meet
+  "so that you may truly feel His Touch together";
   2015-12-14-af-faith-nyquist, "being
   together in prayer, can bring such comfort and peace, joy and fellowship";
   2016-01-04-af-confucius, the circle's wish to grow kept under its purpose,
   "do not neglect the very foundation of why you are there, my beloveds. You
   are not here to please others, you are here to please God";
+  2016-03-12-af-james, people who "work together because you love one
+  another";
   2016-03-16-af-jesus gives what binds a circle as shared longing
   rather than shared belief, "in your small circle you each long for God...
   and this desire that you share amongst you, my brethren, makes for a

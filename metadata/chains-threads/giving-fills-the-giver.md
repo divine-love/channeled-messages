@@ -33,6 +33,8 @@
   2015-08-28-af-jesus, "give abundantly and God will give to you";
   2015-09-21-af-andrew, love sent to others blessing both, "you are blessed
   and they are blessed";
+  2016-03-12-af-james, "all that is done in love brings a blessing to you,"
+  and to the ones it is done for;
   2017-02-23-af-andrew, "You receive as you give.
   You are loved as you love"; 2017-05-21-af-aekarius, giving that does not use
   a person up, "without feeling that you have been drained";

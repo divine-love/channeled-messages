@@ -21,9 +21,9 @@ primary_subjects: "Being a Channel of Love"
 secondary_subjects:
   - "Unique Soul Gifts"
   - "Walking the Divine Path"
-  - "Divine Plan & Timing"
   - "Circle of Light & Prayer Circles"
-people: ["Barbara"]
+  - "Darkness vs Light"
+people: ["Barbara Davies"]
 spirits: []
 keywords: ["warriors of light", "light", "service", "gifts", "integrity", "love in action", "darkness", "lost souls", "Great White Spirit", "example"]
 questions:
@@ -35,7 +35,9 @@ questions:
   - "What does it mean to walk with integrity on the spiritual path?"
   - "How does one person's light help stop the tide of darkness in the world?"
   - "How does aligning with God's Love transform the effect of everything I do?"
-related_messages: []
+related_messages:
+  - 2015-11-26-af-simon
+  - 2016-12-02-af-white-cloud
 audio_url: ""
 canonical_url: ""
 notes: ""
@@ -45,12 +47,12 @@ excerpt: >
   Words do not do this; Love does this. You must love and put love into
   everything.
 door: >
-  Not words. Not arguments. A life so full of love that souls shift simply by standing near you.
-collections: []
-last_edited: 2026-12-28
+  Say less today. Love more, and see who softens.
+collections: ["Service & Mission"]
+last_edited: 2027-01-01
 ---
 
-I am White Cloud and I've come to acknowledge the efforts that you have made to bring many beautiful souls into our midst both here in the flesh and in spirit. There are many beautiful spirits from many different cultures and places within the spirit realms that have been drawn here to the light seeking truth, seeking answers, and much light has been brought to this place, this refuge that has been indeed, a beacon of light for many, many years.
+I am White Cloud and I've come to acknowledge the efforts that you have made to bring many beautiful souls into our midst both here in the flesh and in spirit. There are many beautiful spirits from many different cultures and places within the spirit realms that have been drawn here to the light seeking truth, seeking answers, and much light has been brought to this place, this refuge that has been, indeed, a beacon of light for many, many years.
 
 As my beloved precious and most precious instrument, our dear Barbara, has worked many years to bring a condition - a spiritual light - to this place, her home. As I have been with her all of her life helping her, supporting her on her spiritual quest and for her dear sister who indeed does God's work for many in this world through her loving ways. And, for you, all of you, my beloveds, who in your own way bring light into the world, this world so in need of light, this world filled with lost souls who yearn for peace, who yearn for the touch of the Great White Spirit but who know not what it is they yearn for or how to receive this precious touch. You, my beloved, precious souls, must bring the message of light and peace and Love to this world, for you have been blessed mightily, and you have been given a precious prize and you walk in light. You cannot hide this light but must express it in your own unique ways in this world through all the avenues and the abilities that you have and the ones that you are not even aware that you have but exist nonetheless. You must discover all of your gifts, uncover them and have them flourish in the light of the Father's Love. You are entrusted with this; God has given you this, this journey upon this world, to bring light, to bring truth, to bring Love to your fellow man.
 

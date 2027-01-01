@@ -357,7 +357,7 @@ CHAIN_GROUPS = [
         "opposition-to-the-light-worker",
         "spiritual-fellowship", "portals", "a-time-apart",
         "in-the-world-not-of-it", "god-uses-you-unseen",
-        "giving-fills-the-giver"]),
+        "giving-fills-the-giver", "love-in-everyday-work"]),
     ("Truth, tradition and the world's future", [
         "who-jesus-was", "religious-error", "conduit-not-scripture",
         "conditions-of-a-people", "earth-changes", "world-in-harmony-with-gods-laws",

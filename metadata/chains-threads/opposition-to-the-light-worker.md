@@ -17,6 +17,11 @@
   put worry aside, tell them the truth "in clear and certain terms, in loving
   rebuke," see them as a "lost soul who believes he is serving God," and keep
   in mind the people the work is for.
+  2015-11-25-af-augustine says what to do when the way is blocked: do not
+  push, but "wait, continue to pray." Fear lets the dark in, "where there is
+  fear and resistance there is an opening for this negativity," and love
+  leaves nothing to fight, "who can fight and oppose those who are loving." In
+  time the angry "will let go of these conditions."
   2016-09-14-af-augustine relocates the cause inside the seeker, "When
   you allow inner reactivity, strong negative emotions to flow freely within
   you, you do indeed attract negative energies and forces to you, forces which

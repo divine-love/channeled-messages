@@ -91,6 +91,8 @@
   2015-11-02-af-john-the-beloved, the awakening that "comes in waves";
   2015-11-02-af-seretta-kem, "one step at a time, my beloveds, one step at a
   time";
+  2015-11-23-af-solomon, truth that "starts as a seed within your
+  consciousness and grows as your soul expands in Love";
   2016-01-04-af-confucius, "you will not fully step into this awareness
   immediately";
   2016-04-02-af-jesus, "This comes gradually";

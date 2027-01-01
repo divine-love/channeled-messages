@@ -90,6 +90,8 @@
   are answered and are always being answered as the angels draw close";
   2015-11-16-af-confucius, people praying together for God's Love, "this very
   act brings many blessings to this world";
+  2015-11-25-af-augustine, "the power of prayer along with the power of Love
+  can accomplish much in this world";
   2015-11-28-af-faith-nyquist, dual-logged as the `prayer-soul-longing`
   Foundation; 2015-12-21-af-peter, distance no bar, "just because you reside
   in one part of your planet does not mean that through your collective

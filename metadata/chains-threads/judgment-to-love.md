@@ -123,6 +123,8 @@
   embracing";
   2015-10-12-af-john-the-beloved, "Do not judge, do not be afraid but walk in
   peace";
+  2015-11-23-af-jesus, "loving without judgment or conditions," possible "with
+  the power of God's Love";
   2016-01-04-af-confucius, judgment let fall before what repels, "that which
   you find repulsive you must love and give love and allow your judgments to
   fall away"; 2016-02-29-af-confucius,

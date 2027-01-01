@@ -19,6 +19,10 @@
   you know, "I know what it is you long for," how you know it, "I have felt
   God's Touch within me and I know the joy of His Love," and an offer of help,
   "I will teach you to pray for this";
+  2015-11-23-af-professor-salyards says what makes people listen to a teacher:
+  the teacher's soul must first be able to see, with "deeper, greater, wider,
+  more profound vision," and then they can teach "in ways that will touch many
+  souls," for "this gives you credibility";
   2016-08-17-af-james-padgett names what holds the speaker back,
   "it is fear and it is a desire for recognition, these two opposite
   conditions which do inhibit the teaching of the Divine Love," and how to

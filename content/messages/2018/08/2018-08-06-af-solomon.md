@@ -40,6 +40,7 @@ questions:
   - "How does God deliver truth to me in His own timing?"
   - "What does the Bible mean when it says seek first the Kingdom of Heaven?"
 related_messages:
+  - 2015-11-23-af-solomon
   - 2016-07-10-af-augustine
   - 2018-06-04-af-augustine
   - 2018-07-22-af-seretta-kem
@@ -55,7 +56,7 @@ excerpt: >
 collections: ["Mind & Soul", "The Saints & Apostles Speak"]
 door: >
   Give yourself up to your faith and trust in God and all things shall be delivered unto you, all answers, all knowings, all seeings, all understanding
-last_edited: 2026-12-31
+last_edited: 2027-01-01
 ---
 
 I am Solomon and I have come to speak to you my son [name-removed], for you are in need of my guidance and indeed, I do guide you in your life.

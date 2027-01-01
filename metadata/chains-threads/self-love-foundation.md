@@ -77,6 +77,8 @@
   humanness, but most of all acknowledge your own souls";
   2015-08-16-af-jesus, what to let go of, "that lack of love that you feel
   towards yourselves. Let this go";
+  2015-11-26-af-simon, "you need not worry and fret and feel that you are
+  unworthy";
   2016-03-11-af-luke, "You
   must have compassion for yourselves and know that you are not to blame for
   your condition. You are in a way a victim of these conditions";

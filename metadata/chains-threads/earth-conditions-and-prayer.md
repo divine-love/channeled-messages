@@ -66,6 +66,9 @@
   the world to hamper you";
   2015-10-19-af-john-the-beloved, a person open to God lifted up, "He lifts
   you above the conditions of this world";
+  2015-11-28-af-confucius, a prayer to God, "free them from the shackles of
+  these earthly conditions"; 2015-11-28-af-jesus, God's Love "carrying you
+  above the conditions of this world";
   2016-09-03-af-james, the generating
   side stated actively, humanity as an ongoing contributor rather than an
   inheritor; 2016-11-07-af-andrew;

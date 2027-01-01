@@ -118,6 +118,8 @@
   this globe";
   2015-10-12-af-mary, "Reach out to the lost souls, speak out to those who ask
   for truth";
+  2015-11-23-af-jesus, "And you will journey forth, my beloveds, encompassing
+  the world and bringing change as God's channels";
   2016-08-11-af-alec-gaunt has it materializing in the present tense, "You
   will travel the world to bring these truths to mankind and now you see this
   coming about"; 2016-08-29-af-faith-nyquist asserts commission, release and

@@ -77,6 +77,8 @@
   Centres of Light work through its setbacks, with the supply given as help
   rather than money, "you will be surprised at the insights and blessings and
   inspirations that will be given for you to accomplish this work";
+  2015-11-25-af-augustine, "God will use you and find ways to bring about
+  these efforts";
   2016-08-25-af-confucius asserts the provision without the causal account
   2016-08-19-af-andrew gives, "the means will be provided, the opportunities
   will be laid before you to continue upon this journey, this caravan of hope
@@ -126,8 +128,8 @@
   release asked for, with nothing said about provision.
   Fences. Against `vanguards-of-change`: that thread is the commission and the
   freedom it requires; this is what is supplied once the work is under way.
-  The 2016-08-19 passage is shared with the `channel-of-love-in-the-material`
-  candidate in the holding pen, two arguments resting on one passage.
+  The 2016-08-19 passage is shared with `love-in-everyday-work`, two arguments
+  resting on one passage.
   Against the `the-whole-requirement` candidate in the holding pen: that is
   the other half of the bargain, what is asked of the people serving, stated
   as a closed list at 2016-11-27-af-confucius and 2016-11-27-af-james-reid-2

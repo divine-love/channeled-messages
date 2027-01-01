@@ -30,7 +30,8 @@ questions:
   - "How do I stay focused on today when I am anxious about the future?"
   - "How does prayer keep me aligned with God's Will even when I don't understand what is unfolding?"
   - "Does God really hold us in the palm of His Hand?"
-related_messages: []
+related_messages:
+  - 2019-01-28-af-augustine
 audio_url: ""
 canonical_url: ""
 notes: ""
@@ -41,15 +42,15 @@ excerpt: >
   events forthcoming, but we are able to see what is indeed coming over the
   horizon…
 door: >
-  God withholds the future not to hide it, but to keep your choices free.
+  You do not know what tomorrow holds. You know Who is holding you.
 collections: ["The Saints & Apostles Speak"]
-last_edited: 2026-12-31
+last_edited: 2027-01-01
 ---
 
-God bless you. When the time comes you will know what to do, my children. You cannot see the events forthcoming, but we are able to see what is indeed coming over the horizon and it is not helpful for us to give you all of this information because it would influence your thinking and decisions in ways that are not in harmony with the flow of God's plan and Will for you. For with your limited perceptions you are not able to make those choices which would be of the most benefit and assistance towards the goals of bringing greater light and truth to mankind.
+God bless you. When the time comes you will know what to do, my children. You cannot see the events forthcoming, but we are able to see what is indeed coming over the horizon, and it is not helpful for us to give you all of this information because it would influence your thinking and decisions in ways that are not in harmony with the flow of God's plan and Will for you. For with your limited perceptions you are not able to make those choices which would be of the most benefit and assistance towards the goals of bringing greater light and truth to mankind.
 
 In time you will gain greater perception and wisdom as the Love ignites these beautiful gifts within you. And for the moment you are reliant upon God's guidance and our support to continue on upon this journey to create Centres and Circles of Light in the world. You must be patient and vigilant, humble and utilize your gifts and faculties to focus on what it is you must do with each day that passes. Prayer is the foundation, Love is what flows through all and wisdom will allow you to speak and act in harmony.
 
-Continue to walk your path, eager to learn and to grow within your souls and be with God always. Be with God always and all things shall come, all events will unfold, all knowledge and gifts will be given within the flow of God's Love. And as you journey, being aware, acknowledging and embracing the true desires of your soul, for God has you within the palm of His Hands, He carries you, He nurtures you and He teaches you. What more could you ask, my dear beloved souls, than these great blessings within your lives? For in this all is possible and great works and miracles, blessings and truth shall manifest within you and all about you as you grow in the Love.
+Continue to walk your path, eager to learn and to grow within your souls and be with God always. Be with God always and all things shall come, all events will unfold, all knowledge and gifts will be given within the flow of God's Love. And as you journey, being aware, acknowledging and embracing the true desires of your soul, for God has you within the palm of His Hands, He carries you, He nurtures you and He teaches you. What more could you ask, my dear, beloved souls, than these great blessings within your lives? For in this all is possible and great works and miracles, blessings and truth shall manifest within you and all about you as you grow in the Love.
 
-We are with you, we love you and we shall continue to guide you upon your journey giving to you what you require so that you may make your steps forward. God bless you, beloveds, your teacher Augustine loves you, loves you dearly, beloved souls.
+We are with you, we love you and we shall continue to guide you upon your journey, giving to you what you require so that you may make your steps forward. God bless you, beloveds. Your teacher Augustine loves you, loves you dearly, beloved souls.

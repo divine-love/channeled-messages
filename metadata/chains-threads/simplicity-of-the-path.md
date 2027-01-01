@@ -61,6 +61,7 @@
   to express the truth so simply, to give so willingly, to walk so boldly?";
   2015-08-22-af-confucius, "Do not make this complicated, my beloveds. Live
   it"; 2015-08-22-af-mary, "the simple truth that even a child may know";
+  2015-11-26-af-simon, being a channel of Love as "the essence of simplicity";
   2016-03-14-af-mary, why people are here, an answer "so very simple";
   2015-08-28-af-jesus, "Be simple in your ways, in your words, in your love";
   2015-09-14-af-keea-atta-kem, "it is so simple, this grace that you carry

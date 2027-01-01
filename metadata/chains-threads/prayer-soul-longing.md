@@ -162,6 +162,8 @@
   Witnesses, the floor corroborated.
   2015-08-31-af-moses asks for a little time each day, "take time each day in
   prayer."
+  2015-11-26-af-augustine gives it in a few words, "Prayer is the foundation,
+  Love is what flows through all."
   2016-09-10-af-andrew states the
   minimum-requirement claim of 2016-09-04-af-john-the-beloved through a
   different spirit, "All it requires is some time, some focus, to come to know

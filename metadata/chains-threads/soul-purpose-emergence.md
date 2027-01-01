@@ -126,7 +126,10 @@
   states the claim in its opening line, "every soul must take its unique
   journey, an enfoldment and an unfolding of his path and purpose... as the
   soul becomes infused with the Father's Love and your gifts emerge
-  accordingly"; 2015-12-14-af-augustine, "each soul is imbued with a great
+  accordingly";
+  2015-11-25-af-white-cloud, "You must discover all of your gifts, uncover
+  them and have them flourish in the light of the Father's Love";
+  2015-12-14-af-augustine, "each soul is imbued with a great
   purpose which is reflected by the many gifts which God has given you," known
   through the soul enlivened by the Love;
   2016-04-04-af-keea-atta-kem, gifts coming into use, "You step more fully

@@ -55,6 +55,8 @@
   Witnesses.
   2015-09-30-af-augustine, people who long for God's Love without a name for
   it, "a deep longing but know not for what";
+  2015-11-25-af-white-cloud, people "who know not what it is they yearn for or
+  how to receive this precious touch";
   2016-10-29-af-andrew separates being embraced from knowing it,
   the embrace "always present, always there," while "to be embraced by God in
   a conscious way is to know your own soul," so knowing changes the experience

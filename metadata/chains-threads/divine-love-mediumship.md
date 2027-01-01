@@ -87,6 +87,8 @@
   was true";
   2015-08-31-af-seretta-kem, pain in the medium's body not stopping the
   message, "we are still able to communicate";
+  2015-11-23-af-professor-salyards, more spirits able to speak as the medium
+  grows, "as this instrument opens and develops you will hear from us";
   2016-03-31-af-judas, why the truth cannot be demonstrated;
   2016-04-12-af-keea-atta-kem, the rapport-and-influence claim;
   2016-08-31-af-martin-luther, flagged promotion watch;

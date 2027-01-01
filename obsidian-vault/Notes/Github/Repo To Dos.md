@@ -1,17 +1,7 @@
 # Messages with no chains log entry
 
-## 2015 (26)
+## 2015 (16)
 
-- 2015-11-23-af-jesus | It Shall Start in the West and Move Around the World
-- 2015-11-23-af-professor-salyards | Professor Salyards Affirms the Truth Spoken by King Solomon
-- 2015-11-23-af-solomon | King Solomon Talks about How to Obtain True Wisdom
-- 2015-11-25-af-augustine | Guidance and Reassurance Regarding Creating Centres of Light
-- 2015-11-25-af-white-cloud | Be Warriors of Light
-- 2015-11-26-af-augustine | You Cannot See the Events Coming but Have Faith That God Will Use You
-- 2015-11-26-af-simon | On Being a Channel of God's Love: What It Is and What It Is Not
-- 2015-11-28-af-alec-gaunt | Walk in the World as Loving Channels to One Another
-- 2015-11-28-af-confucius | Prayer to Bring Freedom and Joy
-- 2015-11-28-af-jesus | God's Grace Is Here
 - 2015-11-28-af-mary | Encouragement to Form Circles of Light
 - 2015-11-28-af-seretta-kem | Healing Merkaba
 - 2015-11-30-af-augustine | Come to Know Your Purpose
@@ -29,7 +19,7 @@
 - 2015-12-28-af-keea-atta-kem | The Time Comes for You to Express These Gifts
 - 2015-12-30-af-alec-gaunt | Look Forward to New Opportunities in the Coming Year
 
-## 2016 (36)
+## 2016 (35)
 
 - 2016-01-09-af-augustine | You Are Gardeners in God's Beautiful Garden
 - 2016-01-09-af-confucius | Your Beautiful Souls Are Eager
@@ -43,7 +33,6 @@
 - 2016-03-06-af-goldie | God's Little Surprises
 - 2016-03-07-af-victor-summers | Greetings from Victor Summers
 - 2016-03-12-af-faith-nyquist | A Door Has Opened for You
-- 2016-03-12-af-james | Even Material Work Can Be a Channel of Love
 - 2016-03-13-af-faith-nyquist | Keep the Flame Burning
 - 2016-03-21-af-augustine | The Awakening of Humanity
 - 2016-03-25-af-mary | Message on Good Friday
@@ -232,7 +221,7 @@ date first.
 - 2019-02-05-af-keea-atta-kem
 - 2019-02-12-af-osho-bhagwan
 
-## Links that go one way only (327)
+## Links that go one way only (325)
 
 Each line names a message, then the messages that link to it and get no link
 back. For each link, decide whether the two messages truly share a subject. If
@@ -270,7 +259,7 @@ setting or general encouragement, take the link out of the other message.
 - 2015-08-03-af-confucius | linked from: 2015-08-17-af-peter, 2018-01-29-af-john-the-beloved
 - 2015-08-15-af-augustine | linked from: 2015-08-17-af-jesus
 - 2015-08-15-af-mary | linked from: 2018-07-09-af-mary
-- 2015-08-17-af-jesus | linked from: 2015-06-29-af-confucius, 2015-11-23-af-jesus, 2018-08-13-af-seretta-kem, 2018-08-20-af-augustine, 2018-08-29-af-isaiah
+- 2015-08-17-af-jesus | linked from: 2015-06-29-af-confucius, 2018-08-13-af-seretta-kem, 2018-08-20-af-augustine, 2018-08-29-af-isaiah
 - 2015-08-17-af-peter | linked from: 2015-12-21-af-peter, 2016-03-29-af-james, 2016-04-04-af-jesus
 - 2015-08-20-af-james-padgett | linked from: 2016-12-06-af-seretta-kem
 - 2015-08-22-af-confucius | linked from: 2018-08-30-af-keea-atta-kem
@@ -286,7 +275,6 @@ setting or general encouragement, take the link out of the other message.
 - 2015-10-26-af-seretta-kem | linked from: 2015-11-28-af-seretta-kem
 - 2015-11-09-af-francis-of-assisi | linked from: 2016-07-04-af-francis-of-assisi
 - 2015-11-23-af-jesus | linked from: 2015-11-30-af-jesus, 2016-05-11-af-jesus, 2016-08-15-af-mary
-- 2015-11-25-af-white-cloud | linked from: 2016-12-02-af-white-cloud
 - 2015-11-28-af-alec-gaunt | linked from: 2016-03-17-af-alec-gaunt
 - 2015-11-28-af-confucius | linked from: 2015-11-28-af-mary, 2018-07-30-af-keea-atta-kem
 - 2015-11-28-af-seretta-kem | linked from: 2015-11-28-af-mary, 2016-04-13-af-seretta-kem, 2016-12-06-af-seretta-kem, 2018-05-11-af-augustine, 2018-08-30-af-keea-atta-kem

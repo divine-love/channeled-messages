@@ -35,7 +35,10 @@
   growth helping the others, "as one steps forward, you all step forward,"
   through "this channel of light amongst you"; 2015-10-19-af-john-the-beloved,
   the light passed from God to the spirits and on to people, "a chain of light
-  ever expanding and flowing, touching many souls"; 2015-11-30-af-andrew, a
+  ever expanding and flowing, touching many souls";
+  2015-11-23-af-jesus, "this beautiful network of light will encompass your
+  world and bring healing and harmony";
+  2015-11-30-af-andrew, a
   place in it for everyone, "all have a place in this beautiful growing
   network of light"; 2016-03-16-af-jesus, "God will weave a wondrous tapestry
   of light surrounding this world"; 2016-09-01-af-seretta-kem, a circle's

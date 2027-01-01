@@ -80,7 +80,12 @@
   dreams, portents, insights and visions as God communicating through
   the soul in advance, "so that when that time to act comes, all is not
   confusing and foreign and misunderstood."
-  Objection removed. 2019-01-28-af-augustine answers the demand the readying
+  Objection removed.
+  2015-11-26-af-augustine says why the angels do not tell people what is
+  coming: "it would influence your thinking and decisions," and a person who
+  knew would choose less well. So each one is to look after today, for "When
+  the time comes you will know what to do."
+  2019-01-28-af-augustine answers the demand the readying
   keeps provoking, which is for specific predictions. The refusal is honest
   rather than evasive: conditions are erratic, the veil distorts, and spirit
   experiences time differently, so "we cannot steer the ship for you... you

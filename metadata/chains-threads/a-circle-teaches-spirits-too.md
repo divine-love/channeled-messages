@@ -18,7 +18,10 @@
   spirits who watch you"; 2015-08-19-af-augustine, "a great opportunity not
   only for yourselves but for many, many souls in the spirit world";
   2015-08-20-af-james-padgett, "It creates a place where many spirits are
-  drawn and seek the light"; 2016-11-27-af-james-reid-2, "we gather many souls
+  drawn and seek the light";
+  2015-11-25-af-white-cloud, spirits from many places "drawn here to the light
+  seeking truth, seeking answers";
+  2016-11-27-af-james-reid-2, "we gather many souls
   on our side of life, vastly more than are in the flesh";
   2016-11-28-af-seretta-kem, "observing and being taught the way of God's
   Love"; 2018-11-05-af-andrew, "some who seek to learn and to grow in love and

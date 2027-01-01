@@ -57,6 +57,9 @@
   2015-10-19-af-jesus, what the work is for, "to bring mankind in light and
   harmony in this world"; 2015-11-09-af-francis-of-assisi, "man must bring
   himself back into the fold of God's creation";
+  2015-11-28-af-alec-gaunt, the world as it is meant to be, when people trust,
+  give and share, "how different the world would be if all the peoples of the
+  world were able to do this with one another";
   2017-09-26-af-augustine, the world out of harmony because people
   choose it, and God letting them choose, "Yet God continues to allow humanity
   to choose their fate, to choose the conditions of their lives," for "He

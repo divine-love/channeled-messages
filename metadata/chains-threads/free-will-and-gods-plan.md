@@ -162,6 +162,11 @@
   should"; 2015-10-05-af-moses, "you know not where you go, but you know you
   were meant to go in this direction"; 2015-10-12-af-mary, "every day God
   guides you to where He desires you to go";
+  2015-11-23-af-jesus, "God's Will is not thwarted," even when people turn
+  away; 2015-11-25-af-augustine, "God's Will will be done," even when the work
+  looks hopeless; 2015-11-26-af-augustine, "all events will unfold, all
+  knowledge and gifts will be given within the flow of God's Love";
+  2015-11-26-af-simon, "Do not worry about what God has planned for you";
   2016-04-12-af-moses, the plan needing people who need not
   understand it; 2016-09-05-af-andrew, the willing soul as the means;
   2016-10-15-af-confucius, "though within your minds you do not see the

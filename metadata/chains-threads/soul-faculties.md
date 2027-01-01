@@ -124,6 +124,11 @@
   Love opens, "the faculties, the abilities, the perceptions";
   2015-11-09-af-francis-of-assisi, the wish to make beautiful things, "Each
   soul has a creative urge to bring beauty in the world";
+  2015-11-23-af-professor-salyards, what the soul needs so that it can see,
+  "the faculties of the soul ignited by God's Love"; 2015-11-23-af-solomon,
+  "with a soul open and thriving in the touch of God's Love many things can be
+  seen"; 2015-11-26-af-augustine, "the Love ignites these beautiful gifts
+  within you";
   2016-01-04-af-confucius, the faculties waiting to rise into awareness, "the
   mind of your soul, the vision of your soul, the wisdom of your soul and all
   the faculties which lay within bursting to come forth into your

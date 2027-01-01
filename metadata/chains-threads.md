@@ -215,6 +215,7 @@ message_ids already carry the dates.
 | `lattice-of-light` | Love and prayer join people in a net of light around the world | Love between two people makes a strand of light between them → prayer and keeping in touch make the strand stronger → God joins the strands into one great net → blessings travel along it, so when one person grows, all are helped → most of it goes on unseen → in time it will go around the world and help to change it | Lattice of Light & Global Prayer Network; Supporting One Another |
 | `laughter-opens-the-soul` | Laughter and joy open a person to God | People hold themselves tight with worry and hurry → laughter and joy loosen them → then light and God's Love can come in, and wisdom too → worries look smaller, and a person can laugh at their own foolish thoughts → so a person need not always be serious to be close to God | Joyful Living; Beauty & Spiritual Joy |
 | `love-ends-loneliness` | God's Love ends a soul's loneliness | A soul without the Love feels alone, and in its longing it can turn to God → the Love comes in and the soul begins to know that God is present → once it knows this, it cannot feel alone, whatever company it has → and it can carry the Love to others who feel alone | Emotional Struggles; Knowing God |
+| `love-in-everyday-work` | Any work done in love can carry God's Love | It is the Love in the soul that makes a person a channel, and not their job, their skill or their title → so anyone can be one, and any work will do, from digging a garden to speaking to many → the love a person puts into a task blesses the task and the people it is for → so a person need not wait for something grander, or plan what God will do → they bring love to what is in front of them, and God does the rest | Being a Channel of Love; Humility |
 | `love-the-greatest-influence` | Once received, the Divine Love becomes the greatest influence on a life | Many influences bear on a person: the planets, the Earth, the cycles of creation, other people's thoughts, parents, experience and spirit → once the soul opens to the Divine Love, it becomes the greatest of them, because its power comes above the natural laws and cycles that govern the rest → outside conditions are changed or neutralized by the light within, and touch the soul less and less as it grows → in the end the soul can be freed from the lower laws altogether, as Jesus was | Laws of Creation; Law of Compensation |
 | `mind-vs-soul` | The soul, not the mind, is the seat of truth and the receiver of Divine Love | The mind and soul are distinct faculties → the mind constructs and can obstruct → the soul knows and receives directly → truth and Divine Love come through the soul, not intellectual effort → the two minds are ultimately integrated into one consciousness | Mind vs Soul Conflict; Mind & Soul |
 | `opposition-to-the-light-worker` | The light a soul carries provokes opposition, and the response is never counter-attack | A soul growing in Divine Love becomes visible, and what is visible is opposed → the opposition arrives from three directions: organized forces that conspire, energies drawn by the seeker's own reactivity, and human hostility from those not close to God → it scales with the light rather than diminishing as the soul grows, so hostility is a sign of progress and not of error → and the response differs in each case, a fortress of prayer, discipline of thought, non-reaction in love, but is never counter-attack | Darkness vs Light; Earthly Challenges & Human Condition |
@@ -258,26 +259,6 @@ roster files are read in at this point.
 Candidate threads: arguments seen in the messages but not yet built into a
 chain. A candidate is minted when a message develops its argument rather than
 only stating it.
-- `channel-of-love-in-the-material`, being a channel of Love is not limited to
-  overtly spiritual acts: ordinary material work (cleaning, fixing, preparing
-  a place) done in love carries out God's Will just as fully and becomes a
-  blessing. What matters is the love, attitude, and intention brought to the
-  task, not whether the task looks "spiritual." Seen:
-  2015-06-21-af-goldie, of a talk about garden bugs, "Whatever the theme and
-  the place and the words, there is still an opportunity to be a channel of
-  light in the world";
-  2015-07-27-af-augustine, plain food blessed when it is given in love, "even
-  the sip of water, the crust of bread, the piece of fruit will be blessed";
-  2015-08-20-af-martin-luther, Love carried in small things, "a look, a touch,
-  a smile," though he speaks of meeting people rather than of work;
-  2016-03-12-af-james;
-  2016-03-16-af-jesus ("It matters not the task, my beloveds, but the love
-  that goes into that task"), where it opens a commissioning into service;
-  2016-06-27-af-faith-nyquist (intention as the criterion);
-  2016-08-02-af-augustine. These state the principle rather than build an
-  argument from it. 2016-08-19-af-andrew argues it, but as a step in the
-  argument of `provision-for-service`. Mint on a message that makes the
-  holiness of the everyday task its own argument, apart from provision.
 - `colours-of-healing`, God's healing energies can be known by their colours,
   each reaching a part of the person. Seen: 2017-09-20-af-keea-atta-kem,
   which names them one by one: blue for the mind, "this benefits your mental
@@ -516,6 +497,8 @@ only stating it.
   2015-09-21-af-confucius, "Continue to bring your questions to the Heavenly
   Father," for "God does not hold back the truth," without saying why other
   people's answers are not enough;
+  2015-11-23-af-solomon, people asked "to seek to know and to test," without
+  saying how a truth is tested;
   2016-07-10-af-augustine, "in the end it must be your
   perception of truth," without saying how a person tests it;
   2016-12-28-af-alec-gaunt, "Remember to test the truth. Do
@@ -649,7 +632,10 @@ only stating it.
   `bell-toll-instrumentality` (how the light spreads) but is framed at the
   scale of the world, not the individual. Seen: 2015-08-24-af-augustine (Love
   must prevail and spread to create Circles of Light against the negative
-  forces of the world); 2018-05-28-af-jesus ("association of souls of light
+  forces of the world);
+  2015-11-25-af-white-cloud, the light people bring needed "to stop the tide
+  of darkness," without a struggle between the two;
+  2018-05-28-af-jesus ("association of souls of light
   and truth that is coming together and coalescing into a beautiful movement
   that shall indeed push back the darkness"); 2018-10-24-af-seretta-kem
   ("nodes of deep darkness... surrounded and neutralized by your efforts");
@@ -700,6 +686,9 @@ only stating it.
   2015-10-19-af-john-the-beloved says that "every soul is unique in their
   gifts and perceptions and understanding of God, and you must honour this,"
   also without saying the differences make the truth fuller.
+  2015-11-28-af-alec-gaunt asks people to see every soul "in their beauty and
+  their uniqueness," also without saying the differences make the truth
+  fuller.
   2016-04-04-af-keea-atta-kem has one person's many gifts be like the strings
   of an instrument, "until you play beautiful music," said of one person's
   gifts and not of people who differ.
@@ -886,6 +875,10 @@ Recurring observations recorded but not penned as candidate threads.
   at the body records in `the-gift-and-the-channel` (2017-05-25-af-seretta-kem
   in part, 2017-10-29-af-lotus-blossom, 2017-11-01-af-seretta-kem). Some
   messages may bear on both this and the body as a partner in soul work.
+- **The message going out from the West.** 2015-11-23-af-jesus says, "this
+  message will come from the West and encompass the world," and gives the
+  reason, that in these places "there is an openness and a desire for true
+  spirituality and Love." Watch for another message that says it.
 
 ---
 

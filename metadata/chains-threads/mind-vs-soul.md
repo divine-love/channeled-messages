@@ -188,7 +188,12 @@
   better for following the soul, "So the ability of the mind follows in this
   light and awakening," and "Nothing is lost." In date order the section reads
   as the promise, the expedition, then the arrival.
-  Testimony. 2016-11-27-af-james-reid, the claim verified retrospectively by
+  Testimony.
+  2015-11-23-af-solomon, who was famous for being wise, says that his wisdom
+  on Earth was "mostly the understandings of the mind," and "certainly not the
+  wisdom I possess now": true wisdom "comes from the faculties of the soul
+  ignited by God's Love," and "no intellectual knowledge can approach this";
+  2016-11-27-af-james-reid, the claim verified retrospectively by
   a man who spent his Earth life on the mind's side of it, with a usable test
   for any new idea, "how does this increase the love in my life."
   Double roles on separable passages: 2017-08-21-af-matthew,
@@ -244,6 +249,9 @@
   mind that builds the worry and the stress and the barriers";
   2015-10-19-af-augustine, what slows a person down, "weights upon your feet
   that are born from the mind";
+  2015-11-23-af-jesus, "Do not allow your minds to prescribe what this is, but
+  plumb the depths of your souls"; 2015-11-26-af-simon, what goes wrong when
+  the mind makes the plans, "the distorted ideas of the mind";
   2016-03-30-af-augustine, humility as the wilful side yielding to the soul;
   2016-10-24-af-confucius, the agency axis restated; 2016-12-05-af-augustine,
   the soul taking "ascendency over your mind" and the mind beginning "to
@@ -309,6 +317,8 @@
   mind" and many times "completely blocked";
   2015-11-09-af-francis-of-assisi, the good in the Earth's changes "difficult
   for you to see with your material mind";
+  2015-11-23-af-professor-salyards, "True wisdom and an ability to understand
+  the truth can only be had through the soul";
   2016-09-02-af-augustine, the ineffability claim;
   2016-10-26-af-augustine, the soul as the image of God offered as the reason
   the recognition faculty sits there; 2016-11-29-af-andrew, seeing and knowing

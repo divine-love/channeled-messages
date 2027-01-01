@@ -34,14 +34,16 @@ audio_url: ""
 canonical_url: "https://divinelovesanctuary.com/prayer-to-bring-freedom-and-joy/"
 notes: ""
 essential_teachings: []
+language: en
 excerpt: >
-  Father lift their burdens, free them from the shackles of these earthly
+  Father, lift their burdens, free them from the shackles of these earthly
   conditions and bring them the joy of Your Presence within.
 door: >
-  Prayer is not an obligation. It is the most direct path to freedom and joy.
-last_edited: 2026-12-31
+  Put it down for a moment. Someone in Heaven has asked God to lift it.
+collections: []
+last_edited: 2027-01-01
 ---
 
-Father, bless these Thy children and lift their burdens that they may feel the glory and joy of Your Love, that they may be light of heart, clear of mind, filled with Love within their souls. That those burdens of their flesh and of their spirits may be lifted. That in this circle they be uplifted into glorious light. Father lift their burdens, free them from the shackles of these earthly conditions and bring them the joy of Your Presence within.
+Father, bless these Thy children and lift their burdens that they may feel the glory and joy of Your Love, that they may be light of heart, clear of mind, filled with Love within their souls. That those burdens of their flesh and of their spirits may be lifted. That in this circle they be uplifted into glorious light. Father, lift their burdens, free them from the shackles of these earthly conditions and bring them the joy of Your Presence within.
 
 My beloved, beloved souls, Confucius loves you, beloveds. God bless you. God bless you.

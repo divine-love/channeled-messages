@@ -79,7 +79,11 @@
   "a special angel who guards and sustains you"; 2015-08-20-af-augustine, "for
   each of you an angel will be with you through the night";
   2015-08-27-af-mark, a guide to one man, "I help you upon your journey in
-  this world"; 2016-12-08-af-augustine, "God has assigned angels to each and
+  this world";
+  2015-11-23-af-jesus, "an angel designated to be with them through their
+  lives"; 2015-11-25-af-white-cloud, a guide with Barbara Davies, "I have been
+  with her all of her life";
+  2016-12-08-af-augustine, "God has assigned angels to each and
   every one of you to assist you at all times"; 2017-05-19-af-gandhi, "every
   soul that aspires for light has an angel with them at all times";
   2017-05-19-af-laila, a spirit asked to watch over a group, "He has asked me
@@ -165,7 +169,16 @@
   and transform"; 2015-11-09-af-francis-of-assisi, "All of the angels love
   you, my beloveds, and are there to assist you"; 2015-11-16-af-confucius, "I
   will be with you in your efforts as will many, many angels of God";
+  2015-11-23-af-professor-salyards, "Yes, many walk with you, many you are
+  unaware of"; 2015-11-23-af-solomon, "many angels uphold you and teach you
+  and direct you towards truth"; 2015-11-25-af-augustine, a teacher who is
+  "ever by your side, there to support, to bring love, to teach";
+  2015-11-26-af-augustine, "we shall continue to guide you upon your journey";
+  2015-11-26-af-simon, "And we who love you walk with you";
+  2015-11-28-af-alec-gaunt, "there are many who support you and work with you
+  and work through you";
   2016-01-04-af-confucius, "aware that you are surrounded by the angels";
+  2016-03-12-af-james, "God is with you and so are we";
   2016-04-27-af-alec-gaunt, "I am with you and will be with you through any
   and all changes and events in your lives"; 2016-07-10-af-augustine, "we will
   be with you to help you in your choices"; 2016-11-29-af-andrew, "we who love
