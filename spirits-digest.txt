@@ -1,5 +1,5 @@
 SPIRITS DIGEST
-Generated 2026-12-28 from spirits/*.yml (65 files). Read-only reference for biography cross-checks;
+Generated 2026-12-31 from spirits/*.yml (65 files). Read-only reference for biography cross-checks;
 the individual spirit files remain canonical.
 
 ========================================================================
@@ -94,9 +94,9 @@ spirit_id: alec-gaunt
 spirit_name: "Alec Gaunt"
 spirit_aliases: []
 spirit_description: >
-  Alec Gaunt was a devoted worker for the Truth of Divine Love during his
+  Alec Gaunt was a devoted worker for the truth of Divine Love during his
   Earth life, facilitating its understanding through work with many people
-  and many circles of Light. By his own account, his desires were stronger
+  and many Circles of Light. By his own account, his desires were stronger
   than God's Will and he pushed so hard that he passed into spirit sooner
   than he should have, a lesson he now shares candidly with those gathered
   to help them walk with greater patience and faith. In the Divine Love
@@ -120,7 +120,7 @@ notes: >
   In 2017-01-23-af-alec-gaunt he names the circle as his charges and his part
   in its work: "I am Alec and I am always with you because you are my
   charges. It is my gift and blessing, to help oversee your work to establish
-  the Truth of God's Love in this world."
+  the truth of God's Love in this world."
 
 
   In 2017-01-25-af-alec-gaunt he speaks of a long association with the church
@@ -130,10 +130,10 @@ notes: >
 
 
   In 2017-06-12-af-alec-gaunt he tells of his own path and of his attempt at
-  Direct Voice in his earth life. He began through Spiritualism, "I started my
+  Direct Voice in his Earth life. He began through Spiritualism, "I started my
   spiritual path through spiritualism," and after he found the Divine Love he
   "wished to combine these two truths and ambitions into one, to bring the
-  high teachers through and direct voice was my ambition." The attempt did not
+  high teachers through and Direct Voice was my ambition." The attempt did not
   succeed: "I carried this almost single-handedly although I certainly had my
   assistants and those who prayed with me," and "as a group we lacked the soul
   development to allow this power to manifest as we so desired." He calls
@@ -190,6 +190,11 @@ notes: >
   Kingdom and a disciple of Jesus in 2019-01-13-af-andrew (The Fate of
   This World Rests Upon Each Soul's Choice).
 
+  In 2018-03-02-af-andrew he tells how, after Judas passed into spirit and
+  came to the dark planes of Hell, he went to him very often from the
+  Celestial Heavens to reassure him and help him find his way to light. He
+  says there was sacrifice in it, and that he was the one most blessed.
+
 ========================================================================
 FILE: spirits/augustine.yml
 ========================================================================
@@ -204,7 +209,7 @@ spirit_description: >
   acknowledges that in playing a major role in developing the church of Christ
   he encouraged many erroneous beliefs and understandings of Jesus's true
   message, a responsibility he now works to correct. After entering spirit he
-  discovered the Truth of Divine Love, prayed earnestly to receive it, ascended
+  discovered the truth of Divine Love, prayed earnestly to receive it, ascended
   through the spirit spheres, and entered the Celestial Kingdom. He now serves
   as a primary teacher in the Divine Love circles, speaking more frequently
   than any other spirit in the archive, and addresses those gathered as his
@@ -249,7 +254,7 @@ spirit_description: >
 
 
   His own account of his Earth life holds two things side by side without
-  resolving them. His heart understood the simple truths of Love and Grace,
+  resolving them. His heart understood the simple truths of Love and grace,
   and he gave himself to service and found his deepest joy there. He was also
   enthralled with his own image, worked in the ways of the mind, and did not
   fully grasp the deeper truth of Divine Love while he lived. He is unusually
@@ -261,7 +266,7 @@ spirit_description: >
 
   In the messages he speaks in two capacities. He is first the host of the
   sanctuary at his former home, holding his own standard for the house: that
-  it be a place of Light and healing where everyone who comes through the door
+  it be a place of light and healing where everyone who comes through the door
   is embraced and respected, that it remain dedicated to God's service, and
   that truth be spoken there plainly enough for anyone to understand. From
   2016-08-27 he also speaks as a teacher in his own right, on the nature of
@@ -279,13 +284,13 @@ notes: >
 
 
   In 2016-08-25-af-brother-mandus he gives his standard for the house: "I wish
-  that my home be a place of Light, of Love, a place of healing, a place where
+  that my home be a place of light, of Love, a place of healing, a place where
   all who enter the door are embraced with love, are cared for and are
   respected. That was always my philosophy and I wish for this attitude and
   this demeanour and this flow of Love to continue within this place." The same
-  message refers to "the great portal of Light within the sanctuary" as an
+  message refers to "the great Portal of Light within the sanctuary" as an
   established subject of discussion, and asks a visiting circle to help bring
-  it forth more powerfully: "The intensity of this Light will bring many
+  it forth more powerfully: "The intensity of this light will bring many
   manifestations of God's Will, and healing, and Love into this part of the
   world."
 
@@ -360,7 +365,7 @@ FILE: spirits/confucius.yml
 spirit_id: confucius
 spirit_name: "Confucius"
 spirit_aliases: []
-spirit_description: "Confucius (551–479 BC), Chinese philosopher and founder of Confucianism, now a celestial spirit and gentle teacher in the Divine Love messages, guiding souls toward prayer, fellowship, and the transforming gift of God's Divine Love."
+spirit_description: "Confucius (551–479 BC), Chinese philosopher and founder of Confucianism, now a Celestial spirit and gentle teacher in the Divine Love messages, guiding souls toward prayer, fellowship, and the transforming gift of God's Divine Love."
 notes: >
   States that he resides within the Celestial Kingdom. Source:
   2016-04-13-af-confucius.
@@ -395,10 +400,10 @@ spirit_description: >
   kingdom of Israel during the reigns of Ahab and Ahaziah, whose deeds are
   recorded in the books of Kings. He is remembered for his solitary stand
   against the prophets of Baal, his zeal for the God of Israel, and the
-  tradition that he was taken up to heaven in a whirlwind rather than dying an
+  tradition that he was taken up to Heaven in a whirlwind rather than dying an
   ordinary death. In the Divine Love messages he speaks as a prophet who knew
   the loneliness of proclaiming an unwelcome truth, encouraging those called to
-  the same work to listen for God's guidance and to walk as channels of love
+  the same work to listen for God's guidance and to walk as channels of Love
   and truth in the world.
 notes: >
   Biographical detail from 2019-02-21-af-elijah: Elijah speaks in the first
@@ -424,7 +429,7 @@ spirit_description: >
 
   She tells of a severe physical condition healed in an instant. She was not
   a prayerful person then, but entering a church she cried out to God, "If I
-  am your child, you must heal me." In that moment she dedicated herself to
+  am Your child, You must heal me." In that moment she dedicated herself to
   serving God, asked each day to be guided, and as God opened doors of
   service she counselled and inspired many.
 
@@ -432,7 +437,7 @@ spirit_description: >
   Her great challenge on Earth was to be heard, to be seen, and to be
   acknowledged while she went about her Father's work. She names this candidly
   and returns to it, drawing on it to encourage anyone meeting the same
-  difficulty in bringing Light into the world.
+  difficulty in bringing light into the world.
 
 
   She is the daughter-in-law of Brother Mandus, and speaks of the building at
@@ -444,7 +449,7 @@ spirit_description: >
   gathered as they grow in prayer, affirms the progress they cannot see in
   themselves, and assures them that God is never disappointed in them. She
   introduces herself simply as Faith, says she is often with them, and
-  describes her work as bringing Light, Love, truth, and comfort into the
+  describes her work as bringing light, Love, truth, and comfort into the
   world.
 notes: >
   In 2015-08-20-af-faith-nyquist she confirms that she walked the Earth "not
@@ -453,13 +458,18 @@ notes: >
   resides in the Celestial Kingdom.
 
 
+  In 2015-09-27-af-faith-nyquist she says of her Earth life, "I did not speak
+  the truth of this Love clearly and succinctly as you may," though "I lived
+  the Love in many ways."
+
+
   In 2015-11-09-af-faith-nyquist she discloses her great Earth life challenge: to be
   heard, seen, and acknowledged while doing God's work.
 
 
   In 2016-06-27-af-faith-nyquist she refers to Brother Mandus as her
   father-in-law: "my father-in-law is very pleased that you continue to
-  persevere." Brother Mandus channelled to the same circle on the same day, in
+  persevere." Brother Mandus channeled to the same circle on the same day, in
   2016-06-27-af-brother-mandus.
 
 
@@ -478,12 +488,12 @@ notes: >
   In 2017-09-23-af-faith-nyquist she tells of her healing: "This great
   blessing came to me in the form of an instantaneous healing. Now I was not
   a prayerful person at the time but you know that when I entered that church
-  long ago, I exclaimed to God 'If I am your child, you must heal me. I
-  require your attention and healing.' And in that moment of healing I
+  long ago, I exclaimed to God 'If I am Your child, You must heal me. I
+  require Your attention and healing.' And in that moment of healing I
   dedicated myself to serving God and I did so with each day." She adds, "I
   was able to counsel and to bring inspiration to many through my efforts to
-  speak my version of Truth in the world," and that she knew the power of
-  faith in her soul "at an early age when I walked this earth not too long
+  speak my version of truth in the world," and that she knew the power of
+  faith in her soul "at an early age when I walked this Earth not too long
   ago."
 
 ========================================================================
@@ -502,7 +512,7 @@ notes: >
   the animals and plants of God's creation, and lived a humble itinerant life,
   walking to many places and reaching out to many souls as a channel of Love.
 
-  Speaks of his Earth life in his own words: "I chose the simple life when I was on Earth and great blessings came to me through this choice. I walked this Earth with God's Hand upon me and I chose to accept His Will for me and my soul sang, immersed in all the beauty of God's Creation." Source: 2016-04-17-af-francis-of-assisi.
+  Speaks of his Earth life in his own words: "I chose the simple life when I was on Earth and great blessings came to me through this choice. I walked this Earth with God's Hand upon me and I chose to accept His Will for me and my soul sang, immersed in all the beauty of God's creation." Source: 2016-04-17-af-francis-of-assisi.
 
 
   From 2016-09-11-af-francis-of-assisi, the beginning of his ministry in his
@@ -527,7 +537,7 @@ spirit_description: >
   change to his country and be an example for all peoples. By his own account,
   he fulfilled his purpose and destiny in the world, and on passing into spirit
   his joy and sense of fulfilment overflowed in deep gratitude to God. He
-  continues to grow in the Light and Love of God, and now inhabits the
+  continues to grow in the light and Love of God, and now inhabits the
   Celestial Kingdom. In the Divine Love messages he speaks as a passionate
   encourager of those working to bring spiritual awakening, compassion, and
   service to the world, drawing direct parallels between his own Earth life
@@ -562,7 +572,7 @@ notes: >
   In 2017-05-18-af-goldie she says she looks forward to singing and dancing
   with the circle in Direct Voice, and that she and the others in spirit pray
   that the circle and the spirits will come together to bring the gift about.
-  In 2017-09-13-af-goldie she tells of her earth life: "Yes, I died as a little
+  In 2017-09-13-af-goldie she tells of her Earth life: "Yes, I died as a little
   girl in a place that you call Belgium. It was many years ago, and I grew up
   in spirit. I was taught many things as I developed in the spirit world and
   came into the Celestial Kingdom. Now I serve the dear Master Jesus and our
@@ -586,16 +596,16 @@ spirit_description: >
   angels of the Celestial Heavens, but that she played her part in spirit,
   staying close to her husband, speaking to him many times and encouraging
   him. As she grew in the Divine Love, their rapport and their understanding
-  of the Truth grew with it. She now serves many in the world who seek the
-  Truth of God's Love, praying with those who receive it.
+  of the truth grew with it. She now serves many in the world who seek the
+  truth of God's Love, praying with those who receive it.
 notes: >
   In 2017-09-17-af-helen-padgett she says, "I was not a part of my beloved
   mate's efforts to receive these teachings from the Master and the angels of
   the Celestial Heavens, but I played my part in spirit and I was close to him
   often," that "I spoke many times to my beloved mate and gave him
   encouragement," and that "As I grew in the Divine Love our rapport and
-  understanding of this Truth grew as well." She says she continues "to serve
-  many in this world as they pursue the Truth of God's Love."
+  understanding of this truth grew as well." She says she continues "to serve
+  many in this world as they pursue the truth of God's Love."
 
 ========================================================================
 FILE: spirits/isaiah.yml
@@ -623,7 +633,7 @@ spirit_description: >
   James E. Padgett (1852 to 1923) was a Washington, D.C. lawyer who became
   the primary medium for the foundational Divine Love messages, now known as
   the Padgett Messages. Beginning around 1914, he received thousands of
-  communications from celestial spirits, including Jesus, his apostles, and
+  communications from Celestial spirits, including Jesus, his apostles, and
   many other high spirits, and these form the doctrinal basis of the Divine
   Love movement. Later messages often refer to him as the one through whom
   the teachings were first brought to the world.
@@ -634,20 +644,20 @@ spirit_description: >
   many of the passages the spirits wrote through him, and it took him some
   years to believe that what was being written was true. He persisted,
   praying for God's Love to enter his soul, and in time he came to accept
-  the Truth, and then to love it. He says that much of what the volumes
+  the truth, and then to love it. He says that much of what the volumes
   contain was written by him but not of him, by spirits who used him in much
   the way he now uses a medium to speak to this world.
 
 
   He was afraid of what others thought of him, fearful for his career, his
   reputation, and his standing in the community, because holding up the
-  Truth in this way was unusual. He wanted to keep it a secret, letting in
+  truth in this way was unusual. He wanted to keep it a secret, letting in
   only the very few he trusted, and he confesses that his fears held him
   back to some degree.
 
 
   He now resides in spirit in the Celestial Kingdom, where he continues to
-  seek Truth, Love, and a deeper knowing of his soul and of God. He speaks
+  seek truth, Love, and a deeper knowing of his soul and of God. He speaks
   in this archive through Al Fike, and identifies himself as "Padgett,
   James Padgett, familiar to some."
 notes: >
@@ -655,13 +665,13 @@ notes: >
   who was filled with doubts and grief for the loss of his wife." Receiving
   the messages was a struggle, "It took me some years to believe that what
   was being written was true," and through prayer, "I prayed for God's Love
-  to enter into my soul," he grew from accepting the Truth to loving it. He
+  to enter into my soul," he grew from accepting the truth to loving it. He
   was afraid of what others thought, "fearful for my career, my reputation,
   my standing in the community," and confesses "my fears held me back to
   some degree. I did not want others to truly know what I was doing." He
   states his present condition in the first person, "now as I reside in this
   place, which is in spirit in the Celestial Kingdom," where "I continue to
-  long and seek for Truth, for Love, for enlightenment, to truly know my
+  long and seek for truth, for Love, for enlightenment, to truly know my
   soul, to truly know my Heavenly Father."
 
 
@@ -679,15 +689,20 @@ notes: >
 
 
   In 2017-09-17-af-helen-padgett his wife Helen says he "was shy and reserved
-  when it came to this venture of bringing forth the Truths to mankind. He did
+  when it came to this venture of bringing forth the truths to mankind. He did
   not know how to proceed. He found that he was reticent, fearful of
   judgment."
 
 
   In 2017-09-17-af-james-padgett he agrees with her: when he performed his
-  mission, "I was reluctant to share these Truths in an overt way. I relied
-  upon my friends to bring this Truth into the world in whatever way they were
+  mission, "I was reluctant to share these truths in an overt way. I relied
+  upon my friends to bring this truth into the world in whatever way they were
   able to do."
+
+
+  In 2019-01-30-af-jesus, Jesus says, "Yes, I chose James Padgett to do this
+  work that has brought a measure of understanding and clarity regarding the
+  truth of the bestowal of God's Love."
 
 ========================================================================
 FILE: spirits/james-reid.yml
@@ -696,9 +711,9 @@ spirit_id: james-reid
 spirit_name: "James Reid"
 spirit_aliases: []
 spirit_description: >
-  James Reid is a progressing spirit who dwells in the fifth sphere and
-  describes himself as not yet a Celestial Angel but well on the way. He
-  knew the truth of Divine Love during his earth life and is grateful that
+  James Reid is a progressing spirit who dwells in the Fifth Sphere and
+  describes himself as not yet a Celestial angel but well on the way. He
+  knew the truth of Divine Love during his Earth life and is grateful that
   he understood the foundation of love while in the world, though he
   immersed his mind in the details of spirit life and the purpose of life
   through reading and discussion; from spirit he sees that much of that
@@ -707,8 +722,8 @@ spirit_description: >
   Divine Love and bring its knowledge to the world.
 notes: >
   Biographical details from 2016-11-27-af-james-reid (received in Hawaii):
-  dwells in the fifth sphere, learning and progressing; changed some of his
-  beliefs and attitudes upon entering spirit; in earth life read, discussed,
+  dwells in the Fifth Sphere, learning and progressing; changed some of his
+  beliefs and attitudes upon entering spirit; in Earth life read, discussed,
   and shared extensively about the life of spirit and the meaning of life;
   understood the foundation of love while in the world; names a living
   friend, Geoff, as his staunch supporter and dear friend. Notes that the
@@ -721,7 +736,7 @@ FILE: spirits/james.yml
 spirit_id: james
 spirit_name: "James"
 spirit_aliases: ["James the Apostle", "James the Greater", "James son of Zebedee"]
-spirit_description: "James the Apostle (d. c. 44 AD), son of Zebedee and brother of John the Beloved, one of the twelve apostles of Jesus and the first apostle to be martyred. Known in the Gospels as one of the inner circle of Jesus alongside Peter and John, he was present at the Transfiguration and in Gethsemane. Now a celestial spirit and communicator in the Divine Love messages, he speaks with warmth and tenderness on themes of soul identity, the gift of incarnation, and service."
+spirit_description: "James the Apostle (d. c. 44 AD), son of Zebedee and brother of John the Beloved, one of the twelve apostles of Jesus and the first apostle to be martyred. Known in the Gospels as one of the inner circle of Jesus alongside Peter and John, he was present at the Transfiguration and in Gethsemane. Now a Celestial spirit and communicator in the Divine Love messages, he speaks with warmth and tenderness on themes of soul identity, the gift of incarnation, and service."
 notes: ""
 
 ========================================================================
@@ -732,14 +747,14 @@ spirit_name: "Jerome"
 spirit_aliases: []
 spirit_description: >
   Jerome identifies himself as a spirit who was martyred many years ago and
-  is now an inhabitant of the Celestial Kingdom. In his earth life he walked
+  is now an inhabitant of the Celestial Kingdom. In his Earth life he walked
   the streets carrying his truth, and from spirit he has committed himself
   to supporting those who carry the message of God's Love into the lands of
   the Balkans, long weighed down by strife and war.
 notes: >
   Biographical details from 2016-09-12-af-jerome (received in Belgrade,
   Serbia): martyred many years ago; now an inhabitant of the Celestial
-  Kingdom; in his earth life walked the streets with his truth and
+  Kingdom; in his Earth life walked the streets with his truth and
   understands the plight of the lone man carrying a message of truth.
   Pledges his ongoing support to the work of bringing healing and Love to
   that part of the world. His further identity is not stated in the message.
@@ -797,7 +812,7 @@ spirit_description: >
 
 
   He will never return to Earth in the flesh, as this would contravene the
-  laws of creation, in which progression moves eternally forward and never
+  Laws of Creation, in which progression moves eternally forward and never
   backward. He comes instead in his spirit body to speak to the world. He
   cautions that many spirits impersonate him, often through well-meaning but
   undiscerning mediums, and that only a soul awakened by Divine Love can
@@ -881,7 +896,7 @@ spirit_description: >
   some of the archive's most evocative teachings on the soul's longing for
   God, the nature of Divine Love, and the invitation to at-onement. He speaks
   with great tenderness and depth, often using rich imagery (bees seeking
-  nectar, living waters, the fountainhead of all love) to convey the
+  nectar, Living Waters, the fountainhead of all love) to convey the
   inexpressible reality of God's Love. He is a frequent and beloved presence
   in the circles, and discloses that he tutors those gathered in their sleep
   state, carrying a personal responsibility for their spiritual betterment and
@@ -920,9 +935,9 @@ spirit_description: >
   produced the Book of Mormon. In the Divine Love messages, Smith speaks from
   the Celestial Heavens, acknowledging that angels did indeed influence and
   support his Earth life work, but that he now sees how his church has become
-  infected by the human condition and the will of man. He affirms the Truth of
+  infected by the human condition and the will of man. He affirms the truth of
   Divine Love as the highest path and encourages those within organized religion
-  to be examples of Love and Truth from within.
+  to be examples of Love and truth from within.
 notes: >
   Key biographical message: 2015-06-15-af-joseph-smith (identifies himself as
   founder of the Mormon Church, confirms Celestial Kingdom, acknowledges angelic
@@ -935,10 +950,10 @@ FILE: spirits/joseph.yml
 spirit_id: joseph
 spirit_name: "Joseph"
 spirit_aliases: []
-spirit_description: "Joseph of Nazareth, husband of Mary and earthly father of Jesus, a carpenter of Galilee who raised and protected the young Jesus during his formative years. Though he initially struggled to understand his son's mission, Joseph ultimately came to a deep recognition of Jesus' spiritual greatness. Now a high celestial spirit, he communicates in the Divine Love messages as a warm and eloquent teacher."
+spirit_description: "Joseph of Nazareth, husband of Mary and earthly father of Jesus, a carpenter of Galilee who raised and protected the young Jesus during his formative years. Though he initially struggled to understand his son's mission, Joseph ultimately came to a deep recognition of Jesus' spiritual greatness. Now a high Celestial spirit, he communicates in the Divine Love messages as a warm and eloquent teacher."
 notes: >
   In 2016-03-28-af-joseph, Joseph recalls that the tenets of his own religion
-  made it difficult for him to commit to his son's simple Truths of Love during
+  made it difficult for him to commit to his son's simple truths of Love during
   his Earth life, and that he reached clear understanding of the Divine Love path
   only after entering the world of spirit. In 2019-04-03-af-joseph, he states
   that he did not understand his son's mission during his Earth life, nor
@@ -1001,7 +1016,7 @@ FILE: spirits/judas.yml
 spirit_id: judas
 spirit_name: "Judas of Kerioth"
 spirit_aliases: ["Judas", "Judas Iscariot"]
-spirit_description: "Judas of Kerioth, the apostle who betrayed Jesus, now a celestial spirit who speaks of his own passage from the Hells to the Celestial Kingdom as evidence that no soul is beyond the reach of God's Love."
+spirit_description: "Judas of Kerioth, the apostle who betrayed Jesus, now a Celestial spirit who speaks of his own passage from the Hells to the Celestial Kingdom as evidence that no soul is beyond the reach of God's Love."
 notes: >
   The betrayal and its motive, from 2016-03-31-af-judas: Judas gives the motive
   as a political misreading rather than malice, "a naïve perception that he
@@ -1098,13 +1113,13 @@ spirit_name: "Laila"
 spirit_aliases: []
 spirit_description: >
   Laila is a Celestial spirit who lived many years ago in the land now called
-  Israel and followed Jesus during his life on earth. She has been asked to be a
+  Israel and followed Jesus during his life on Earth. She has been asked to be a
   protector to a prayer circle forming in Bend, Oregon, and to assist in its
   work.
 notes: >
   Biographical details from 2017-05-19-af-laila: she lived "many, many years
   ago" in "what you call Israel" and "followed the Master Jesus when he walked
-  the earth"; she is "now an inhabitant of the Celestial Kingdom"; she has been
+  the Earth"; she is "now an inhabitant of the Celestial Kingdom"; she has been
   asked to be the protector of those forming a circle in Bend and to assist them
   in their work.
 
@@ -1118,7 +1133,7 @@ spirit_description: >
   Leytergus identifies himself as a philosopher of ancient times, long before
   Jesus came to the world, and as an inhabitant of the Celestial Kingdom. He
   lived in the Middle East as an Arab, a philosopher and a student, and helped
-  to found a university there. He was in the sixth sphere when Jesus brought
+  to found a university there. He was in the Sixth Sphere when Jesus brought
   the teaching of Divine Love, came to know it as true, prayed for the
   Father's Love and received it.
 notes: >
@@ -1129,7 +1144,7 @@ notes: >
   call the Middle East. I was an Arab. I helped to found the university of that
   area and the beginnings of such studies in the world." He was "a philosopher
   and a student at that time" and did not know of the Divine Love until Jesus
-  brought the teaching. "I was in the sixth sphere at the time and because of
+  brought the teaching. "I was in the Sixth Sphere at the time and because of
   my innate curiosity I became interested in the teachings of Jesus," and he
   "began to pray for the Father's Love and received it in great abundance."
   Of the two paths he says, "I have experienced both, both conditions, both
@@ -1141,7 +1156,7 @@ FILE: spirits/lotus-blossom.yml
 spirit_id: lotus-blossom
 spirit_name: "Lotus Blossom"
 spirit_aliases: []
-spirit_description: "Lotus Blossom is a celestial spirit who communicates with gentle wisdom and poetic imagery, speaking particularly on the themes of soul gifts, spiritual awakening, and the unfolding of divine purpose. She walks closely with the circle and offers both spiritual and physical assistance to those she accompanies."
+spirit_description: "Lotus Blossom is a Celestial spirit who communicates with gentle wisdom and poetic imagery, speaking particularly on the themes of soul gifts, spiritual awakening, and the unfolding of divine purpose. She walks closely with the circle and offers both spiritual and physical assistance to those she accompanies."
 notes: >
   By Goldie's account in 2017-07-16-af-goldie, Lotus Blossom was involved in
   years past with the development of Direct Voice, has special knowledge of
@@ -1186,7 +1201,7 @@ spirit_description: >
 notes: >
   Places himself in the Celestial Kingdom in 2018-04-03-af-luke, speaking of
   "those judgments and feelings that cause barriers with we in the Celestial
-  Kingdom" and of what celestial angels do and do not feel. Describes the
+  Kingdom" and of what Celestial angels do and do not feel. Describes the
   standing of the angels toward the circle in 2018-06-24-af-luke: "we would
   not be capable or qualified to be your helpers and guides, teachers and
   gatekeepers for we would not be governed by love." Both statements are in
@@ -1232,7 +1247,7 @@ FILE: spirits/mark.yml
 spirit_id: mark
 spirit_name: "Mark"
 spirit_aliases: ["Mark the Evangelist", "John Mark"]
-spirit_description: "Mark the Evangelist (d. c. 68 AD), traditionally identified as the author of the Gospel of Mark, the earliest of the four canonical gospels, and a companion of both Peter and Paul in the early Christian church. Also known as John Mark in the Acts of the Apostles. Now a celestial spirit, he communicates in the Divine Love messages with deep tenderness and personal care, offering encouragement and affirmation to individual souls on their spiritual journey. He identifies himself as the guardian spirit of the First United Spiritualist Church in Burnaby, BC."
+spirit_description: "Mark the Evangelist (d. c. 68 AD), traditionally identified as the author of the Gospel of Mark, the earliest of the four canonical gospels, and a companion of both Peter and Paul in the early Christian church. Also known as John Mark in the Acts of the Apostles. Now a Celestial spirit, he communicates in the Divine Love messages with deep tenderness and personal care, offering encouragement and affirmation to individual souls on their spiritual journey. He identifies himself as the guardian spirit of the First United Spiritualist Church in Burnaby, BC."
 notes: >
   Mark identifies himself as the guardian spirit of the church in Burnaby, BC
   (the First United Spiritualist Church) in 2018-08-05-af-mark and 2019-03-29-af-mark.
@@ -1322,7 +1337,7 @@ notes: >
 
 
   In 2017-10-22-af-martin-luther he names his part in the Direct Voice
-  circle: "My role is to maintain the condition of Light around you and around
+  circle: "My role is to maintain the condition of light around you and around
   us. I act as a sort of gatekeeper."
 
 ========================================================================
@@ -1379,7 +1394,7 @@ spirit_description: >
   speaks most often to those carrying something heavy: parents, grieving
   souls, and those who doubt their own progress. She returns again and again
   to children and to the young, and she also teaches doctrine in her own
-  right, on the transforming of the law of compensation and on the difference
+  right, on the transforming of the Law of Compensation and on the difference
   between what the mind produces and what the soul knows.
 notes: >
   Her account of her Earth life comes from 1963-12-26-ds-mary, received
@@ -1394,7 +1409,7 @@ notes: >
 
 
   Doctrinal contributions elsewhere in the archive: in 2016-05-02-af-mary she
-  teaches that the law of compensation is transformed in its effect on the
+  teaches that the Law of Compensation is transformed in its effect on the
   soul redeemed by the Father's Love, a claim Andrew takes up and expands in
   the same circle immediately afterward, in 2016-05-02-af-andrew. In
   2018-12-17-af-mary she distinguishes what the mind produces from what the
@@ -1441,11 +1456,11 @@ spirit_description: >
   struggles in his Earth life but ultimately found his way to God, and now
   resides in the Celestial Kingdom.
 notes: >
-  First message: 2018-11-18-af-michael. Michael identifies himself as an
-  inhabitant of the Celestial Kingdom guiding two souls on a prayer mission
-  in Sydney, Australia. Biographical detail from 2018-11-22-af-michael (Speak
-  of Simple Truth): Michael discloses he had many struggles in his Earth life
-  but found his way to God.
+  In 2018-11-18-af-michael he says he is an inhabitant of the Celestial Kingdom
+  and the guide of the two souls his listeners were about to meet in Sydney,
+  Australia. Biographical detail from 2018-11-22-af-michael (Speak of Simple
+  Truth): Michael discloses he had many struggles in his Earth life but found
+  his way to God.
 
 ========================================================================
 FILE: spirits/moses.yml
@@ -1462,7 +1477,7 @@ spirit_description: >
   speaks from within the religion of his Earth life, and repudiates the
   sacrifice of blood and the doctrine of the Vicarious Atonement as having had
   no effect upon the souls of men. He teaches
-  that no written word, the Bible included, is absolute Truth, that Truth is
+  that no written word, the Bible included, is absolute truth, that truth is
   perceived by each soul through its own rapport with God, and that error in
   another is met with humility and prayer rather than correction.
 notes: >
@@ -1470,7 +1485,7 @@ notes: >
   "I've come a great distance to be with you, my beloveds, for I live in the
   Celestial Heavens", and "when I was on Earth I journeyed near and far. My
   life was filled with journeys and I relied upon my Heavenly Father to guide
-  me along my path and I sought His guidance and His presence in my life. And,
+  me along my path and I sought His guidance and His Presence in my life. And,
   in so doing, I brought a deep insight into myself and an ability to see, to
   have vision spiritually." He adds, "I journeyed far and I'm known amongst men
   for my journeys".
@@ -1483,7 +1498,7 @@ notes: >
   import upon the written word." In the same message he calls Jesus "our
   brother Jesus, a Jew, and a prophet, and the Messiah", and says of the
   spirits teaching alongside him, "we, who have tread this road for thousands
-  of years, continue to evolve in our understanding of Truth."
+  of years, continue to evolve in our understanding of truth."
 
   In 2016-11-28-af-moses he states that he was
   charged by God to bring together the Jews, his people, and that there were
@@ -1491,7 +1506,7 @@ notes: >
   circle he addresses, and that they nonetheless united: "we did bond together,
   we did unite, we did put aside our differences." Speaks of having had his own
   challenges in that work, and says no challenge is too great when God has His
-  hand in a life.
+  Hand in a life.
 
 ========================================================================
 FILE: spirits/nikola-tesla.yml
@@ -1530,7 +1545,6 @@ notes: >
   own words in that message. He states he has not yet entered the Celestial
   Spheres and is pursuing Divine Love from the natural love spheres, which
   distinguishes his testimony from spirits who speak from the Celestial Kingdom.
-  Further detail to be added as more messages emerge.
 
 ========================================================================
 FILE: spirits/paul-of-tarsus.yml
@@ -1592,7 +1606,7 @@ spirit_aliases: []
 spirit_description: >
   Samuel speaks through Al Fike to encourage the circle as channels of the
   Father's Love. He gives his name only, and says nothing of who he was in his
-  earth life.
+  Earth life.
 notes: >
   In 2017-09-19-af-samuel he introduces himself, "I am Samuel. I have come to
   encourage you in your efforts to be clear channels of the Father's Love."
@@ -1669,8 +1683,8 @@ notes: >
 
   In 2017-01-02-af-seretta-kem he names his part in the circle's work beside
   his healing: "I am Seretta Kem, ever willing to assist you in your efforts
-  together, bringing circles of light, portals of light, channels of light in
-  God's Name and Will and Love."
+  together, bringing Circles of Light, Portals of Light, channels of light in
+  God's name and Will and Love."
 
 
   In 2017-06-06-af-seretta-kem he says he has come "to give further guidance
@@ -1711,8 +1725,7 @@ spirit_description: >
   openness from ego-driven assumptions about vocation, titles, and planning.
 notes: >
   Identity unconfirmed. Possibly Simon the Zealot (apostle, mentioned in Luke
-  6:15 and Acts 1:13), but not stated in the messages. To be updated if further
-  messages provide clarification. First message: 2015-11-26-af-simon (On Being
+  6:15 and Acts 1:13), but not stated in the messages. He also speaks in 2015-11-26-af-simon (On Being
   a Channel of God's Love: What It Is and What It Is Not).
   Identifies himself as a biblical figure and states his present condition: "I am Simon of the Bible and a resident of the Celestial Kingdom." Source: 2016-05-16-af-simon.
 
@@ -1731,13 +1744,13 @@ spirit_description: >
   about the limits of his famous Earth life wisdom, describing it as the product
   of the intellect rather than the soul: myth and legend built on mental
   faculties rather than soul perception. He has since progressed in spirit and
-  become a Celestial Angel through the redemption of God's Love within his soul,
+  become a Celestial angel through the redemption of God's Love within his soul,
   and now comes as a guide to seekers whose intellectual hunger outpaces their
   trust in the soul, bringing counsel on discernment, patience, and the path from
   mental speculation to the deeper knowing that comes through Divine Love.
 notes: >
   Key biographical message: 2015-11-23-af-solomon (King Solomon Talks about How
-  to Obtain True Wisdom). Solomon identifies himself as now a Celestial Angel
+  to Obtain True Wisdom). Solomon identifies himself as now a Celestial angel
   through Divine Love redemption, and reflects that his legendary Earth life
   wisdom was intellectual rather than soul-based.
 
@@ -1815,7 +1828,7 @@ spirit_aliases: []
 spirit_description: >
   Tahlia is a Celestial spirit and a member of the prayer circle, sharing a
   place of origin with one of its members. Tahlia possessed the gift of
-  healing during earth life and knew of it then; the gift has evolved,
+  healing during Earth life and knew of it then; the gift has evolved,
   strengthened, and flourished through progression through the spheres of
   spirit into the Celestial Kingdom, a transformation Tahlia attributes to
   the Father's Love. Tahlia has committed to assisting the circle in the
@@ -1824,7 +1837,7 @@ notes: >
   Biographical details from 2016-12-01-af-tahlia (received in Punalu'u,
   Hawaii): a part of the circle, with a special bond with a member who
   comes from the same place Tahlia came from; possessed and knew of the
-  gift of healing while on earth; the gift evolved and flourished through
+  gift of healing while on Earth; the gift evolved and flourished through
   the spheres into the Celestial Kingdom; the Father's Love transformed
   Tahlia's soul and gifts. The place of origin is not named in the message.
 
@@ -1847,7 +1860,7 @@ spirit_description: >
 notes: >
   In 2017-07-09-af-matthew, Matthew names him as the guide given to one member
   of the Direct Voice circle, "For G, it is Thomas Aquinas who is now a
-  celestial angel." In 2017-10-28-af-thomas-aquinas he speaks of the Celestial
+  Celestial angel." In 2017-10-28-af-thomas-aquinas he speaks of the Celestial
   Kingdom as his own home, "this is how we are together in the Celestial
   Kingdom," and signs himself "Thomas."
 
@@ -1911,7 +1924,7 @@ spirit_id: white-cloud
 spirit_name: "White Cloud"
 spirit_aliases: []
 spirit_description: >
-  White Cloud is a Native American celestial spirit who communicates regularly
+  White Cloud is a Native American Celestial spirit who communicates regularly
   in the Divine Love messages with gentle authority on matters of world healing,
   prayer, and the expression of God's Love in daily life. He addresses all as
   brothers and sisters, reflecting a deep sense of universal kinship with all of
@@ -1925,7 +1938,7 @@ notes: >
   Biographical detail from 2015-11-25-af-white-cloud (Be Warriors of Light):
   White Cloud identifies himself as having been with Barbara all of her life,
   supporting her spiritual quest; describes her West Vancouver home as a beacon
-  of Light for many years; and states he also watches over Al Fike.
+  of light for many years; and states he also watches over Al Fike.
 
 ========================================================================
 FILE: spirits/yogananda.yml
@@ -1942,9 +1955,9 @@ spirit_description: >
   many years.
 
 
-  He describes arriving after death in the fourth sphere, still carrying the
+  He describes arriving after death in the Fourth Sphere, still carrying the
   Eastern religious beliefs he had held, and progressing from there through
-  the fifth, sixth, and seventh spheres of the natural love heavens. He
+  the Fifth, Sixth, and Seventh Spheres of the natural love Heavens. He
   crossed into the Celestial Kingdom only after releasing the mental beliefs
   that had come with him, and he describes the bliss of God's Love as beyond
   anything he knew on Earth or in the natural love spheres. He recounts
@@ -1957,7 +1970,7 @@ spirit_description: >
   struggled with the integration of soul and mind during his Earth life, and
   he returns specifically to correct the doctrine of reincarnation that he
   taught and that many yogis and gurus of the East continue to teach. At the
-  same time he holds that the higher Truth of God's Love and of soul awakening
+  same time he holds that the higher truth of God's Love and of soul awakening
   was always at the root of what he taught, however it was expressed in the
   language and tradition he inherited.
 
@@ -1970,7 +1983,7 @@ notes: >
   In 2017-05-13-af-yogananda, speaking at his sanctuary in Encinitas, he says
   he inhabits the Celestial Kingdom, and that though his words were different
   and his teachings reflected his life and background, he too brought the
-  Truth of God's Love into the world and dedicated his life to soul awakening.
+  truth of God's Love into the world and dedicated his life to soul awakening.
   In the same message he speaks to his friend Jimbeau Walsh, saying he is with
   him often and that they have many conversations in spirit as he sleeps.
 
