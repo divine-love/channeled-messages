@@ -300,3 +300,266 @@
 - 2019-03-14-af-mary | Gather Your Brethren Into the Light
 - 2019-04-03-af-augustine | Personal for Jeanne followed by an Encouraging Message for All
 - 2019-04-03-af-jesus | Birthday Prayer for Jeanne and Encouragement to All
+
+# Related links to repair
+
+Repair these as each message is read or touched, and take a message off the
+list when its links are done.
+
+## Lists out of date order (35)
+
+The `related_messages` list in each of these files needs sorting, earliest
+date first.
+
+- 2015-03-28-af-jesus
+- 2015-06-15-af-faith-nyquist
+- 2015-06-29-af-goldie
+- 2015-08-22-af-john-the-beloved
+- 2015-08-22-af-mary
+- 2015-08-28-af-jesus
+- 2015-12-07-af-augustine
+- 2015-12-14-af-faith-nyquist
+- 2016-03-10-af-augustine
+- 2018-01-01-af-augustine
+- 2018-03-08-af-seretta-kem
+- 2018-03-26-af-james
+- 2018-05-09-af-alec-gaunt
+- 2018-05-28-af-andrew
+- 2018-06-09-af-john-wesley
+- 2018-06-09-af-matthew
+- 2018-07-09-af-mary
+- 2018-07-15-af-augustine
+- 2018-07-17-af-mary
+- 2018-08-13-af-confucius
+- 2018-08-29-af-isaiah
+- 2018-08-29-af-seretta-kem
+- 2018-09-01-af-seretta-kem
+- 2018-09-12-af-jesus
+- 2018-09-14-af-confucius
+- 2018-09-14-af-seretta-kem
+- 2018-09-22-af-keea-atta-kem
+- 2018-09-29-af-goldie
+- 2018-10-04-mc-goldie
+- 2018-10-24-af-seretta-kem
+- 2018-12-16-af-seretta-kem
+- 2019-01-31-af-yogananda
+- 2019-02-02-af-andrew
+- 2019-02-05-af-keea-atta-kem
+- 2019-02-12-af-osho-bhagwan
+
+## Links that go one way only (421)
+
+Each line names a message, then the messages that link to it and get no link
+back. For each link, decide whether the two messages truly share a subject. If
+they do, add the link back in date order. If they share only a spirit, a
+setting or general encouragement, take the link out of the other message.
+
+### 2014
+
+- 2014-10-11-af-judas | linked from: 2016-05-02-af-andrew
+- 2014-12-01-af-john-the-beloved | linked from: 2015-08-03-af-john-the-beloved, 2015-08-22-af-john-the-beloved, 2018-06-09-af-john-the-beloved, 2018-06-09-af-matthew, 2018-07-30-af-keea-atta-kem
+
+### 2015
+
+- 2015-01-05-af-mary | linked from: 2016-04-14-af-mary
+- 2015-03-23-af-goldie | linked from: 2015-03-23-af-john-the-beloved
+- 2015-03-24-af-augustine | linked from: 2015-03-27-af-andrew, 2015-03-28-af-augustine
+- 2015-03-27-af-confucius | linked from: 2015-03-27-af-peter
+- 2015-03-27-af-peter | linked from: 2015-03-28-af-jesus
+- 2015-03-28-af-augustine | linked from: 2015-03-28-af-jesus
+- 2015-05-03-af-confucius | linked from: 2015-06-29-af-confucius, 2018-07-18-af-confucius
+- 2015-05-04-af-andrew | linked from: 2018-10-08-af-andrew
+- 2015-05-04-af-augustine | linked from: 2015-06-15-af-faith-nyquist, 2018-09-14-af-confucius
+- 2015-05-11-af-alec-gaunt | linked from: 2015-05-11-af-andrew
+- 2015-05-11-af-mary | linked from: 2015-07-20-af-marjorie-fike
+- 2015-05-18-af-andrew | linked from: 2015-05-18-af-augustine
+- 2015-05-18-af-augustine | linked from: 2015-06-24-af-augustine, 2018-05-17-af-augustine
+- 2015-05-18-af-augustine-2 | linked from: 2018-09-12-af-augustine
+- 2015-05-18-af-isaiah | linked from: 2018-08-29-af-isaiah
+- 2015-05-27-af-confucius | linked from: 2015-05-03-af-confucius, 2018-07-18-af-confucius
+- 2015-05-27-af-goldie | linked from: 2015-06-29-af-goldie, 2015-11-30-af-goldie, 2018-08-28-af-goldie
+- 2015-05-27-af-james | linked from: 2015-08-14-af-james
+- 2015-06-01-af-jesus | linked from: 2015-06-14-af-jesus
+- 2015-06-08-af-joseph | linked from: 2016-05-02-af-andrew, 2018-09-02-af-andrew
+- 2015-06-08-af-mary | linked from: 2015-07-20-af-marjorie-fike, 2016-04-14-af-mary, 2018-07-02-af-mary, 2018-09-29-af-goldie
+- 2015-06-12-af-faith-nyquist | linked from: 2015-06-12-af-moses, 2015-06-15-af-faith-nyquist
+- 2015-06-13-af-confucius | linked from: 2018-05-11-af-augustine, 2018-05-20-af-keea-atta-kem
+- 2015-06-21-af-goldie | linked from: 2015-11-30-af-goldie, 2018-08-28-af-goldie
+- 2015-06-21-af-martin-luther | linked from: 2015-08-20-af-martin-luther
+- 2015-06-24-af-augustine | linked from: 2018-10-16-af-seretta-kem
+- 2015-06-24-af-confucius | linked from: 2015-08-03-af-confucius, 2015-08-17-af-peter, 2016-03-29-af-james, 2016-04-04-af-keea-atta-kem
+- 2015-06-29-af-confucius | linked from: 2015-06-29-af-goldie, 2015-07-06-af-alec-gaunt, 2018-09-01-af-seretta-kem
+- 2015-06-29-af-goldie | linked from: 2018-10-04-mc-goldie
+- 2015-07-06-af-augustine | linked from: 2015-07-21-af-augustine, 2015-07-27-af-augustine, 2015-08-15-af-augustine
+- 2015-07-20-af-marjorie-fike | linked from: 2018-09-29-af-goldie
+- 2015-07-20-af-mary | linked from: 2015-08-20-af-mary, 2015-08-22-af-mary, 2018-07-02-af-mary
+- 2015-07-21-af-augustine | linked from: 2015-07-27-af-augustine, 2015-08-15-af-augustine
+- 2015-07-27-af-augustine | linked from: 2015-08-15-af-augustine
+- 2015-08-03-af-augustine | linked from: 2015-12-07-af-augustine, 2015-12-14-af-augustine
+- 2015-08-03-af-confucius | linked from: 2015-08-17-af-peter, 2016-04-04-af-keea-atta-kem, 2018-01-29-af-john-the-beloved
+- 2015-08-03-af-john-the-beloved | linked from: 2015-08-22-af-john-the-beloved
+- 2015-08-14-af-james | linked from: 2018-07-07-af-aaron
+- 2015-08-15-af-augustine | linked from: 2015-08-17-af-jesus, 2018-05-20-af-keea-atta-kem
+- 2015-08-15-af-mary | linked from: 2018-07-09-af-mary, 2018-07-17-af-mary
+- 2015-08-16-af-augustine | linked from: 2015-08-16-af-augustine-2, 2015-08-16-af-augustine-3
+- 2015-08-16-af-augustine-2 | linked from: 2015-08-16-af-augustine-3
+- 2015-08-16-af-augustine-3 | linked from: 2015-08-16-af-confucius, 2015-08-17-af-augustine
+- 2015-08-17-af-augustine | linked from: 2015-08-17-af-augustine-2
+- 2015-08-17-af-confucius | linked from: 2019-02-18-af-andrew
+- 2015-08-17-af-jesus | linked from: 2015-06-29-af-confucius, 2015-08-22-af-jesus, 2015-08-28-af-jesus, 2015-08-31-af-seretta-kem, 2015-11-09-af-francis-of-assisi, 2015-11-23-af-jesus, 2018-08-13-af-seretta-kem, 2018-08-20-af-augustine, 2018-08-29-af-isaiah
+- 2015-08-17-af-peter | linked from: 2015-12-21-af-peter, 2016-03-29-af-james, 2016-04-04-af-jesus
+- 2015-08-20-af-andrew | linked from: 2015-08-20-af-martin-luther
+- 2015-08-20-af-james-padgett | linked from: 2015-08-20-af-andrew, 2015-08-20-af-martin-luther, 2016-12-06-af-seretta-kem
+- 2015-08-20-af-mary | linked from: 2015-08-20-af-andrew, 2015-08-20-af-martin-luther, 2015-08-22-af-mary
+- 2015-08-21-af-andrew | linked from: 2018-07-08-af-andrew
+- 2015-08-22-af-augustine | linked from: 2015-08-22-af-confucius, 2015-08-28-af-augustine
+- 2015-08-22-af-confucius | linked from: 2015-08-23-af-jesus, 2015-08-28-af-augustine, 2018-08-30-af-keea-atta-kem
+- 2015-08-22-af-jesus | linked from: 2015-08-22-af-augustine, 2015-08-22-af-confucius, 2015-08-23-af-jesus, 2015-08-28-af-jesus
+- 2015-08-22-af-john-the-beloved | linked from: 2015-12-07-af-john-the-beloved, 2016-03-18-af-john-the-beloved
+- 2015-08-22-af-mary | linked from: 2018-07-02-af-mary, 2018-07-17-af-mary
+- 2015-08-23-af-jesus | linked from: 2018-08-25-af-jesus
+- 2015-08-24-af-seretta-kem | linked from: 2015-08-31-af-seretta-kem, 2015-10-26-af-seretta-kem
+- 2015-08-27-af-mark | linked from: 2018-08-05-af-mark
+- 2015-08-28-af-augustine | linked from: 2015-08-28-af-jesus
+- 2015-08-28-af-jesus | linked from: 2018-05-28-af-jesus, 2018-07-15-af-augustine, 2018-07-31-af-jesus
+- 2015-08-31-af-seretta-kem | linked from: 2015-10-26-af-seretta-kem
+- 2015-09-07-af-confucius | linked from: 2015-05-03-af-confucius
+- 2015-09-27-af-augustine | linked from: 2015-12-07-af-augustine, 2015-12-14-af-augustine, 2015-12-27-af-augustine, 2016-04-12-af-augustine
+- 2015-09-27-af-faith-nyquist | linked from: 2015-06-15-af-faith-nyquist, 2015-12-14-af-faith-nyquist, 2016-06-27-af-brother-mandus
+- 2015-09-30-af-alec-gaunt | linked from: 2015-11-16-af-alec-gaunt
+- 2015-10-05-af-moses | linked from: 2015-06-12-af-moses
+- 2015-10-19-af-augustine | linked from: 2015-10-19-af-john-the-beloved
+- 2015-10-19-af-john-the-beloved | linked from: 2015-12-07-af-john-the-beloved, 2016-03-18-af-john-the-beloved, 2016-03-26-af-andrew
+- 2015-10-26-af-aman | linked from: 2016-05-29-af-aman, 2018-07-19-af-matthew
+- 2015-10-26-af-seretta-kem | linked from: 2015-11-28-af-seretta-kem, 2016-04-13-af-seretta-kem, 2016-11-27-af-james-reid-2, 2018-08-30-af-keea-atta-kem
+- 2015-11-02-af-augustine | linked from: 2015-11-02-af-john-the-beloved
+- 2015-11-09-af-francis-of-assisi | linked from: 2016-07-04-af-francis-of-assisi
+- 2015-11-16-af-confucius | linked from: 2016-03-16-af-jesus, 2018-12-16-af-seretta-kem
+- 2015-11-23-af-jesus | linked from: 2015-11-30-af-jesus, 2016-05-11-af-jesus, 2016-08-15-af-mary
+- 2015-11-25-af-white-cloud | linked from: 2016-12-02-af-white-cloud
+- 2015-11-28-af-alec-gaunt | linked from: 2016-03-17-af-alec-gaunt
+- 2015-11-28-af-confucius | linked from: 2015-11-28-af-mary, 2018-07-30-af-keea-atta-kem
+- 2015-11-28-af-seretta-kem | linked from: 2015-11-28-af-mary, 2016-04-13-af-seretta-kem, 2016-12-06-af-seretta-kem, 2018-05-11-af-augustine, 2018-08-30-af-keea-atta-kem
+- 2015-11-30-af-goldie | linked from: 2018-08-28-af-goldie
+- 2015-12-07-af-augustine | linked from: 2015-12-14-af-augustine
+- 2015-12-07-af-john-the-beloved | linked from: 2016-03-18-af-john-the-beloved, 2016-04-13-af-seretta-kem
+- 2015-12-14-af-augustine | linked from: 2015-12-14-af-faith-nyquist, 2015-12-27-af-augustine, 2016-03-21-af-augustine, 2016-04-04-af-jesus, 2016-04-12-af-augustine, 2016-04-12-af-moses, 2016-06-13-af-james
+- 2015-12-21-af-peter | linked from: 2015-03-27-af-peter, 2016-12-07-af-andrew, 2017-09-13-af-keea-atta-kem
+- 2015-12-27-af-augustine | linked from: 2016-03-21-af-augustine, 2016-07-09-af-confucius, 2018-07-30-mc-augustine
+
+### 2016
+
+- 2016-01-04-af-confucius | linked from: 2015-03-27-af-confucius, 2015-05-11-af-andrew, 2016-03-21-af-augustine, 2016-07-09-af-confucius, 2018-07-30-mc-augustine
+- 2016-02-29-af-luke | linked from: 2016-03-11-af-luke
+- 2016-03-18-af-john-the-beloved | linked from: 2015-03-23-af-john-the-beloved, 2016-03-26-af-andrew, 2016-04-05-af-gandhi, 2016-08-17-af-james-padgett, 2018-01-01-af-augustine
+- 2016-03-21-af-augustine | linked from: 2016-12-07-af-andrew, 2016-12-29-af-matthew, 2017-09-13-af-keea-atta-kem, 2018-05-28-af-jesus
+- 2016-03-26-af-andrew | linked from: 2016-04-05-af-gandhi, 2016-04-14-af-mary, 2018-03-02-af-andrew
+- 2016-03-29-af-james | linked from: 2016-04-04-af-keea-atta-kem, 2016-06-13-af-james, 2016-08-16-af-james, 2018-03-26-af-james
+- 2016-03-30-af-alec-gaunt | linked from: 2015-07-06-af-alec-gaunt
+- 2016-03-30-af-augustine | linked from: 2015-03-28-af-augustine
+- 2016-04-04-af-jesus | linked from: 2015-03-28-af-jesus, 2016-04-05-af-gandhi, 2016-04-12-af-augustine, 2016-04-19-af-augustine, 2016-05-11-af-jesus
+- 2016-04-04-af-keea-atta-kem | linked from: 2017-01-16-af-keea-atta-kem, 2018-01-09-af-lotus-blossom, 2018-01-29-af-john-the-beloved, 2018-07-13-af-keea-atta-kem
+- 2016-04-05-af-gandhi | linked from: 2018-05-10-af-gandhi
+- 2016-04-12-af-augustine | linked from: 2016-03-30-af-augustine, 2016-04-19-af-augustine, 2016-06-13-af-james
+- 2016-04-12-af-moses | linked from: 2015-06-12-af-moses, 2015-06-15-af-joseph-smith, 2016-05-02-af-andrew, 2016-05-29-af-aman, 2018-05-12-af-luke
+- 2016-04-13-af-seretta-kem | linked from: 2015-03-29-af-seretta-kem, 2016-12-06-af-seretta-kem, 2017-01-16-af-keea-atta-kem, 2018-03-08-af-seretta-kem
+- 2016-04-14-af-mary | linked from: 2018-07-07-af-aaron
+- 2016-04-19-af-augustine | linked from: 2016-04-27-af-alec-gaunt, 2016-08-15-af-mary, 2018-05-11-af-augustine, 2018-07-15-af-augustine
+- 2016-04-27-af-alec-gaunt | linked from: 2016-12-07-af-andrew, 2016-12-29-af-matthew, 2018-01-24-af-alec-gaunt, 2018-05-09-af-alec-gaunt
+- 2016-05-02-af-andrew | linked from: 2015-03-24-af-augustine, 2016-05-11-af-jesus, 2016-05-29-af-aman, 2018-03-02-af-andrew, 2018-05-12-af-luke, 2018-10-29-af-paul-of-tarsus
+- 2016-05-11-af-jesus | linked from: 2015-06-14-af-jesus, 2016-07-04-af-francis-of-assisi, 2016-08-15-af-mary, 2017-05-11-af-jesus, 2018-03-13-af-jesus, 2018-08-29-af-jesus
+- 2016-06-13-af-james | linked from: 2016-08-16-af-james
+- 2016-06-27-af-brother-mandus | linked from: 2016-03-30-af-faith-nyquist
+- 2016-07-04-af-francis-of-assisi | linked from: 2015-06-15-af-joseph-smith, 2016-07-09-af-confucius, 2018-08-01-af-andrew
+- 2016-08-15-af-mary | linked from: 2016-08-16-af-james, 2016-12-07-af-andrew, 2018-06-06-af-jesus
+- 2016-08-16-af-james | linked from: 2016-08-17-af-james-padgett, 2017-03-27-af-james, 2018-01-29-af-john-the-beloved, 2018-09-01-af-augustine
+- 2016-08-17-af-james-padgett | linked from: 2018-01-01-af-augustine, 2018-09-14-af-seretta-kem, 2018-09-15-af-augustine, 2018-09-30-af-augustine
+- 2016-09-04-af-john-the-beloved | linked from: 2016-11-27-af-james-reid-2
+- 2016-09-08-af-jesus | linked from: 2016-09-16-af-john-the-beloved
+- 2016-12-06-af-seretta-kem | linked from: 2018-03-08-af-seretta-kem, 2018-08-28-af-seretta-kem, 2018-08-29-af-seretta-kem, 2018-09-08-af-augustine, 2018-09-14-af-confucius
+- 2016-12-07-af-andrew | linked from: 2016-12-29-af-matthew, 2017-09-13-af-keea-atta-kem, 2018-03-26-af-james
+
+### 2017
+
+- 2017-01-02-af-jesus | linked from: 2017-05-11-af-jesus
+- 2017-01-16-af-keea-atta-kem | linked from: 2018-07-13-af-keea-atta-kem
+- 2017-01-23-af-alec-gaunt | linked from: 2018-01-24-af-alec-gaunt, 2018-04-03-af-luke
+- 2017-01-25-af-alec-gaunt | linked from: 2018-01-24-af-alec-gaunt, 2018-07-08-af-andrew
+- 2017-03-27-af-james | linked from: 2016-03-30-af-augustine, 2018-05-09-af-alec-gaunt
+- 2017-04-10-af-james | linked from: 2018-01-09-af-lotus-blossom, 2018-03-02-af-andrew, 2018-05-17-af-augustine, 2018-06-18-af-matthew
+- 2017-05-13-af-yogananda | linked from: 2015-06-15-af-joseph-smith, 2018-05-04-af-yogananda, 2018-06-09-af-john-wesley
+- 2017-05-22-af-andrew | linked from: 2018-05-04-af-yogananda, 2018-05-28-af-andrew, 2018-07-09-af-mary
+- 2017-06-15-af-augustine | linked from: 2018-03-02-af-andrew, 2018-06-26-af-matthew, 2018-07-16-af-andrew, 2018-10-25-af-martin-luther
+- 2017-08-21-af-matthew | linked from: 2018-05-17-af-augustine, 2018-06-09-af-matthew
+- 2017-09-12-af-augustine | linked from: 2017-09-13-af-keea-atta-kem
+- 2017-09-12-af-confucius | linked from: 2017-09-13-af-keea-atta-kem, 2018-01-09-af-lotus-blossom
+- 2017-09-12-af-martin-luther | linked from: 2017-09-13-af-keea-atta-kem, 2018-04-03-af-luke, 2018-05-12-af-luke
+- 2017-09-13-af-keea-atta-kem | linked from: 2015-07-06-af-alec-gaunt, 2018-03-26-af-james, 2018-05-10-af-gandhi, 2018-08-13-af-seretta-kem, 2018-08-20-af-augustine, 2018-08-29-af-isaiah
+- 2017-12-12-af-seretta-kem | linked from: 2015-03-29-af-seretta-kem, 2018-03-08-af-seretta-kem, 2018-04-03-af-luke, 2018-05-12-af-luke
+- 2017-12-14-af-jesus | linked from: 2018-03-11-af-jesus
+- 2017-12-18-af-martin-luther | linked from: 2018-01-01-af-augustine
+
+### 2018
+
+- 2018-01-01-af-augustine | linked from: 2018-03-11-af-jesus
+- 2018-01-09-af-lotus-blossom | linked from: 2018-07-13-af-keea-atta-kem, 2018-08-28-af-seretta-kem
+- 2018-01-24-af-alec-gaunt | linked from: 2018-05-09-af-alec-gaunt, 2018-05-28-af-andrew
+- 2018-01-29-af-john-the-beloved | linked from: 2018-06-09-af-john-the-beloved
+- 2018-03-08-af-seretta-kem | linked from: 2018-03-11-af-jesus
+- 2018-03-11-af-jesus | linked from: 2018-03-13-af-jesus
+- 2018-03-13-af-jesus | linked from: 2018-06-06-af-jesus
+- 2018-03-26-af-james | linked from: 2018-05-10-af-gandhi, 2018-08-13-af-seretta-kem
+- 2018-04-03-af-luke | linked from: 2015-03-27-af-andrew
+- 2018-05-09-af-alec-gaunt | linked from: 2015-03-24-af-augustine, 2018-05-28-af-andrew
+- 2018-05-11-af-augustine | linked from: 2016-03-30-af-faith-nyquist, 2018-05-20-af-keea-atta-kem, 2018-07-09-af-mary, 2018-07-15-af-augustine
+- 2018-05-12-af-luke | linked from: 2015-03-27-af-andrew, 2018-10-29-af-paul-of-tarsus
+- 2018-05-17-af-augustine | linked from: 2018-06-18-af-matthew
+- 2018-05-28-af-jesus | linked from: 2018-07-31-af-jesus, 2019-02-04-af-jesus
+- 2018-05-28-af-matthew | linked from: 2018-06-09-af-john-wesley, 2018-06-09-af-matthew, 2018-06-18-af-matthew, 2018-06-26-af-matthew, 2018-07-19-af-matthew, 2018-10-04-af-matthew
+- 2018-06-09-af-john-the-beloved | linked from: 2018-06-09-af-john-wesley, 2018-07-30-af-keea-atta-kem
+- 2018-06-09-af-john-wesley | linked from: 2018-09-22-af-luke
+- 2018-06-09-af-matthew | linked from: 2018-06-09-af-john-the-beloved, 2018-06-09-af-john-wesley
+- 2018-06-26-af-matthew | linked from: 2018-07-16-af-andrew
+- 2018-07-02-af-mary | linked from: 2018-07-07-af-aaron, 2018-07-08-af-andrew
+- 2018-07-07-af-aaron | linked from: 2018-08-05-af-mark, 2018-09-08-af-augustine, 2018-09-22-af-keea-atta-kem
+- 2018-07-08-af-andrew | linked from: 2018-09-02-af-andrew
+- 2018-07-13-af-keea-atta-kem | linked from: 2018-08-28-af-seretta-kem, 2018-09-22-af-keea-atta-kem
+- 2018-07-15-af-augustine | linked from: 2018-07-17-af-mary
+- 2018-07-17-af-mary | linked from: 2015-03-27-af-confucius
+- 2018-07-18-af-confucius | linked from: 2018-07-31-af-confucius, 2018-08-13-af-confucius
+- 2018-07-19-af-matthew | linked from: 2018-09-29-af-goldie, 2018-10-04-af-matthew
+- 2018-07-30-af-keea-atta-kem | linked from: 2018-07-31-af-confucius, 2018-08-05-af-mark
+- 2018-07-30-mc-augustine | linked from: 2015-06-24-af-augustine, 2018-09-12-af-augustine
+- 2018-07-31-af-confucius | linked from: 2018-08-13-af-confucius
+- 2018-07-31-af-jesus | linked from: 2018-08-25-af-jesus, 2018-08-29-af-jesus, 2018-09-12-af-jesus, 2018-09-22-af-jesus
+- 2018-08-05-af-mark | linked from: 2018-09-02-af-andrew
+- 2018-08-13-af-seretta-kem | linked from: 2018-08-13-af-confucius, 2018-08-20-af-augustine, 2018-09-01-af-seretta-kem
+- 2018-08-20-af-augustine | linked from: 2015-06-29-af-confucius, 2015-07-06-af-alec-gaunt, 2018-08-29-af-isaiah, 2018-10-24-af-seretta-kem
+- 2018-08-25-af-jesus | linked from: 2018-08-29-af-jesus
+- 2018-08-28-af-goldie | linked from: 2015-06-29-af-goldie, 2018-10-04-mc-goldie
+- 2018-08-28-af-seretta-kem | linked from: 2018-08-29-af-seretta-kem, 2018-09-01-af-seretta-kem, 2018-09-14-af-seretta-kem, 2018-10-16-af-seretta-kem
+- 2018-08-29-af-isaiah | linked from: 2018-10-24-af-seretta-kem
+- 2018-08-29-af-jesus | linked from: 2015-06-14-af-jesus, 2018-09-12-af-jesus, 2018-09-22-af-jesus
+- 2018-08-30-af-keea-atta-kem | linked from: 2018-09-22-af-keea-atta-kem
+- 2018-09-01-af-augustine | linked from: 2018-09-12-af-augustine, 2018-09-30-af-augustine, 2018-10-08-af-andrew
+- 2018-09-01-af-seretta-kem | linked from: 2018-09-01-af-augustine, 2018-09-14-af-seretta-kem, 2018-10-24-af-seretta-kem
+- 2018-09-12-af-augustine | linked from: 2018-09-12-af-jesus
+- 2018-09-12-af-jesus | linked from: 2018-09-22-af-jesus
+- 2018-09-14-af-confucius | linked from: 2018-09-15-af-augustine, 2018-09-16-af-seretta-kem
+- 2018-09-14-af-seretta-kem | linked from: 2018-09-14-af-confucius, 2018-09-15-af-augustine, 2018-09-16-af-seretta-kem
+- 2018-09-15-af-augustine | linked from: 2018-09-16-af-seretta-kem, 2018-09-22-af-luke, 2018-09-30-af-augustine
+- 2018-09-22-af-keea-atta-kem | linked from: 2018-10-08-af-andrew
+- 2018-09-22-af-luke | linked from: 2018-10-09-af-seretta-kem, 2018-10-29-af-paul-of-tarsus
+- 2018-10-04-af-matthew | linked from: 2018-10-04-mc-goldie, 2018-10-09-af-seretta-kem
+- 2018-10-09-af-seretta-kem | linked from: 2018-10-16-af-seretta-kem, 2018-10-25-af-augustine
+- 2018-10-24-af-seretta-kem | linked from: 2019-02-04-af-jesus
+- 2018-10-25-af-augustine | linked from: 2018-10-25-af-martin-luther
+- 2018-11-15-af-keea-atta-kem | linked from: 2019-03-08-af-augustine
+- 2018-11-26-af-jesus | linked from: 2019-01-30-af-jesus
+- 2018-12-09-af-seretta-kem | linked from: 2018-12-16-af-seretta-kem
+
+### 2019
+
+- 2019-01-15-af-augustine | linked from: 2019-02-18-af-andrew
+- 2019-01-30-af-seretta-kem | linked from: 2019-01-30-af-jesus
+- 2019-04-08-jw-yogananda | linked from: 2019-04-01-jw-yogananda
