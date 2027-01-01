@@ -18,6 +18,12 @@ Also performs additional checks not covered by JSON Schema, such as:
   - a message body that names a spiritual Law whose subject is not tagged,
     whose phrase is not in keywords, and which is not recorded in
     metadata/law-mentions-reviewed.yml (warning only, for review)
+  - the excerpt is the spirit's own words: it appears in the message body word
+    for word, as one unbroken passage (error). Line breaks, curly or straight
+    quotation marks, and an ellipsis at either end are set aside. An excerpt
+    that starts or stops partway through a sentence without an ellipsis is a
+    warning, unless it begins words the spirit gives to be said
+  - every message has an excerpt (warning)
 
 After validation, prints a SUBJECT USAGE CENSUS: every subject in
 subjects.yml with the number of messages using it, so unpopulated
@@ -27,6 +33,7 @@ Run locally:  python .github/scripts/validate_messages.py
 Run in CI:    automatically triggered by GitHub Actions on push/pull_request
 """
 
+import re
 import sys
 import yaml
 import jsonschema
@@ -167,7 +174,6 @@ def law_patterns(subject_names):
     'law of love' and 'laws of love'; 'Law of Communication & Rapport'
     matches either word after 'of'.
     """
-    import re
     pats = {}
     for name in subject_names:
         low = name.lower()
@@ -208,6 +214,45 @@ def check_law_mentions(path, data, patterns, reviewed):
             f"as a working Law, or record the message under '{name}' in metadata/law-mentions-reviewed.yml"
         )
     return warnings
+
+
+# ── Excerpts ──────────────────────────────────────────────────────────────────
+STRAIGHT_QUOTES = str.maketrans({"\u201c": '"', "\u201d": '"', "\u2018": "'", "\u2019": "'"})
+# "say Father, ..." - words given to be said may begin where they begin
+GIVEN_TO_SAY = re.compile(r"\b(?:say|says|saying|said|ask|asks|asking)[,:]?$", re.I)
+
+
+def one_line(text):
+    """Text on one line with straight quotation marks, for comparing words."""
+    return " ".join(str(text or "").translate(STRAIGHT_QUOTES).split())
+
+
+def check_excerpt(path, data):
+    """
+    The excerpt must be the spirit's own words, copied exactly from one
+    unbroken passage of the message (schema.md, excerpt).
+    """
+    excerpt = one_line(data.get("excerpt"))
+    if not excerpt:
+        return [], ["no excerpt; choose one passage of the message and copy it exactly"]
+    with open(path, "r", encoding="utf-8") as f:
+        parts = f.read().split("---", 2)
+    body = one_line(parts[2] if len(parts) >= 3 else "")
+
+    words = re.sub("^(?:\u2026|\\.{3})\\s*|\\s*(?:\u2026|\\.{3})$", "", excerpt)
+    at = body.find(words) if words else -1
+    if at < 0:
+        return ["excerpt is not in the message word for word; copy it exactly from one "
+                "unbroken passage (look for a changed word, comma or capital letter)"], []
+
+    warnings = []
+    before = body[:at].rstrip()
+    starts_cut = before and before[-1] not in ".!?\u2026\"'])" and not GIVEN_TO_SAY.search(before)
+    if starts_cut and not excerpt.startswith(("\u2026", "...")):
+        warnings.append("excerpt starts partway through a sentence; begin it with an ellipsis (\u2026)")
+    if words[-1] not in ".!?\"'" and not excerpt.endswith(("\u2026", "...")):
+        warnings.append("excerpt stops partway through a sentence; end it with an ellipsis (\u2026)")
+    return [], warnings
 
 
 def build_subject_census(subject_names):
@@ -289,6 +334,11 @@ def validate_file(path, schema, spirit_ids, medium_ids, all_message_ids, valid_s
     # ── Named Laws not tagged (review only) ───────────────────────────────────
     if law_pats:
         warnings.extend(check_law_mentions(path, data, law_pats, law_reviewed or {}))
+
+    # ── Excerpt is the message's own words ────────────────────────────────────
+    excerpt_errors, excerpt_warnings = check_excerpt(path, data)
+    errors.extend(excerpt_errors)
+    warnings.extend(excerpt_warnings)
 
     return errors, warnings
 

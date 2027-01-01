@@ -20,7 +20,7 @@ After the message and prayer checks pass, GitHub also rebuilds the browse page, 
 
 ## What the message check looks for
 
-Each message is a Markdown file (`.md`) with a block of catalogue fields at the top. The check reads that block.
+Each message is a Markdown file (`.md`) with a block of catalogue fields at the top. The check reads that block, and compares the excerpt with the message below it.
 
 ### Against the schema (`schema/message.schema.yml`)
 
@@ -41,6 +41,7 @@ Each message is a Markdown file (`.md`) with a block of catalogue fields at the 
 - Every entry in `related_messages` is a message that exists
 - Every subject is defined in `metadata/subjects.yml`, spelled exactly as it is there
 - `subjects.yml` has no name listed twice
+- The excerpt appears in the message word for word, as one unbroken passage. Line breaks, curly or straight quotation marks, and an ellipsis at either end are set aside
 - The collection rules in `metadata/collections.yml` hold: a spirit a collection requires carries it, and a spirit a collection excludes does not
 
 ### Warnings
@@ -48,6 +49,7 @@ Each message is a Markdown file (`.md`) with a block of catalogue fields at the 
 A warning does not fail the check. It asks for a second look.
 
 - The `medium` has no file in `/mediums/`
+- The message has no excerpt, or its excerpt starts or stops partway through a sentence without an ellipsis
 - The `title` is not wrapped in quotation marks
 - The message names a spiritual Law, but that Law is not among its subjects or keywords and the message is not listed in `metadata/law-mentions-reviewed.yml`
 

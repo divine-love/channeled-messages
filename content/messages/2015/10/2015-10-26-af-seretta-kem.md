@@ -44,8 +44,12 @@ audio_url: ""
 canonical_url: "https://divinelovesanctuary.com/so-many-in-the-unseen-world-benefit-from-your-prayers-together/"
 notes: ""
 essential_teachings: []
+excerpt: >
+  …thousands of spirits, my beloveds, are watching and listening, taking in the
+  teachings of Love.
 door: >
-  Your prayers reach into the spirit world and bring healing to souls you will never meet in this life
+  Your prayers reach into the spirit world and bring healing to souls you will
+  never meet in this life.
 last_edited: 2026-12-31
 ---
 

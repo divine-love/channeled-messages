@@ -9,7 +9,7 @@ location:
   city: Gibsons
   region: BC
   country: Canada
-gathering:
+gathering: ""
 message_type: ["Guidance"]
 description: >
   Alec Gaunt assures the group that they already have everything they require to
@@ -40,8 +40,12 @@ audio_url: ""
 canonical_url: "https://divinelovesanctuary.com/go-within-in-order-to-know-gods-will-for-you/"
 notes: ""
 essential_teachings: []
+excerpt: >
+  You can only know the Father's Will by going within you to know your souls and
+  that still voice that lay within your souls, so quiet yet so powerful, so
+  beautiful and wise.
 door: >
-  The answers you are seeking from others are already within you
+  You are asking your mind a question that only your soul can answer.
 last_edited: 2026-12-31
 ---
 

@@ -9,7 +9,7 @@ location:
   city: Gibsons
   region: BC
   country: Canada
-gathering:
+gathering: ""
 message_type: ["Teaching"]
 description: >
   Augustine describes the post-retreat experience of deep inner shifting as the
@@ -40,10 +40,15 @@ audio_url: ""
 canonical_url: "https://divinelovesanctuary.com/like-a-newborn-the-eyes-of-your-soul-begin-to-open-bringing-shifts-and-changes-of-perception/"
 notes: ""
 essential_teachings: []
+excerpt: >
+  You begin anew, my beloveds, you begin anew. And as with every newborn there
+  is rejoicing there is great rejoicing to our Heavenly Father, as you are
+  unique and a beautiful creation of God.
 door: >
-  The disorientation you feel is not confusion. It is your soul's eyes learning to see
+  The disorientation you feel is not confusion. It is your soul's eyes learning
+  to see.
 collections: ["The Saints & Apostles Speak"]
-last_edited: 2026-12-28
+last_edited: 2026-12-31
 ---
 
 Bless you, my beloveds, your teacher Augustine is here. Each of you is experiencing a deep shift within yourselves. This is a time of observing, of releasing and stepping into a new realm of consciousness and closeness with your Heavenly Father. For what you have received in your gatherings have enlightened your souls, my beloveds, have brought more Love into your souls and this will have its effects in all parts of your beings. For you cannot have a greater light within you and it not influence all parts of you. You may resist or suppress, you may turn away, you may have all manner of emotions and thoughts regarding this, but I tell you, the power of God's Love, its ability to transform your being, to cleanse your souls, to influence your minds, your thinking and your perceptions, is greater than any blessing in the universe, my beloveds, it is greater than anything you may receive as a blessing, for this is the Essence of the Creator. This is a substance that is born from His Soul given to your soul through the workings of the Holy Spirit.

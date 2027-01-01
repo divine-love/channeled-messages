@@ -4,17 +4,6 @@ Message notes don't appear on website
 
 - 2016-04-04-af-augustine | God Provides for Those Who Serve: review its subjects. In the main category sweep (2026-12-09), "Service, Ministry & Being a Channel of Love" was replaced with Discipleship. Check whether that fits, or whether another subject says it better.
 
-# Excerpts in the spirit's words
-
-The rule (2026-12-28, now in `schema.md`): the spirit's own words, copied exactly from one unbroken passage. Choose whole sentences where possible; where a sentence is cut, put an ellipsis (…) at the cut end. The full lists are in the project doc `claude/excerpt-review.md`.
-
-- [ ] Go through the other excerpts in the repo and bring each to the rule: 275 messages on 2026-12-28.
-    - 149 where only the punctuation or capitals differ from the message
-    - 27 with the exact words, but a sentence cut without an ellipsis
-    - 80 that reword the message
-    - 19 that join separate passages
-- [ ] Give an excerpt to the 54 messages that have none.
-- [ ] When those are done, add a check to `validate_messages.py` that each excerpt is the message's exact words.
 
 # Messages with no chains log entry
 

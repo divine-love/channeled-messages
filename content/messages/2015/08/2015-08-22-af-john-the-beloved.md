@@ -18,7 +18,7 @@ description: >
   behalf of all gathered, longing for at-onement, guidance, and a constant
   infilling of Divine Love.
 primary_subjects: "Soul Awakening"
-secondary_subjects: ["Receiving the Divine Love through Prayer", "At-onement", "Unique Soul Gifts"]
+secondary_subjects: ["Receiving the Divine Love through Prayer", "At-onement", "Unique Soul Gifts", "Teaching the Prayer Practice"]
 people: []
 spirits: []
 keywords: ["enlightenment", "soul gifts", "blessing", "prayer", "at-onement", "consciousness", "faith", "channel of Love", "healing", "world", "grace", "angels", "opening", "new beginning"]
@@ -38,8 +38,12 @@ audio_url: ""
 canonical_url: "https://divinelovesanctuary.com/john-gives-a-prayer-for-greater-enlightenment/"
 notes: ""
 essential_teachings: []
+excerpt: >
+  Help me to be that channel of Love in the world. Show me how to love. Keep me
+  within Your grace. Guide me as I walk this Earth. Fill me with Your Love.
 door: >
-  Prayer is not a petition to a distant God. It is communion with One who is already present
+  Prayer is not a petition to a distant God. It is communion with One who is
+  already present.
 collections: ["The Saints & Apostles Speak"]
 last_edited: 2026-12-31
 ---

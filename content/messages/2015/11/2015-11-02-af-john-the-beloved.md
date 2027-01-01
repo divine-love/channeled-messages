@@ -37,6 +37,10 @@ audio_url: ""
 canonical_url: "https://divinelovesanctuary.com/release-the-yolk-of-error-and-lack-of-self-love/"
 notes: ""
 essential_teachings: []
+excerpt: >
+  …you must break this pattern, this chain, this yoke, and shout to the roof
+  tops "I am loved, I am loved by my Heavenly Father, and I know that I am
+  loved, I feel it, I know it, I am in it."
 door: >
   The yoke you are carrying was never meant for you. It can be laid down.
 collections: ["The Saints & Apostles Speak"]
@@ -51,4 +55,4 @@ Yes, you just begin your first steps, my beloveds, upon an eternal path to at-on
 
 Yes, this Love, this precious gift ignites many things within you, my beloveds, many things that to some of you are completely unknown and to others who get glimpses and shadows of understanding. But, this shall grow, my beloveds, it shall grow and expand within you, your great understanding shall grow and God shall touch you again and again edging you ever closer to the light, bringing you into greater harmony within yourselves and within your lives so that you will break the chain of error. That terrible yoke that is passed from one to another, one generation to another, and you must break this pattern, this chain, this yoke, and shout to the roof tops "I am loved, I am loved by my Heavenly Father, and I know that I am loved, I feel it, I know it, I am in it."
 
-Beloved souls, continue in your prayers, continue to awaken as the power of the Love brings its changes within you and it's healing. And, we will be with you as you move and transform, we will be with you pouring our love upon you as God pours His Love within you. Beloved souls, be with God; be with God always in your thoughts, in your prayers, in all that you do, be with God. God bless you, I am John the Beloved and I love you dearly, beautiful souls who bring light to the world. God bless you.
+Beloved souls, continue in your prayers, continue to awaken as the power of the Love brings its changes within you and its healing. And, we will be with you as you move and transform, we will be with you pouring our love upon you as God pours His Love within you. Beloved souls, be with God; be with God always in your thoughts, in your prayers, in all that you do, be with God. God bless you, I am John the Beloved and I love you dearly, beautiful souls who bring light to the world. God bless you.

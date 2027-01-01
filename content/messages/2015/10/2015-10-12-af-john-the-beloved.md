@@ -36,6 +36,9 @@ audio_url: ""
 canonical_url: "https://divinelovesanctuary.com/continue-to-love/"
 notes: ""
 essential_teachings: []
+excerpt: >
+  There is nothing to fear, my beloveds. What comes before you is only light,
+  what awaits you is joy.
 door: >
   When everything else is uncertain, continuing to love is always the right next
   step.

@@ -41,6 +41,9 @@ audio_url: ""
 canonical_url: "https://divinelovesanctuary.com/the-wondrous-expressions-of-your-soul-and-lifes-challenges/"
 notes: ""
 essential_teachings: []
+excerpt: >
+  Do you think God is disappointed with you? No, my children, He loves you. He
+  loves you every moment. He loves you always.
 door: >
   God is never disappointed in you. Only your own expectations disappoint you.
 last_edited: 2026-12-31

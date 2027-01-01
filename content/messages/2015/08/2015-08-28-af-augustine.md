@@ -42,10 +42,13 @@ audio_url: ""
 canonical_url: "https://divinelovesanctuary.com/work-together-in-love/"
 notes: ""
 essential_teachings: []
+excerpt: >
+  And as one steps forward, you all step forward, as one gains a precious soul
+  perception and insight to truth, you will all benefit from this.
 door: >
   Working together in Love creates something none of you could create alone.
 collections: ["The Saints & Apostles Speak"]
-last_edited: 2026-12-28
+last_edited: 2026-12-31
 ---
 
 My beloveds, precious students of truth, you have been given a great deal of guidance as you have been together. Each day another piece of the puzzle and we have given you a clear picture of what you must do.

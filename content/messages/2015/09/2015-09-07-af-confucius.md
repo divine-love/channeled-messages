@@ -38,6 +38,10 @@ audio_url: ""
 canonical_url: "https://divinelovesanctuary.com/take-time-to-come-to-firmer-ground/"
 notes: ""
 essential_teachings: []
+excerpt: >
+  There is only a need to listen more deeply to come to that firm ground of
+  understanding and to allow the light within your souls to burn ever brighter
+  and more fully within your being, your lives, and all that you do.
 door: >
   Stillness is not inaction. It is the foundation from which all true action
   comes.

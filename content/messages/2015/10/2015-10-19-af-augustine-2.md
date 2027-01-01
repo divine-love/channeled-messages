@@ -38,11 +38,14 @@ audio_url: ""
 canonical_url: "https://divinelovesanctuary.com/these-are-the-days-to-learn-how-to-love/"
 notes: ""
 essential_teachings: []
+excerpt: >
+  …these are the days which we learned to love, to truly love one another and
+  all our brothers and sisters in this world…
 door: >
   You are living in the very days that matter most, and learning to love is the
   work of these days.
 collections: ["The Saints & Apostles Speak"]
-last_edited: 2026-12-28
+last_edited: 2026-12-31
 ---
 
 The path has been set. All that is required is for you to follow. Follow with your eyes open, your hearts ablaze with Love, the wisdom of your souls informing every step that you take. How can you walk together other than in Love and acknowledge the deep commitment that you all carry, the deep Love that you share that has been built over many years and your feelings of being a part of one another as you have prayed together many, many times basking in the Father's Love and Light? Trust one another, my beloveds. Release your fears and walk in Love, the Love that shines in your eyes as you gaze upon your brothers and sisters in Love and appreciation for the beauty that is within them as you share this common desire to serve God, to walk in light, to be a channel of Love for others.

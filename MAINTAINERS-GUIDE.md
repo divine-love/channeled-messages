@@ -122,7 +122,7 @@ These change nothing. They read the files and report problems.
 
 | Script | What it checks | Runs |
 |---|---|---|
-| `validate_messages.py` | Every message file against the rulebook: required fields, lengths, subjects that really exist, spirits and mediums that have files, links to messages that exist, collection rules. Ends with a count of how often each subject is used | On GitHub at every push, and by you before committing |
+| `validate_messages.py` | Every message file against the rulebook: required fields, lengths, subjects that really exist, spirits and mediums that have files, links to messages that exist, collection rules, and that each excerpt is the message's own words. Ends with a count of how often each subject is used | On GitHub at every push, and by you before committing |
 | `validate_prayers.py` | Every spirit-given prayer file in `content/practices/`: that it points to a real message and that its words match that message exactly | On GitHub at every push, and by you |
 | `validate_chains.py` | The chains layer: every thread name is real, entries are in date order, each entry is in the right year's file, each roster file is named for its thread, the no-thread line is written exactly | On GitHub when a chains file changes, and by you |
 | `check_dashes.py` | Lists every em dash and en dash in the repository, so curator-written ones can be removed | By you, now and then |

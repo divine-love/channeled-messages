@@ -42,9 +42,12 @@ audio_url: ""
 canonical_url: "https://divinelovesanctuary.com/material-manifestations-will-come-time/"
 notes: ""
 essential_teachings: []
+excerpt: >
+  The most powerful manifestation of all is your love, your presence in the
+  light of God's Love…
 door: >
-  The most powerful healing manifestation is not a miracle. It is Love
-last_edited: 2026-12-28
+  The most powerful healing manifestation is not a miracle. It is Love.
+last_edited: 2026-12-31
 ---
 
 God bless you, my beloveds. You have had a discussion about manifestations bringing the laws of spirit clearly into this world and utilizing the ability of spirit to show material objects and manifestations of spirit.

@@ -9,7 +9,7 @@ location:
   city: Gibsons
   region: BC
   country: Canada
-gathering:
+gathering: ""
 message_type: ["Blessing"]
 description: >
   Confucius offers a beautiful prayer to the Heavenly Father on behalf of those
@@ -34,9 +34,12 @@ audio_url: ""
 canonical_url: "https://divinelovesanctuary.com/prayer-to-bring-freedom-and-joy/"
 notes: ""
 essential_teachings: []
+excerpt: >
+  Father lift their burdens, free them from the shackles of these earthly
+  conditions and bring them the joy of Your Presence within.
 door: >
-  Prayer is not an obligation. It is the most direct path to freedom and joy
-last_edited: 2026-12-28
+  Prayer is not an obligation. It is the most direct path to freedom and joy.
+last_edited: 2026-12-31
 ---
 
 Father, bless these Thy children and lift their burdens that they may feel the glory and joy of Your Love, that they may be light of heart, clear of mind, filled with Love within their souls. That those burdens of their flesh and of their spirits may be lifted. That in this circle they be uplifted into glorious light. Father lift their burdens, free them from the shackles of these earthly conditions and bring them the joy of Your Presence within.

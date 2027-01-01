@@ -43,6 +43,9 @@ audio_url: ""
 canonical_url: "https://divinelovesanctuary.com/give-to-others-but-do-not-do-so-with-an-empty-basket/"
 notes: ""
 essential_teachings: []
+excerpt: >
+  You cannot give from an empty basket. You must give with a soul filled with
+  Love.
 door: >
   You cannot give what you do not have. Fill yourself with Love before you try
   to fill others.
