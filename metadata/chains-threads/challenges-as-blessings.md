@@ -42,6 +42,8 @@
   the walk-through-challenges teaching pastorally;
   2015-08-18-af-augustine, each time a person gets back up, "you become
   stronger and brighter and wiser and more humble";
+  2015-09-27-af-faith-nyquist, things that did not turn out as people hoped,
+  "they did facilitate great growth for you";
   2015-11-02-af-augustine
   carries the lessons framing, "lessons to be learned... This is the challenge
   of life";

@@ -182,6 +182,7 @@ message_ids already carry the dates.
 | Slug | Theme | Argument it traces | Related subject / collection |
 |---|---|---|---|
 | `a-broken-heart-can-open` | Sorrow can be the place where a soul opens to God's Love | A great loss or hurt can break a person's heart → in that hurt the soul can cry out to God with a deep earnestness → God answers that earnestness, and His Love flows in → so powerful hurt can bring powerful healing, and what was closed can bloom → sorrow is not asked for, and it is not the only way, since the longing is what opens the soul, but no one whose heart is broken needs to despair | Grief & Loss; Receiving the Divine Love through Prayer |
+| `a-circle-teaches-spirits-too` | When people pray together, spirits come to learn | When people pray together for God's Love, they make a great light → spirits see it and come, some curious, some brought by others → the angels teach them there, and the people praying are an example to them → so even a small circle helps many more than it can see → the people need not see it, only keep praying | Circle of Light & Prayer Circles; Spirit Guides & Angels |
 | `a-time-apart` | A work of God may ask those doing it to set the world aside for a season | A work of God may ask those doing it to set the world's concerns aside for a while → so they can rise to a condition the world's concerns would hold down, and the angels can do their part → it is done by staying loving to all, handing to God what lies outside the work, and putting each worry aside as it comes → the time apart is a taste of how the angels live, and what is let go in it can be let go for good | Sanctuary & Sacred Space; Surrender & Trust in God |
 | `affect-as-soul-marker` | A feeling the Love brings is a sign by which a soul can know God has touched it | When God touches a soul, a feeling rises in it, joy, peace, excitement → the feeling is a marker that tells the soul where it stands: that God has touched it and all is right within → it can be trusted because the soul recognizes its Creator, and the peace is God's own mark → so the seeker can look to what they feel, rather than wait on the mind's explanations | Joyful Living; Knowing God |
 | `angels-walk-with-you` | No one who seeks God walks alone | No one can rise above this world's conditions alone → so God sends angels to those who seek His Love → a person's prayer and longing bring them close → they guide, teach, protect and pray, often unseen → they do not do a person's part for them → and it is a joy to them to do it | Spirit Guides & Angels; God's Protection & Care |
@@ -255,19 +256,6 @@ roster files are read in at this point.
 Candidate threads: arguments seen in the messages but not yet built into a
 chain. A candidate is minted when a message develops its argument rather than
 only stating it.
-- `a-circle-teaches-spirits-too`, when people pray together for God's Love,
-  spirits come to watch and to learn, so a circle helps souls on both sides of
-  life. Seen: 2015-06-13-af-confucius, who asks the seekers to be "a teaching
-  vehicle for all those spirits who watch you";
-  2015-08-19-af-augustine, a circle's prayer as "a great opportunity not only
-  for yourselves but for many, many souls in the spirit world";
-  2016-11-28-af-seretta-kem, the
-  ancestors of those prayed for "observing and being taught the way of God's
-  Love"; 2018-11-05-af-andrew, "some who seek to learn and to grow in love and
-  who pray with you." Fenced from `prayer-changes-world-conditions`, which is
-  what prayer sends out, and from `bell-toll-instrumentality`, which is the
-  light one person carries. Mint when a message develops what the spirits
-  receive and why.
 - `channel-of-love-in-the-material`, being a channel of Love is not limited to
   overtly spiritual acts: ordinary material work (cleaning, fixing, preparing
   a place) done in love carries out God's Will just as fully and becomes a
@@ -382,6 +370,10 @@ only stating it.
   2015-08-22-af-confucius has faith be a strength that comes with the Love,
   "this knowing that is sure and steady like a rock within you," without
   saying how it grows.
+  2015-10-05-af-moses has the Love as a flame that "gives you that deep faith
+  that God is leading you," without saying how faith grows. 2015-10-12-af-mary
+  asks the seekers to "strengthen your faith by receiving the Father's Love,"
+  without saying what faith is or how it grows.
   Fenced from `mind-vs-soul`, which is
   which part of a person knows truth; from `soul-faculties`, which is what
   the awakened soul can do; and from `preparation-to-be-a-rock`, which is the
@@ -929,6 +921,9 @@ Recurring observations recorded but not penned as candidate threads.
   together and help their gifts to open.
   2015-08-24-af-augustine has food as part of what keeps a person close to
   God, "indeed at times the disciplining of your diets."
+  2018-08-30-af-keea-atta-kem has the spirits at work on the people of a
+  circle, "We are able to share chemistry amongst you, to benefit your bodies
+  and your spirit bodies."
   This is the body and the gift of Direct Voice, not the body and the Love,
   so it stays apart from the 2015 pattern
   note at 2015-03-29-af-seretta-kem, the body as a partner in soul work.

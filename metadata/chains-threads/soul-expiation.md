@@ -168,6 +168,8 @@
   2015-08-22-af-augustine-2, the Love at work in the soul, "releasing these
   encrustations, freeing you"; 2015-08-27-af-mark, the Love filling every
   part, "washing away all that is not in harmony with its presence";
+  2015-09-27-af-augustine, "His Love clears away the shadows and the mists
+  within you";
   2016-03-14-af-mary, the soul "buried deep beneath layers of thoughts,"
   layers that "must be torn away, cut away, prayed away";
   2016-05-16-af-keea-atta-kem, the completion described;

@@ -14,7 +14,8 @@
   beloveds, must bring the Love." 2015-08-22-af-mary says who is called to
   them and what to teach, "you are drawn to the children, go where your heart
   leads you," with "the simple truth that even a child may know."
-  Witness. 2016-09-03-af-james, "Pray for the children."
+  Witnesses. 2015-10-12-af-mary, "touch the children, my
+  beloveds, with Love"; 2016-09-03-af-james, "Pray for the children."
   Fences. Against `world-in-harmony-with-gods-laws`: that thread is the new
   world itself. Against `prayer-changes-world-conditions`: that thread is what
   prayer does.

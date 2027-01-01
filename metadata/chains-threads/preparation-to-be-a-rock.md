@@ -115,6 +115,8 @@
   2015-08-31-af-seretta-kem, "you will walk a lighted path through darkened
   times"; 2015-09-07-af-confucius, a wait with a use, "so that you are fully
   prepared for the work to come";
+  2015-09-30-af-augustine, circles that the world will need in the coming
+  times, "places of refuge";
   2015-10-26-af-faith-nyquist, guidance given ahead of the work, "in subtle,
   yet powerful ways to help you along your path and the work that awaits you";
   2015-12-14-af-faith-nyquist, the shift within as the getting ready, "this is

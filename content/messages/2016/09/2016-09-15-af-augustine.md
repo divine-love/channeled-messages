@@ -41,6 +41,7 @@ questions:
   - "Will my mistakes be the thing people remember about me?"
   - "How do I stay loving in a place where I am not welcome?"
 related_messages:
+  - 2015-10-02-af-andrew
   - 2016-07-04-af-jesus
   - 2016-09-09-af-andrew
   - 2017-10-31-af-augustine
@@ -56,7 +57,7 @@ door: >
   The people looking hardest for your flaws are reacting to your light, and
   the brighter it burns the harder they will look.
 collections: ["The Saints & Apostles Speak"]
-last_edited: 2026-12-28
+last_edited: 2027-01-01
 ---
 
 The power of the light, my beloveds, the power of the light within your souls causes a response and a reaction in the world, and as your light grows so will the reaction intensify. From some there is a beautiful desire and drawing close to you, a response of love, a recognition from their soul to your soul, a recognition of the light. And this I know, my beloved students, you respond to and enjoy this interaction, this response. From others there is a negative response, a desire to snuff out your light, a reaction of suspicion, of fear and anger from those who are not close to God. They do not understand the beauty and the power of God’s Love shining within and are afraid and feel confronted and they look to see your flaws. There are those who feel jealousy and who are competitive, and all of this is a condition of the mind, yet their souls may indeed have the Love within yet their minds continue in their reflexive responses towards you.

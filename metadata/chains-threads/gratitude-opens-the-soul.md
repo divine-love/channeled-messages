@@ -12,7 +12,10 @@
   this choice for joyful expression and appreciation of this life." Small
   troubles pile up, and a glad heart lets a person pass many of them by.
   Witnesses. 2015-09-21-af-andrew, "earnest gratitude" as part of what keeps a
-  person from being hurt; 2016-03-29-af-james, "live your life fully with eyes
+  person from being hurt;
+  2015-09-27-af-faith-nyquist, thanks for life itself, "in this be grateful,
+  my beloveds, acknowledge God's great gift of life";
+  2016-03-29-af-james, "live your life fully with eyes
   of love and gratitude towards God for this gift of life";
   2016-08-11-af-alec-gaunt, thanks given for hard things, "Each time you
   encounter an obstacle it would be good if you pray in thanks and gratitude";

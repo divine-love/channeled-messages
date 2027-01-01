@@ -47,7 +47,11 @@
   2015-08-22-af-jesus, "It is difficult for you to understand all the
   complexities and layers of what these blessings have accomplished";
   2015-08-24-af-seretta-kem, the spirits' work, "it is not required that you
-  are aware"; 2016-04-04-af-keea-atta-kem, to a woman who brings people
+  are aware";
+  2015-09-30-af-augustine, work whose good "may not seem obvious," and still
+  "you are sowing seeds"; 2015-10-26-af-seretta-kem, "you need not know of
+  these dynamics in a conscious way";
+  2016-04-04-af-keea-atta-kem, to a woman who brings people
   together, "you do not see the depth and breadth of this";
   2016-04-14-af-john-the-beloved, through what the circle
   intends, "God can manifest many things that you are not consciously aware
@@ -65,7 +69,10 @@
   purpose plain to some and out of sight for others, "expressed in ways that
   you may often not be aware," yet "still a natural function of your unique
   soul"; 2017-09-30-af-joshua, "You will touch many others, often without
-  even knowing"; 2018-11-05-af-andrew, of what a circle's prayers set
+  even knowing";
+  2018-08-30-af-keea-atta-kem, "Though you need not know of all of these
+  elements and aspects";
+  2018-11-05-af-andrew, of what a circle's prayers set
   moving, "many avenues taken by God through you to reach others," with no
   need to see them, "nor is it necessary you be aware";
   2019-09-27-mc-elijah, "instruments of Love who will be used in ways known

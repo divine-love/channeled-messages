@@ -171,6 +171,10 @@
   are forever bonded in Love"; 2015-08-28-af-jesus, bonds that "have a great
   strength and purpose"; 2015-09-07-af-confucius, praying together helping
   each one see, "you open the perceptions of your souls";
+  2015-09-30-af-augustine, what a circle is, "a place where the soul is
+  nurtured"; 2015-10-02-af-andrew, a hard task carried by many, "It is shared
+  amongst you"; 2015-10-05-af-moses, friends in one boat, each with something
+  to give, "Some of you have vision, some have wisdom";
   2015-12-14-af-faith-nyquist, "being
   together in prayer, can bring such comfort and peace, joy and fellowship";
   2016-01-04-af-confucius, the circle's wish to grow kept under its purpose,
@@ -230,6 +234,8 @@
   another good for the body as well as the soul, "it is important that you
   continue to reinforce positive interactions amongst you, not only to
   benefit your own souls and your minds but to benefit your bodies as well."
+  2018-08-30-af-keea-atta-kem, how to come to a circle, "come together in love
+  and unity."
   Sighting, kept for the limit it marks. 2017-09-22-af-augustine has the Love
   still come to one who stays apart, "those who isolate themselves and yet
   pray for this Love shall still receive it." Being with others is not what

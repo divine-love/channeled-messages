@@ -16,6 +16,11 @@
   flickering light," then larger by the person's own attention, "as you give
   it more attention, that light will grow," and by God's Love, "as the warmth
   of God's Love nurtures this, so it will emerge."
+  2015-09-30-af-alec-gaunt says why people do not hear it: they "remain on the
+  surface of your awareness" and "ask from that place of the mind where the
+  questions cannot be answered." The answer is in the soul's still voice, "so
+  quiet yet so powerful," and to go there takes "your effort, your risk, your
+  longing."
   2016-12-12-af-augustine gives why guidance comes unclear and
   what the soul does then, in a sun image where the Foundation has a seed: the
   Will "obscured by the clouds of the human condition," with clearings that
@@ -49,6 +54,8 @@
   2015-08-31-af-moses has God speak quietly, giving truths "in His silence,"
   so a person is to "listen in the silence." 2015-09-07-af-confucius has a
   person ask God what is meant to be and "listen more deeply."
+  2015-09-27-af-augustine says where God's answers come, "not necessarily
+  within that prayer, but within your lives the answers will come."
   2016-09-02-af-confucius carries the instruction to act, "Listen
   to the desire of your soul. Listen to that truth that beats within you, each
   one of you, and be compelled to act upon that which is within you," in a

@@ -41,7 +41,7 @@ excerpt: >
   helping in this great orchestra of the dance of the souls…
 door: >
   You cannot see the work being done behind the scenes. But it is being done.
-last_edited: 2026-12-31
+last_edited: 2027-01-01
 ---
 
 Alec here, wishing to say a few words of encouragement. You are all walking the path and heading in the directions that are intended, and keeping close to you the truth of God's Love. Do not doubt this, but continue to be sure of your steps and confirm within you what is the right direction, for God will indeed help you to see that you are heading in the direction intended, towards light, towards the truth, towards service, growth, Love.

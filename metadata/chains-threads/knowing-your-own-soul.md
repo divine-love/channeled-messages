@@ -15,7 +15,12 @@
   God's creation and of who you are and why you are and where you are going."
   And the mechanism is named, "Continue, my beloveds, in your prayers for the
   Father's Love... this is the key to opening the door to the soul."
-  Elaborations. 2016-07-10-af-augustine says why people put this off and
+  Elaborations.
+  2015-09-27-af-augustine says what comes of knowing your own soul: people who
+  know and love the souls they are "will be more easily guided" and find "the
+  fulfilment of your purpose," so they are to let "that deep knowing" be "your
+  anchor and your guide."
+  2016-07-10-af-augustine says why people put this off and
   what helps them go: the soul holds "many places and corners harbouring deep
   pain," and "to confront your true selves, to be in that place of
   vulnerability is not easy," so the seeker asks God to come too, "Hold my
@@ -106,6 +111,8 @@
   2015-08-27-af-mark, "Do not separate yourselves from your souls";
   2015-09-07-af-augustine, coming to know oneself and God together, "the
   dawning of your true selves to yourselves";
+  2015-09-30-af-alec-gaunt, God's Will known "by going within you to know your
+  souls";
   2016-03-14-af-mary, what keeps people from it taken away, "so that each
   individual can truly know themselves";
   2016-03-29-af-james gives the value claim, "To know your souls, to
@@ -173,6 +180,8 @@
   then does. 2016-12-05-af-keea-atta-kem points toward this, the gathered
   knowing translated "through your minds to others," but gives it as a
   promise rather than developing it.
+  2015-09-27-af-augustine begins to answer it: such a soul is guided more
+  easily and finds its part in God's plan.
   Structural note: the Foundation says "it is not easy for you to know your
   souls," and 2017-07-09-af-matthew says the soul is one "you may easily and
   readily connect with," speaking to people who already feel it when they

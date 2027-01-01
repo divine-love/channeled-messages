@@ -32,6 +32,7 @@ questions:
   - "What does releasing my will to God's Will actually look like in everyday life?"
   - "Why does God ask us to pray for others rather than intervene directly ourselves?"
 related_messages:
+  - 2015-10-12-af-john-the-beloved
   - 2019-01-31-af-augustine
 audio_url: ""
 canonical_url: ""

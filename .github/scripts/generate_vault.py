@@ -334,7 +334,7 @@ CHAIN_GROUPS = [
         "reincarnation-progression", "death-transition"]),
     ("Prayer", [
         "prayer-soul-longing", "prayer-changes-world-conditions",
-        "earth-conditions-and-prayer"]),
+        "earth-conditions-and-prayer", "a-circle-teaches-spirits-too"]),
     ("The soul's transformation", [
         "soul-expiation", "mind-vs-soul", "soul-faculties",
         "knowing-your-own-soul", "self-love-foundation", "judgment-to-love",

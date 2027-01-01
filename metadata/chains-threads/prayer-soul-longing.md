@@ -110,6 +110,7 @@
   prayers will bring an intense response";
   2015-09-07-af-confucius, "Long for this Love; long for this Love. Drink it
   in at every opportunity";
+  2015-10-05-af-augustine, "He awaits your prayers";
   2016-07-10-af-augustine,
   the longing as itself a prayer, "this longing, this wordless prayer to
   your Heavenly Father," and the yearning soul as "the key that will unlock

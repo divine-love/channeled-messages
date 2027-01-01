@@ -73,6 +73,8 @@
   2017-10-08-af-seretta-kem, the angels building the portal for the gift,
   "the angels will work together to create an opening, a Portal of Light and
   energy that will manifest the Direct Voice";
+  2018-08-30-af-keea-atta-kem, what a portal does, "a conduit from
+  the Heavens to the Earth";
   2019-02-01-af-confucius, the term in developed use, "This portal opens wide.
   Many gifts are coming."
   Fences. Against `divine-love-mediumship`: that thread is how a message

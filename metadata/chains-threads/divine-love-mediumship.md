@@ -123,6 +123,8 @@
   rapport."
   2018-08-27-af-augustine, gifts coming clear as the soul finds its true
   connection with God, "Not distorted by the mind."
+  2018-08-30-af-keea-atta-kem, what the circle can do for the medium, "send
+  your love to the medium."
   2019-01-27-af-john-the-beloved, a medium used in the night as well, "used as
   an instrument to speak through for the Celestial angels."
   Structural note: the Foundation section's anchor is an open choice.

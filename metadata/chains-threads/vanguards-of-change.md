@@ -116,6 +116,8 @@
   2015-08-31-af-seretta-kem, "God will open the doors and forge the path for
   you to walk"; 2015-09-14-af-confucius, some sent far, "travelling around
   this globe";
+  2015-10-12-af-mary, "Reach out to the lost souls, speak out to those who ask
+  for truth";
   2016-08-11-af-alec-gaunt has it materializing in the present tense, "You
   will travel the world to bring these truths to mankind and now you see this
   coming about"; 2016-08-29-af-faith-nyquist asserts commission, release and

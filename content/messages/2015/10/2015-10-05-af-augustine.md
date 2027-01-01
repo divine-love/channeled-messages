@@ -33,6 +33,7 @@ audio_url: ""
 canonical_url: "https://divinelovesanctuary.com/cherish-this-light/"
 notes: ""
 essential_teachings: []
+language: en
 excerpt: >
   Cherish this light. Protect it and feed it through your prayers for more of
   this Love that may be a great flame burning within you, my beloveds, guiding
@@ -40,7 +41,7 @@ excerpt: >
 door: >
   A flame must be fed. So must the light God has placed within you.
 collections: ["The Saints & Apostles Speak"]
-last_edited: 2026-12-31
+last_edited: 2027-01-01
 ---
 
 You have each received the blessing of the Father's Love within your souls. Take this gift into your lives. Cherish this light. Protect it and feed it through your prayers for more of this Love that may be a great flame burning within you, my beloveds, guiding all that you do, informing all that you are. Beloved children, know that God awaits your prayers beseeching Him to receive this gift. He awaits your prayers. Reach out to Him, open yourselves to His Love that you may come to know God in a full and rich relationship filled with Love and grace, joy and peace. Thank you, my beloveds. Bless you. Bless you on your journeys. Your teacher Augustine loves you. God bless you. God bless you.

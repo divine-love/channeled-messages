@@ -14,7 +14,12 @@
   who will hear you." Help for the words, "ask us here for our help," and
   Jesus as the example, "He spoke the truth despite the angry reactions of his
   elders, those in power."
-  Elaborations. 2016-08-17-af-james-padgett names what holds the speaker back,
+  Elaborations.
+  2015-09-30-af-augustine says what to tell a person who is searching: what
+  you know, "I know what it is you long for," how you know it, "I have felt
+  God's Touch within me and I know the joy of His Love," and an offer of help,
+  "I will teach you to pray for this";
+  2016-08-17-af-james-padgett names what holds the speaker back,
   "it is fear and it is a desire for recognition, these two opposite
   conditions which do inhibit the teaching of the Divine Love," and how to
   speak instead, as one's own experience rather than a claim on others, "not

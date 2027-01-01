@@ -238,6 +238,10 @@
   be true"; 2015-09-07-af-confucius, "Do not let your mind's speculations run
   away with you"; 2015-09-14-af-keea-atta-kem, the soul's light let into the
   mind, "to enter into your consciousness";
+  2015-09-27-af-augustine, "do not allow your mind to countermand what your
+  souls know"; 2015-09-30-af-alec-gaunt, questions the mind cannot answer,
+  "They must be answered from your soul"; 2015-10-02-af-andrew, "it is your
+  mind that builds the worry and the stress and the barriers";
   2016-03-30-af-augustine, humility as the wilful side yielding to the soul;
   2016-10-24-af-confucius, the agency axis restated; 2016-12-05-af-augustine,
   the soul taking "ascendency over your mind" and the mind beginning "to

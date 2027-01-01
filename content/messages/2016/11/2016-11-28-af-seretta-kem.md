@@ -40,6 +40,7 @@ questions:
   - "Does God have a plan and purpose for my life?"
   - "What does the Bible mean when it says where two or three are gathered in my name?"
 related_messages:
+  - 2015-10-26-af-seretta-kem
   - 2016-07-25-af-seretta-kem
   - 2016-09-01-af-seretta-kem
   - 2017-03-08-af-confucius
@@ -54,7 +55,7 @@ excerpt: >
 door: >
   You think you are a few people praying in a room. The room is full.
 collections: ["Awakening Humanity", "Service & Mission"]
-last_edited: 2026-12-31
+last_edited: 2027-01-01
 ---
 
 Blessings to you beloveds, I am Seretta Kem.

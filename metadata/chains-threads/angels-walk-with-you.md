@@ -64,6 +64,8 @@
   2017-09-25-af-augustine, as a circle prays together, "You draw amongst you
   the angels of the Celestial Kingdom"; 2017-09-26-af-augustine, "You desire a
   life that is in harmony with Love. Thus you draw to you the angels";
+  2018-08-30-af-keea-atta-kem, "Each soul in the circle is supported by an
+  angel who stands behind them";
   2018-11-05-af-andrew, "helping to uplift you and praying with you";
   2019-04-16-af-matthew, "He sends His angels amongst you so that you are
   never alone"; 2024-01-26-af-jesus, "His angels to come and be with you as
@@ -144,6 +146,14 @@
   2015-08-31-af-seretta-kem, "always by your side";
   2015-09-07-af-augustine, "we
   will walk with you, for we too have taken this road and know it well";
+  2015-09-27-af-alec-gaunt, help that goes on unseen, "working behind the
+  scenes"; 2015-09-27-af-augustine, a teacher who "is ever with you";
+  2015-09-27-af-faith-nyquist, "I am never too far, for I love you";
+  2015-09-30-af-alec-gaunt, "We're always with you"; 2015-10-02-af-andrew,
+  "this is what we, God's angels, are entrusted to do"; 2015-10-05-af-moses,
+  "I walk with you as you discover each day"; 2015-10-12-af-john-the-beloved,
+  "I am with you as you navigate this world"; 2015-10-12-af-mary, "I am with
+  you when you struggle";
   2016-01-04-af-confucius, "aware that you are surrounded by the angels";
   2016-04-27-af-alec-gaunt, "I am with you and will be with you through any
   and all changes and events in your lives"; 2016-07-10-af-augustine, "we will
@@ -264,6 +274,7 @@
   a joy for me to have this gift to be with you"; 2015-08-17-af-seretta-kem,
   "it is our blessing to do so";
   2015-09-21-af-andrew, "It is my gift from God to be with you";
+  2015-10-26-af-seretta-kem, "we take great joy in our roles";
   2017-10-29-af-lotus-blossom, "I receive such
   joy observing and assisting you."
   Fences. Against `free-will-and-self-responsibility`: that thread is why help

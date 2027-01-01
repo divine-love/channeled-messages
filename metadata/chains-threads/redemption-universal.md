@@ -49,6 +49,9 @@
   2015-08-19-af-jesus, "each soul is destined to come to the light";
   2015-08-20-af-martin-luther, "each soul will be redeemed by this Love in
   good time";
+  2015-10-12-af-john-the-beloved, all of God's children loved, and "in time"
+  finding their way; 2015-10-26-af-seretta-kem, spirits in the dark still able
+  to look for the light, "seeking an avenue from their darkness";
   2016-04-12-af-moses, error delaying but not preventing arrival,
   "though they have been shown a false path, and possibly will walk a
   circuitous route to truth, they will come to God in time";

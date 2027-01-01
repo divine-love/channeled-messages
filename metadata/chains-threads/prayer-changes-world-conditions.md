@@ -84,6 +84,7 @@
   prays, who "will benefit from your prayers and your efforts together";
   2015-08-20-af-confucius, "a group of souls coming together with the same
   intention can bring great blessings into this world";
+  2015-09-30-af-augustine, "It is your efforts in prayer for many";
   2015-10-26-af-faith-nyquist gives prayer as the thing to do instead of
   intervening, with the assurance that it lands, "your prayers...
   are answered and are always being answered as the angels draw close";
@@ -144,6 +145,8 @@
   2017-06-28-af-peter, the light in the circle flowing out, "it may flow out
   to others, to many places in the world, to many peoples, many who are
   connected to each one, many who are in need";
+  2018-08-30-af-keea-atta-kem, "angels are dispatched to mortals in this world
+  as you pray together for those you love";
   2019-02-06-af-francis-of-assisi states the argument strongly without
   developing it, "Prayer can change conditions. Prayer can change the behaviour
   of those who violate and are in ignorance and error."
@@ -153,6 +156,9 @@
   angels." 2015-06-08-af-mary, holding a person in mind while praying opens
   the way for the spirits to reach them, "you make it possible for we in
   spirit to make the connections with these precious souls."
+  2015-10-12-af-john-the-beloved asks prayer for loved ones who are in pain,
+  "this is important and powerful to send your prayers to the Heavenly
+  Father."
   2016-09-03-af-mary aims
   intercession at one named person with protection rather than awakening as
   its object, "ask for the cloak of protection to surround her and those who

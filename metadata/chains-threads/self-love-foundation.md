@@ -35,6 +35,10 @@
   expect to be an angel overnight." Patience with oneself then grows into
   patience with others, "as this grows within you, you will feel greater
   tolerance, acceptance and love for those around you."
+  Section member, 2015-09-27-af-faith-nyquist: Faith clears the belief that
+  God is disappointed in a person, "No, my children, He loves you." The
+  disappointment comes from the person's own ideas of who they must be, "It is
+  only your expectations that bring disappointment."
   Reframe. 2017-08-07-af-augustine turns looking after oneself from taking
   away from the work into honouring God. The generous servant who "thinks
   more of others than himself" and "does not leave much in reserve" is

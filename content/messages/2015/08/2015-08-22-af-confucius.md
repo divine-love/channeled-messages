@@ -43,6 +43,7 @@ related_messages:
   - 2015-08-20-af-confucius
   - 2015-08-22-af-jesus
   - 2015-08-23-af-jesus
+  - 2015-09-30-af-augustine
 audio_url: ""
 canonical_url: "https://divinelovesanctuary.com/confucius-urges-group-participants-to-start-circles-of-light-where-they-live/"
 notes: ""

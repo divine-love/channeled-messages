@@ -156,6 +156,12 @@
   a part of"; 2015-08-31-af-seretta-kem, "a path that is not created by man,
   but by God"; 2015-09-07-af-confucius, "all will unfold as is meant by the
   Divine Will of the Heavenly Father";
+  2015-09-27-af-alec-gaunt, "heading in the directions that are intended";
+  2015-09-27-af-augustine, a person's will joined to God's, "you will find
+  that there is no conflict"; 2015-10-02-af-andrew, "all is unfolding as it
+  should"; 2015-10-05-af-moses, "you know not where you go, but you know you
+  were meant to go in this direction"; 2015-10-12-af-mary, "every day God
+  guides you to where He desires you to go";
   2016-04-12-af-moses, the plan needing people who need not
   understand it; 2016-09-05-af-andrew, the willing soul as the means;
   2016-10-15-af-confucius, "though within your minds you do not see the

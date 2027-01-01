@@ -21,7 +21,12 @@
   challenges easier, but it would not strengthen your souls," with the
   misreading headed off, "in partnership with our efforts, your efforts are
   required and necessary."
-  Elaborations, what the responsibility covers. 2016-04-04-af-augustine turns
+  Elaborations, what the responsibility covers.
+  2015-10-12-af-john-the-beloved says what to do when a loved one turns away:
+  "you cannot control their decisions," but you can love them, "accept their
+  path and say a prayer," and trust that in God's care "those around you will
+  find their way";
+  2016-04-04-af-augustine turns
   the law outward, those who "stubbornly hold on to what they carry" where
   healing is offered are choosing, and "you are not required to have a sense
   of responsibility towards their choice"; 2016-09-09-af-andrew names the lag

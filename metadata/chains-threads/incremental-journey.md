@@ -86,6 +86,8 @@
   letting go "is too great for many";
   2015-08-24-af-augustine, "each step informs the next step, each effort
   informs the next effort";
+  2015-10-05-af-moses, a person who feels they are not moving, and God "will
+  show you that indeed you are";
   2016-01-04-af-confucius, "you will not fully step into this awareness
   immediately";
   2016-04-02-af-jesus, "This comes gradually";

@@ -1,22 +1,11 @@
 # Messages with no chains log entry
 
-## 2015 (47)
+## 2015 (36)
 
-- 2015-09-27-af-alec-gaunt | Continue Steadfastly on the Path of Love
-- 2015-09-27-af-augustine | His Love Clears away the Shadows and the Mists, Allowing You to Know Your Own Souls
-- 2015-09-27-af-faith-nyquist | The Wondrous Expressions of Your Soul and Life's Challenges
-- 2015-09-30-af-alec-gaunt | Go Within in Order to Know God's Will for You
-- 2015-09-30-af-augustine | Continue to Open Your Arms and Build Circles of Light
-- 2015-10-02-af-andrew | Trust That God's Will Is Unfolding
-- 2015-10-05-af-augustine | Cherish This Light
-- 2015-10-05-af-moses | Journey upon the Waters of Life Together
-- 2015-10-12-af-john-the-beloved | Continue to Love
-- 2015-10-12-af-mary | Mary Is with You
 - 2015-10-19-af-augustine-2 | These Are the Days to Learn How to Love
 - 2015-10-19-af-augustine | Choose Well Your Next Steps | DLSF Board Meeting
 - 2015-10-19-af-jesus | You Create Circles of Light in the World | DLSF Board Meeting
 - 2015-10-19-af-john-the-beloved | You Are Becoming God's Instruments and Channels of Love
-- 2015-10-26-af-seretta-kem | So Many in the Unseen World Benefit from Your Prayers Together
 - 2015-11-02-af-john-the-beloved | Release the Yoke of Error and Lack of Self Love
 - 2015-11-02-af-seretta-kem | Seretta Kem Speaks to a Beginners Group
 - 2015-11-09-af-francis-of-assisi | Healing for This Precious World Is Required
@@ -89,7 +78,7 @@
 - 2016-08-16-af-james | Express the Potentials of Your Awakening Souls
 - 2016-12-29-af-matthew | Time to Accept a New Way of Being
 
-## 2018 (84)
+## 2018 (83)
 
 - 2018-01-01-af-augustine | Teach Each Soul to Go to God in Prayer
 - 2018-01-09-af-lotus-blossom | Many Gifts for the Circle of Seven
@@ -130,7 +119,6 @@
 - 2018-08-28-af-seretta-kem | Elevate Your Gifts through Divine Love | August 2018 Gibsons Mediumship Retreat
 - 2018-08-29-af-isaiah | A Declaration Proclaiming the Beginning of a New Era of Light | August 2018 Gibsons Mediumship Retreat
 - 2018-08-29-af-jesus | Jesus, I Am With You | August 2018 Gibsons Mediumship Retreat
-- 2018-08-30-af-keea-atta-kem | Circles of Light | August 2018 Gibsons Mediumship Retreat
 - 2018-09-02-af-andrew | Seek to Know God's Love
 - 2018-09-08-af-augustine | The Hierarchy of Heaven
 - 2018-09-12-af-augustine | Awaken Your Gifts Through Love
@@ -257,7 +245,7 @@ date first.
 - 2019-02-05-af-keea-atta-kem
 - 2019-02-12-af-osho-bhagwan
 
-## Links that go one way only (344)
+## Links that go one way only (337)
 
 Each line names a message, then the messages that link to it and get no link
 back. For each link, decide whether the two messages truly share a subject. If
@@ -302,17 +290,15 @@ setting or general encouragement, take the link out of the other message.
 - 2015-08-22-af-john-the-beloved | linked from: 2015-12-07-af-john-the-beloved, 2016-03-18-af-john-the-beloved
 - 2015-08-22-af-mary | linked from: 2018-07-02-af-mary, 2018-07-17-af-mary
 - 2015-08-23-af-jesus | linked from: 2018-08-25-af-jesus
-- 2015-08-24-af-seretta-kem | linked from: 2015-10-26-af-seretta-kem
 - 2015-08-27-af-mark | linked from: 2018-08-05-af-mark
 - 2015-08-28-af-jesus | linked from: 2018-07-15-af-augustine, 2018-07-31-af-jesus
-- 2015-08-31-af-seretta-kem | linked from: 2015-10-26-af-seretta-kem
-- 2015-09-27-af-augustine | linked from: 2015-12-07-af-augustine, 2015-12-14-af-augustine, 2015-12-27-af-augustine, 2016-04-12-af-augustine
+- 2015-09-27-af-augustine | linked from: 2015-12-07-af-augustine, 2015-12-27-af-augustine
 - 2015-09-27-af-faith-nyquist | linked from: 2015-06-15-af-faith-nyquist, 2015-12-14-af-faith-nyquist, 2016-06-27-af-brother-mandus
 - 2015-09-30-af-alec-gaunt | linked from: 2015-11-16-af-alec-gaunt
 - 2015-10-19-af-augustine | linked from: 2015-10-19-af-john-the-beloved
 - 2015-10-19-af-john-the-beloved | linked from: 2015-12-07-af-john-the-beloved, 2016-03-18-af-john-the-beloved, 2016-03-26-af-andrew
 - 2015-10-26-af-aman | linked from: 2016-05-29-af-aman, 2018-07-19-af-matthew
-- 2015-10-26-af-seretta-kem | linked from: 2015-11-28-af-seretta-kem, 2016-04-13-af-seretta-kem, 2016-11-27-af-james-reid-2, 2018-08-30-af-keea-atta-kem
+- 2015-10-26-af-seretta-kem | linked from: 2015-11-28-af-seretta-kem
 - 2015-11-02-af-augustine | linked from: 2015-11-02-af-john-the-beloved
 - 2015-11-09-af-francis-of-assisi | linked from: 2016-07-04-af-francis-of-assisi
 - 2015-11-16-af-confucius | linked from: 2016-03-16-af-jesus, 2018-12-16-af-seretta-kem

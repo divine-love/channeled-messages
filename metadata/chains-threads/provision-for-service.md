@@ -69,6 +69,9 @@
   burdens"; 2015-08-23-af-jesus, "the resources of the entire Celestial
   Kingdom at your bidding";
   2015-08-28-af-jesus, "God has always met your needs";
+  2015-09-30-af-alec-gaunt, "You have all that you require, my beloved
+  friends, to do this work"; 2015-10-02-af-andrew, what is meant to be in
+  harmony "will flow with ease";
   2015-11-09-af-faith-nyquist encourages the same
   Centres of Light work through its setbacks, with the supply given as help
   rather than money, "you will be surprised at the insights and blessings and

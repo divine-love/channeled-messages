@@ -44,7 +44,14 @@
   this does not mean that they are not receiving this Love, for indeed they
   are," with the promise of "some powerful experience, some form of awakening"
   in time.
-  Witnesses. 2016-10-29-af-andrew separates being embraced from knowing it,
+  Testimony, anchor: 2015-09-27-af-faith-nyquist tells of her own life, "I did
+  not fully understand the depth of the truth of God's Love, though I
+  possessed this Love while I walked this Earth." Her mind was "filled with
+  other concerns," and still she "lived the Love in many ways."
+  Witnesses.
+  2015-09-30-af-augustine, people who long for God's Love without a name for
+  it, "a deep longing but know not for what";
+  2016-10-29-af-andrew separates being embraced from knowing it,
   the embrace "always present, always there," while "to be embraced by God in
   a conscious way is to know your own soul," so knowing changes the experience
   rather than causing the embrace; 2016-12-01-af-tahlia, the seed that opens

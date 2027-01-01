@@ -13,6 +13,10 @@
   2015-07-21-af-jesus gives fear of being changed as the reason people push
   back, "to ask a soul to change its thinking and being creates fear and
   resistance," with going on as the answer, "Yet you must persist."
+  2015-10-02-af-andrew says what to do when a person is blocking God's work:
+  put worry aside, tell them the truth "in clear and certain terms, in loving
+  rebuke," see them as a "lost soul who believes he is serving God," and keep
+  in mind the people the work is for.
   2016-09-14-af-augustine relocates the cause inside the seeker, "When
   you allow inner reactivity, strong negative emotions to flow freely within
   you, you do indeed attract negative energies and forces to you, forces which

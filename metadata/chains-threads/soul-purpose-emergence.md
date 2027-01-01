@@ -110,7 +110,12 @@
   carry a unique purpose and light, the gifts awaiting the transformation of
   consciousness into soul awareness, with God's Love flushing away whatever
   obscures the knowing, "as it pours within you it flushes away all that keeps
-  you from this understanding and knowledge"; 2015-10-26-af-faith-nyquist
+  you from this understanding and knowledge";
+  2015-09-27-af-alec-gaunt, each one helped to find a place in the healing of
+  the world, "helping you to find your place"; 2015-09-27-af-augustine, "each
+  of you has an important role to play"; 2015-10-02-af-andrew, "your soul
+  knows its great purpose in service";
+  2015-10-26-af-faith-nyquist
   states the claim in its opening line, "every soul must take its unique
   journey, an enfoldment and an unfolding of his path and purpose... as the
   soul becomes infused with the Father's Love and your gifts emerge

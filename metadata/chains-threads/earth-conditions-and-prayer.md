@@ -62,6 +62,8 @@
   what keeps them off;
   2015-08-31-af-moses, the world put down in prayer, "Release all the
   conditions of the material world";
+  2015-10-12-af-john-the-beloved, a person "to not allow these conditions of
+  the world to hamper you";
   2016-09-03-af-james, the generating
   side stated actively, humanity as an ongoing contributor rather than an
   inheritor; 2016-11-07-af-andrew;
