@@ -64,7 +64,12 @@
   receives the Love, "it is opening up many possibilities and faculties of
   your souls," and fulfilled by daily listening and acting on guidance rather
   than by grasping it whole.
-  Objections removed. 2017-08-10-af-lotus-blossom answers the fear of having
+  Objections removed.
+  2015-11-16-af-alec-gaunt clears the belief that it is humble to hide your
+  gifts: to use them "does not mean that you lack humility," but "if you hide
+  away," then "you inhibit your own growth," and others miss the good your
+  gifts would bring.
+  2017-08-10-af-lotus-blossom answers the fear of having
   no calling, "when you feel you lack a vocation, please remember that you
   are working on many different levels in this world," and the worry of not
   doing what others expect, "This is a fallacy and is untrue for the
@@ -115,6 +120,8 @@
   the world, "helping you to find your place"; 2015-09-27-af-augustine, "each
   of you has an important role to play"; 2015-10-02-af-andrew, "your soul
   knows its great purpose in service";
+  2015-10-19-af-augustine, "each and every one of you has a role to play";
+  2015-10-19-af-john-the-beloved, "Every soul has a unique purpose";
   2015-10-26-af-faith-nyquist
   states the claim in its opening line, "every soul must take its unique
   journey, an enfoldment and an unfolding of his path and purpose... as the

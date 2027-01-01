@@ -19,7 +19,11 @@ description: >
   generation, calling each soul to shout 'I am loved' and walk boldly toward the
   light.
 primary_subjects: "Cleansing & Expiation"
-secondary_subjects: ["Self-Love & Acceptance", "Soul Awakening", "Rebirth of the Soul (New Birth)", "Guilt & Regret"]
+secondary_subjects:
+  - "Self-Love & Acceptance"
+  - "Soul Awakening"
+  - "Rebirth of the Soul (New Birth)"
+  - "Letting Go of Wounds"
 people: []
 spirits: []
 keywords: ["yoke of error", "self-love", "healing", "awakening", "soul faculties", "generational patterns", "chains", "error", "God's Love", "at-onement", "wounds", "harmony", "light", "beloved"]
@@ -32,19 +36,21 @@ questions:
   - "How do I love myself when I feel full of error and unworthiness?"
   - "How do the soul's faculties open as I receive more Divine Love?"
   - "How do I walk toward the light when I feel held back?"
-related_messages: ["2015-11-02-af-augustine"]
+related_messages:
+  - 2018-04-03-af-luke
 audio_url: ""
 canonical_url: "https://divinelovesanctuary.com/release-the-yolk-of-error-and-lack-of-self-love/"
 notes: ""
 essential_teachings: []
+language: en
 excerpt: >
-  …you must break this pattern, this chain, this yoke, and shout to the roof
-  tops "I am loved, I am loved by my Heavenly Father, and I know that I am
+  …you must break this pattern, this chain, this yoke, and shout to the
+  rooftops "I am loved, I am loved by my Heavenly Father, and I know that I am
   loved, I feel it, I know it, I am in it."
 door: >
   The yoke you are carrying was never meant for you. It can be laid down.
 collections: ["The Saints & Apostles Speak"]
-last_edited: 2026-12-31
+last_edited: 2027-01-01
 ---
 
 Beloved souls, I am John. Blessings of Love to you, my beloved dear children, who seek truth and desire to live by the precepts of God's Love. Blessings to you who continue to rise above those conditions of the world, to seek something higher and better, purer and more beautiful in your lives.
@@ -53,6 +59,6 @@ My beautiful and precious souls, beloveds of God, you are ever awakening. As mor
 
 Yes, you just begin your first steps, my beloveds, upon an eternal path to at-onement with your Heavenly Father. Yet, those first bold steps, so very crucial and important to your awakening and understanding, the direction in which you walk, what pulls you, your beautiful souls, to light and to be willing, to be willing to walk towards the light, my beloveds, gently releasing that which holds you from it, joyously awakening to that which pulls you to it so that you become aware of your true selves, your beautiful selves, so full of potential and promise of abilities and capabilities to understand truth.
 
-Yes, this Love, this precious gift ignites many things within you, my beloveds, many things that to some of you are completely unknown and to others who get glimpses and shadows of understanding. But, this shall grow, my beloveds, it shall grow and expand within you, your great understanding shall grow and God shall touch you again and again edging you ever closer to the light, bringing you into greater harmony within yourselves and within your lives so that you will break the chain of error. That terrible yoke that is passed from one to another, one generation to another, and you must break this pattern, this chain, this yoke, and shout to the roof tops "I am loved, I am loved by my Heavenly Father, and I know that I am loved, I feel it, I know it, I am in it."
+Yes, this Love, this precious gift ignites many things within you, my beloveds, many things that to some of you are completely unknown and to others who get glimpses and shadows of understanding. But, this shall grow, my beloveds, it shall grow and expand within you, your great understanding shall grow and God shall touch you again and again, edging you ever closer to the light, bringing you into greater harmony within yourselves and within your lives so that you will break the chain of error, that terrible yoke that is passed from one to another, one generation to another, and you must break this pattern, this chain, this yoke, and shout to the rooftops "I am loved, I am loved by my Heavenly Father, and I know that I am loved, I feel it, I know it, I am in it."
 
 Beloved souls, continue in your prayers, continue to awaken as the power of the Love brings its changes within you and its healing. And, we will be with you as you move and transform, we will be with you pouring our love upon you as God pours His Love within you. Beloved souls, be with God; be with God always in your thoughts, in your prayers, in all that you do, be with God. God bless you, I am John the Beloved and I love you dearly, beautiful souls who bring light to the world. God bless you.

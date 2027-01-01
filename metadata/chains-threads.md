@@ -212,6 +212,8 @@ message_ids already carry the dates.
 | `incremental-journey` | Growth in Divine Love is inherently incremental | The soul's growth advances in leaps, then trickles, impeded by world and self yet lifted by God → the oscillation (two steps forward, one back) comes from the mind's fear-driven retreat to the familiar → yet each forward effort reinforces truth → and each step of the gradual awakening is swift in the measure of eternity | Personal Transformation Journey; Perseverance & Steadfastness |
 | `judgment-to-love` | Judgment is incompatible with Love; the soul learns to choose Love instead | Judgment of others reveals our own soul state → beneath judgment lies hidden hurt → the antidote is conscious choice, not suppression → as the soul grows in Love, compassion and forgiveness come reflexively | Compassion & Empathy; Self-Love & Acceptance |
 | `knowing-your-own-soul` | The soul is the part of yourself you know least, and coming to know it is the route to God | Mankind reveres and nurtures the mind and neglects the soul → so the soul lies cloistered, and the mind's own account of who you are is distorted → the path you forge to your own soul is the same path you forge to God → and this self-knowledge is prior to prayer, service and any effort to change the world → so knowing your soul and knowing God are one movement, not two | Soul's True Nature; Knowing God |
+| `lattice-of-light` | Love and prayer join people in a net of light around the world | Love between two people makes a strand of light between them → prayer and keeping in touch make the strand stronger → God joins the strands into one great net → blessings travel along it, so when one person grows, all are helped → most of it goes on unseen → in time it will go around the world and help to change it | Lattice of Light & Global Prayer Network; Supporting One Another |
+| `laughter-opens-the-soul` | Laughter and joy open a person to God | People hold themselves tight with worry and hurry → laughter and joy loosen them → then light and God's Love can come in, and wisdom too → worries look smaller, and a person can laugh at their own foolish thoughts → so a person need not always be serious to be close to God | Joyful Living; Beauty & Spiritual Joy |
 | `love-ends-loneliness` | God's Love ends a soul's loneliness | A soul without the Love feels alone, and in its longing it can turn to God → the Love comes in and the soul begins to know that God is present → once it knows this, it cannot feel alone, whatever company it has → and it can carry the Love to others who feel alone | Emotional Struggles; Knowing God |
 | `love-the-greatest-influence` | Once received, the Divine Love becomes the greatest influence on a life | Many influences bear on a person: the planets, the Earth, the cycles of creation, other people's thoughts, parents, experience and spirit → once the soul opens to the Divine Love, it becomes the greatest of them, because its power comes above the natural laws and cycles that govern the rest → outside conditions are changed or neutralized by the light within, and touch the soul less and less as it grows → in the end the soul can be freed from the lower laws altogether, as Jesus was | Laws of Creation; Law of Compensation |
 | `mind-vs-soul` | The soul, not the mind, is the seat of truth and the receiver of Divine Love | The mind and soul are distinct faculties → the mind constructs and can obstruct → the soul knows and receives directly → truth and Divine Love come through the soul, not intellectual effort → the two minds are ultimately integrated into one consciousness | Mind vs Soul Conflict; Mind & Soul |
@@ -404,21 +406,6 @@ only stating it.
   than to choose the power of Love," which names Love rather than God's Will,
   so it is not the minting case either. Mint when another message states the
   choice in these terms.
-- `laughter-opens-the-soul`, joy and laughter loosen a person, so that wisdom
-  and Love can come in. Seen: 2015-07-25-af-goldie, "deep joy, laughter and a
-  lightness of heart that is meant for you"; 2015-08-10-af-alec-gaunt, "in
-  this there will be light and laughter"; 2015-08-15-af-goldie, a spirit who
-  comes to make people laugh, "you all need to laugh";
-  2015-08-16-af-augustine, which gives the reason, "For in laughter and joy
-  comes great wisdom, profound thoughts," and asks people to "laugh at your
-  own illusions and delusions," in a few lines of a message about something
-  else.
-  2015-08-23-af-jesus, Goldie, "how important it is to be joyous in life, to
-  spread joy, to be light and to have laughter," without saying what it does.
-  Fenced from `affect-as-soul-marker`, which is a feeling as the sign
-  that God has touched the soul: this candidate is what joy and laughter do
-  for a person. Mint when a message says at length how laughter and joy open a
-  person.
 - `no-turning-back`, once a soul has received enough Divine Love on the Divine
   Love path it can no longer fall back into darkness, while a soul without
   Divine Love can fall from however high its natural love has carried it. The
@@ -466,7 +453,11 @@ only stating it.
 - `purpose-of-life`, the simple teaching that the purpose of life is to
   discover who you truly are, to love and be loved, to receive God's Love, and
   to progress toward at-onement with Him; stated as something so simple most
-  people miss it. Seen: 2016-03-14-af-mary (states it crisply but does not
+  people miss it. Seen:
+  2015-10-19-af-augustine-2, these days seen one day as the time when people
+  "learned to love, to truly love one another," without saying that this is
+  what life is for;
+  2016-03-14-af-mary (states it crisply but does not
   build the argument); 2016-11-21-af-confucius, which says where a person must
   stand to see it, "as your soul grows you will be able to see from that
   perspective of the soul and understand the true purpose of your life."
@@ -706,6 +697,9 @@ only stating it.
   2015-09-14-af-confucius says that "in God's universe there is such
   diversity, and this is beautiful," also without saying the differences make
   the truth fuller.
+  2015-10-19-af-john-the-beloved says that "every soul is unique in their
+  gifts and perceptions and understanding of God, and you must honour this,"
+  also without saying the differences make the truth fuller.
   2016-04-04-af-keea-atta-kem has one person's many gifts be like the strings
   of an instrument, "until you play beautiful music," said of one person's
   gifts and not of people who differ.
@@ -809,6 +803,8 @@ only stating it.
   not believe that God truly loves them," also without the gate;
   2015-08-21-af-andrew, "He wants you to know how much you are loved," also
   without the gate;
+  2015-11-02-af-john-the-beloved, a person asked to say aloud, "I am loved by
+  my Heavenly Father," also without the gate;
   2016-10-26-af-augustine, in a
   clause, "each and every one of you is worthy, is precious and beautiful.
   Each one of you is able to receive this gift as long as you allow this
@@ -847,53 +843,6 @@ only stating it.
 # Patterns recorded and not penned
 
 Recurring observations recorded but not penned as candidate threads.
-
-- **The Lattice of Light, held as a layer rather than a thread.**
-  chains-log.md records it as a structure across threads that `portals`
-  connects to and feeds, so it is held as a layer and not penned.
-  2016-09-10-af-andrew adds what joining the network returns to the person who
-  joins: "Each time you pray you will benefit from this connection that you
-  made this night. You will find that prayer will be easier, that there will
-  be an opening to God in a deeper way." Elsewhere the network is the medium
-  through which light travels outward to the world; here the benefit runs
-  inward, the joining lasts, and it persists beyond the sitting. It fits
-  neither `prayer-changes-world-conditions` (outward) nor
-  `bell-toll-instrumentality` (radiance), which is also why it bears on the
-  fence between those two recorded in Open questions: it is a third direction,
-  belonging to neither. The same message draws the fence against `portals` in
-  its own terms: portals attach to places and are conferred, while this
-  network joins people and is joined by praying. 2016-12-21-af-jesus adds a
-  direction between the members, the blessing of those who travelled reaching
-  those who stayed, "for when you step forward, you all step forward, my
-  beloveds. There is no distance between you."
-  2015-05-11-af-alec-gaunt says nearly the same of those who travel and those
-  who stay at home, "as one steps forward, you all step forward."
-  2015-06-13-af-confucius has people joined to the circle touched by its
-  prayers even when they are not praying, "Even when they are going about
-  their business on Earth, they are affected."
-  2015-08-10-af-john-the-beloved has friends who live far apart joined by the
-  Love between them, "the bonds of Love that you create with this wonderful
-  gathering will draw the precious souls together in prayer, in thought, and
-  in deeds."
-  2015-08-17-af-isaiah has each one's growth lift the others, "Every step that
-  you take will be a step for all of you." 2015-08-19-af-augustine has it grow
-  by prayer, "a network of light and Love to those yearning souls who wish to
-  accompany you."
-  2015-08-28-af-augustine has one person's growth help the others, "as one
-  steps forward, you all step forward," through "this channel of light amongst
-  you."
-  2017-02-12-af-augustine gives
-  the mechanism strand by strand: a strand formed by "this love, this
-  connection, this soul recognition" between two people, reinforced by
-  sitting together and by praying for the other "wherever they be in the
-  world," energized by God, and joined into "a lattice that will encompass the
-  world," which "will change the conditions of this world." That is the
-  outward direction as well, which bears on the same fence. 2019-04-16-af-matthew
-  has it made stronger by ordinary contact as well as by prayer, "As you reach
-  out and connect with others, you increase the weave and complexity of this
-  lattice." A decision is
-  wanted at build time on whether the lattice becomes a thread or stays a
-  layer.
 
 - **The body made ready for Direct Voice.** In the Direct Voice messages the
   spirits work on the circle's bodies and ask the circle to care for them,
@@ -969,8 +918,8 @@ Larger structural questions to revisit when building begins.
   and when you come together in groups, you increase the power of this
   exponentially." The direction splits the sentence at the "and", but what is
   multiplied is the same thing that went out, so the fence will also need to
-  say how one flow is divided between the two threads. The Lattice of Light
-  (see Patterns) is a third direction that belongs to neither.
+  say how one flow is divided between the two threads. The thread
+  `lattice-of-light` is a third direction that belongs to neither.
 
 - **Consequences of two promotions.** 2016-09-09-af-andrew is an Elaboration
   in `simplicity-of-the-path`, and 2016-09-04-af-john-the-beloved is an

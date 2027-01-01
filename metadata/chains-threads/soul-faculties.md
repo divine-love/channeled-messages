@@ -120,6 +120,10 @@
   this Love";
   2015-10-12-af-augustine, the expansion without end, "This
   awareness, this consciousness goes on for all eternity";
+  2015-11-02-af-john-the-beloved, the soul's own ways of knowing, which God's
+  Love opens, "the faculties, the abilities, the perceptions";
+  2015-11-09-af-francis-of-assisi, the wish to make beautiful things, "Each
+  soul has a creative urge to bring beauty in the world";
   2016-01-04-af-confucius, the faculties waiting to rise into awareness, "the
   mind of your soul, the vision of your soul, the wisdom of your soul and all
   the faculties which lay within bursting to come forth into your

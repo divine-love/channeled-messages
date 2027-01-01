@@ -51,6 +51,9 @@
   2015-09-30-af-augustine, work whose good "may not seem obvious," and still
   "you are sowing seeds"; 2015-10-26-af-seretta-kem, "you need not know of
   these dynamics in a conscious way";
+  2015-10-19-af-john-the-beloved, "So much flows through you and you are not
+  really aware of what that is"; 2015-11-16-af-confucius, "on many different
+  levels you serve God, and much of this you are not aware of";
   2016-04-04-af-keea-atta-kem, to a woman who brings people
   together, "you do not see the depth and breadth of this";
   2016-04-14-af-john-the-beloved, through what the circle

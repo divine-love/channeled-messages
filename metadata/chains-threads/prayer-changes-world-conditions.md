@@ -88,6 +88,8 @@
   2015-10-26-af-faith-nyquist gives prayer as the thing to do instead of
   intervening, with the assurance that it lands, "your prayers...
   are answered and are always being answered as the angels draw close";
+  2015-11-16-af-confucius, people praying together for God's Love, "this very
+  act brings many blessings to this world";
   2015-11-28-af-faith-nyquist, dual-logged as the `prayer-soul-longing`
   Foundation; 2015-12-21-af-peter, distance no bar, "just because you reside
   in one part of your planet does not mean that through your collective
@@ -116,6 +118,8 @@
   2018-08-13-af-seretta-kem asks intercession for the whole suffering world,
   "You must pray for these lost souls. You must pray for the leaders of your
   world."
+  2018-12-16-af-seretta-kem, a growing group at prayer, "having an impact upon
+  the conditions of your world."
   Witnesses, the route sketched and the claim seen from the far end.
   2016-05-09-af-seretta-kem sketches in clauses what 2016-07-25-af-seretta-kem
   develops, from the same spirit, prayer opening doors, the angels working in
@@ -123,7 +127,7 @@
   reaching people never touched directly; 2016-11-27-af-james-reid-2 describes
   a spirit-side company gathered around the praying circle and touched by it,
   "so we gather many souls on our side of life, vastly more than are in the
-  flesh," which sits nearer the lattice material than the thread's outward
+  flesh," which sits nearer `lattice-of-light` than the thread's outward
   mechanism; 2016-11-28-af-seretta-kem runs the route along bonds of love,
   "From each one of you a great network of light extends out to those you
   love," multiplied "exponentially" when the circle gathers, and sees the same

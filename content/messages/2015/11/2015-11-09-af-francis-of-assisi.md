@@ -23,6 +23,7 @@ secondary_subjects:
   - "Future World Events"
   - "Being a Channel of Love"
   - "Unique Soul Gifts"
+  - "Harmony with Nature"
 people: []
 spirits: []
 keywords: ["healing", "world", "creation", "beauty", "creativity", "harmony", "balance", "creatures", "disruptions", "Earth changes", "God's handiwork", "channels of Love", "soul faculties", "garden"]
@@ -37,19 +38,21 @@ questions:
   - "How do I overcome my fears and be open to serve?"
   - "What is my creative gift and how do I use it in God's service?"
   - "How do I educate others about why the world needs to change?"
-related_messages: ["2015-08-17-af-jesus", "2017-09-24-af-lotus-blossom"]
+related_messages:
+  - 2015-08-17-af-jesus
+  - 2017-09-24-af-lotus-blossom
 audio_url: ""
 canonical_url: "https://divinelovesanctuary.com/healing-for-this-precious-world-is-required/"
 notes: ""
 essential_teachings: []
+language: en
 excerpt: >
   Each soul has a creative urge to bring beauty in the world in their own way,
   unique and full of grace.
 door: >
-  The world is not beyond healing, but it needs souls willing to be
-  instruments of that healing.
+  Go and make something beautiful. The world needs it more than you think.
 collections: ["The Saints & Apostles Speak"]
-last_edited: 2026-12-31
+last_edited: 2027-01-01
 ---
 
 It is Francis of Assisi and I was with this instrument in the garden and we enjoyed some moments together in the sunlight surrounded by God's beautiful creation and his beautiful creations which he has made in his place of residence.
@@ -58,7 +61,7 @@ Each soul has a creative urge to bring beauty in the world in their own way, uni
 
 Yes, the world struggles in many different ways on many different levels. The world struggles in darkness and God brings His blessings, a special light to this world to bring change and healing, to bring peace and harmony and balance so that all creatures may live in harmony in this world. And as God pours this light upon this world we will see the changes wrought by His loving Hand and you will know what is His handiwork, His Touch and His Will and what is meant to be in this beautiful world of His creation. Listen and see and feel with the eyes and ears and knowing of your souls and you will come to see God's great miracle of healing this world and bringing peace and harmony.
 
-Yes, there will be disruptions and adjustments and difficulties as man must bring himself back into the fold of God's creation, back to the harmony which is meant for Him, for all in this world. It is difficult for you to see with your material mind but I tell you what is coming and what is here, and what shall be is beautiful and important and necessary for the survival of all mankind and all of the creatures upon this world.
+Yes, there will be disruptions and adjustments and difficulties as man must bring himself back into the fold of God's creation, back to the harmony which is meant for him, for all in this world. It is difficult for you to see with your material mind but I tell you what is coming and what is here, and what shall be is beautiful and important and necessary for the survival of all mankind and all of the creatures upon this world.
 
 You cannot continue to bring the disruptions and imbalance; this cannot continue. There must be a healing and righting of your home, this beautiful Earth. And, you, my beloveds, with the eyes of your souls, the knowing of your souls will guide many into the light and educate many as to why these changes are necessary and important.
 

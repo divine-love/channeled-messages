@@ -30,8 +30,8 @@ questions:
   - "How does the love bond between souls in a prayer circle affect others they do not know?"
   - "How will the Lattice of Light help sustain those who walk in the light through difficult times?"
 related_messages:
-  - 2018-12-09-af-seretta-kem
   - 2015-11-16-af-confucius
+  - 2018-12-09-af-seretta-kem
   - 2018-12-16-af-confucius
   - 2019-01-08-af-matthew
 audio_url: ""
@@ -44,9 +44,10 @@ excerpt: >
   to express is important. It will help to bring many blessings to souls that
   you do not know of but are indeed receptive to these ministrations…
 door: >
-  Every prayer you send into this online circle is a thread. Together they will encircle the world.
-collections: ["Healing Path"]
-last_edited: 2026-12-31
+  Someone you will never meet is held by the light between you and your
+  friends.
+collections: ["Awakening Humanity"]
+last_edited: 2027-01-01
 ---
 
 I am Seretta Kem and I wish to tell you that your efforts here are having an impact upon the conditions of your world. For as you continue to pray together in this way and your prayer sessions grow in numbers and strength, you are helping to build the Lattice of Light in the world. This Lattice of Light built upon the love bonds and prayers that you continue to express is important. It will help to bring many blessings to souls that you do not know of but are indeed receptive to these ministrations and flows of energies and love.

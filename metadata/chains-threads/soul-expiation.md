@@ -22,6 +22,10 @@
   release it, and allow God to heal you," "do not draw it back within
   yourself," and then keep watch over the mind, so that it "does not return to
   these old patterns";
+  2015-11-02-af-john-the-beloved says how an old hurt stops being passed down,
+  "one generation to another": "you must break this pattern, this chain, this
+  yoke," and it is broken by a person who knows, "I am loved by my Heavenly
+  Father";
   2016-02-29-af-confucius reads the painful welling
   up as the cleansing itself rather than a setback; 2016-02-29-af-luke names
   the internal target, "the accumulation and detritus of a life," though that

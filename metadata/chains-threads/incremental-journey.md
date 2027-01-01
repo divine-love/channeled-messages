@@ -88,6 +88,9 @@
   informs the next effort";
   2015-10-05-af-moses, a person who feels they are not moving, and God "will
   show you that indeed you are";
+  2015-11-02-af-john-the-beloved, the awakening that "comes in waves";
+  2015-11-02-af-seretta-kem, "one step at a time, my beloveds, one step at a
+  time";
   2016-01-04-af-confucius, "you will not fully step into this awareness
   immediately";
   2016-04-02-af-jesus, "This comes gradually";

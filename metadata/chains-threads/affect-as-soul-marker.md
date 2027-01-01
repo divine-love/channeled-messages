@@ -8,7 +8,11 @@
   your souls and your being?", the feeling is named, "a response of joy,
   excitement, and peace all at the same time," and the reason is given, "For
   the soul recognizes its Creator," with no need of the mind's explanations.
-  Elaborations. 2016-04-12-af-andrew, a talk on joy, says what the feeling
+  Elaborations.
+  2015-10-19-af-augustine says when the feeling comes: not before the step but
+  with it, "you will know as you take each step forward," as "the joy of this,
+  the rightness of this, the knowing of this."
+  2016-04-12-af-andrew, a talk on joy, says what the feeling
   tells the soul, in the thread's own word, "joy is a marker. It tells you
   that all is right within you, that you are in harmony," with the joy coming
   with God's Touch, "for with His Touch of Love comes that deep feeling within

@@ -66,6 +66,8 @@
   2015-09-14-af-keea-atta-kem, "it is so simple, this grace that you carry
   with you"; 2015-09-21-af-confucius, "It is simple, my beloveds";
   2015-10-02-af-andrew, how to speak to others, "Be direct and simple";
+  2015-11-09-af-francis-of-assisi, "Be open to serve in simple and loving
+  ways";
   2016-08-17-af-james-padgett, "It is always simple; it is always simple";
   2016-08-26-af-augustine, "It is a simple opening of yourselves to this
   blessing of Love... Powerfully, beautifully, simply";

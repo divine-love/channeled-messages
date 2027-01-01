@@ -18,6 +18,10 @@
   many have the Love "but do not know what it is," and those who know how to
   ask for it "carry a key for so many others who are seeking," an "opportunity
   and responsibility";
+  2015-11-02-af-seretta-kem says how the knowing comes afterwards: people are
+  drawn first by "a pull within your souls," and then "your soul will prompt
+  you to seek and to come to know this in a conscious way," so "Seek this Love
+  and the truth will follow";
   2016-05-25-af-alec-gaunt turns the claim into a rule of
   conduct, reading the soul rather than the stated belief, "a soul that is
   receptive to God's Love, yet in their minds has a different definition of

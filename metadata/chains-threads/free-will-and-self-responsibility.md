@@ -81,6 +81,8 @@
   change";
   2015-08-24-af-augustine, "It is your choice what next step you make in your
   lives";
+  2015-10-19-af-augustine, "God will not interfere with your free will. It is
+  your choice";
   2016-08-26-af-augustine, the
   non-coercion stated as invitation, "God does not command you to love Him but
   God beseeches you to know His Love. It is your choice";

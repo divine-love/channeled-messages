@@ -334,7 +334,8 @@ CHAIN_GROUPS = [
         "reincarnation-progression", "death-transition"]),
     ("Prayer", [
         "prayer-soul-longing", "prayer-changes-world-conditions",
-        "earth-conditions-and-prayer", "a-circle-teaches-spirits-too"]),
+        "earth-conditions-and-prayer", "a-circle-teaches-spirits-too",
+        "lattice-of-light"]),
     ("The soul's transformation", [
         "soul-expiation", "mind-vs-soul", "soul-faculties",
         "knowing-your-own-soul", "self-love-foundation", "judgment-to-love",
@@ -344,7 +345,7 @@ CHAIN_GROUPS = [
         "affect-as-soul-marker", "love-the-greatest-influence",
         "a-broken-heart-can-open", "love-ends-loneliness",
         "welcoming-change", "soul-at-work-in-sleep",
-        "gratitude-opens-the-soul"]),
+        "gratitude-opens-the-soul", "laughter-opens-the-soul"]),
     ("Free will and God's plan", [
         "free-will-and-self-responsibility", "free-will-and-gods-plan",
         "guidance-as-seed", "provision-for-service", "soul-purpose-emergence",

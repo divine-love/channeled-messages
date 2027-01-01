@@ -32,7 +32,11 @@
   help, and I know that you do, help will be given";
   2015-07-20-af-marjorie-fike, from a grandmother to her grandson, "Ask for me
   to be with you and I will be"; 2015-08-17-af-isaiah, Jesus, "Call upon us to
-  support you"; 2016-09-10-af-andrew, "if you ask for help in your prayers...
+  support you";
+  2015-11-16-af-alec-gaunt, "call upon me to give assistance and I will be
+  with you"; 2015-11-16-af-goldie, "Ask for me to help you, my beloved,
+  beautiful friends and I will";
+  2016-09-10-af-andrew, "if you ask for help in your prayers...
   God will send an angel to you, to help you in this struggle";
   2016-11-29-af-judas, a spirit offering himself by name, "Ask for my
   assistance and I will come to you"; 2017-07-06-af-seretta-kem, "ask the
@@ -154,6 +158,13 @@
   "I walk with you as you discover each day"; 2015-10-12-af-john-the-beloved,
   "I am with you as you navigate this world"; 2015-10-12-af-mary, "I am with
   you when you struggle";
+  2015-10-19-af-augustine, "the angels surround you in your efforts";
+  2015-10-19-af-augustine-2, a teacher who "continues to stand by your side";
+  2015-10-19-af-john-the-beloved, the spirits who "accompany you upon your
+  journey"; 2015-11-02-af-john-the-beloved, "we will be with you as you move
+  and transform"; 2015-11-09-af-francis-of-assisi, "All of the angels love
+  you, my beloveds, and are there to assist you"; 2015-11-16-af-confucius, "I
+  will be with you in your efforts as will many, many angels of God";
   2016-01-04-af-confucius, "aware that you are surrounded by the angels";
   2016-04-27-af-alec-gaunt, "I am with you and will be with you through any
   and all changes and events in your lives"; 2016-07-10-af-augustine, "we will
@@ -265,6 +276,9 @@
   walk with you and our love for you shall never cease";
   2018-07-22-af-seretta-kem, "know that the angels accompany you always";
   2018-08-27-af-augustine, "we who are your friends will be with you as well";
+  2018-08-28-af-goldie, "I am with you often to help up-lift, to inspire you
+  with laughter, to bring love"; 2018-12-16-af-seretta-kem, "Remember, we are
+  always with you";
   2019-01-27-af-john-the-beloved, the help going on at night, "I tutor you all
   in your sleep state"; 2019-09-27-mc-elijah, "We, your Celestial friends and
   guides, come to you in service"; 2020-01-07-jw-yogananda, "we shall be there
@@ -275,6 +289,7 @@
   "it is our blessing to do so";
   2015-09-21-af-andrew, "It is my gift from God to be with you";
   2015-10-26-af-seretta-kem, "we take great joy in our roles";
+  2015-11-02-af-seretta-kem, "this is my blessing to do so in Love";
   2017-10-29-af-lotus-blossom, "I receive such
   joy observing and assisting you."
   Fences. Against `free-will-and-self-responsibility`: that thread is why help

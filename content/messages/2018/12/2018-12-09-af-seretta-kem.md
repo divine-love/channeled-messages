@@ -32,6 +32,7 @@ questions:
   - "What does it mean to be part of God's great wave of love washing over the world?"
 related_messages:
   - 2015-11-16-af-confucius
+  - 2018-12-16-af-seretta-kem
   - 2019-04-16-af-matthew
 audio_url: ""
 canonical_url: "https://divinelovesanctuary.com/you-continue-to-build-the-lattice-of-light-in-your-world/"
@@ -45,7 +46,7 @@ excerpt: >
 door: >
   Petal by petal, chamber by chamber, the flower of your soul is coming to light.
 collections: ["Healing Path"]
-last_edited: 2026-12-31
+last_edited: 2027-01-01
 ---
 
 This is Seretta Kem. Yes, you have all been engaged in many travels and activities, prayers, communications, efforts to continue to weave together this great Lattice of Light in your world. And we have been guiding you upon this path, this effort to bring many together with a sense of connection and family, of love and acknowledgement for none need be alone or feel that they are struggling alone in your world in this climate of harshness and inability to love. My children, beloved friends, beloved souls, all are part of God's great blanket enveloping you all, this blanket of light pulling you together bringing comfort and strength in your connections and love of one another.

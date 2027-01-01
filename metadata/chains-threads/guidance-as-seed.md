@@ -56,6 +56,8 @@
   person ask God what is meant to be and "listen more deeply."
   2015-09-27-af-augustine says where God's answers come, "not necessarily
   within that prayer, but within your lives the answers will come."
+  2015-10-19-af-augustine has guidance given to be used, "now it is time to
+  act upon this guidance."
   2016-09-02-af-confucius carries the instruction to act, "Listen
   to the desire of your soul. Listen to that truth that beats within you, each
   one of you, and be compelled to act upon that which is within you," in a

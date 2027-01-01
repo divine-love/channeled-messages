@@ -119,6 +119,8 @@
   times, "places of refuge";
   2015-10-26-af-faith-nyquist, guidance given ahead of the work, "in subtle,
   yet powerful ways to help you along your path and the work that awaits you";
+  2015-11-09-af-francis-of-assisi, the people whose souls can see, who "will
+  guide many into the light" when the changes come;
   2015-12-14-af-faith-nyquist, the shift within as the getting ready, "this is
   what you are being prepared for";
   2015-12-21-af-peter, the readying and the rock in a few sentences,
@@ -189,6 +191,8 @@
   are coming"; 2018-06-04-af-augustine, the change inside making ready for
   the change outside, "preparing you for the great change that is coming to
   the world";
+  2018-12-16-af-seretta-kem, people made ready as they pray together, "you are
+  being prepared and you are being blessed and uplifted";
   2019-02-21-af-elijah, the prepared souls as anchors that hold one
   another, "As you hold on to one another as the winds blow, so you will
   support and save many from the coming changes," with the bonds forged now

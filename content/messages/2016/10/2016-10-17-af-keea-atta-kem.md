@@ -39,6 +39,7 @@ questions:
   - "How do I bring joy into ordinary encounters with strangers?"
   - "How does closeness to God change what flows through me?"
 related_messages:
+  - 2015-11-16-af-alec-gaunt
   - 2016-03-11-af-luke
   - 2019-04-05-af-augustine
 audio_url: ""
@@ -54,7 +55,7 @@ door: >
   You will not see the beauty in anyone else until you stop refusing to see
   it in yourself.
 collections: ["Service & Mission"]
-last_edited: 2026-12-31
+last_edited: 2027-01-01
 ---
 
 It is Keea Atta Kem. Do not restrict the flow of Love through you, my beloveds, at any time for God puts upon your path many souls so that they may be blessed through your channel of Love, that there be some light given to all that you meet. And you will be surprised at whom you will meet as you continue to go out into the world and be that channel of Love that God desires you to be.

@@ -26,6 +26,10 @@
   2015-06-21-af-augustine, how soon a soul is healed resting on what it wants,
   "dependent upon the desire of the soul, and the effort of the soul, and the
   choice of the soul";
+  2015-10-19-af-john-the-beloved, "follow the true desires of your soul";
+  2015-11-02-af-seretta-kem, the soul's desire as what draws a person on, "the
+  desire of the soul must originate within you, it must pull you into the
+  light";
   2016-04-14-af-john-the-beloved, the desire put as intention,
   seeking the highest as "a powerful intention" that "draws the angels to
   you," with the intentions of the soul and of the mind not yet "in

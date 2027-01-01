@@ -38,20 +38,21 @@ questions:
   - "How do spirit guides use us as channels of light without our always knowing it?"
   - "What does it feel like to be carried by God's Love?"
 related_messages:
-  - 2015-10-19-af-augustine
+  - 2016-03-18-af-john-the-beloved
   - 2016-04-14-af-john-the-beloved
 
 audio_url: ""
 canonical_url: "https://divinelovesanctuary.com/you-are-becoming-gods-instruments-and-channels-of-love/"
 notes: ""
 essential_teachings: []
+language: en
 excerpt: >
   Honour every soul as God's unique creation, His beloved child, His beauty, His
   flower in His garden.
 door: >
-  Becoming a channel of Love is not a destination. It is a continuous unfolding.
+  More love passes through you each day than you will ever know.
 collections: ["The Saints & Apostles Speak"]
-last_edited: 2026-12-31
+last_edited: 2027-01-01
 ---
 
 I am John and I love you. You are enfolded by your Heavenly Father, my beloveds. He carries you in this world and He lifts you above the conditions of this world to that place of light and communion. He lights your way and He meets your every need, my beloveds, and all because you are willing to be open to Him, all because you are prayerful and longing for His Love. And this is given in abundance, this is given in a mighty flow that cascades upon you and over you, through you and within you; it cascades in mighty rivers and waters of Love sweeping you away upon the Path Divine, ever closer to His fountainhead of Love; it carries you and you are upheld.

@@ -64,6 +64,8 @@
   conditions of the material world";
   2015-10-12-af-john-the-beloved, a person "to not allow these conditions of
   the world to hamper you";
+  2015-10-19-af-john-the-beloved, a person open to God lifted up, "He lifts
+  you above the conditions of this world";
   2016-09-03-af-james, the generating
   side stated actively, humanity as an ongoing contributor rather than an
   inheritor; 2016-11-07-af-andrew;

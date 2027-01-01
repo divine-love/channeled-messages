@@ -175,6 +175,11 @@
   nurtured"; 2015-10-02-af-andrew, a hard task carried by many, "It is shared
   amongst you"; 2015-10-05-af-moses, friends in one boat, each with something
   to give, "Some of you have vision, some have wisdom";
+  2015-10-19-af-augustine-2, the bond of people who have prayed together for
+  years, "You are truly a part of one another"; 2015-10-19-af-jesus, what a
+  circle is for people who are lost, "an oasis of light and comfort, healing
+  and peace"; 2015-11-02-af-seretta-kem, what brings a circle together, "a
+  pull within your souls which drew you together";
   2015-12-14-af-faith-nyquist, "being
   together in prayer, can bring such comfort and peace, joy and fellowship";
   2016-01-04-af-confucius, the circle's wish to grow kept under its purpose,

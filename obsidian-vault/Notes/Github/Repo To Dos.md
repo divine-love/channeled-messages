@@ -1,17 +1,7 @@
 # Messages with no chains log entry
 
-## 2015 (36)
+## 2015 (26)
 
-- 2015-10-19-af-augustine-2 | These Are the Days to Learn How to Love
-- 2015-10-19-af-augustine | Choose Well Your Next Steps | DLSF Board Meeting
-- 2015-10-19-af-jesus | You Create Circles of Light in the World | DLSF Board Meeting
-- 2015-10-19-af-john-the-beloved | You Are Becoming God's Instruments and Channels of Love
-- 2015-11-02-af-john-the-beloved | Release the Yoke of Error and Lack of Self Love
-- 2015-11-02-af-seretta-kem | Seretta Kem Speaks to a Beginners Group
-- 2015-11-09-af-francis-of-assisi | Healing for This Precious World Is Required
-- 2015-11-16-af-alec-gaunt | Do Not Hide Away but Express Your Gifts in the World
-- 2015-11-16-af-confucius | Creating a Lattice of Light in the World
-- 2015-11-16-af-goldie | Be Joyful and Do Not Let the Worries of the World Affect You
 - 2015-11-23-af-jesus | It Shall Start in the West and Move Around the World
 - 2015-11-23-af-professor-salyards | Professor Salyards Affirms the Truth Spoken by King Solomon
 - 2015-11-23-af-solomon | King Solomon Talks about How to Obtain True Wisdom
@@ -78,7 +68,7 @@
 - 2016-08-16-af-james | Express the Potentials of Your Awakening Souls
 - 2016-12-29-af-matthew | Time to Accept a New Way of Being
 
-## 2018 (83)
+## 2018 (81)
 
 - 2018-01-01-af-augustine | Teach Each Soul to Go to God in Prayer
 - 2018-01-09-af-lotus-blossom | Many Gifts for the Circle of Seven
@@ -115,7 +105,6 @@
 - 2018-08-13-af-confucius | Confucius Blesses Us
 - 2018-08-20-af-augustine | Commentary on Earth Changes
 - 2018-08-25-af-jesus | Jesus' Welcome to the Divine Love Mediumship Retreat | August 2018 Gibsons Mediumship Retreat
-- 2018-08-28-af-goldie | Have Laughter in the Seriousness of Learning Spiritual Things | August 2018 Gibsons Mediumship Retreat
 - 2018-08-28-af-seretta-kem | Elevate Your Gifts through Divine Love | August 2018 Gibsons Mediumship Retreat
 - 2018-08-29-af-isaiah | A Declaration Proclaiming the Beginning of a New Era of Light | August 2018 Gibsons Mediumship Retreat
 - 2018-08-29-af-jesus | Jesus, I Am With You | August 2018 Gibsons Mediumship Retreat
@@ -160,7 +149,6 @@
 - 2018-12-04-af-yogananda | Each Day Brings Opportunities to Serve in Love
 - 2018-12-09-af-seretta-kem | You Continue to Build the Lattice of Light in Your World
 - 2018-12-16-af-confucius | Prepare for the Times That Are Coming
-- 2018-12-16-af-seretta-kem | Online Circle Helping to Build the Lattice of Light
 - 2018-12-17-af-augustine | God Awaits Your Choice
 - 2018-12-30-af-seretta-kem | Meet the Coming Changes in the World with Prayer
 
@@ -211,7 +199,7 @@
 Repair these as each message is read or touched, and take a message off the
 list when its links are done.
 
-## Lists out of date order (28)
+## Lists out of date order (27)
 
 The `related_messages` list in each of these files needs sorting, earliest
 date first.
@@ -239,13 +227,12 @@ date first.
 - 2018-09-14-af-seretta-kem
 - 2018-09-22-af-keea-atta-kem
 - 2018-10-24-af-seretta-kem
-- 2018-12-16-af-seretta-kem
 - 2019-01-31-af-yogananda
 - 2019-02-02-af-andrew
 - 2019-02-05-af-keea-atta-kem
 - 2019-02-12-af-osho-bhagwan
 
-## Links that go one way only (337)
+## Links that go one way only (327)
 
 Each line names a message, then the messages that link to it and get no link
 back. For each link, decide whether the two messages truly share a subject. If
@@ -274,7 +261,7 @@ setting or general encouragement, take the link out of the other message.
 - 2015-05-18-af-augustine-2 | linked from: 2018-09-12-af-augustine
 - 2015-05-18-af-isaiah | linked from: 2018-08-29-af-isaiah
 - 2015-05-27-af-confucius | linked from: 2015-05-03-af-confucius, 2018-07-18-af-confucius
-- 2015-05-27-af-goldie | linked from: 2015-11-30-af-goldie, 2018-08-28-af-goldie
+- 2015-05-27-af-goldie | linked from: 2015-11-30-af-goldie
 - 2015-06-08-af-joseph | linked from: 2016-05-02-af-andrew, 2018-09-02-af-andrew
 - 2015-06-08-af-mary | linked from: 2016-04-14-af-mary, 2018-07-02-af-mary, 2018-09-29-af-goldie
 - 2015-06-12-af-faith-nyquist | linked from: 2015-06-15-af-faith-nyquist
@@ -283,7 +270,7 @@ setting or general encouragement, take the link out of the other message.
 - 2015-08-03-af-confucius | linked from: 2015-08-17-af-peter, 2018-01-29-af-john-the-beloved
 - 2015-08-15-af-augustine | linked from: 2015-08-17-af-jesus
 - 2015-08-15-af-mary | linked from: 2018-07-09-af-mary
-- 2015-08-17-af-jesus | linked from: 2015-06-29-af-confucius, 2015-11-09-af-francis-of-assisi, 2015-11-23-af-jesus, 2018-08-13-af-seretta-kem, 2018-08-20-af-augustine, 2018-08-29-af-isaiah
+- 2015-08-17-af-jesus | linked from: 2015-06-29-af-confucius, 2015-11-23-af-jesus, 2018-08-13-af-seretta-kem, 2018-08-20-af-augustine, 2018-08-29-af-isaiah
 - 2015-08-17-af-peter | linked from: 2015-12-21-af-peter, 2016-03-29-af-james, 2016-04-04-af-jesus
 - 2015-08-20-af-james-padgett | linked from: 2016-12-06-af-seretta-kem
 - 2015-08-22-af-confucius | linked from: 2018-08-30-af-keea-atta-kem
@@ -294,20 +281,15 @@ setting or general encouragement, take the link out of the other message.
 - 2015-08-28-af-jesus | linked from: 2018-07-15-af-augustine, 2018-07-31-af-jesus
 - 2015-09-27-af-augustine | linked from: 2015-12-07-af-augustine, 2015-12-27-af-augustine
 - 2015-09-27-af-faith-nyquist | linked from: 2015-06-15-af-faith-nyquist, 2015-12-14-af-faith-nyquist, 2016-06-27-af-brother-mandus
-- 2015-09-30-af-alec-gaunt | linked from: 2015-11-16-af-alec-gaunt
-- 2015-10-19-af-augustine | linked from: 2015-10-19-af-john-the-beloved
-- 2015-10-19-af-john-the-beloved | linked from: 2015-12-07-af-john-the-beloved, 2016-03-18-af-john-the-beloved, 2016-03-26-af-andrew
+- 2015-10-19-af-john-the-beloved | linked from: 2015-12-07-af-john-the-beloved, 2016-03-26-af-andrew
 - 2015-10-26-af-aman | linked from: 2016-05-29-af-aman, 2018-07-19-af-matthew
 - 2015-10-26-af-seretta-kem | linked from: 2015-11-28-af-seretta-kem
-- 2015-11-02-af-augustine | linked from: 2015-11-02-af-john-the-beloved
 - 2015-11-09-af-francis-of-assisi | linked from: 2016-07-04-af-francis-of-assisi
-- 2015-11-16-af-confucius | linked from: 2016-03-16-af-jesus, 2018-12-16-af-seretta-kem
 - 2015-11-23-af-jesus | linked from: 2015-11-30-af-jesus, 2016-05-11-af-jesus, 2016-08-15-af-mary
 - 2015-11-25-af-white-cloud | linked from: 2016-12-02-af-white-cloud
 - 2015-11-28-af-alec-gaunt | linked from: 2016-03-17-af-alec-gaunt
 - 2015-11-28-af-confucius | linked from: 2015-11-28-af-mary, 2018-07-30-af-keea-atta-kem
 - 2015-11-28-af-seretta-kem | linked from: 2015-11-28-af-mary, 2016-04-13-af-seretta-kem, 2016-12-06-af-seretta-kem, 2018-05-11-af-augustine, 2018-08-30-af-keea-atta-kem
-- 2015-11-30-af-goldie | linked from: 2018-08-28-af-goldie
 - 2015-12-07-af-augustine | linked from: 2015-12-14-af-augustine
 - 2015-12-07-af-john-the-beloved | linked from: 2016-03-18-af-john-the-beloved, 2016-04-13-af-seretta-kem
 - 2015-12-14-af-augustine | linked from: 2015-12-14-af-faith-nyquist, 2015-12-27-af-augustine, 2016-03-21-af-augustine, 2016-04-04-af-jesus, 2016-04-12-af-augustine, 2016-04-12-af-moses, 2016-06-13-af-james
@@ -422,7 +404,6 @@ setting or general encouragement, take the link out of the other message.
 - 2018-10-25-af-augustine | linked from: 2018-10-25-af-martin-luther
 - 2018-11-15-af-keea-atta-kem | linked from: 2019-03-08-af-augustine
 - 2018-11-26-af-jesus | linked from: 2019-01-30-af-jesus
-- 2018-12-09-af-seretta-kem | linked from: 2018-12-16-af-seretta-kem
 
 ### 2019
 

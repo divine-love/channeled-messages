@@ -242,6 +242,8 @@
   souls know"; 2015-09-30-af-alec-gaunt, questions the mind cannot answer,
   "They must be answered from your soul"; 2015-10-02-af-andrew, "it is your
   mind that builds the worry and the stress and the barriers";
+  2015-10-19-af-augustine, what slows a person down, "weights upon your feet
+  that are born from the mind";
   2016-03-30-af-augustine, humility as the wilful side yielding to the soul;
   2016-10-24-af-confucius, the agency axis restated; 2016-12-05-af-augustine,
   the soul taking "ascendency over your mind" and the mind beginning "to
@@ -305,6 +307,8 @@
   awareness";
   2016-04-04-af-keea-atta-kem, what God tells the soul "often filtered by the
   mind" and many times "completely blocked";
+  2015-11-09-af-francis-of-assisi, the good in the Earth's changes "difficult
+  for you to see with your material mind";
   2016-09-02-af-augustine, the ineffability claim;
   2016-10-26-af-augustine, the soul as the image of God offered as the reason
   the recognition faculty sits there; 2016-11-29-af-andrew, seeing and knowing
@@ -331,7 +335,10 @@
   the mind, "I merely ask you to go into your souls and seek clarification.
   There you will find the answer"; and
   2018-08-06-af-solomon, the soul's knowing as the test when the mind finds an
-  argument sound. Reception: 2016-09-04-af-john-the-beloved, what the Love
+  argument sound.
+  2018-12-16-af-seretta-kem names where truth is known, "the soul that is
+  indeed capable of knowing great truth."
+  Reception: 2016-09-04-af-john-the-beloved, what the Love
   does to perception, with the cost named; 2017-07-17-af-augustine, the soul
   and not the mind as where the Love abides and flows from, "it is your soul.
   This is where Love abides";

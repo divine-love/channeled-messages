@@ -111,6 +111,8 @@
   2015-09-07-af-confucius, "Long for this Love; long for this Love. Drink it
   in at every opportunity";
   2015-10-05-af-augustine, "He awaits your prayers";
+  2015-11-02-af-seretta-kem, a longing that never ends, "Your longing will
+  carry on for all eternity seeking God";
   2016-07-10-af-augustine,
   the longing as itself a prayer, "this longing, this wordless prayer to
   your Heavenly Father," and the yearning soul as "the key that will unlock

@@ -46,7 +46,11 @@
   imbalance and humanity's blindness to its causes, with the claim that true
   solutions will not come from more inventions or structures but from each
   soul turning honestly inward and seeking God.
-  Elaborations, what the changes are for. 2016-10-15-af-seretta-kem makes the
+  Elaborations, what the changes are for.
+  2015-11-09-af-francis-of-assisi says that they are for every living thing,
+  "so that all creatures may live in harmony in this world," and that the good
+  in them is seen "with the eyes and ears and knowing of your souls."
+  2016-10-15-af-seretta-kem makes the
   purpose the Earth's own readying, "There will be indeed many storms and
   shakings of the Earth, risings of the tide, as the Earth cleanses and
   readies itself for a new era of life upon your Earth," with the cause stated

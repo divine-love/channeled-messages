@@ -99,6 +99,9 @@
   wherever you may";
   2015-08-20-af-andrew, help with what to say, "God will put the words in your
   mouth";
+  2015-10-19-af-jesus, "Allow your souls to speak your truth";
+  2015-11-16-af-alec-gaunt, people asked not to be "fearful of what others
+  think of you, but to step boldly into the light";
   2016-04-12-af-moses marks where restraint ends, "there are times
   when a gross error, when those around you speak blatant error and express
   profound negativity, in these times you must confront error. In these times

@@ -27,6 +27,6 @@
   Fences. Against `affect-as-soul-marker`: that thread is a feeling as a sign
   that God has touched the soul; this one is what being thankful does. Against
   `challenges-as-blessings`: that thread is why hard times help a soul; this
-  one is the thanks, in good times and hard ones. Against the pen candidate
+  one is the thanks, in good times and hard ones. Against
   `laughter-opens-the-soul`: that is what joy and laughter do.
   What is awaited. A first-hand account of a life changed by being thankful.
