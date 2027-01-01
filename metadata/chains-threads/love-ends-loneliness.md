@@ -23,8 +23,8 @@
   too are loved, that they too are never alone".
   Fences. Many messages tell the seekers that they are never alone. That
   promise by itself does not belong here; a message has to say that the
-  Love, or knowing God is there, ends the feeling. Against the pen candidate
-  `divine-accompaniment`: that is the angels who come to be with the seeker;
+  Love, or knowing God is there, ends the feeling. Against
+  `angels-walk-with-you`: that is the angels who come to be with the seeker;
   this one is the Love within the soul. Against `spiritual-fellowship`: that
   thread is what the company of other seekers gives; this one holds true for
   a person who has little company. Against `prayer-soul-longing`: that

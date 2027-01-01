@@ -347,7 +347,7 @@ CHAIN_GROUPS = [
     ("Free will and God's plan", [
         "free-will-and-self-responsibility", "free-will-and-gods-plan",
         "guidance-as-seed", "provision-for-service", "soul-purpose-emergence",
-        "desire-shapes-a-life"]),
+        "desire-shapes-a-life", "angels-walk-with-you"]),
     ("Serving in the world", [
         "bell-toll-instrumentality", "healing-channel", "divine-love-healing",
         "speaking-the-truth", "vanguards-of-change", "preparation-to-be-a-rock",
