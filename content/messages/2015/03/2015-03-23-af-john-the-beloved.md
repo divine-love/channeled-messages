@@ -44,12 +44,11 @@ notes: ""
 essential_teachings: []
 language: en
 excerpt: >
-  Your purpose in this gathering is to teach the prayer practice - how to
-  pray, how to focus, how to reach out for the Love of God. This is but a
-  small portion of what is to come.
+  And you will teach the prayer, how to pray, how to focus, how to reach out for
+  the Love of God, and this, my beloveds, is your purpose in this gathering.
 collections: ["The Saints & Apostles Speak"]
 door: >
-  Your purpose in this gathering is to teach the prayer practice. This is but a small portion of what is to come
+  The best thing you can give a lost soul is not an answer. It is a way to pray.
 last_edited: 2026-12-31
 ---
 

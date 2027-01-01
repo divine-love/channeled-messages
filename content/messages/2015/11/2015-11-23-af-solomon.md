@@ -9,7 +9,7 @@ location:
   city: Gibsons
   region: BC
   country: Canada
-gathering:
+gathering: ""
 message_type: ["Teaching"]
 description: >
   Solomon, now a Celestial angel, reflects on the difference between the intellectual wisdom he was famous for in his Earth life and the true wisdom that comes only from a soul ignited by God's Love. He teaches that even those new to the Divine Love path have access to a deeper knowing than any purely intellectual understanding can provide.
@@ -40,11 +40,14 @@ notes: ""
 essential_teachings: ["Core Teaching"]
 language: en
 excerpt: >
-  The wisdom that I possessed when I was on Earth is certainly not the wisdom I possess now. True wisdom comes from the faculties of the soul ignited by God's Love.
+  The wisdom that I possessed when I was on Earth is certainly not the wisdom I
+  possess now. For what became myth and legend of the past was mostly the
+  understandings of the mind, using my own faculties and understanding at the
+  time.
 door: >
   The wisest man who ever lived has come to tell you his wisdom was wrong.
 collections: ["The Saints & Apostles Speak"]
-last_edited: 2026-12-28
+last_edited: 2026-12-31
 ---
 
 I was known as Solomon the wise and I have come to speak to you about wisdom.

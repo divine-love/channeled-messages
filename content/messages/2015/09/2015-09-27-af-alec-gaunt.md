@@ -9,7 +9,7 @@ location:
   city: Gibsons
   region: BC
   country: Canada
-gathering:
+gathering: ""
 message_type: ["Guidance"]
 description: >
   Alec Gaunt offers warm encouragement to the group, affirming they are walking in the right direction and urging them not to doubt their steps. He speaks of working behind the scenes alongside angels in a great Celestial orchestra, helping each soul find its place in the healing of the world.
@@ -36,10 +36,12 @@ essential_teachings: []
 collections: []
 language: en
 excerpt: >
-  Your friend Alec is ever with you, encouraging, guiding, influencing, and working behind the scenes, helping in this great orchestra of the dance of the souls.
+  Carry on, carry on, my friends, and your friend Alec is ever with you,
+  encouraging, guiding, influencing, and working, working behind the scenes,
+  helping in this great orchestra of the dance of the souls…
 door: >
   You cannot see the work being done behind the scenes. But it is being done.
-last_edited: 2026-12-28
+last_edited: 2026-12-31
 ---
 
 Alec here, wishing to say a few words of encouragement. You are all walking the path and heading in the directions that are intended, and keeping close to you the truth of God's Love. Do not doubt this, but continue to be sure of your steps and confirm within you what is the right direction, for God will indeed help you to see that you are heading in the direction intended, towards light, towards the truth, towards service, growth, Love.

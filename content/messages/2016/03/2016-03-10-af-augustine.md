@@ -47,15 +47,16 @@ audio_url: ""
 canonical_url: ""
 language: en
 excerpt: >
-  The mind may come up with many different plans, imagine many different
-  outcomes, but all of this is for naught if it does not flow in the harmony of
-  God's Will. You must first go to your souls.
+  For the mind may come up with many different plans, imagine many different
+  outcomes, create many different ideas and structures, but I tell you all of
+  this is for naught if it does not flow in the harmony of God's Will. You must
+  first go to your souls.
 door: >
   When you face a choice, your mind offers a hundred plans. Augustine says the answer is in the one place you keep overlooking.
 collections: ["Mind & Soul", "The Saints & Apostles Speak"]
 essential_teachings: []
 notes: ""
-last_edited: 2026-12-28
+last_edited: 2026-12-31
 ---
 
 My dear, beloved souls, you struggle so between your souls and your minds. Your soul is with God, each of you, my beloveds. Your soul is with God, and your minds are often with mankind and the conditions of humanity and this causes a struggle within you.

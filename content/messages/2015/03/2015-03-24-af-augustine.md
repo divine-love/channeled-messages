@@ -50,14 +50,14 @@ notes: ""
 essential_teachings: ["Core Teaching"]
 language: en
 excerpt: >
-  There is fate and yet there is no fate. God sees all and anticipates all,
-  and in time His Will is enacted. To have willing souls who are ignited by
-  God's Love is a treasure in this world - for through them miracles may
-  be manifested.
+  So, my children, there is fate and yet there is no fate. There is an end
+  result which may take many, many years and generations and lifetimes to bring
+  about.
 collections: ["The Saints & Apostles Speak"]
 door: >
-  There is fate and yet there is no fate. God sees all and anticipates all, and in time, His Will is enacted
-last_edited: 2026-12-28
+  Free will can bend the road, but it cannot move the place where the road is
+  going.
+last_edited: 2026-12-31
 ---
 
 My beloved souls, it is your teacher, Augustine. So we embark on another adventure together, which will in time open up into a whole entire chapter and many series of events which you will not anticipate but will unfold as the Will of God manifests in your lives and in this place. Do not try and anticipate these events but accept and go upon your guidance, allow this flow of God's Will to manifest as it should be in all its beauty and grace and perfection. Indeed, this instrument has thanked God for all the series of events that have brought him and his dear mate here, and this is an insightful prayer of gratitude for many things, many acts and actions had to take place for you to arrive at this very moment, and the angels indeed are kept very busy to orchestrate many, many things in this world and at times to allow the results to take place that are required may take circuitous routes and more time than anticipated and different players.

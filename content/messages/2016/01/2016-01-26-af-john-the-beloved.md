@@ -41,8 +41,9 @@ audio_url: ""
 canonical_url: ""
 language: en
 excerpt: >
-  Each of you has a unique and special purpose to fulfil in this world, and
-  each of you have been called to be an instrument for change, a channel of Love.
+  Each of you has a unique and special purpose to fulfil in this world and this
+  world is fast approaching times of deep change and transition, a healing for
+  this world and for humanity.
 door: >
   Almost no one finds the door to their purpose while on Earth. It is standing right in front of you, and it opens from the inside.
 collections: ["Service & Mission", "The Saints & Apostles Speak"]
@@ -61,6 +62,6 @@ Beloved souls, you find yourselves in the unique position, unique, for so few in
 
 Yes, my beloveds, you are needed, you are needed in the world and you must be open to God's guidance, to follow that path unique and beautiful and powerful and seek to serve with humility and with a desire to put aside your fears, your wilfulness, your preconceived notions and to adopt the truths of Love, the guidance of God, the path of light, the knowing that comes from your souls that what you do is what is meant for you.
 
-Beloved souls, the angels surround you. The angels surround you and God's great care and protection and Love and Presence is in your life, in your being. What more could one ask, my beloveds, then this special gift, this special gift that comes with His Love? Seek out the opportunities that God has laid before you, be open, be vigilant. Ask that your souls be ignited by Love, that the faculties of your souls may come alive, that you may truly know the meaning of my words and the understanding of your true selves and true purpose and true gifts.
+Beloved souls, the angels surround you. The angels surround you and God's great care and protection and Love and Presence is in your life, in your being. What more could one ask, my beloveds, than this special gift, this special gift that comes with His Love? Seek out the opportunities that God has laid before you, be open, be vigilant. Ask that your souls be ignited by Love, that the faculties of your souls may come alive, that you may truly know the meaning of my words and the understanding of your true selves and true purpose and true gifts.
 
 Beloveds, walk with God and you will be guided ever forward with the Master Jesus leading the way. Be at peace, my beloveds, and know that your coming together is of no accident but yet another gift from your Heavenly Father. One of many that shall come in great abundance, in wave upon wave of loving directive, guided, powerful, purposeful gifts. And you shall focus on this and come to know this and be familiar with the ways of God and the ways of your soul. Beloveds, be at peace and know that God loves you beyond measure with such great abundance, to see this Love, to truly know this Love, to be lost in the feeling of being overwhelmed and swept away by this great, glorious Love. Beloveds, be at peace. I love you, I am John and I love you.

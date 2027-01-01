@@ -49,7 +49,8 @@ notes: ""
 essential_teachings: []
 language: en
 excerpt: >
-  You beseech God to answer these prayers and you are an answer to prayer.
+  And you, my beloveds, beseech God to answer these prayers and you are an
+  answer to prayer.
 door: >
   The blessing does not stop with you. It travels along every bond of love you
   have ever made.

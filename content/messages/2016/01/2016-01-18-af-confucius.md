@@ -45,8 +45,8 @@ audio_url: ""
 canonical_url: ""
 language: en
 excerpt: >
-  Depending upon the power of the Love that is within you, it is like a bell toll,
-  it rings in the ears of many souls.
+  And depending upon the power of the Love that is within you, my beloveds, it
+  is like a bell toll, it rings in the ears of many souls.
 door: >
   You may never say a word. The Love in your soul rings like a bell, and souls
   you will never meet turn toward the sound.

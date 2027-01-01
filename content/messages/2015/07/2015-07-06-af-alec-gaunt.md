@@ -9,7 +9,7 @@ location:
   city: Gibsons
   region: BC
   country: Canada
-gathering:
+gathering: ""
 message_type: ["Guidance"]
 description: >
   Alec Gaunt speaks plainly about the accelerating changes coming to the Earth,
@@ -51,11 +51,13 @@ notes: ""
 essential_teachings: []
 language: en
 excerpt: >
-  You will be given the opportunities to bring comfort to many and show them
-  the way to truth, the way to Love, the way to give back to this beautiful Earth.
+  …you will convey this knowledge, this understanding and bring comfort to many
+  and show many the way to truth, the way to Love, the way to give back to this
+  beautiful Earth.
 collections: ["Awakening Humanity"]
 door: >
-  You do indeed live in interesting times, a great shift of consciousness in the world. Very few will know what this means, and you will convey this knowledge and bring comfort to many.
+  When the world shakes, people will look for someone who is not afraid. You are
+  being prepared to be that person.
 last_edited: 2026-12-31
 ---
 

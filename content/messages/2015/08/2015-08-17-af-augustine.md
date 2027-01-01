@@ -38,16 +38,17 @@ notes: ""
 essential_teachings: []
 language: en
 excerpt: >
-  If you feel lost, say you are lost. If you know, say that you know. If
-  you are somewhere between, ask for help. It will come.
+  If you feel lost, say you are lost. If you know, say that you know. If you are
+  somewhere between that journey of being lost and knowing, ask for help. It
+  will come.
 door: >
   The choice is already made within your soul; the work now is simply to
   uncover what is already there.
 collections: ["The Saints & Apostles Speak"]
-last_edited: 2026-10-29
+last_edited: 2026-12-31
 ---
 
-Your teacher Augustine here. What will you do, my beloveds? The choice is yours. What are you willing to do? The choice is yours. And that choice rests within your souls. That answer rests within your souls. And in fact, you have already made that choice. It is for you to uncover — your purpose, that gift that lies within.
+Your teacher Augustine here. What will you do, my beloveds? The choice is yours. What are you willing to do? The choice is yours. And that choice rests within your souls. That answer rests within your souls. And in fact, you have already made that choice. It is for you to uncover your purpose, that gift that lies within.
 
 Continue to speak to one another, and to be completely and truly honest. For when you are speaking from your soul, this is what is required. If you feel lost, say you are lost. If you know, say that you know. If you are somewhere between that journey of being lost and knowing, ask for help. It will come. And you will discover, in surprising ways, the answers.
 

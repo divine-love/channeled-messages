@@ -9,7 +9,7 @@ location:
   city: Gibsons
   region: BC
   country: Canada
-gathering:
+gathering: ""
 message_type: ["Guidance"]
 description: >
   Confucius warns the circle that they are in the calm before the storm, and that
@@ -50,12 +50,11 @@ notes: ""
 essential_teachings: []
 language: en
 excerpt: >
-  You are entering the calm before the storm. When you enter the storm you must
-  be clothed in the raiments of light and strong in your relationship with your
-  Heavenly Father.
+  For when you enter the storm you must be clothed in the raiments of light. You
+  must be strong in your relationship with your Heavenly Father.
 collections: ["Awakening Humanity"]
 door: >
-  You are entering the calm before the storm. When you enter the storm you must be clothed in the raiments of light and strong in your relationship with your Heavenly Father
+  The calm before a storm is not for resting. It is for getting ready.
 last_edited: 2026-12-31
 ---
 

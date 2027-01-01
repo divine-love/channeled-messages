@@ -41,10 +41,13 @@ notes: ""
 essential_teachings: []
 language: en
 excerpt: >
-  Walk in the light, my beloveds, and do not allow the negative conditions of this world to impinge upon this work that you have committed together to do.
+  Walk in the light, my beloveds. Make those efforts to be with one another in
+  loving harmony, and do not allow the negative conditions of this world to
+  impinge upon this work that you have committed together to do.
 collections: ["The Saints & Apostles Speak"]
 door: >
-  You must all be aware of each step that you take, each word that you speak, each feeling that you feel
+  Harmony is not something that happens to a group. Each person chooses it, one
+  thought at a time.
 last_edited: 2026-12-31
 ---
 

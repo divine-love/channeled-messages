@@ -45,11 +45,13 @@ notes: ""
 essential_teachings: []
 language: en
 excerpt: >
-  Each soul has something unique to give to the world. Now is the time to discover
-  that gift, to begin to express it, and to walk in the world with confidence.
+  For each soul has something unique to give to the world. Now is the time to
+  discover that gift, to begin to express this gift, this unique quality within
+  you and to walk in the world with confidence…
 collections: ["The Saints & Apostles Speak"]
 door: >
-  What do I have to give to others that is uniquely from me and my experience upon the Divine Path?
+  No one else has walked your path to God. What can you give that only you could
+  give?
 last_edited: 2026-12-31
 ---
 
