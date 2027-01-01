@@ -1,30 +1,18 @@
-Message notes don't appear on website
+# Book file
 
-# Circle back
-
-- 2016-04-04-af-augustine | God Provides for Those Who Serve: review its subjects. In the main category sweep (2026-12-09), "Service, Ministry & Being a Channel of Love" was replaced with Discipleship. Check whether that fits, or whether another subject says it better.
+- *Living with the Divine Love* by Helge Mercker needs a file in `content/books/`. Wanted: year, publisher, ISBN, and a page where people can buy or read it.
 
 
 # Messages with no chains log entry
 
-## 2015 (152)
+## 2015 (139)
 
 - 2015-05-04-af-andrew | The Healing of This World Begins
-- 2015-05-04-af-augustine | Be Aware of Each Step You Take
 - 2015-05-04-af-seretta-kem | Reaching for Greater Light and Service
 - 2015-05-11-af-alec-gaunt | This Network of Light Is Part of God's Plan
 - 2015-05-11-af-mary | Comfort for Parents and Their Children
-- 2015-05-18-af-andrew | Treasures Uncovered
-- 2015-05-18-af-augustine-2 | Each of You Is Being Prepared
 - 2015-05-18-af-isaiah | The Breath of God
-- 2015-05-18-af-jesus | The Light Within You Will Change the World
 - 2015-05-19-af-andrew | Harmony Through Love, Not Judgment
-- 2015-05-27-af-alec-gaunt | After All Your Preparations It Is Time to Step Forward
-- 2015-05-27-af-confucius | Change Within Is Coming as Your Souls Grow in the Love
-- 2015-05-27-af-goldie | A Walk in the Garden
-- 2015-05-27-af-james | Overcome the Darkness with an Attitude of Light, Joy and Appreciation
-- 2015-06-01-af-augustine | Complying to the Will of God
-- 2015-06-01-af-jesus | You Walk Towards At-Onement with God
 - 2015-06-08-af-joseph | Joseph Speaks to Newcomers to the Prayer Circle
 - 2015-06-08-af-mary | As You Think of Your Loved Ones in Your Prayers, They Will Be Blessed
 - 2015-06-12-af-alec-gaunt | Understand and Follow the Will of God
@@ -64,7 +52,6 @@ Message notes don't appear on website
 - 2015-08-15-af-augustine | Speaking to a Divine Love Retreat Group: Be Open to New Possibilities
 - 2015-08-15-af-confucius | Confucius Addresses the Men in This Circle, Those Who He Is Charged With Guiding | August 2015 Gibsons Retreat
 - 2015-08-15-af-goldie | Message of Joy and Support | August 2015 Gibsons Retreat
-- 2015-08-15-af-jesus | Jesus Greets Those Gathered in Retreat: Reiterates His Calling to Be His Disciples
 - 2015-08-15-af-mary | The Chain of Love
 - 2015-08-16-af-augustine-2 | Application of Your Spiritual Gifts Is Required | August 2015 Gibsons Retreat
 - 2015-08-16-af-augustine-3 | Bringing Forward the Gift of Yourselves in Service to God Will Bring Many Rewards | August 2015 Gibsons Retreat
@@ -86,12 +73,10 @@ Message notes don't appear on website
 - 2015-08-20-af-augustine | Augustine Suggests That a Gift Given in Group Prayer Will Benefit Those Praying the Next Day | August 2015 Gibsons Retreat
 - 2015-08-20-af-confucius | Circles of Light: Form Them Wherever You Go | August 2015 Gibsons Retreat
 - 2015-08-20-af-francis-of-assisi | Release Your Old Ways and Allow God's Love to Bring New Understanding and Love | August 2015 Gibsons Retreat
-- 2015-08-20-af-keea-atta-kem | Keea Instructs a Group to Go to Their Souls and Live from That Place Rather Than the Material Mind | August 2015 Gibsons Retreat
 - 2015-08-20-af-martin-luther | Give to Others but Do Not Do so with an Empty Basket
 - 2015-08-20-af-mary | The Change That Is Coming Will Start with the Children
 - 2015-08-20-bd-jesus | A Blessing From Jesus | August 2015 Gibsons Retreat
 - 2015-08-21-af-andrew | Be Open to His Love | August 2015 Gibsons Retreat
-- 2015-08-21-af-keea-atta-kem | Return to Your Soul and Live From That Place of Stillness and Love | August 2015 Gibsons Retreat
 - 2015-08-22-af-augustine-2 | There Is No Greater Pursuit Than the Path of Divine Love | August 2015 Gibsons Retreat
 - 2015-08-22-af-augustine | Augustine Advises a Retreat Group to Talk about Their Inner Soul Changes | August 2015 Gibsons Retreat
 - 2015-08-22-af-confucius | Confucius Urges Group Participants to Start Circles of Light Where They Live | August 2015 Gibsons Retreat
@@ -162,7 +147,7 @@ Message notes don't appear on website
 - 2015-12-28-af-keea-atta-kem | The Time Comes for You to Express These Gifts
 - 2015-12-30-af-alec-gaunt | Look Forward to New Opportunities in the Coming Year
 
-## 2016 (40)
+## 2016 (39)
 
 - 2016-01-09-af-augustine | You Are Gardeners in God's Beautiful Garden
 - 2016-01-09-af-confucius | Your Beautiful Souls Are Eager
@@ -200,12 +185,11 @@ Message notes don't appear on website
 - 2016-06-27-af-brother-mandus | You Will Fulfil Your Mandate to Be a Channel of Love at My Home
 - 2016-07-04-af-francis-of-assisi | Love Is the True Currency of Life
 - 2016-07-09-af-confucius | The Awakened Soul
-- 2016-07-10-af-augustine | Nurturing the Mind or the Soul: It's a Choice
 - 2016-08-15-af-mary | You Will All Be Instrumental on the Path
 - 2016-08-16-af-james | Express the Potentials of Your Awakening Souls
 - 2016-12-29-af-matthew | Time to Accept a New Way of Being
 
-## 2018 (88)
+## 2018 (84)
 
 - 2018-01-01-af-augustine | Teach Each Soul to Go to God in Prayer
 - 2018-01-09-af-lotus-blossom | Many Gifts for the Circle of Seven
@@ -223,8 +207,6 @@ Message notes don't appear on website
 - 2018-05-21-af-matthew | Awaken to the Greater Love
 - 2018-05-28-af-andrew | Live Each Day in the Flow of God's Will and Love for You
 - 2018-05-28-af-jesus | Be Part of the Plan for the Salvation of Mankind
-- 2018-05-28-af-matthew | Receiving the Love of God Brings Both Pain and Joy
-- 2018-06-04-af-augustine | Transitioning from Mind to Soul
 - 2018-06-06-af-jesus | The Blessing of a Shield of Light
 - 2018-06-09-af-john-the-beloved | Seek to Know God Through Love
 - 2018-06-09-af-john-wesley | All Truth Begins with the Soul Awakened in Love
@@ -244,7 +226,6 @@ Message notes don't appear on website
 - 2018-08-13-af-confucius | Confucius Blesses Us
 - 2018-08-20-af-augustine | Commentary on Earth Changes
 - 2018-08-25-af-jesus | Jesus' Welcome to the Divine Love Mediumship Retreat | August 2018 Gibsons Mediumship Retreat
-- 2018-08-27-af-augustine | Awakening Our Souls | August 2018 Gibsons Mediumship Retreat
 - 2018-08-28-af-goldie | Have Laughter in the Seriousness of Learning Spiritual Things | August 2018 Gibsons Mediumship Retreat
 - 2018-08-28-af-seretta-kem | Elevate Your Gifts through Divine Love | August 2018 Gibsons Mediumship Retreat
 - 2018-08-29-af-isaiah | A Declaration Proclaiming the Beginning of a New Era of Light | August 2018 Gibsons Mediumship Retreat
@@ -273,7 +254,6 @@ Message notes don't appear on website
 - 2018-11-04-af-augustine | God Invites You to Awaken in His Love
 - 2018-11-04-af-goldie | Goldie's Gift
 - 2018-11-04-af-keea-atta-kem | God's Love Will Nurture Your Soul
-- 2018-11-05-af-andrew | Many Blessings Flow From a Circle of Light
 - 2018-11-06-af-augustine | The Struggle of the Material Mind to Be in Harmony With Love
 - 2018-11-14-af-lotus-blossom | Lotus Blossom Message from Oz
 - 2018-11-14-af-seretta-kem | Open Your Minds and Souls to God's Guidance
@@ -338,5 +318,3 @@ Message notes don't appear on website
 - 2019-03-14-af-mary | Gather Your Brethren Into the Light
 - 2019-04-03-af-augustine | Personal for Jeanne followed by an Encouraging Message for All
 - 2019-04-03-af-jesus | Birthday Prayer for Jeanne and Encouragement to All
-
-Need a book file for Living with the Divine Love by Helge Mercker

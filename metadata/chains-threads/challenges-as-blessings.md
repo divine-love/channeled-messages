@@ -35,7 +35,10 @@
   Witnesses. 2015-03-27-af-andrew gives the daily-test claim, "Every day
   brings a new test and a new reward and a new opportunity to grow and expand
   in this Love," and "With each test you will let go of your fears and your
-  deep pain," stated rather than argued; 2015-06-15-af-faith-nyquist asserts
+  deep pain," stated rather than argued;
+  2015-05-27-af-james, "think of this as an opportunity to strengthen your
+  ability to Love";
+  2015-06-15-af-faith-nyquist asserts
   the walk-through-challenges teaching pastorally; 2015-11-02-af-augustine
   carries the lessons framing, "lessons to be learned... This is the challenge
   of life";

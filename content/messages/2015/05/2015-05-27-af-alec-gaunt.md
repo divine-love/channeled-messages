@@ -9,7 +9,7 @@ location:
   city: Gibsons
   region: BC
   country: Canada
-message_type: ["Teaching"]
+message_type: ["Guidance"]
 description: >
   Alec Gaunt tells his friends that the long season of preparation is over and
   the time to act has come. He encourages them to release resistance, go with the

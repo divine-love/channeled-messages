@@ -68,7 +68,10 @@
   happen, for this will not be so," because "We do not violate the gift of
   free will," so the seeker discovers it step by step, "it must come in
   droplets of awareness and knowledge."
-  Witnesses, knowing arriving through growth. 2015-09-21-af-mary has each soul
+  Witnesses, knowing arriving through growth.
+  2015-05-18-af-augustine-2, "each soul has something unique to give to the
+  world. Now is the time to discover that gift";
+  2015-09-21-af-mary has each soul
   carry a unique purpose and light, the gifts awaiting the transformation of
   consciousness into soul awareness, with God's Love flushing away whatever
   obscures the knowing, "as it pours within you it flushes away all that keeps

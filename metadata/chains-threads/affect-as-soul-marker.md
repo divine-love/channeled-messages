@@ -19,7 +19,10 @@
   the seeker is in tune, "it will feel like you are home, a place of peace,"
   and unease when they wander, "When you feel disturbed, it is an indication
   that you are moving away from that place, that condition."
-  Witnesses. 2016-09-02-af-andrew, peace as God's own mark, "when you feel
+  Witnesses.
+  2015-05-18-af-andrew, joy as the sign that a piece of God's plan has been
+  found, "do you not feel that joy within you, that rightness";
+  2016-09-02-af-andrew, peace as God's own mark, "when you feel
   this great and deep peace you know that God has touched you... for His mark
   is the peace that passes all understanding"; 2017-07-16-af-goldie, the
   feeling as a knowing that the seeker is on the right way, "a vibrancy, a

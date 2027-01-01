@@ -37,7 +37,6 @@ questions:
   - "How does God prepare me before I step into service?"
 related_messages:
   - 2015-05-18-af-augustine
-  - 2015-05-18-af-andrew
   - 2016-04-04-af-keea-atta-kem
 audio_url: ""
 canonical_url: ""

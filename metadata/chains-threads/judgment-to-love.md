@@ -91,7 +91,11 @@
   2014-07-26-af-augustine, the cost falling on the one who judges, with self
   and others named together; 2014-12-15-af-mary, criticism measured by
   whether it helps the one criticized, "Is your criticism helpful or a
-  hindrance?"; 2015-06-15-af-faith-nyquist, judging others'
+  hindrance?";
+  2015-05-27-af-confucius, judging let go for the sake of those who come,
+  "seek the higher road, the road to harmony and loving embrace with each and
+  every soul";
+  2015-06-15-af-faith-nyquist, judging others'
   behaviour as what diverts "the flow of God's Love";
   2016-01-04-af-confucius, judgment let fall before what repels, "that which
   you find repulsive you must love and give love and allow your judgments to

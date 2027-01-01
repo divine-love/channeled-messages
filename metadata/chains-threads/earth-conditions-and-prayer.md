@@ -42,7 +42,11 @@
   turned to light and harmony within your lives", and bounds the field to
   mortal life, "When you pass into spirit, these situations, this impinging
   darkness will not beset you and cause you strife. But until that day, you
-  are mortal"; 2015-03-29-af-seretta-kem; 2015-08-15-af-jesus, standing in
+  are mortal"; 2015-03-29-af-seretta-kem;
+  2015-05-04-af-augustine, prayer as the way out when a person feels like a
+  victim of the conditions, "you may be lifted out of these conditions into a
+  place of harmony and Love";
+  2015-08-15-af-jesus, standing in
   the light as what keeps the conditions off, "all the conditions of the
   world, all that would assail you cannot touch you";
   2016-09-03-af-james, the generating

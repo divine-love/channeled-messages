@@ -81,7 +81,10 @@
   Witnesses, the commission asserted without the release.
   2015-03-29-af-confucius, two who travel to gather others in prayer, "the
   journeys will continue and you will come again and again to those who
-  desire your presence"; 2016-08-11-af-alec-gaunt has it materializing in the present tense, "You
+  desire your presence";
+  2015-05-27-af-alec-gaunt, the friends asked to act, "to go wherever God
+  sends you";
+  2016-08-11-af-alec-gaunt has it materializing in the present tense, "You
   will travel the world to bring these truths to mankind and now you see this
   coming about"; 2016-08-29-af-faith-nyquist asserts commission, release and
   mobility together, "you step upon a great threshold of service to God... You

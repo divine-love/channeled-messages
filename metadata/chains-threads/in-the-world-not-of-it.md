@@ -35,6 +35,11 @@
   channel of Love." Each soul finds its way "through the maze of the human
   condition to a place of true connection with God."
   Elaborations, why among people and how it is lived.
+  2015-06-01-af-augustine: Augustine says how to follow the world's rules
+  without belonging to them. Two people want to be ministers, and the world
+  asks for a title. They may take it, if they carry it "without seeking the
+  recognition and the authority which it may contain," for "within these
+  conditions a soul can have great freedom and deep awareness and much Love."
   2016-08-11-af-alec-gaunt: Alec says what to do when a talk or a person
   could stir up bad feeling, "choose not to engage in this way but to engage
   with love or to disengage where there is no possibility of love." This is

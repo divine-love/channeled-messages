@@ -42,7 +42,10 @@
   arranged to put people where they are needed, "many acts and actions had to
   take place for you to arrive at this very moment, and the angels indeed are
   kept very busy to orchestrate many, many things in this world," spoken as
-  gratitude rather than as teaching; 2015-06-29-af-confucius, provision
+  gratitude rather than as teaching;
+  2015-06-01-af-augustine, work that goes easily as a sign that God is in it,
+  "A sure sign that this is God's Will";
+  2015-06-29-af-confucius, provision
   promised to those who release their attachments to serve, "all you require
   will be provided... and you will not feel as if you are sacrificing and
   compromising in your life"; 2015-11-09-af-faith-nyquist encourages the same

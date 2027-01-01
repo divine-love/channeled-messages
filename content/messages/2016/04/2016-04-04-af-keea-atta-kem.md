@@ -39,6 +39,7 @@ questions:
   - "How do I develop my gift of spiritual perception or communication?"
   - "Why do some people have stronger gifts of empathy or healing than others?"
 related_messages:
+  - 2015-05-18-af-augustine-2
   - 2015-06-24-af-confucius
   - 2015-08-03-af-confucius
   - 2016-03-29-af-james
@@ -54,7 +55,7 @@ collections: ["Prism of the Soul"]
 door: >
   The light within your soul refracts through the prism of God's Love, each
   colour a unique gift.
-last_edited: 2026-12-28
+last_edited: 2026-12-31
 ---
 
 I am Keea and I have come to speak on the subject of the gifts of the soul.

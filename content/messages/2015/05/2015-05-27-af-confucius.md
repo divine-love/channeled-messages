@@ -9,7 +9,7 @@ location:
   city: Gibsons
   region: BC
   country: Canada
-message_type: ["Teaching"]
+message_type: ["Guidance"]
 description: >
   Confucius urges his listeners to allow their souls to take greater ascendency
   over the human condition, releasing old habits of mind, judgment, and fear. He

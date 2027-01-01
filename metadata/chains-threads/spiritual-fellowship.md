@@ -13,7 +13,12 @@
   each seeker through the others in the circle, "God is caring for you
   through your beloved friends who pray with you for the Love," each one "a
   channel of Love for the other," and the others holding up the one who
-  falters. 2016-11-28-af-luke states the exchange
+  falters.
+  2015-05-18-af-andrew has a circle find God's plan together, "like a buried
+  treasure in the sand," each one bringing "your insights, your soul's
+  knowing," and all of them knowing a piece when they find it, by the
+  "understanding that is shared amongst you in joyful recognition."
+  2016-11-28-af-luke states the exchange
   as an obligation running both ways, at the moment a circle is being formed,
   "each of you has something to give to your brothers and sisters here and
   each of you has something to learn from your brothers and sisters in this
@@ -94,6 +99,11 @@
   "you will create a bond amongst yourselves that will be powerful and will
   support one another to greater heights of love and fellowship and
   understanding";
+  2015-05-04-af-augustine, the company of the circle as a gift others go
+  without, souls who "often feel isolated and do not have the loving support
+  which you share amongst you"; 2015-05-18-af-augustine-2, the giving going
+  both ways, "as you gift others with this you will inspire them to gift you
+  with their insights and their love";
   2016-01-04-af-confucius, the circle's wish to grow kept under its purpose,
   "do not neglect the very foundation of why you are there, my beloveds. You
   are not here to please others, you are here to please God";

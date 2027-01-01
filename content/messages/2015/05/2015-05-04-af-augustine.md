@@ -32,9 +32,7 @@ questions:
   - "What does it mean to be unassailable through faith?"
   - "How do I become an example of God's Love in everyday life?"
   - "Why does God entrust ordinary people with such a large mission?"
-related_messages:
-  - 2015-05-04-af-andrew
-  - 2015-05-27-af-confucius
+related_messages: []
 audio_url: ""
 canonical_url: ""
 notes: ""

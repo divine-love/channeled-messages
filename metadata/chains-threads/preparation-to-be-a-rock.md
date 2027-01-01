@@ -14,7 +14,11 @@
   calm-before-the-storm call, redouble prayer, accelerate cleansing, release
   attachments, so that the storm finds the seeker clothed in the raiments of
   light and strong enough to serve.
-  Elaborations. 2016-05-12-af-alec-gaunt gives the readying a purpose the
+  Elaborations.
+  2015-05-27-af-confucius says who the readying is for, the many who are
+  coming, "you must be prepared to embrace them fully, without judgment,
+  without fear," with the work done inside, on "that which is within you";
+  2016-05-12-af-alec-gaunt gives the readying a purpose the
   Foundation does not state, readiness to be sent, "pick up at a moment's
   notice and be guided to a place, a person, an opportunity," with "even
   material encumbrances" among what is shed; 2016-08-11-af-alec-gaunt supplies
@@ -93,6 +97,8 @@
   soul's strength, "if you cannot rise above this to that soulful awareness,
   you will have great difficulties adjusting and dealing with what is to
   come";
+  2015-05-27-af-alec-gaunt, the getting ready brought to its moment, "now you
+  come to a great crossroads, a time of reckoning";
   2015-10-26-af-faith-nyquist, guidance given ahead of the work, "in subtle,
   yet powerful ways to help you along your path and the work that awaits you";
   2015-12-21-af-peter, the readying and the rock in a few sentences,

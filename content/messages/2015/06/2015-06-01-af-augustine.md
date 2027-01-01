@@ -9,7 +9,7 @@ location:
   city: Gibsons
   region: BC
   country: Canada
-message_type: ["Teaching"]
+message_type: ["Guidance"]
 description: >
   Augustine encourages two souls pursuing ministerial titles in their church,
   affirming that while titles carry worldly gravity, it is the soul's

@@ -11,7 +11,11 @@
   "Potentially, the obedience to these laws may be completely eradicated by
   the power of Love," a place Jesus reached. Then the soul lives under one
   influence only, "you will live in the flow of God's influence."
-  Elaboration. 2017-03-09-af-aekarius names the influences and puts them in
+  Elaborations. 2015-05-27-af-james has the Love chosen each day, "It is a
+  choice with each day," and the influence turned around, "to not allow these
+  conditions to have their influence upon you but to be the influence upon it
+  in light and change."
+  2017-03-09-af-aekarius names the influences and puts them in
   order: the planets count for little, "The effects of the planets and the
   stars play a very minor role in this," beside thought, the Earth, other
   people, parents and experience, and once the soul opens to the Love it

@@ -49,6 +49,10 @@
   2018-09-01-af-augustine gives the same split reaction to the light itself,
   "Some are intrigued, while others respond with suspicion, some with anger
   because you challenge the world."
+  Witness, the forces setting friends against each other.
+  2015-05-04-af-augustine, "the dark forces of this world would conspire to
+  cause strife, and anxiety, and anger, and judgments within each one of you,"
+  with the answer a choice, "to choose light."
   Witness, the defence without an account of what opposes. 2016-09-03-af-mary
   asks protection for a third party rather than mounting it as the seeker,
   "ask for the cloak of protection to surround her and those who are close to

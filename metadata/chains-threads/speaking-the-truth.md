@@ -73,7 +73,10 @@
   from it, "Can you walk boldly and say, Dear brothers and sisters, I have
   something that may change your life, a simple truth so profound that it can
   change everything?"
-  Witnesses. 2015-08-15-af-jesus, the moment to speak comes when people see
+  Witnesses.
+  2015-05-18-af-augustine-2, the truth shared from one's own life, "how can I
+  demonstrate to others my journey";
+  2015-08-15-af-jesus, the moment to speak comes when people see
   your peace and ask, "this will be your opportunity to speak the truth";
   2016-04-12-af-moses marks where restraint ends, "there are times
   when a gross error, when those around you speak blatant error and express

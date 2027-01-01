@@ -47,7 +47,10 @@
   man"; 2015-03-28-af-augustine puts being loved by God first, "you are truly
   loved by God and in this you will truly love yourselves. And in this you
   will love your brothers and sisters"; 2015-05-18-af-augustine, "The next
-  step is to truly love yourselves"; 2016-08-26-af-brother-mandus, "when you
+  step is to truly love yourselves";
+  2015-05-18-af-augustine-2, seeing one's own gift as what leads "to love
+  yourselves more fully," and then to seeing the beauty in others;
+  2016-08-26-af-brother-mandus, "when you
   love yourself completely you cannot but love all in this way";
   2017-06-15-af-augustine, "For a soul that truly loves itself and is embedded
   within this pure Love of God there can be no judgment"; 2017-07-10-af-augustine,
@@ -58,7 +61,10 @@
   this way, you will have a tremendous capacity to love others."
   Witnesses, compassion in place of condemnation. 2014-12-15-af-mary, "you are
   willing to condemn yourselves for those imperfections which are within and
-  this my children is not required"; 2016-03-11-af-luke, "You
+  this my children is not required";
+  2015-05-04-af-augustine, "do not feel guilty or angry at yourselves for
+  falling short of this goal of light, but love yourselves";
+  2016-03-11-af-luke, "You
   must have compassion for yourselves and know that you are not to blame for
   your condition. You are in a way a victim of these conditions";
   2016-05-09-af-augustine, "Do not condemn yourselves... know with a deep

@@ -349,6 +349,14 @@ only stating it.
   2015-03-27-af-peter, "we will be with you as you pray, as you converse";
   2015-03-28-af-jesus, "I am with you, I am with you and I shall never leave
   you";
+  2015-05-04-af-augustine, "We walk with you, and we pray for you, and pray
+  with you, and are ever by your side"; 2015-05-18-af-andrew, "we will be
+  there in loving support of you"; 2015-05-18-af-jesus, "we in spirit will
+  surround each one of you and walk with you"; 2015-05-27-af-alec-gaunt, "your
+  friend Alec will be by your side"; 2015-05-27-af-confucius, "many, many
+  angels will accompany you upon this path"; 2015-06-01-af-jesus, "we walk
+  together upon God's path of Love and we shall continue to do so for all
+  eternity";
   2016-01-04-af-confucius, "aware that you are surrounded by the angels";
   2016-07-10-af-augustine, "we will be with you to help you in your
   choices";
@@ -932,7 +940,10 @@ only stating it.
   infinite and shall never cease"; 2018-10-23-af-andrew,
   "for this journey is for all eternity."
 - `worthiness-as-gate`, what a person believes about being loved sets the
-  limit on what they can receive from God. Seen: 2016-10-26-af-augustine, in a
+  limit on what they can receive from God. Seen:
+  2015-06-01-af-jesus, which says the worth without the gate, "know that you
+  are truly loved, that you are worthy of His Love";
+  2016-10-26-af-augustine, in a
   clause, "each and every one of you is worthy, is precious and beautiful.
   Each one of you is able to receive this gift as long as you allow this
   touch"; 2016-11-07-af-andrew, which builds a whole address on it, "All that
