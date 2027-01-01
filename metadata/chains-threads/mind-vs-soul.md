@@ -268,6 +268,8 @@
   2016-03-21-af-augustine, how people fell asleep, "revering the intellect of
   the material mind";
   2016-03-30-af-augustine, humility as the wilful side yielding to the soul;
+  2016-03-30-af-alec-gaunt, "so much of this world is governed by the mind, so
+  little is influenced by the soul";
   2016-10-24-af-confucius, the agency axis restated; 2016-12-05-af-augustine,
   the soul taking "ascendency over your mind" and the mind beginning "to
   acquiesce to your soul"; 2017-01-15-af-peter, "a mind that bows to the
@@ -328,12 +330,14 @@
   takes in ideas "which it believes are plausible and important, but are not";
   2015-08-18-af-augustine, "the truth only truly comes from the soul's
   awareness";
-  2016-04-04-af-keea-atta-kem, what God tells the soul "often filtered by the
-  mind" and many times "completely blocked";
   2015-11-09-af-francis-of-assisi, the good in the Earth's changes "difficult
   for you to see with your material mind";
   2015-11-23-af-professor-salyards, "True wisdom and an ability to understand
   the truth can only be had through the soul";
+  2016-03-30-af-confucius, God's Love showing a person truth "beyond that
+  which the mind can comprehend";
+  2016-04-04-af-keea-atta-kem, what God tells the soul "often filtered by the
+  mind" and many times "completely blocked";
   2016-09-02-af-augustine, the ineffability claim;
   2016-10-26-af-augustine, the soul as the image of God offered as the reason
   the recognition faculty sits there; 2016-11-29-af-andrew, seeing and knowing

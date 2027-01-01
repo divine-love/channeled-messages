@@ -20,7 +20,7 @@ secondary_subjects:
   - "Knowing God"
 people: []
 spirits: []
-keywords: ["beginners", "drink deep", "Divine Love", "the door shall open", "sincerity", "longing", "at-onement", "peace that passes all understanding", "renewed purpose", "the pull of the soul", "a new world"]
+keywords: ["beginners", "drink deep", "Divine Love", "open door", "sincerity", "longing", "at-onement", "deep peace", "renewed purpose", "soul's pull", "a new world"]
 questions:
   - "How do I open my soul to receive God's Love for the first time?"
   - "What does it mean to drink deep of the Father's Love?"
@@ -46,13 +46,13 @@ excerpt: >
 door: >
   Something is pulling at your soul. Follow it, and a whole new world opens.
 collections: []
-last_edited: 2026-12-28
+last_edited: 2027-01-01
 ---
 
 God bless you, precious souls, this is Confucius. Beloved and precious souls, you have found the pull of your souls to come together to this place in prayer, to drink in the loving conditions, to open your souls to the great blessing of the Father's Divine Love. Drink deep, my beloveds, drink deep. Pull to you the light. Open yourselves to what your Heavenly Father has to give to you, beloved souls, for as you express your soulful intentions to God, so the response will come in answer to your prayers, opening you to this great and mighty touch of Love, anchoring you in light and opening the vistas before you.
 
-And the door shall open, beloveds, for those who seek in sincerity and who long from the depths of their souls to know truth, to know God, to be in this light. The power of this is beyond all other lessons, the power of this Love, it will sooth you, it will change you, it will bring you to God, at-onement, at-onement with the Source of all.
+And the door shall open, beloveds, for those who seek in sincerity and who long from the depths of their souls to know truth, to know God, to be in this light. The power of this is beyond all other lessons. The power of this Love, it will soothe you, it will change you, it will bring you to God, at-onement, at-onement with the Source of all.
 
-Seek this, my beloveds, seek this and you will know a deep fulfilment, a great blessing, a wondrous opening that shall free you from your pains and your doubts, your fears and your feelings of [rejection?]. It will bring you peace that passes all understanding. It will show you truth, beyond that which the mind can comprehend. It will light the way to your lives bringing renewed purpose and meaning. It will show you how to love, the power of Love, the wonderment of Love, the glory of Divine Love.
+Seek this, my beloveds, seek this and you will know a deep fulfilment, a great blessing, a wondrous opening that shall free you from your pains and your doubts, your fears and your feelings of [rejection?]. It will bring you peace that passes all understanding. It will show you truth, beyond that which the mind can comprehend. It will light the way to your lives, bringing renewed purpose and meaning. It will show you how to love, the power of Love, the wonderment of Love, the glory of Divine Love.
 
 Be blessed, my beloveds, and walk in this light. You can feel your souls being drawn. Follow that deep feeling within you and a new world will open for you, my beloveds, a new world. God bless you, precious souls. God bless you.

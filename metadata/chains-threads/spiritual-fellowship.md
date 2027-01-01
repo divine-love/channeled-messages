@@ -87,6 +87,9 @@
   2015-09-14-af-confucius says who is welcome, and why. Everyone is, "The very
   poor and the very rich and all in between," because the differences belong
   to the mind and "every soul longs for Love."
+  2016-03-30-af-alec-gaunt gives the new person a part to play, "I encourage
+  you to ask questions," and to "take a risk to listen to those stirrings
+  within," while those further along are "to mentor, to show the way."
   Elaborations, what it costs and what prevents it. 2015-06-15-af-joseph-smith
   defines what a church actually is, which the Foundation does not attempt,
   not a building, an institution or a label but "a true church, a church of
@@ -207,6 +210,8 @@
   and this desire that you share amongst you, my brethren, makes for a
   powerful bond which shall last for all eternity," which 2016-11-28-af-luke
   carries developed;
+  2016-03-26-af-andrew, what brings friends together, "the resonance of this
+  desire within your soul to serve, that draws you to one another";
   2016-04-14-af-john-the-beloved, the circle's friendship as a light that
   draws others, "To have this friendship, this fellowship, to work together in
   this way, creates a powerful light";

@@ -21,6 +21,9 @@
   questions cannot be answered." The answer is in the soul's still voice, "so
   quiet yet so powerful," and to go there takes "your effort, your risk, your
   longing."
+  2016-03-31-af-mary says that God asks and does not push, "asks in His gentle
+  whispers," and that the one who follows feels "the joy of it, the rightness
+  of it," even in a hard task.
   2016-12-12-af-augustine gives why guidance comes unclear and
   what the soul does then, in a sun image where the Foundation has a seed: the
   Will "obscured by the clouds of the human condition," with clearings that
@@ -63,6 +66,9 @@
   2016-01-09-af-confucius says that everyone can hear God, "each of you are
   capable of receiving that guidance," and asks them "to act upon the guidance
   which God gives each one."
+  2016-03-26-af-andrew has God guide from within, "God's whisperings within
+  your souls." 2016-04-05-af-gandhi tells how he found his way when a choice
+  was hard, "I sat quietly and prayed and asked for inspiration."
   2016-09-02-af-confucius carries the instruction to act, "Listen
   to the desire of your soul. Listen to that truth that beats within you, each
   one of you, and be compelled to act upon that which is within you," in a

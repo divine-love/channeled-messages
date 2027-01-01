@@ -94,6 +94,9 @@
   from it, "Can you walk boldly and say, Dear brothers and sisters, I have
   something that may change your life, a simple truth so profound that it can
   change everything?"
+  Section member, 2016-04-05-af-gandhi: Gandhi tells why people listened to
+  him, "I spoke truth, a simple truth, and I lived by example this truth," and
+  how he kept to it when others tried to "draw me into their schemes."
   Witnesses.
   2015-05-18-af-augustine-2, the truth shared from one's own life, "how can I
   demonstrate to others my journey";

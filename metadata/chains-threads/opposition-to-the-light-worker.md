@@ -100,6 +100,11 @@
   from a person who knows who they are;
   2016-01-25-af-peter, hard words not let in, "Do not allow those who would
   denigrate you and call you down to have any effect upon your being";
+  2016-03-30-af-faith-nyquist, how to meet people who are suspicious and
+  afraid, "Love will melt the barriers"; 2016-03-31-af-mary, "Do not shrink
+  from the onslaught, but stand in the light"; 2016-04-05-af-gandhi, "There
+  are always those who will resist," with help from God for the one who goes
+  on;
   2016-12-10-af-james, people who do not understand met with no reaction,
   "Some will be puzzled by your motivations and actions but pay them no heed";
   2017-07-12-af-seretta-kem, derision "reflecting their own state of being,"

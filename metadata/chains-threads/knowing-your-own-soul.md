@@ -122,6 +122,8 @@
   individual can truly know themselves";
   2016-03-29-af-james gives the value claim, "To know your souls, to
   know who you truly are is the greatest of gifts to yourself";
+  2016-03-30-af-alec-gaunt, "your true selves, which is your soul, that part
+  of you that many do not know";
   2016-09-16-af-john-the-beloved lists the knowing as a requirement inside a
   commission, "to truly know your souls, to truly know God's Soul," set among
   the other duties the ministry asks, which places it in a list without

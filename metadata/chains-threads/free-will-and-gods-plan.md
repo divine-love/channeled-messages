@@ -178,7 +178,10 @@
   unfolding, but God does have a plan"; 2016-03-13-af-faith-nyquist, "God's
   Will will manifest. It may take a circuitous route but it will be done";
   2016-04-12-af-moses, the plan needing people who need not
-  understand it; 2016-09-05-af-andrew, the willing soul as the means;
+  understand it;
+  2016-04-12-af-augustine, "observe how you so often impose your will upon
+  God's Will";
+  2016-09-05-af-andrew, the willing soul as the means;
   2016-10-15-af-confucius, "though within your minds you do not see the
   plan"; 2016-10-19-af-goldie, the plan asserted at the level of the
   individual; 2016-11-29-af-care, letting God plan rather than planning for
@@ -243,4 +246,5 @@
   Against `soul-purpose-emergence`: that thread is about how a particular
   soul's own purpose surfaces; this one is about the plan the purposes serve.
   Against `provision-for-service`: that thread is about what is supplied to
-  the work; this one about whose work it is.
+  the work; this one about whose work it is. Against `letting-go-of-control`:
+  that thread is the tight grip inside one person.

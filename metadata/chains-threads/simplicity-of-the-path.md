@@ -67,13 +67,15 @@
   2015-08-22-af-confucius, "Do not make this complicated, my beloveds. Live
   it"; 2015-08-22-af-mary, "the simple truth that even a child may know";
   2015-11-26-af-simon, being a channel of Love as "the essence of simplicity";
-  2016-03-14-af-mary, why people are here, an answer "so very simple";
   2015-08-28-af-jesus, "Be simple in your ways, in your words, in your love";
   2015-09-14-af-keea-atta-kem, "it is so simple, this grace that you carry
   with you"; 2015-09-21-af-confucius, "It is simple, my beloveds";
   2015-10-02-af-andrew, how to speak to others, "Be direct and simple";
   2015-11-09-af-francis-of-assisi, "Be open to serve in simple and loving
   ways";
+  2016-03-14-af-mary, why people are here, an answer "so very simple";
+  2016-03-30-af-faith-nyquist, "Just allow God to use you in simple and
+  powerful ways";
   2016-08-17-af-james-padgett, "It is always simple; it is always simple";
   2016-08-26-af-augustine, "It is a simple opening of yourselves to this
   blessing of Love... Powerfully, beautifully, simply";

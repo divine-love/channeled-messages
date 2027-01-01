@@ -63,6 +63,8 @@
   love all those in the world";
   2015-08-22-af-confucius, "You must truly love yourselves and acknowledge
   that part of you which is your soul";
+  2016-04-04-af-jesus, what God can do through a person who loves who they
+  are, "as you truly acknowledge this and love yourselves";
   2016-08-26-af-brother-mandus, "when you
   love yourself completely you cannot but love all in this way";
   2017-06-15-af-augustine, "For a soul that truly loves itself and is embedded
@@ -91,6 +93,9 @@
   2016-03-11-af-luke, "You
   must have compassion for yourselves and know that you are not to blame for
   your condition. You are in a way a victim of these conditions";
+  2016-03-31-af-mary, "Have compassion for yourselves," when the mind brings
+  doubt; 2016-04-05-af-gandhi, "have compassion for yourselves, for you too
+  struggle in your own way";
   2016-05-09-af-augustine, "Do not condemn yourselves... know with a deep
   compassion for yourselves"; 2016-09-01-af-jesus, "forgiveness of yourselves"
   placed before forgiveness of others; 2016-09-11-af-francis-of-assisi, a

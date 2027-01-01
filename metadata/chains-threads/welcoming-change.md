@@ -33,6 +33,7 @@
   which holds you back to God";
   2015-12-27-af-confucius, "Accept the changes that are coming, both within
   you and around you, and be at peace";
+  2016-04-12-af-augustine, "it does cause pain if you resist";
   2016-09-02-af-confucius, "Do not resist this
   change within you, that which compels you to move forward";
   2017-10-02-af-tahlia, "those who resist the changes that must happen will
@@ -42,4 +43,5 @@
   `fear-of-full-immersion`: that thread is the fear of the Love itself; this
   one is the fear of changing. Against `earth-changes`: that thread is what is
   happening to the Earth and why; this one is how a person meets any change,
-  inside or outside.
+  inside or outside. Against `letting-go-of-control`: that thread is giving up
+  the wish to decide what comes.

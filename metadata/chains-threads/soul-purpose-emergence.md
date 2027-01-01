@@ -36,7 +36,12 @@
   of gifts to yourself and the greatest gift of all is God's Love which
   ignites further aspects of your identity with the gifts inherent within your
   soul," where 2019-01-29-af-augustine stresses the slow gravitation toward
-  one's purpose; 2016-11-29-af-care says how quickly the purpose is revealed
+  one's purpose;
+  2016-04-04-af-jesus gives the question to ask God, "What is it that I am
+  meant to do in my devotion and love to God?" and the way to live while the
+  answer comes, "embracing each child, meeting some simple need," for there
+  "lies the key that shall open this door to your purpose";
+  2016-11-29-af-care says how quickly the purpose is revealed
   and what holds it back: the plan opens like a rose "one petal at a time,"
   so that "Every day you will come to know a little more," and the mind's
   expectations divert it, "if you decide to plan for God, you will divert
@@ -143,6 +148,9 @@
   2016-01-26-af-john-the-beloved, every soul has a purpose, but "very few
   souls come to realize this while on Earth"; 2016-03-21-af-augustine, "to
   understand more fully that unique purpose which you all carry";
+  2016-03-26-af-andrew, "That purpose which is within each one of your souls
+  will come to be expressed in this world"; 2016-03-26-af-goldie, "gifts that
+  God has put within you waiting for that new light";
   2016-04-04-af-keea-atta-kem, gifts coming into use, "You step more fully
   within your purpose";
   2016-09-03-af-james has knowing what

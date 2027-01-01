@@ -44,6 +44,8 @@ related_messages:
   - 2015-09-27-af-augustine
   - 2015-12-27-af-augustine
   - 2016-01-04-af-confucius
+  - 2016-04-04-af-jesus
+  - 2016-04-12-af-augustine
   - 2016-12-12-af-augustine
   - 2017-04-10-af-james
   - 2017-04-20-af-augustine

@@ -214,6 +214,7 @@ message_ids already carry the dates.
 | `knowing-your-own-soul` | The soul is the part of yourself you know least, and coming to know it is the route to God | Mankind reveres and nurtures the mind and neglects the soul → so the soul lies cloistered, and the mind's own account of who you are is distorted → the path you forge to your own soul is the same path you forge to God → and this self-knowledge is prior to prayer, service and any effort to change the world → so knowing your soul and knowing God are one movement, not two | Soul's True Nature; Knowing God |
 | `lattice-of-light` | Love and prayer join people in a net of light around the world | Love between two people makes a strand of light between them → prayer and keeping in touch make the strand stronger → God joins the strands into one great net → blessings travel along it, so when one person grows, all are helped → most of it goes on unseen → in time it will go around the world and help to change it | Lattice of Light & Global Prayer Network; Supporting One Another |
 | `laughter-opens-the-soul` | Laughter and joy open a person to God | People hold themselves tight with worry and hurry → laughter and joy loosen them → then light and God's Love can come in, and wisdom too → worries look smaller, and a person can laugh at their own foolish thoughts → so a person need not always be serious to be close to God | Joyful Living; Beauty & Spiritual Joy |
+| `letting-go-of-control` | Letting go of control makes room for God | The mind wants to control how things turn out, and how other people behave → this comes from fear, and it cannot work → letting go is humility, and a person still acts and uses their gifts → then God can guide each day, and there is freedom and joy | Surrender & Trust in God; Humility; Surrender to God's Will |
 | `love-embraces-differences` | Love can meet across every difference | God made people different, in their faith, their culture, their thoughts and their gifts → these differences belong to the mind, and every soul longs for God → so God can work through people who see Him in other ways → do not try to change what another person thinks, but love them, and let them be seen and heard → then the walls come down, and each one brings something the others do not have → joined in love, they make truth more beautiful, and the world can come to peace | Unity in Diversity; Interfaith & Universal Truth |
 | `love-ends-loneliness` | God's Love ends a soul's loneliness | A soul without the Love feels alone, and in its longing it can turn to God → the Love comes in and the soul begins to know that God is present → once it knows this, it cannot feel alone, whatever company it has → and it can carry the Love to others who feel alone | Emotional Struggles; Knowing God |
 | `love-in-everyday-work` | Any work done in love can carry God's Love | It is the Love in the soul that makes a person a channel, and not their job, their skill or their title → so anyone can be one, and any work will do, from digging a garden to speaking to many → the love a person puts into a task blesses the task and the people it is for → so a person need not wait for something grander, or plan what God will do → they bring love to what is in front of them, and God does the rest | Being a Channel of Love; Humility |
@@ -387,6 +388,8 @@ only stating it.
   it most fully, "Humanity is in a deep slumber," each soul "buried under
   layers of the human condition," but "there is an awakening coming," and
   those who pray are "the first tender shoots of this spring";
+  2016-04-05-af-gandhi, the work of bringing "a spiritual awakening to
+  humanity," without saying how the waking comes;
   2017-06-28-af-augustine, "Most in your world are asleep";
   2018-01-21-af-professor-salyards, "Humanity must awaken";
   2018-05-17-af-augustine, "the slumber that all mankind seems to be
@@ -417,7 +420,9 @@ only stating it.
   beloveds, but only move forward"; 2016-01-09-af-faith-nyquist, "you cannot
   turn back"; 2016-03-12-af-john-the-beloved, "There is no turning back for
   any of you"; 2016-03-31-af-judas, "you cannot turn back on this path, you
-  only can move forward"; 2016-12-01-af-john-the-beloved, "There will be no
+  only can move forward";
+  2016-03-30-af-alec-gaunt, "You cannot be shaken off this path";
+  2016-12-01-af-john-the-beloved, "There will be no
   turning back to the darkness for any of you"; 2016-12-21-af-jesus, the
   essence that will "change you forever"; 2017-01-02-af-jesus,
   "There is no turning back, my beloveds"; and 2017-01-30-af-augustine,
@@ -549,6 +554,8 @@ only stating it.
   can move quickly. Seen: 2016-07-10-af-augustine, "for most in this world
   the soul is neglected, misunderstood and little attention is paid to these
   yearnings to be with God," without saying the soul is starved of the Love;
+  2016-04-05-af-gandhi, "This spiritual starvation is rampant within the
+  world," without saying that the mind brings it about;
   2017-05-11-af-jesus, the many who "walk in a land
   without the waters of life, dry and parched. They don't even know their own
   thirst"; 2017-08-13-af-augustine, the grey conditions of the world, where "a
@@ -649,6 +656,8 @@ only stating it.
   of darkness," without a struggle between the two;
   2016-03-25-af-mary, people asked "to push back the darkness, the evil, and
   the error," without a struggle between the two;
+  2016-04-05-af-gandhi, "There must be a fight to push back the darkness,"
+  without speaking of two currents;
   2018-05-28-af-jesus ("association of souls of light
   and truth that is coming together and coalescing into a beautiful movement
   that shall indeed push back the darkness"); 2018-10-24-af-seretta-kem

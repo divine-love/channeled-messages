@@ -114,6 +114,8 @@
   2015-11-02-af-seretta-kem, a longing that never ends, "Your longing will
   carry on for all eternity seeking God";
   2016-02-15-af-confucius, "Feel the longings within your souls";
+  2016-03-30-af-confucius, the door opening for those "who long from the
+  depths of their souls to know truth";
   2016-07-10-af-augustine,
   the longing as itself a prayer, "this longing, this wordless prayer to
   your Heavenly Father," and the yearning soul as "the key that will unlock

@@ -138,6 +138,8 @@
   accept others "without prejudice or bias";
   2016-02-29-af-confucius,
   judgment named among the conditions that pull a soul from the light;
+  2016-04-05-af-gandhi, a reason not to judge people who think differently,
+  "underneath all of this is a soul yearning for love, just like you";
   2016-08-26-af-brother-mandus; 2016-09-01-af-jesus, on which see the
   structural note; 2016-09-12-af-jerome, participation in a service whose
   doctrine the servant believes false, with humility redefined as that

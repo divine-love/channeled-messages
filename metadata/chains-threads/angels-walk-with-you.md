@@ -219,6 +219,13 @@
   2016-03-13-af-faith-nyquist, "Faith is ever with you in your efforts,
   guiding you and praying for you"; 2016-03-25-af-mary, "I love you as does my
   beloved son, as do many, many angels";
+  2016-03-26-af-andrew, friends in spirit "assisting you and guiding you";
+  2016-03-30-af-alec-gaunt, "Your friend Alec is always here to help and
+  assist you"; 2016-03-31-af-mary, "I am with you in your struggles";
+  2016-04-04-af-jesus, "we will be with you, to support you and carry you
+  along"; 2016-04-05-af-gandhi, "I will join you in your battles and bring my
+  strength to you"; 2016-04-12-af-augustine, "God has given you His angels to
+  walk with you, to uphold you";
   2016-04-27-af-alec-gaunt, "I am with you and will be with you through any
   and all changes and events in your lives"; 2016-07-10-af-augustine, "we will
   be with you to help you in your choices"; 2016-11-29-af-andrew, "we who love

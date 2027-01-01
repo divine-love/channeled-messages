@@ -185,6 +185,8 @@
   layers that "must be torn away, cut away, prayed away";
   2016-03-21-af-augustine, what hides the soul let go, "you release all of
   those obstacles, those barriers, those veils";
+  2016-04-12-af-augustine, "allow the encrustations of your souls to fall
+  away";
   2016-05-16-af-keea-atta-kem, the completion described;
   2016-07-10-af-augustine, the old hurts let go with God's help, "release
   these things within," and good things coming "to replace these things";
