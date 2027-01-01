@@ -46,6 +46,9 @@
   2015-06-13-af-confucius, the Love given to anyone who asks, "even to the
   very lowest it is given"; 2015-06-21-af-augustine, every soul reached in the
   end, "in time God will touch every soul, restore that soul to purity";
+  2015-08-19-af-jesus, "each soul is destined to come to the light";
+  2015-08-20-af-martin-luther, "each soul will be redeemed by this Love in
+  good time";
   2016-04-12-af-moses, error delaying but not preventing arrival,
   "though they have been shown a false path, and possibly will walk a
   circuitous route to truth, they will come to God in time";

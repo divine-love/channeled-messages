@@ -39,6 +39,7 @@ related_messages:
   - 2015-08-16-af-augustine-2
   - 2015-08-16-af-confucius
   - 2015-08-17-af-augustine
+  - 2015-08-20-af-martin-luther
 audio_url: ""
 canonical_url: ""
 notes: ""

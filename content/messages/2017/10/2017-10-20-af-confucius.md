@@ -39,6 +39,7 @@ questions:
   - "Why do I receive more when I give in love?"
 related_messages:
   - 2015-03-29-af-mary
+  - 2015-08-20-af-martin-luther
   - 2016-04-04-af-augustine
   - 2017-10-21-af-mary
 audio_url: ""
@@ -53,7 +54,7 @@ door: >
   When you give yourself to God's work, the people you love are in His care,
   and you are filled again rather than used up.
 collections: ["Service & Mission"]
-last_edited: 2026-12-31
+last_edited: 2027-01-01
 ---
 I am Confucius.
 

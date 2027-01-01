@@ -17,7 +17,12 @@
   The Elaboration section divides into facet groups, chronological within
   each; the groups subdivide that one role section and do not add a structural
   level.
-  Why the correction is not yours. 2015-10-26-af-faith-nyquist grants that the
+  Why the correction is not yours.
+  2015-08-20-af-martin-luther gives reasons: no one can see well enough, "you
+  do not know the light within their souls"; the One who could judge does not,
+  "God does not judge, He loves"; and to condemn a person in darkness is to
+  "do nothing but add to that darkness";
+  2015-10-26-af-faith-nyquist grants that the
   error is real, "there are times when you see error and disharmony in
   another," and hands the correcting to two other agents, "It is for God to
   lead them into the light and for their souls to draw them into the light,"
@@ -109,6 +114,8 @@
   behaviour as what diverts "the flow of God's Love";
   2015-08-17-af-confucius, "Do not judge, do not fear," with something better
   to give, "your presence with them in Love and acceptance";
+  2015-08-20-af-confucius, how to welcome people to a circle, "Do not judge,"
+  but "love them, love them, my beloveds";
   2016-01-04-af-confucius, judgment let fall before what repels, "that which
   you find repulsive you must love and give love and allow your judgments to
   fall away"; 2016-02-29-af-confucius,

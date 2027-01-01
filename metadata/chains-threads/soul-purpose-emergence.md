@@ -99,6 +99,8 @@
   "God will give you each a role to play to carry this flame";
   2015-08-16-af-jesus, the purpose already in the soul, "within each one of
   you, my beloveds, is an understanding of what you must do";
+  2015-08-20-af-francis-of-assisi, gifts in the soul waiting to be seen,
+  "waiting for you to acknowledge";
   2015-09-21-af-mary has each soul
   carry a unique purpose and light, the gifts awaiting the transformation of
   consciousness into soul awareness, with God's Love flushing away whatever

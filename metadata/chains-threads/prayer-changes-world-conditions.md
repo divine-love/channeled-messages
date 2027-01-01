@@ -78,6 +78,8 @@
   and into spirit";
   2015-08-14-af-augustine, prayer that helps those joined to the one who
   prays, who "will benefit from your prayers and your efforts together";
+  2015-08-20-af-confucius, "a group of souls coming together with the same
+  intention can bring great blessings into this world";
   2015-10-26-af-faith-nyquist gives prayer as the thing to do instead of
   intervening, with the assurance that it lands, "your prayers...
   are answered and are always being answered as the angels draw close";

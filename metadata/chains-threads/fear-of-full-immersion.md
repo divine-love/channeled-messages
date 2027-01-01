@@ -73,6 +73,10 @@
   fear as the reason many will turn from Direct Voice even when they believe
   it, and asks the circle to answer it from their own lives, "Talk of your
   own experience."
+  Testimony, presumptive anchor: 2015-08-20-af-francis-of-assisi tells it from
+  his own life. He walked away from wealth, ease and power, "and yet I did not
+  lose anything, I gained the world." He does not ask the same of everyone,
+  since for most "It is a gradual process."
   Witnesses. 2015-03-27-af-andrew takes the same subject from the other side,
   asking for the thing directly rather than accounting for the obstacle, "Will
   you open yourselves to this in a complete and vulnerable way? Be with God,

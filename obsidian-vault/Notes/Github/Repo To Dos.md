@@ -1,17 +1,7 @@
 # Messages with no chains log entry
 
-## 2015 (77)
+## 2015 (67)
 
-- 2015-08-19-af-jesus | Jesus Comes to Open and Bless a Retreat Gathering | August 2015 Gibsons Retreat
-- 2015-08-19-af-seretta-kem | Some Comments on What the Angels Are Doing to Facilitate Our Soul Growth | August 2015 Gibsons Retreat
-- 2015-08-20-af-andrew | Andrew Encourages All to Bring the Truth of God's Love Forward
-- 2015-08-20-af-augustine | Augustine Suggests That a Gift Given in Group Prayer Will Benefit Those Praying the Next Day | August 2015 Gibsons Retreat
-- 2015-08-20-af-confucius | Circles of Light: Form Them Wherever You Go | August 2015 Gibsons Retreat
-- 2015-08-20-af-francis-of-assisi | Release Your Old Ways and Allow God's Love to Bring New Understanding and Love | August 2015 Gibsons Retreat
-- 2015-08-20-af-martin-luther | Give to Others but Do Not Do so with an Empty Basket
-- 2015-08-20-af-mary | The Change That Is Coming Will Start with the Children
-- 2015-08-20-bd-jesus | A Blessing From Jesus | August 2015 Gibsons Retreat
-- 2015-08-21-af-andrew | Be Open to His Love | August 2015 Gibsons Retreat
 - 2015-08-22-af-augustine-2 | There Is No Greater Pursuit Than the Path of Divine Love | August 2015 Gibsons Retreat
 - 2015-08-22-af-augustine | Augustine Advises a Retreat Group to Talk about Their Inner Soul Changes | August 2015 Gibsons Retreat
 - 2015-08-22-af-confucius | Confucius Urges Group Participants to Start Circles of Light Where They Live | August 2015 Gibsons Retreat
@@ -292,7 +282,7 @@ date first.
 - 2019-02-05-af-keea-atta-kem
 - 2019-02-12-af-osho-bhagwan
 
-## Links that go one way only (371)
+## Links that go one way only (363)
 
 Each line names a message, then the messages that link to it and get no link
 back. For each link, decide whether the two messages truly share a subject. If
@@ -325,7 +315,6 @@ setting or general encouragement, take the link out of the other message.
 - 2015-06-08-af-joseph | linked from: 2016-05-02-af-andrew, 2018-09-02-af-andrew
 - 2015-06-08-af-mary | linked from: 2016-04-14-af-mary, 2018-07-02-af-mary, 2018-09-29-af-goldie
 - 2015-06-12-af-faith-nyquist | linked from: 2015-06-15-af-faith-nyquist
-- 2015-06-21-af-martin-luther | linked from: 2015-08-20-af-martin-luther
 - 2015-06-29-af-confucius | linked from: 2018-09-01-af-seretta-kem
 - 2015-08-03-af-augustine | linked from: 2015-12-07-af-augustine
 - 2015-08-03-af-confucius | linked from: 2015-08-17-af-peter, 2016-04-04-af-keea-atta-kem, 2018-01-29-af-john-the-beloved
@@ -334,10 +323,7 @@ setting or general encouragement, take the link out of the other message.
 - 2015-08-15-af-mary | linked from: 2018-07-09-af-mary
 - 2015-08-17-af-jesus | linked from: 2015-06-29-af-confucius, 2015-08-22-af-jesus, 2015-08-28-af-jesus, 2015-08-31-af-seretta-kem, 2015-11-09-af-francis-of-assisi, 2015-11-23-af-jesus, 2018-08-13-af-seretta-kem, 2018-08-20-af-augustine, 2018-08-29-af-isaiah
 - 2015-08-17-af-peter | linked from: 2015-12-21-af-peter, 2016-03-29-af-james, 2016-04-04-af-jesus
-- 2015-08-20-af-andrew | linked from: 2015-08-20-af-martin-luther
-- 2015-08-20-af-james-padgett | linked from: 2015-08-20-af-andrew, 2015-08-20-af-martin-luther, 2016-12-06-af-seretta-kem
-- 2015-08-20-af-mary | linked from: 2015-08-20-af-andrew, 2015-08-20-af-martin-luther, 2015-08-22-af-mary
-- 2015-08-21-af-andrew | linked from: 2018-07-08-af-andrew
+- 2015-08-20-af-james-padgett | linked from: 2016-12-06-af-seretta-kem
 - 2015-08-22-af-augustine | linked from: 2015-08-22-af-confucius, 2015-08-28-af-augustine
 - 2015-08-22-af-confucius | linked from: 2015-08-23-af-jesus, 2015-08-28-af-augustine, 2018-08-30-af-keea-atta-kem
 - 2015-08-22-af-jesus | linked from: 2015-08-22-af-augustine, 2015-08-22-af-confucius, 2015-08-23-af-jesus, 2015-08-28-af-jesus

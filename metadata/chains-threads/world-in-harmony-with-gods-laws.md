@@ -10,7 +10,12 @@
   are true to the laws and the conditions which God has set out for mankind,
   for all creation." It sets the same order inside each person, "in time your
   lives are governed by your soul and your soul is governed by God."
-  Elaborations. 2017-09-10-af-paul-of-tarsus sets God's order against man's,
+  Elaborations.
+  2015-08-20-af-mary says who will bring it, the children being born now,
+  "souls who desire light," who "will live in harmony with one another," and
+  what they need from those already here, "they will bring the wisdom and you,
+  my beloveds, must bring the Love";
+  2017-09-10-af-paul-of-tarsus sets God's order against man's,
   the natural order God created, which "must be restored," against "an order
   within this world that is of man's making and not God's";
   2017-09-24-af-lotus-blossom says the harmony will come one way or another,

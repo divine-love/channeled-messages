@@ -159,6 +159,9 @@
   grows, "This shall be released as you garner more of the Father's Love
   within you"; 2015-08-19-af-augustine, the healing of the world and of the
   self together, "to help heal the world within you";
+  2015-08-20-af-francis-of-assisi, how the letting go is done, "filling
+  yourselves with the Father's Essence" and "then gradually releasing all that
+  is not in harmony with His Love";
   2015-08-20-af-keea-atta-kem, the old things let go as a person
   goes to the soul with God, "a releasing of all of your wounds, and all
   that is in error";

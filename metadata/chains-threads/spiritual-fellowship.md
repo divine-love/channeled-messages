@@ -30,6 +30,10 @@
   bonded for all eternity," so that one person's growth helps them all, "Every
   time you overcome an obstacle and release another condition that is not
   worthy of the Love, you strengthen all of you";
+  2015-08-19-af-seretta-kem says how the bond is made, by angels working while
+  people pray, "intricate chemical transferences from one to the other," so
+  that their souls are joined and it "helps you to communicate with one
+  another when you are not together";
   2016-11-28-af-luke states the exchange
   as an obligation running both ways, at the moment a circle is being formed,
   "each of you has something to give to your brothers and sisters here and
@@ -72,6 +76,11 @@
   to heal and to comfort, to uplift and to encourage," and help each one see
   themselves as the others do, "to see yourselves in this light, this
   beautiful loving light."
+  Elaboration, how a circle is made. 2015-08-20-af-confucius says what it
+  takes, "a mutual agreement, a mutual effort and a loving desire to bring
+  light," with those who come loved and not tested, "Do not set impossible
+  expectations upon those you invite through the threshold," and the door open
+  to those "who are cold and afraid."
   Elaborations, what it costs and what prevents it. 2015-06-15-af-joseph-smith
   defines what a church actually is, which the Foundation does not attempt,
   not a building, an institution or a label but "a true church, a church of
@@ -141,6 +150,10 @@
   honest with the circle, "If you feel lost, say you are lost";
   2015-08-17-af-augustine-2, friends to rely on after the gathering, "lean
   upon one another, nurture one another and work together";
+  2015-08-20-af-andrew, people in harmony able to do more, "the closer you are
+  in harmony together," the more God can use them; 2015-08-21-af-andrew,
+  friendship in the circle as a step on the way, "Now you must reach God and
+  find harmony with Him";
   2015-12-14-af-faith-nyquist, "being
   together in prayer, can bring such comfort and peace, joy and fellowship";
   2016-01-04-af-confucius, the circle's wish to grow kept under its purpose,

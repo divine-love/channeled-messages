@@ -70,6 +70,9 @@
   resistance and difficulty he met in his own day, drawn as a parallel to the
   present circle's mission; the Earth-life content is real but the message is
   about the present work, so it carries no member role under the scope test.
+  2015-08-19-af-jesus, "I am your brother, I am your friend," and one still
+  learning with those he speaks to, "as God continues to open our eyes and
+  expand our souls";
   2017-03-30-af-jesus corrects the record of the crucifixion in the same way,
   "I did not suffer as greatly as you might imagine... My consciousness was
   with God at the time," with the death called "premature" and the mission

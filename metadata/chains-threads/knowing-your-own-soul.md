@@ -101,6 +101,8 @@
   beloveds. There is no other way to at-onement with God," held at witness
   under the scope test because the claim is a clause inside a message arguing
   purpose;
+  2015-08-19-af-seretta-kem, the soul overlooked, "make that effort to
+  discover this aspect of your being";
   2015-09-07-af-augustine, coming to know oneself and God together, "the
   dawning of your true selves to yourselves";
   2016-03-29-af-james gives the value claim, "To know your souls, to

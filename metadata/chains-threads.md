@@ -200,6 +200,7 @@ message_ids already carry the dates.
 | `fear-of-full-immersion` | The fear of full immersion in the Love | The obstacle to full reception is not unworthiness or error but a near-universal fear of being wholly immersed → the feared losses run from vulnerability and possessions down to identity itself → the obstacle is clothing, worn and removable (mental assumptions, fears, the mind's judgments), not a condition of the soul → the half-measure, sipping from the bank, is named and surpassed → nothing in harmony is lost; all is enhanced | Overcoming Fear & Doubt; Surrender & Trust in God |
 | `free-will-and-gods-plan` | Free will and God's Will are not in conflict; the willing soul is how God's plan manifests | God has an intended end but free will means no straight path → the laws of free will and cause-and-effect must be obeyed, so outcomes are unpredictable in order and timing → God orchestrates through circuitous routes across generations → the willing soul ignited by Divine Love is the treasure through which His Will manifests → the soul's free choice to surrender wilfulness is itself the fulfilment of God's plan, not its loss | Free Will & Human Error; Surrender to God's Will; Divine Will, Guidance & Orchestration |
 | `free-will-and-self-responsibility` | Your healing waits on your own will | God honours free will absolutely and will not override it even to relieve self-created pain → prayers for relief go unanswered while the mind keeps feeding the very condition prayed about → real change must come as a deep desire from the soul, not a correction from the mind → and the same law releases you from responsibility for the choices of others, for each soul answers for what it chooses | Law of Free Will |
+| `giving-fills-the-giver` | Love given away fills the one who gives it | A person cannot give love they do not have, so the soul must first be filled, through longing and prayer → then giving does not empty them but fills them more, because God made the soul this way → giving makes the soul able to carry more, and some of what is given stays with the giver → this is a law, that the one who serves in love receives in love → but giving never takes the place of prayer, for the Divine Love itself comes only to the soul that asks | Law of Give and Receive; Being a Channel of Love |
 | `god-uses-you-unseen` | God uses a willing soul in ways that soul cannot see | A person who has chosen to serve God may feel that they do nothing → but God is using them, often to touch other souls, in ways their mind does not notice → they do not need to know how, only to be willing, keep faith and not judge themselves → and more of it comes into view as they grow | Being a Channel of Love; Overcoming Inadequacy & Doubt |
 | `guidance-as-seed` | Guidance arrives as a seed of a thought, not a dramatic sign | God's Will does not announce itself → it arrives as a seed of a thought, a small inkling easily mistaken for one's own → it grows as Love nurtures it → so the soul's task is to honour the quiet prompting and act on it rather than wait for a sign | God's Guidance; Alignment with Divine Flow |
 | `healing-channel` | How a person becomes a channel for God's healing in the world | Healing flows from God, not the healer → the impulse to heal must begin in the soul, not the mind → mental constructs and divided purpose lower resonance and draw lesser influences (Law of Attraction) → singleness of purpose and surrender make one a clear channel → even a few such souls change the world | Service, Ministry & Being a Channel of Love; Service & Mission; Healing Path |
@@ -273,6 +274,8 @@ only stating it.
   light in the world";
   2015-07-27-af-augustine, plain food blessed when it is given in love, "even
   the sip of water, the crust of bread, the piece of fruit will be blessed";
+  2015-08-20-af-martin-luther, Love carried in small things, "a look, a touch,
+  a smile," though he speaks of meeting people rather than of work;
   2016-03-12-af-james;
   2016-03-16-af-jesus ("It matters not the task, my beloveds, but the love
   that goes into that task"), where it opens a commissioning into service;
@@ -423,6 +426,12 @@ only stating it.
   crowd around you"; 2015-08-17-af-seretta-kem, "we walk with you every
   moment"; 2015-08-19-af-augustine, "all the angels in the Celestial Kingdom
   who are praying with you at this moment";
+  2015-08-19-af-jesus, "I shall always be with you";
+  2015-08-19-af-seretta-kem, "we who walk with you have come to help you";
+  2015-08-20-af-andrew, "the angels who have shepherded you along your path";
+  2015-08-20-af-augustine, "for each of you an angel will be with you through
+  the night"; 2015-08-20-af-mary, "the angels will uphold you as you make your
+  choice";
   2015-09-07-af-augustine, "we
   will walk with you, for we too have taken this road and know it well";
   2016-01-04-af-confucius, "aware that you are surrounded by the angels";
@@ -679,38 +688,6 @@ only stating it.
   that God has touched the soul: this candidate is what joy and laughter do
   for a person. Mint when a message says at length how laughter and joy open a
   person.
-- `love-retained-in-the-channel`, a portion of the love that passes through a
-  serving channel is retained and accumulates, so serving others is also how
-  the servant grows. Seen: 2015-03-29-af-mary, in a general form ("As you give
-  Love so shall you receive Love"), and 2016-08-26-af-brother-mandus, the
-  developed statement: "As you allow that love to flow, so a part of that love
-  is retained within you, accumulating within your soul, bringing
-  enlightenment, true knowledge and understanding."
-  2015-08-16-af-augustine-3 gives another reason, that giving makes a person
-  able to carry more, "as you truly give in Love," "you open a greater channel
-  of Love within you."
-  2015-08-17-af-confucius has receiving and giving grow together, "you will
-  receive in abundance and give in abundance and this will grow and grow,"
-  without saying why.
-  2017-02-23-af-andrew
-  asserts the reciprocity, "You receive as you give. You are loved as you
-  love," without the retention. 2017-05-21-af-aekarius says that giving love
-  does not drain the giver, "without diminishing yourself," but not that a part
-  of it is kept. 2017-09-22-af-augustine names it, "blessings that come
-  through the soul in service and blessings that are retained within that
-  soul," as "the beauty of God's economy," but does not say how it is kept.
-  2017-10-20-af-confucius has the servant filled rather than used up, "you
-  will not be depleted but you will be replenished and uplifted," and gives
-  the reason as a law, "when you serve in love you receive in love," again
-  without saying how the love is kept. 2019-04-16-af-matthew has giving bring
-  more, "The more love that you give," "the greater will be the blessing upon
-  you," again without saying how. The law these messages state is the
-  Law of Give and Receive, a subject in (metadata/subjects.yml).
-  Fenced from
-  `bell-toll-instrumentality` (what radiates outward) and `healing-channel`
-  (what makes the channel clear): this is what stays behind in the channel.
-  Mint when a message develops the retention mechanism rather than asserting
-  the reciprocity.
 - `no-turning-back`, once a soul has received enough Divine Love on the Divine
   Love path it can no longer fall back into darkness, while a soul without
   Divine Love can fall from however high its natural love has carried it. The
@@ -806,6 +783,19 @@ only stating it.
   comes from and how it flows. Mint when a message argues it, develops at
   length what it means for healing, or develops at length how the soul's
   condition affects the spirit body and the physical body.
+- `soul-at-work-in-sleep`, while the body sleeps, the soul goes on learning,
+  serving and receiving. Seen: 2015-08-20-af-augustine, a gift from God at
+  work in the night, "As you sleep in your beds, this gift will work its
+  blessing upon you"; 2017-08-10-af-lotus-blossom, a guide who talks with the
+  one she guides "while you are in your sleep state";
+  2017-11-01-af-seretta-kem, a sitting held "within the dark room in your
+  sleep state"; 2017-11-02-af-seretta-kem, spirits the circle has "known in
+  your sleep states." Fenced from `divine-accompaniment`, which is who comes
+  to be with the seeker; and from `god-uses-you-unseen`, which is work done
+  through a person that they do not see, asleep or awake: this candidate is
+  what the soul does while the body rests. Mint when
+  2019-01-27-af-john-the-beloved is read for threads, since it teaches this at
+  length.
 - `testing-truth-with-god`, a truth is tested in the soul with God, not
   settled by other people. People lean first on someone they trust, and the
   seeker learns to take what they hear to God and to the soul's own knowing,
@@ -985,6 +975,9 @@ only stating it.
   2015-08-15-af-augustine says, "Each of you is so unique," and that the Love
   they share has the power "to melt away all differences," also without saying
   the differences make the truth fuller.
+  2015-08-20-af-martin-luther sees "great diversity here" and says that "each
+  one is loved beyond measure," also without saying the differences make the
+  truth fuller.
   2017-05-13-af-yogananda, the differences as God's design, "This is how God
   created us all, is it not, with these differences? When we bring them
   together, we create truth, beautiful truth." 2017-08-16-af-confucius calls
@@ -1035,6 +1028,7 @@ only stating it.
   greater and more complete and it never ends");
   2015-07-20-af-confucius ("in ever closer communion with your Heavenly
   Father");
+  2015-08-19-af-jesus ("Together we shall walk for all eternity");
   2015-10-12-af-augustine ("shall
   come again and again and again, never ending, always expanding");
   2016-05-02-af-andrew ("there are unlimited possibilities, for God's Love,
@@ -1081,6 +1075,8 @@ only stating it.
   how truly loved you are," also without the gate;
   2015-08-18-af-augustine, which says how common the doubt is, "most souls do
   not believe that God truly loves them," also without the gate;
+  2015-08-21-af-andrew, "He wants you to know how much you are loved," also
+  without the gate;
   2016-10-26-af-augustine, in a
   clause, "each and every one of you is worthy, is precious and beautiful.
   Each one of you is able to receive this gift as long as you allow this
@@ -1185,6 +1181,9 @@ Recurring observations recorded but not penned as candidate threads.
   spirits, "even down to the cellular structure within him and within his
   brain," and says that the Love is what makes it possible. Read it with the
   others.
+  2015-08-19-af-seretta-kem has the angels at work on a praying circle,
+  "intricate chemical transferences from one to the other," to join the people
+  together and help their gifts to open.
   This is the body and the gift of Direct Voice, not the body and the Love,
   so it stays apart from the 2015 pattern
   note at 2015-03-29-af-seretta-kem, the body as a partner in soul work.
@@ -1274,6 +1273,8 @@ Larger structural questions to revisit when building begins.
   something to browse rather than a built argument. Seen:
   2015-07-20-af-mary ("Pray for the Children"), which makes prayer for them
   its whole message,
+  2015-08-20-af-mary ("The Change That Is Coming Will Start with the
+  Children"), which also makes them its whole message,
   2016-03-14-af-mary
   ("Talk on Children") and 2016-09-03-af-james ("Pray for the children"), one
   clause with no teaching attached, included for now with that reservation.

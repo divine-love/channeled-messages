@@ -44,6 +44,7 @@ questions:
   - "What role do angels play in a prayer circle?"
 related_messages:
   - 2015-06-13-af-confucius
+  - 2015-08-19-af-seretta-kem
   - 2015-08-22-af-confucius
   - 2015-10-26-af-seretta-kem
   - 2015-11-28-af-seretta-kem
@@ -59,7 +60,7 @@ excerpt: >
 collections: []
 door: >
   Each soul in the circle is supported by an angel who stands behind them, with their hands upon them in prayer
-last_edited: 2026-12-31
+last_edited: 2027-01-01
 ---
 
 God bless you beloved souls I am Keea Atta Kem and you have questions regarding Circles of Light and the manifestations that happen in these circles and I'm happy to answer your questions beloveds.

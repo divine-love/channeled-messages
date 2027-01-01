@@ -105,6 +105,9 @@
   2015-08-16-af-jesus, "Communication with God does not come from words and
   thoughts, it comes with the yearnings of your soul";
   2015-08-17-af-john-the-beloved, "Put your longings to your Heavenly Father";
+  2015-08-19-af-jesus, "Focus your yearnings, your longings, your desires upon
+  this one great pursuit"; 2015-08-20-af-augustine, "The intensity of your
+  prayers will bring an intense response";
   2016-07-10-af-augustine,
   the longing as itself a prayer, "this longing, this wordless prayer to
   your Heavenly Father," and the yearning soul as "the key that will unlock

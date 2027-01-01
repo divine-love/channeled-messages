@@ -46,6 +46,7 @@ questions:
   - "Why is humility needed to serve God?"
 related_messages:
   - 2014-07-26-af-augustine
+  - 2015-08-20-af-martin-luther
   - 2016-11-29-af-care
   - 2019-01-29-af-augustine
 audio_url: ""
@@ -61,7 +62,7 @@ door: >
   What you are meant to do will change as your soul grows, so hold your plans
   loosely and listen each day.
 collections: ["Service & Mission", "The Saints & Apostles Speak"]
-last_edited: 2026-12-31
+last_edited: 2027-01-01
 ---
 God bless you, beloved souls. I am your teacher Augustine. I have come to deliver a message on service, on the importance of service as one grows spiritually, as one continues to grow in the Love of God. The natural outcome of Love is connection with others, giving to others, allowing the flow of Love to reach out to many souls.
 

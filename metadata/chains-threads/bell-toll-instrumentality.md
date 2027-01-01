@@ -107,6 +107,7 @@
   2015-06-13-af-confucius, 2015-06-21-af-goldie,
   2015-07-25-af-andrew, 2015-08-13-af-confucius,
   2015-08-15-af-confucius, 2015-08-15-af-jesus,
+  2015-08-20-af-martin-luther,
   2015-10-26-af-faith-nyquist, 2016-03-31-af-judas, 2016-04-12-af-moses,
   2016-08-17-af-james-padgett, 2016-09-06-af-joseph,
   2016-10-17-af-keea-atta-kem, 2016-10-24-af-confucius, 2016-11-07-af-andrew,

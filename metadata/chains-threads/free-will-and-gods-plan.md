@@ -146,6 +146,8 @@
   and God's Will hard to tell apart, "often these two are mixed together and
   that can be confusing"; 2015-08-16-af-augustine-3, God waiting for people to
   choose, "God awaits your decision, your actions, your commitment";
+  2015-08-20-af-andrew, God opening the door and the person choosing, "He
+  opens that door and it is for you to choose to walk through";
   2015-08-20-af-keea-atta-kem, God's Will known in the soul, "the
   only way you can know God's Will is to be centred within your soul";
   2016-04-12-af-moses, the plan needing people who need not

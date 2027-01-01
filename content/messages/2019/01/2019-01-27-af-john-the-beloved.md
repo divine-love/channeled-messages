@@ -35,7 +35,8 @@ questions:
   - "Are we more aware of our soul condition when we are asleep than when we are awake?"
   - "Can the medium be used as a channel for Celestial spirits during the sleep state?"
   - "Do we plan future events in our physical lives during the sleep state?"
-related_messages: []
+related_messages:
+  - 2015-08-20-af-augustine
 audio_url: ""
 canonical_url: "https://divinelovesanctuary.com/sleep-state-q-a/"
 notes: >
@@ -47,7 +48,7 @@ excerpt: >
 door: >
   You think sleep is rest. John the Beloved knows better: your soul has been busy all night.
 collections: ["The Saints & Apostles Speak"]
-last_edited: 2026-12-31
+last_edited: 2027-01-01
 ---
 
 God bless you, I am John the Beloved. Yes, you wonder about the flight of your souls as you sleep at night. Where do you go? Who do you talk to? Do you have purpose and mission during these times of sleep? God utilizes His instruments in many ways. When you are in this state of sleep, the mind is more relaxed and able to release its control, therefore there are more possibilities, flexibility in the movement of the soul in your world and in ours. For the veil between the two is very thin indeed.

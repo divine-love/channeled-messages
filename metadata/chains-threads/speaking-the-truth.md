@@ -61,6 +61,10 @@
   makes people hide, "fearing rejection, fearing judgment." One who stands up
   to say "I am a child of God" may feel alone and is not, "Though you may feel
   naked and alone, you are not," and "You will find freedom and joy in this."
+  Section member, 2015-08-20-af-mary: Mary clears the belief that being turned
+  away means having failed. Those who turn away "are the ones in pain," and
+  "though their minds may reject your words, their souls hear." The speaker
+  plants the seed, and "God will tend His garden."
   Reframe, anchor: 2017-07-22-af-seretta-kem turns the call to speak around.
   What a soul must declare is that it is with God, not every detail of its
   work, "I do not say that they must declare I am preparing for this gift.
@@ -88,6 +92,8 @@
   their questions," and "you may tell them of God's Touch of Love";
   2015-08-17-af-confucius-2, the truth taken everywhere, "Bring your truth
   wherever you may";
+  2015-08-20-af-andrew, help with what to say, "God will put the words in your
+  mouth";
   2016-04-12-af-moses marks where restraint ends, "there are times
   when a gross error, when those around you speak blatant error and express
   profound negativity, in these times you must confront error. In these times

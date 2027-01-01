@@ -27,6 +27,12 @@
   "for a long time," set down before God and before the circle, with the
   deepest gifts beneath it, "in these places of extreme vulnerability lie
   your deepest gifts."
+  Objection removed, presumptive anchor: 2015-08-20-af-francis-of-assisi
+  clears the fear that a life will fall apart when its defences come down.
+  People hide behind walls they work to hold up, and "It is not for you to
+  hold up these walls. It is for you to let go and let them fall." No disaster
+  follows, "There will not be great cataclysms of failures," and "You will be
+  safe."
   Capstone: 2016-10-24-af-confucius completes the argument by making it an
   exchange rather than a removal, "As you shed your cloaks of error and don
   your cloak of light you become a clear and effective channel." Elsewhere the

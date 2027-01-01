@@ -55,6 +55,8 @@
   this world";
   2015-08-15-af-jesus, "merely walk in this
   simple way, this powerful way of Love";
+  2015-08-20-af-confucius, plain words for those who come, "the wisdom of your
+  simple sharing of the truth";
   2015-08-20-af-james-padgett, the truth to be given simply, "Can you do this,
   to express the truth so simply, to give so willingly, to walk so boldly?";
   2016-08-17-af-james-padgett, "It is always simple; it is always simple";

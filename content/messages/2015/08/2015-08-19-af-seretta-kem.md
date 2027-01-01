@@ -21,9 +21,9 @@ primary_subjects: "Spirit Guides & Angels"
 secondary_subjects:
   - "Circle of Light & Prayer Circles"
   - "Nature of the Soul"
-  - "Mediumship & Developing as an Instrument"
   - "Receiving the Divine Love through Prayer"
   - "Spirit Testimony & Personal Story"
+  - "Faculties of the Soul"
 people: []
 spirits: []
 keywords: ["angels", "chemical transferences", "soul bonds", "soul communication", "gifts", "Egypt", "soul faculties", "prayer gathering"]
@@ -39,8 +39,10 @@ questions:
   - "Did the ancient Egyptians worship God?"
   - "What does the Bible mean when it says 'where two or three are gathered together in my name'?"
 related_messages:
+  - 2015-08-17-af-isaiah
   - 2016-09-01-af-seretta-kem
   - 2018-08-28-af-seretta-kem
+  - 2018-08-30-af-keea-atta-kem
 audio_url: ""
 canonical_url: ""
 notes: ""
@@ -51,12 +53,11 @@ excerpt: >
   Do not ignore yourselves, my beloveds, but make that effort to discover this
   aspect of your being…
 door: >
-  While you pray, angels are performing intricate work within and between
-  your souls that you cannot see but will one day fully understand.
+  While you pray together, angels are tying your souls to one another.
 collections:
   - "Healing Path"
   - "Prism of the Soul"
-last_edited: 2026-12-31
+last_edited: 2027-01-01
 ---
 
 I am Seretta Kem and I am from Egypt. I lived in this world approximately 4000 years ago. I lived at the time when Egypt was a great nation and we had a beautiful culture, and much is not truly known of how we lived and how we thought, for we did indeed revere the Creator and now I revere the Creator in a different way, through my soul. I love my God who truly loves me and loves all of you deeply, endlessly and completely.
@@ -69,4 +70,4 @@ So, my friends, there are many reasons for you to come together, there are many 
 
 But you must, my beloved beautiful souls, you must make that effort to develop your souls through praying for the Father's Love. This is the key to everything that can manifest and blossom within you and all about you and through you. Without God's Love none of this is truly known. Make that effort, pray and redouble your efforts to pray and long for these gifts that will be a part of you for all eternity. The soul is a wonderful thing. It is imbued with many magnificent abilities. Do not ignore yourselves, my beloveds, but make that effort to discover this aspect of your being, so powerful, yet unknown, so beautiful yet often ignored, so necessary yet you do not see your own beauty, your own power, your own abilities. Seek the truth within and know that we who walk with you have come to help you, to assist you in many ways, and to make your journey a little easier. This will make the opening and the flourishing and development of your souls a little quicker, a little more accessible and certainly we are pleased and happy when you allow this and desire this.
 
-God bless you, beautiful souls imbued with magnificent gifts and capable of great works for your Heavenly Father who eagerly awaits your awakening. God bless you, your friend and servant, Seretta Kem is with you. God bless you.
+God bless you, beautiful souls imbued with magnificent gifts and capable of great works for your Heavenly Father who eagerly awaits your awakening. God bless you, your friend and servant, Seretta Kem, is with you. God bless you.

@@ -7,7 +7,12 @@
   in the timing of His Will; their souls already sense what is coming; and the
   commission serves "that great plan of our Heavenly Father's for the
   salvation of mankind."
-  Elaborations. 2016-03-06-af-jesus adds the requirement the commission
+  Elaborations.
+  2015-08-20-af-andrew says who is sent, "every soul that is claimed by God's
+  Love is a part of this effort to bring Love to others," and how each finds
+  the way, by asking God each day "to put upon your path those whom He wishes
+  for you to contact and be with," in acts that may be small;
+  2016-03-06-af-jesus adds the requirement the commission
   imposes, that material burdens be released to have "the capacity and the
   flexibility to walk wherever God will guide you," compressed as "in this
   world but not of this world," with the change arriving "wave upon wave" and
@@ -100,6 +105,8 @@
   2015-08-17-af-isaiah, Jesus sending people out, "walk this world as
   emissaries of Love"; 2015-08-19-af-augustine, the work named, "You must
   change the world, for this world is in deep jeopardy";
+  2015-08-20-bd-jesus, the seekers needed in the world, "you have the power to
+  let the Divine Love flow into your world";
   2016-08-11-af-alec-gaunt has it materializing in the present tense, "You
   will travel the world to bring these truths to mankind and now you see this
   coming about"; 2016-08-29-af-faith-nyquist asserts commission, release and

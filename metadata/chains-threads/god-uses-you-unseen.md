@@ -37,6 +37,9 @@
   2015-08-17-af-confucius, "often you are not aware that this blessing, this
   inspiration, is given as God uses you through your souls to touch another
   soul";
+  2015-08-19-af-seretta-kem, "much happens in this realm of communication of
+  the soul that you are not aware of"; 2015-08-20-af-mary, the seed planted
+  and the growing not seen, "it is not for you to know or to touch";
   2016-04-14-af-john-the-beloved, through what the circle
   intends, "God can manifest many things that you are not consciously aware
   of but can be done through your intention and desire to be His channel in

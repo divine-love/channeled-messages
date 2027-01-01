@@ -103,6 +103,11 @@
   2015-08-17-af-confucius, the Love opening a person to all that God gives,
   "as your soul is ignited with the Love you will know, you will be
   receptive";
+  2015-08-19-af-jesus, the soul made larger "so that we may have the capacity,
+  the ability to truly know Him"; 2015-08-19-af-seretta-kem, what the soul
+  holds, "It is imbued with many magnificent abilities";
+  2015-08-20-af-francis-of-assisi, "when the faculties of your souls are
+  operating in a conscious way, the world will take on a different look";
   2015-10-12-af-augustine, the expansion without end, "This
   awareness, this consciousness goes on for all eternity";
   2016-01-04-af-confucius, the faculties waiting to rise into awareness, "the

@@ -229,6 +229,8 @@
   with this dilemma to follow the desires of your soul or the will of your
   mind"; 2015-07-25-af-john-the-beloved, "It is time to acquiesce to the will
   of your souls";
+  2015-08-20-af-francis-of-assisi, "although your souls have a deep desire to
+  know God, your minds rule your actions";
   2016-03-30-af-augustine, humility as the wilful side yielding to the soul;
   2016-10-24-af-confucius, the agency axis restated; 2016-12-05-af-augustine,
   the soul taking "ascendency over your mind" and the mind beginning "to

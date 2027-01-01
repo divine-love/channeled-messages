@@ -44,6 +44,7 @@ questions:
   - "What is the legacy of the Padgett Messages today?"
 related_messages:
   - 2015-08-15-af-augustine
+  - 2015-08-20-af-andrew
   - 2016-08-17-af-james-padgett
   - 2017-09-17-af-helen-padgett
   - 2017-09-17-af-james-padgett
