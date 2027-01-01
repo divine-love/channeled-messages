@@ -111,7 +111,10 @@
   2015-09-21-af-andrew, two loves that can wake the beauty in a soul, "by
   God's Love, by the natural love";
   2015-10-26-af-aman, placing himself on the Divine road and naming
-  what it opens; 2016-04-12-af-moses, both loves counting toward progression;
+  what it opens;
+  2016-03-07-af-victor-summers, how far he has come on the Divine road, "on
+  the doorstep to Heaven in the Seventh Sphere," and "almost fully redeemed";
+  2016-04-12-af-moses, both loves counting toward progression;
   2016-05-02-af-mary, the Love over-riding the Law of Compensation, given in
   the same circle as the Capstone;
   2016-08-25-af-matthew, the innateness denial stated and not developed;
@@ -156,4 +159,5 @@
   2016-11-27-af-james-reid, a Divine Love seeker placing himself in the Fifth
   Sphere and inviting the circle to join him there, a Divine Love communicator
   locating himself by sphere number where the thread treats the numbered
-  spheres as the natural path's progression.
+  spheres as the natural path's progression. 2016-03-07-af-victor-summers
+  places himself in "the Seventh Sphere," on "the doorstep to Heaven."

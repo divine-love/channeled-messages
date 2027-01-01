@@ -9,6 +9,7 @@ location:
   city: Gibsons
   region: BC
   country: Canada
+gathering: ""
 message_type: ["Teaching"]
 description: >
   Martin Luther speaks on the supremacy of God's Will over the will of man,
@@ -47,7 +48,7 @@ excerpt: >
   stronger.
 door: >
   The building may burn to the ground. God's Will cannot.
-last_edited: 2026-12-31
+last_edited: 2027-01-01
 ---
 
 I am Martin Luther and I come to speak about the Will of God.

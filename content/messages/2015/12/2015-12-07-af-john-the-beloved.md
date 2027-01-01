@@ -32,6 +32,7 @@ questions:
   - "How do I take full advantage of a powerful moment of blessing?"
 related_messages:
   - 2015-11-28-af-jesus
+  - 2016-02-15-af-confucius
 audio_url: ""
 canonical_url: "https://divinelovesanctuary.com/drink-deep-living-waters/"
 notes: ""

@@ -46,6 +46,11 @@
   because "Love must be given to all aspects of your life, including
   yourself," and loving oneself is a way of saying to God, "I honour my
   existence, the creation that You have made, my dear Heavenly Father."
+  Testimony, presumptive anchor: 2016-03-07-af-victor-summers tells what not
+  loving himself cost him. Doubt was "my great Achilles heel," and it caused
+  "some difficulties in my life and my ministry." So "first you must bring
+  Love into yourself," and put aside "any thoughts that are unloving towards
+  yourselves and others," for "This is the key that will open so many doors."
   Witnesses, the order of the loves. 2014-12-01-af-john-the-beloved, "it is
   your challenge to love yourselves and in so doing to truly love your fellow
   man"; 2015-03-28-af-augustine puts being loved by God first, "you are truly

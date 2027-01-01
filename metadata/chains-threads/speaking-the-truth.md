@@ -23,6 +23,10 @@
   the teacher's soul must first be able to see, with "deeper, greater, wider,
   more profound vision," and then they can teach "in ways that will touch many
   souls," for "this gives you credibility";
+  2016-03-25-af-mary gives her son as the example, who "stood and defied the
+  darkness with light and Love and paid the price for this," and says why the
+  work goes on: the need is "even greater than when my son walked the Earth,"
+  so she hopes that many souls "will take up this lantern";
   2016-08-17-af-james-padgett names what holds the speaker back,
   "it is fear and it is a desire for recognition, these two opposite
   conditions which do inhibit the teaching of the Divine Love," and how to

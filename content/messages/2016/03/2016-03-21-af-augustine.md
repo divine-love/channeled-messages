@@ -37,8 +37,7 @@ questions:
   - "How do I serve humanity through my own spiritual growth?"
   - "What does God's plan for the awakening of humanity look like?"
 related_messages:
-  - 2015-12-14-af-augustine
-  - 2016-01-04-af-confucius
+  - 2018-03-26-af-james
 audio_url: ""
 canonical_url: "https://divinelovesanctuary.com/the-awakening-of-humanity/"
 notes: ""
@@ -50,8 +49,7 @@ excerpt: >
   awakening, my beloveds.
 collections: ["The Saints & Apostles Speak"]
 door: >
-  You are the first tender shoots of a spring that is dawning for all of
-  mankind.
+  It is still winter for most of the world. You are the first green shoot.
 last_edited: 2027-01-01
 ---
 
@@ -59,6 +57,6 @@ Humanity is in a deep slumber, my children. Each soul is buried under layers of 
 
 Do you not feel this, my beloveds, the awakenings, the stirrings within you, the deep desire to reach for harmony, to be unburdened, to emerge into light? It is coming, each of you stirs with this great blessing of Love and you have a sense of what you are becoming, the beauty that shall emerge, the joy that shall come, the wisdom that shall be upon each one of you as you serve mankind in many different ways, on many different paths, each unique, each blessed by God.
 
-Continue to feel the warmth of God's Love enliven you and bring you to greater understandings, to understand more fully that unique purpose which you all carry to recognize the excitement within your souls which will bring you to that place of service and wonderment and the unfolding of God's plan for each one of you. Beloved souls, drink deep the waters, stoke the fires, think those thoughts that are high and pure and let God carry you upon His breath.
+Continue to feel the warmth of God's Love enliven you and bring you to greater understandings, to understand more fully that unique purpose which you all carry, to recognize the excitement within your souls which will bring you to that place of service and wonderment and the unfolding of God's plan for each one of you. Beloved souls, drink deep the waters, stoke the fires, think those thoughts that are high and pure and let God carry you upon His breath.
 
 Beloved souls, you are blessed. You carry this blessing as a powerful testimony to God's Presence in the world. God bless you. Your teacher Augustine truly loves you and is joyed to see each of you emerging from your slumbers and truly coming to know what Love is, the power of Love, the healing of Love and all the benefits and blessings that come with Love that is of your Heavenly Father. God bless you and keep you ever in this Love and light. God bless you.

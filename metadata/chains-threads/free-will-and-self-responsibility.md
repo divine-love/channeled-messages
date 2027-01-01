@@ -110,6 +110,8 @@
   2017-10-27-af-martin-luther, the Love's work sure and its timing the
   seeker's, "the timing of this is reliant upon your own willingness to
   capitulate so that your minds may accept";
+  2018-05-11-af-augustine, how fast a person heals left to them, "the power of
+  the desires of your soul determine how quickly this deep healing will come";
   2018-06-24-af-luke, "it is always your decision that brings the healings and
   upliftments and blessings that you so desire"; 2018-07-14-af-seretta-kem,
   the one thing in the way, "the only thing that stands in the way of this

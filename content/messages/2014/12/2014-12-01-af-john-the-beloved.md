@@ -9,6 +9,7 @@ location:
   city: Gibsons
   region: BC
   country: Canada
+gathering: ""
 message_type: ["Teaching"]
 description: >
   John the Beloved encourages a prayer circle to express their soul yearnings to

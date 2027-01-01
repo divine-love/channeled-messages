@@ -178,8 +178,13 @@
   all that which is within you that is not in harmony with this Love";
   2016-01-13-af-andrew, fears and doubts given to God, "for these things are
   no longer truly a part of you";
+  2016-02-15-af-confucius, God's touch "healing the wounds, bringing wisdom
+  and light"; 2016-03-07-af-victor-summers, the Love in his soul "releasing
+  all those conditions and encrustments";
   2016-03-14-af-mary, the soul "buried deep beneath layers of thoughts,"
   layers that "must be torn away, cut away, prayed away";
+  2016-03-21-af-augustine, what hides the soul let go, "you release all of
+  those obstacles, those barriers, those veils";
   2016-05-16-af-keea-atta-kem, the completion described;
   2016-07-10-af-augustine, the old hurts let go with God's help, "release
   these things within," and good things coming "to replace these things";
@@ -214,7 +219,9 @@
   that is coming within you"; 2017-11-02-af-seretta-kem, the spirits helping
   the cleansing, "we are working with you day and night that you may slough
   off those conditions that are not conducive to the opening of this light
-  and gift"; 2018-05-28-af-matthew, old pain coming up as the soul opens, "all
+  and gift";
+  2018-05-11-af-augustine, "all that causes you pain" falling away "in time";
+  2018-05-28-af-matthew, old pain coming up as the soul opens, "all
   your emotions flood forth and this at times can be overwhelming," and God
   taking the burdens; 2018-06-04-af-augustine, the troubles inside seen and
   let go, "need to be recognized and released"; 2018-08-27-af-augustine,

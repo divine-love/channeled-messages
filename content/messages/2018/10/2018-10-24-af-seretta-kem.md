@@ -9,7 +9,7 @@ location:
   city: Gibsons
   region: BC
   country: Canada
-gathering:
+gathering: ""
 message_type: ["Teaching"]
 description: >
   Seretta Kem speaks prophetically of the service ahead, telling the circle they
@@ -56,7 +56,7 @@ excerpt: >
 door: >
   You are but one component of a vast network that is being built and will flourish with the Hand of God upon it.
 collections: ["Awakening Humanity"]
-last_edited: 2026-12-31
+last_edited: 2027-01-01
 ---
 
 I am Seretta Kem. I wish to speak to you today of what may come in the future for each one of you, as you continue upon this course of soul awakening and the awakening of your gifts as they are being nurtured and assisted by we in spirit. There is much that is possible in your life, many opportunities, many things that will surprise you. We have talked of God's plan for the salvation of mankind, how this intricate plan continues to unfold in your world and bring you to that place of alignment, awakening, service, and greater love.

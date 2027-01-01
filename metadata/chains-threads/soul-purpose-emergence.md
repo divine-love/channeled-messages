@@ -140,6 +140,9 @@
   it will feel "like you have always belonged there";
   2016-01-09-af-confucius, "you will fulfil your purpose, each one unique in
   this world";
+  2016-01-26-af-john-the-beloved, every soul has a purpose, but "very few
+  souls come to realize this while on Earth"; 2016-03-21-af-augustine, "to
+  understand more fully that unique purpose which you all carry";
   2016-04-04-af-keea-atta-kem, gifts coming into use, "You step more fully
   within your purpose";
   2016-09-03-af-james has knowing what

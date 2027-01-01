@@ -104,6 +104,8 @@
   God, with thoughts as the route, "to keep within your minds those thoughts
   which will act as conduits and more directly influence and bless those
   individuals and situations";
+  2016-03-12-af-faith-nyquist, "every prayer that you make for this world
+  furthers God's plan";
   2016-04-14-af-john-the-beloved, the darkness pushed back by prayer, "The
   intention to bring change to this world by pushing back the darkness,
   beloveds, pushing back the darkness. This is done through your prayers";
@@ -171,6 +173,8 @@
   Father."
   2015-12-27-af-alec-gaunt says that prayer for people who suffer is answered,
   "an angel is with those precious souls you are praying for."
+  2016-01-18-af-mary says it of a visit to one person who is suffering, "when
+  you visit the beloved soul and we pray."
   2016-09-03-af-mary aims
   intercession at one named person with protection rather than awakening as
   its object, "ask for the cloak of protection to surround her and those who

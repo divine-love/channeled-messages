@@ -9,7 +9,7 @@ location:
   city: Fitzroy Falls
   region: NSW
   country: Australia
-gathering:
+gathering: ""
 message_type: ["Guidance"]
 description: >
   Michael introduces himself to a group of seekers in Fitzroy Falls, describing his own journey of soul transformation through Divine Love and issuing a warm invitation to all present to accept the one gift that God gives without limit. He assures them that Celestial spirits are eager to assist any soul who sincerely asks, and that the gifts already present among those gathered will be magnified exponentially by the inflowing of God's Love.
@@ -46,7 +46,7 @@ excerpt: >
 door: >
   Ask. Open. Receive. That is all.
 collections: []
-last_edited: 2026-12-31
+last_edited: 2027-01-01
 ---
 
 Welcome to this Circle of Light. I have called you together. My name is Michael and I have been working with this dear soul and her mate and though she is not entirely aware of my presence, we know each other well. I am an inhabitant of the Celestial Kingdom. I have taken the journey of which these beloved brothers speak of and have come to that place where my soul, my being, has been transformed by love. It is the power of love, the power of God's Love, that is the greatest force for change in the universe. For it is the highest energy, the highest element available to mankind. When you open yourselves to this gift you will experience something far beyond that which you carry within you, all the potentials that are of the mind, of your natural state. For this transformative energy goes directly to the soul and infills the soul so that deep healing, deep changes and shifts take place.

@@ -59,6 +59,9 @@
   2016-01-09-af-augustine, small things that do more than people think, "these
   simple acts may seem a trifle to you," but "Wondrous things will grow from
   this";
+  2016-03-12-af-faith-nyquist, "You do not recognize the value of your
+  efforts"; 2016-03-13-af-faith-nyquist, work that no one thanks a person for,
+  "this is of no consequence, for God recognizes your efforts";
   2016-04-04-af-keea-atta-kem, to a woman who brings people
   together, "you do not see the depth and breadth of this";
   2016-04-14-af-john-the-beloved, through what the circle

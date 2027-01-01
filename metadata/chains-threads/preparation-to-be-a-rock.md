@@ -143,6 +143,8 @@
   approaches when you will need this strength, this inner peace";
   2015-12-30-af-alec-gaunt, "prepare yourselves for what is to come, for God
   will need you more than ever";
+  2016-01-26-af-john-the-beloved, what the prepared are for, "to help those
+  around you to adjust to this transition";
   2016-03-16-af-jesus, the readying named and given its content, "This is
   preparation for what is to come and we need for you, my beloveds, to be
   strong and clear, unfettered by error and the human condition";

@@ -173,6 +173,10 @@
   2015-12-30-af-alec-gaunt, "you will see more clearly the Father's Will for
   you"; 2016-01-09-af-confucius, "to know God's Will and to be in alignment
   with His gracious Will";
+  2016-01-26-af-john-the-beloved, "to seek out God's Will in every breath of
+  your life"; 2016-03-12-af-faith-nyquist, "you cannot see the plans that are
+  unfolding, but God does have a plan"; 2016-03-13-af-faith-nyquist, "God's
+  Will will manifest. It may take a circuitous route but it will be done";
   2016-04-12-af-moses, the plan needing people who need not
   understand it; 2016-09-05-af-andrew, the willing soul as the means;
   2016-10-15-af-confucius, "though within your minds you do not see the
@@ -218,15 +222,17 @@
   God made it for, "each soul is given the gift of free will, there is a lack
   of harmony";
   2018-11-29-af-abdullah-latif, the limit on intercession;
+  2019-01-05-af-mark, people giving their own plans to God, "I relinquish my
+  hold on the destiny of this place";
   2019-09-27-mc-elijah, a reason to give God one's will, "God's great design
   for their lives is far greater and richer than they could design."
   Structural note: the Foundation section holds more than one role from the
   same message, which the revised section structure allows, and
   2015-03-24-af-augustine is the anchor as the message that states the premise
   whole. 2014-07-26-af-augustine stands beneath it and adds the one thing the
-  anchor does not, that the constraint binds the angels too. A possible
-  circuitous-route connection, at 2016-03-13-af-faith-nyquist, is recorded in
-  Open questions.
+  anchor does not, that the constraint binds the angels too.
+  2016-03-13-af-faith-nyquist says the circuitous route in one sentence and is
+  a witness.
   Structural note: 2015-08-20-af-keea-atta-kem says "your will impedes the
   Love," while the thread says free will and God's Will are not in conflict.
   The two agree if what she asks people to put aside is self-will, and not

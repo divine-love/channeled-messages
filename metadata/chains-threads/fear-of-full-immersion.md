@@ -87,6 +87,8 @@
   yourselves wide," and "fill your soul to overflowing";
   2015-12-28-af-keea-atta-kem, people asked to come all the way in, "Do not
   stand at the threshold. Come in";
+  2016-02-15-af-confucius, "you must put aside any resistance and doubt of
+  this great gift," and "lay bare your soul";
   2016-05-02-af-andrew names the holding back
   without diagnosing the fear, "Do not hold back from God, but open yourself
   completely to His Touch," the fear that 2016-08-15-af-alec-gaunt diagnoses;

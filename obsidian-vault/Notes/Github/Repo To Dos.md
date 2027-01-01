@@ -1,17 +1,7 @@
 # Messages with no chains log entry
 
-## 2016 (30)
+## 2016 (20)
 
-- 2016-01-18-af-mary | Mary Will Be with You in Your Prayers
-- 2016-01-25-af-peter | A Sanctuary of Light
-- 2016-01-26-af-john-the-beloved | Do Not Falter Upon Your Path
-- 2016-02-15-af-confucius | Open Wide Your Souls
-- 2016-03-06-af-goldie | God's Little Surprises
-- 2016-03-07-af-victor-summers | Greetings from Victor Summers
-- 2016-03-12-af-faith-nyquist | A Door Has Opened for You
-- 2016-03-13-af-faith-nyquist | Keep the Flame Burning
-- 2016-03-21-af-augustine | The Awakening of Humanity
-- 2016-03-25-af-mary | Message on Good Friday
 - 2016-03-26-af-andrew | Talk on Service
 - 2016-03-26-af-goldie | Springtime
 - 2016-03-30-af-alec-gaunt | Welcome New Friends
@@ -33,7 +23,7 @@
 - 2016-08-16-af-james | Express the Potentials of Your Awakening Souls
 - 2016-12-29-af-matthew | Time to Accept a New Way of Being
 
-## 2018 (80)
+## 2018 (79)
 
 - 2018-01-01-af-augustine | Teach Each Soul to Go to God in Prayer
 - 2018-01-09-af-lotus-blossom | Many Gifts for the Circle of Seven
@@ -46,7 +36,6 @@
 - 2018-05-04-af-yogananda | A Great Journey Awaits
 - 2018-05-09-af-alec-gaunt | Walk in Harmony With God's Will
 - 2018-05-10-af-gandhi | Change Comes One Soul at a Time
-- 2018-05-11-af-augustine | This Is a Place of Refuge
 - 2018-05-20-af-keea-atta-kem | Make Arrangements to Come Together
 - 2018-05-21-af-matthew | Awaken to the Greater Love
 - 2018-05-28-af-andrew | Live Each Day in the Flow of God's Will and Love for You
@@ -116,12 +105,11 @@
 - 2018-12-17-af-augustine | God Awaits Your Choice
 - 2018-12-30-af-seretta-kem | Meet the Coming Changes in the World with Prayer
 
-## 2019 (39)
+## 2019 (38)
 
 - 2019-01-04-af-augustine | Nurturing This Centre of Light Will Open Many Doors in the Future
 - 2019-01-04-af-mark | The Power of Light to Overcome the Darkness
 - 2019-01-04-af-matthew | Be an Instrument of God's Love as He Provides Opportunities to Step Forth in Light
-- 2019-01-05-af-mark | Bring the Blessing of Divine Love to This Sanctuary
 - 2019-01-08-af-matthew | Matthew's Message of Reassurance to the Group
 - 2019-01-13-af-andrew | The Fate of This World Rests Upon Each Soul's Choice
 - 2019-01-13-af-augustine | You Are All Part of God's Plan
@@ -163,7 +151,7 @@
 Repair these as each message is read or touched, and take a message off the
 list when its links are done.
 
-## Lists out of date order (26)
+## Lists out of date order (25)
 
 The `related_messages` list in each of these files needs sorting, earliest
 date first.
@@ -174,7 +162,6 @@ date first.
 - 2016-03-10-af-augustine
 - 2018-01-01-af-augustine
 - 2018-03-08-af-seretta-kem
-- 2018-03-26-af-james
 - 2018-05-09-af-alec-gaunt
 - 2018-05-28-af-andrew
 - 2018-06-09-af-john-wesley
@@ -195,7 +182,7 @@ date first.
 - 2019-02-05-af-keea-atta-kem
 - 2019-02-12-af-osho-bhagwan
 
-## Links that go one way only (307)
+## Links that go one way only (304)
 
 Each line names a message, then the messages that link to it and get no link
 back. For each link, decide whether the two messages truly share a subject. If
@@ -247,14 +234,14 @@ setting or general encouragement, take the link out of the other message.
 - 2015-11-23-af-jesus | linked from: 2016-05-11-af-jesus, 2016-08-15-af-mary
 - 2015-11-28-af-alec-gaunt | linked from: 2016-03-17-af-alec-gaunt
 - 2015-11-28-af-confucius | linked from: 2018-07-30-af-keea-atta-kem
-- 2015-11-28-af-seretta-kem | linked from: 2016-04-13-af-seretta-kem, 2018-05-11-af-augustine
+- 2015-11-28-af-seretta-kem | linked from: 2016-04-13-af-seretta-kem
 - 2015-12-07-af-john-the-beloved | linked from: 2016-04-13-af-seretta-kem
-- 2015-12-14-af-augustine | linked from: 2015-12-14-af-faith-nyquist, 2016-03-21-af-augustine, 2016-04-04-af-jesus, 2016-04-12-af-augustine, 2016-04-12-af-moses, 2016-06-13-af-james
+- 2015-12-14-af-augustine | linked from: 2015-12-14-af-faith-nyquist, 2016-04-04-af-jesus, 2016-04-12-af-augustine, 2016-04-12-af-moses, 2016-06-13-af-james
 - 2015-12-21-af-peter | linked from: 2015-03-27-af-peter, 2016-12-07-af-andrew, 2017-09-13-af-keea-atta-kem
 
 ### 2016
 
-- 2016-01-04-af-confucius | linked from: 2015-03-27-af-confucius, 2015-05-11-af-andrew, 2016-03-21-af-augustine, 2016-07-09-af-confucius, 2018-07-30-mc-augustine
+- 2016-01-04-af-confucius | linked from: 2015-03-27-af-confucius, 2015-05-11-af-andrew, 2016-07-09-af-confucius, 2018-07-30-mc-augustine
 - 2016-02-29-af-luke | linked from: 2016-03-11-af-luke
 - 2016-03-18-af-john-the-beloved | linked from: 2015-03-23-af-john-the-beloved, 2016-03-26-af-andrew, 2016-04-05-af-gandhi, 2016-08-17-af-james-padgett, 2018-01-01-af-augustine
 - 2016-03-21-af-augustine | linked from: 2016-12-07-af-andrew, 2016-12-29-af-matthew, 2017-09-13-af-keea-atta-kem, 2018-05-28-af-jesus

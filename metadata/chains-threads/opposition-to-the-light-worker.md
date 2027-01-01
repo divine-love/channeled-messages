@@ -22,6 +22,10 @@
   fear and resistance there is an opening for this negativity," and love
   leaves nothing to fight, "who can fight and oppose those who are loving." In
   time the angry "will let go of these conditions."
+  2016-03-13-af-faith-nyquist says who the angry people often are, "those who
+  are the neediest," and what they need: not a pulling back but God's Love let
+  "flow through you unrestricted," so that even a soul "so resistant and
+  afraid, will be touched."
   2016-09-14-af-augustine relocates the cause inside the seeker, "When
   you allow inner reactivity, strong negative emotions to flow freely within
   you, you do indeed attract negative energies and forces to you, forces which
@@ -94,6 +98,8 @@
   Witnesses, human hostility not taken in.
   2015-11-30-af-augustine, hard words that "fall away harmless and impotent"
   from a person who knows who they are;
+  2016-01-25-af-peter, hard words not let in, "Do not allow those who would
+  denigrate you and call you down to have any effect upon your being";
   2016-12-10-af-james, people who do not understand met with no reaction,
   "Some will be puzzled by your motivations and actions but pay them no heed";
   2017-07-12-af-seretta-kem, derision "reflecting their own state of being,"

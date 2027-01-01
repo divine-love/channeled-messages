@@ -66,6 +66,8 @@
   wondrous blessing";
   2018-07-14-af-seretta-kem names what the hard tests did, "these things have
   carried you forward, strengthened you, built wisdom within you."
+  2019-01-05-af-mark has God's work be "both a learning and a test, a test of
+  your faith."
   Fences. Against `soul-growth-through-challenges` as a subject rather than a
   thread, the membership bar is an argument that hardship is redeemed into
   growth, not a reassurance that it will be. Two neighbouring ideas should not

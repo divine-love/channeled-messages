@@ -31,7 +31,8 @@ questions:
   - "What legacy am I here to leave, and how do I find out?"
   - "What does it mean to know yourself from a deep place of communion with God?"
   - "How does the fear of fully becoming who I truly am hold back my soul?"
-related_messages: 
+related_messages:
+  - 2016-01-26-af-john-the-beloved
   - 2016-10-15-af-confucius
   - 2019-01-29-af-augustine
   - 2019-02-03-af-andrew

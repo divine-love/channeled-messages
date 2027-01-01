@@ -265,6 +265,8 @@
   open to God's Touch"; 2016-01-09-af-faith-nyquist, "without these mindful
   expectations you will be able to truly listen to God's Will";
   2016-01-13-af-andrew, "Allow your souls to inform your minds";
+  2016-03-21-af-augustine, how people fell asleep, "revering the intellect of
+  the material mind";
   2016-03-30-af-augustine, humility as the wilful side yielding to the soul;
   2016-10-24-af-confucius, the agency axis restated; 2016-12-05-af-augustine,
   the soul taking "ascendency over your mind" and the mind beginning "to

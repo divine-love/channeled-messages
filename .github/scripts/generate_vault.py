@@ -355,7 +355,8 @@ CHAIN_GROUPS = [
         "speaking-the-truth", "vanguards-of-change", "preparation-to-be-a-rock",
         "divine-love-mediumship", "the-gift-and-the-channel",
         "opposition-to-the-light-worker",
-        "spiritual-fellowship", "portals", "a-time-apart",
+        "spiritual-fellowship", "portals", "prayer-makes-a-place-holy",
+        "a-time-apart",
         "in-the-world-not-of-it", "god-uses-you-unseen",
         "giving-fills-the-giver", "love-in-everyday-work"]),
     ("Truth, tradition and the world's future", [

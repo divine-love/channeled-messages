@@ -223,6 +223,7 @@ message_ids already carry the dates.
 | `pentecost` | The two modes of soul awakening, sudden and gradual | The Pentecost was a real and sudden infilling, a fire that did not burn but healed → it arose from specific conditions of longing and readiness in those present → most seekers instead walk the incremental road of cleansing they have chosen → which mode arrives turns on the depth and urgency of the soul's yearning, not on merit → and a gathering of sufficient longing can still produce it | Soul Awakening; Personal Transformation Journey |
 | `portals` | Portals of Light: conferred conduits of concentrated blessing | A portal is a mechanism for communication and the concentrated flow of God's blessings, made of energy with substance → it cannot be built by human effort; it is conferred by God's Will upon souls committed to serve, constructed by a team of spirits, and the foundation of each portal known to this circle was ignited by Jesus → humans supply the conditions: presence and dedicated prayer in a place anchor one end of the bridge, and prayer sustains what it cannot create → portals attach to places and may be conferred wherever committed souls pray, including temporarily, and their proliferation to elevate the world's conditions is God's Will → BOUNDARY: communication does not require a portal; portals concentrate blessing, they do not gate contact | Circle of Light & Prayer Circles; Lattice of Light & Global Prayer Network |
 | `prayer-changes-world-conditions` | Prayer as an outward force on the world | Intercessory prayer acts on distant souls and conditions through a describable route: collection in a vessel within the praying circle → overflow into directed streams → angelic division, direction, and exponential multiplication → arrival at thousands never met, with the intended end that God places in them the desire for His Love → the same laws work when the prayer is for one person, for protection or for healing, as when it is for many. FENCE: `earth-conditions-and-prayer` is defensive (the darkness-field met by prayer, respite and protection); this thread looks outward (prayer discharged outward to change conditions and souls elsewhere) | Prayer & Devotion; Awakening Humanity |
+| `prayer-makes-a-place-holy` | Prayer can make a place holy | When people pray in a place with love, again and again, God blesses that place → a light stays there → people who come in feel it and are comforted, and may not know why → so those who care for the place keep praying, and keep the door open to everyone → those who come can carry the light home and make such a place of their own | Sanctuary & Sacred Space; Circle of Light & Prayer Circles |
 | `prayer-soul-longing` | True prayer is the longing of the soul, not the recitation of the mind | Prayer is the foundation and anchor of the Divine Love path → but words alone are not prayer; the sincere longing of the soul is what prayer essentially is → repetition without feeling elicits no real response → it is soul-longing that activates God's answer (the Law of Activation) → as Divine Love accumulates, prayer becomes easier and the conscious knowing of God deepens | Prayer & Devotion; Law of Activation; Receiving the Divine Love through Prayer |
 | `preparation-to-be-a-rock` | God is actively preparing souls for what is coming, so that they are steady in themselves and a stability others can lean on | Great change is coming and preparation is required, including refuges of light → the preparation is God's own work, orchestrated in the seeker's life rather than undertaken alone → its content is inner, cleansing and release and maturity, completed through mind-soul alignment → it works through the soul's own faculties, dreams, portents and insight, rather than through information given in advance → so it cannot be delivered as specific prophecy, and the readying is a compass rather than a map → what it produces is a soul steady and protected in itself, and therefore a rock others lean on amid the storms, set within a coordinated network of prepared souls | Preparation for Earth Mission; Earth Changes & Prophecy; Faith & Trust |
 | `provision-for-service` | God's provision for God-guided work | When a mission is guided by God, all that is required is provided on every level, including the monetary → worry, guilt, and conflict are barriers the servant raises, not conditions God imposes, and they work as barriers because they attract what obstructs and exclude the touch that would otherwise be present → provision meets requirements, not indulgence → harmony is the mark of God's Hand upon the work | Faith & Trust; Divine Plan & Timing |
@@ -381,6 +382,21 @@ only stating it.
   than to choose the power of Love," which names Love rather than God's Will,
   so it is not the minting case either. Mint when another message states the
   choice in these terms.
+- `humanity-is-waking`, most people's souls are asleep, and God is waking
+  them, a few first and then many. Seen: 2016-03-21-af-augustine, which says
+  it most fully, "Humanity is in a deep slumber," each soul "buried under
+  layers of the human condition," but "there is an awakening coming," and
+  those who pray are "the first tender shoots of this spring";
+  2017-06-28-af-augustine, "Most in your world are asleep";
+  2018-01-21-af-professor-salyards, "Humanity must awaken";
+  2018-05-17-af-augustine, "the slumber that all mankind seems to be
+  within"; 2018-09-30-af-augustine, "humanity continues to slumber";
+  2023-02-10-af-augustine, "humanity must awaken." Fenced from
+  `bell-toll-instrumentality`, which is how one awakened soul wakes another;
+  from `earth-changes`, which is the Earth changing to wake people; and from
+  `the-starved-soul`, which is what the leading mind does to one soul. Mint
+  when a message says how the waking comes and where it leads.
+  2018-03-26-af-james, still to be read for threads, may be that message.
 - `no-turning-back`, once a soul has received enough Divine Love on the Divine
   Love path it can no longer fall back into darkness, while a soul without
   Divine Love can fall from however high its natural love has carried it. The
@@ -631,6 +647,8 @@ only stating it.
   forces of the world);
   2015-11-25-af-white-cloud, the light people bring needed "to stop the tide
   of darkness," without a struggle between the two;
+  2016-03-25-af-mary, people asked "to push back the darkness, the evil, and
+  the error," without a struggle between the two;
   2018-05-28-af-jesus ("association of souls of light
   and truth that is coming together and coalescing into a beautiful movement
   that shall indeed push back the darkness"); 2018-10-24-af-seretta-kem
@@ -851,12 +869,6 @@ Larger structural questions to revisit when building begins.
   Reframe is worded. The role question is closed (the message is recorded in
   the `fear-of-full-immersion` roster as a Chrysalis-shaped sighting, with the
   reasoning there); the wording question is open.
-
-- **A `free-will-and-gods-plan` witness to add.** 2016-03-13-af-faith-nyquist
-  ("Keep the Flame Burning") says, "God's Will will manifest. It may take a
-  circuitous route but it will be done." 2015-06-12-af-alec-gaunt develops
-  this claim and is an Elaboration, so the message joins as a witness when it
-  is logged.
 
 - **Messages that may need anchoring below the whole message.** Some long
   teaching messages move through several distinct ideas, which breaks the

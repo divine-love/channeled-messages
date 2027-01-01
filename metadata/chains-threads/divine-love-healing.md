@@ -40,6 +40,7 @@
   Love as one colour among God's healing energies, "the golden light that
   brings God's Love to your souls," with blue for the mind, red for the body
   and green for body and spirit, and none set above the others;
+  2018-05-11-af-augustine, "the power of that Love that can heal all things";
   2018-10-09-af-seretta-kem, the reach claim in the same terms as
   this spirit's own Foundation, with permanence added, "It brings changes that
   are permanent."

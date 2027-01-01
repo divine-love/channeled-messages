@@ -207,7 +207,18 @@
   we love you"; 2016-01-11-af-matthew, "I am with you in your efforts to be
   with God"; 2016-01-13-af-andrew, "never to leave, always to support and walk
   with you with every breath";
+  2016-01-18-af-mary, "I will be with you in your prayers," with "many angels"
+  too; 2016-01-25-af-peter, "the angels will walk with you and help you upon
+  your way, guiding and protecting"; 2016-01-26-af-john-the-beloved, "The
+  angels surround you and God's great care and protection and Love and
+  Presence is in your life"; 2016-02-15-af-confucius, "The angels are with you
+  in your efforts to seek light"; 2016-03-07-af-victor-summers, "the beautiful
+  angels that pray for you and surround you, and influence and guide and
+  protect you";
   2016-03-12-af-james, "God is with you and so are we";
+  2016-03-13-af-faith-nyquist, "Faith is ever with you in your efforts,
+  guiding you and praying for you"; 2016-03-25-af-mary, "I love you as does my
+  beloved son, as do many, many angels";
   2016-04-27-af-alec-gaunt, "I am with you and will be with you through any
   and all changes and events in your lives"; 2016-07-10-af-augustine, "we will
   be with you to help you in your choices"; 2016-11-29-af-andrew, "we who love
@@ -313,7 +324,10 @@
   2017-11-02-af-goldie, "I will hold your hand because I love you so";
   2017-11-02-af-jesus, "I am with you always"; 2017-11-02-af-seretta-kem,
   "Seretta Kem is by your side"; 2017-12-14-af-jesus, "you shall be
-  accompanied by the angels with every step"; 2018-06-04-af-augustine, "The
+  accompanied by the angels with every step";
+  2018-05-11-af-augustine, "I am your teacher Augustine and my love is with
+  you";
+  2018-06-04-af-augustine, "The
   angels will be by your side, always"; 2018-06-24-af-luke, "we continue to
   walk with you and our love for you shall never cease";
   2018-07-22-af-seretta-kem, "know that the angels accompany you always";
@@ -321,6 +335,7 @@
   2018-08-28-af-goldie, "I am with you often to help up-lift, to inspire you
   with laughter, to bring love"; 2018-12-16-af-seretta-kem, "Remember, we are
   always with you";
+  2019-01-05-af-mark, "We work together in the service to God";
   2019-01-27-af-john-the-beloved, the help going on at night, "I tutor you all
   in your sleep state"; 2019-09-27-mc-elijah, "We, your Celestial friends and
   guides, come to you in service"; 2020-01-07-jw-yogananda, "we shall be there

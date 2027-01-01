@@ -121,6 +121,8 @@
   change and healing and light," and hard for "those who resist";
   2015-12-21-af-augustine, changes outside and inside people at once, "great
   change in the world, great change within you";
+  2016-01-26-af-john-the-beloved, the changes as something good for the world,
+  "a healing for this world and for humanity";
   2016-12-05-af-augustine, the cause and the remedy together,
   humanity having "stressed many places upon this world to the point of
   breaking" and God having "set in motion a change agent that will bring about

@@ -9,7 +9,7 @@ location:
   city: Gibsons
   region: BC
   country: Canada
-gathering:
+gathering: ""
 message_type: ["Guidance"]
 description: >
   Faith counsels the circle to be humble, loving, gracious, and gentle when they go to her old home, for this simple loving way is more powerful than anything and will melt resistance, suspicion, and fear. She urges them to release all judgments and fears, to stop speculating and formulating, and simply to allow God to use them, trusting His Will to bring a powerful channel of change, Love, and healing to a place in great need.

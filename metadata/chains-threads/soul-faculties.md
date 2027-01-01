@@ -137,7 +137,10 @@
   2016-01-04-af-confucius, the faculties waiting to rise into awareness, "the
   mind of your soul, the vision of your soul, the wisdom of your soul and all
   the faculties which lay within bursting to come forth into your
-  consciousness"; 2016-07-10-af-augustine, "the soul has greater faculties,
+  consciousness";
+  2016-01-26-af-john-the-beloved, "Ask that your souls be ignited by Love,
+  that the faculties of your souls may come alive";
+  2016-07-10-af-augustine, "the soul has greater faculties,
   deeper perceptions and a greater capacity to understand the universal
   Truths of the Creator";
   2016-12-05-af-keea-atta-kem, the faculties used and not only opened, "the

@@ -80,6 +80,9 @@
   2015-11-25-af-augustine, "God will use you and find ways to bring about
   these efforts";
   2016-01-13-af-andrew, "provisions will be made and doors will be opened";
+  2016-01-26-af-john-the-beloved, "do not worry for your material well-being";
+  2016-03-12-af-faith-nyquist, "do not worry for the material. God will
+  provide for your needs";
   2016-08-25-af-confucius asserts the provision without the causal account
   2016-08-19-af-andrew gives, "the means will be provided, the opportunities
   will be laid before you to continue upon this journey, this caravan of hope

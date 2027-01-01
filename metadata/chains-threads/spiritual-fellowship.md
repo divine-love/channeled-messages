@@ -198,6 +198,8 @@
   2016-01-09-af-augustine, what people have made together, "a great, wondrous
   bond of Love between you"; 2016-01-13-af-andrew, "It is the love within your
   souls that breaks down all barriers";
+  2016-03-06-af-goldie, what friends are to do for each other, "to be generous
+  of heart, to contribute what you can, to support one another";
   2016-03-12-af-james, people who "work together because you love one
   another";
   2016-03-16-af-jesus gives what binds a circle as shared longing
@@ -261,6 +263,8 @@
   pray for this Love shall still receive it." Being with others is not what
   brings the Love, which comes through prayer; this thread is what being
   together does for the seeker.
+  2019-01-05-af-mark has guidance come to everyone and not to one leader, "you
+  will all receive and contribute."
   Fences. Against `religious-error`: that thread is the error institutions
   accumulate; this one is what gathering does for the seeker. The two meet in
   2015-06-15-af-joseph-smith, where the institution is refused and the

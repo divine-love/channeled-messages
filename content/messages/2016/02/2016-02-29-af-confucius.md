@@ -40,6 +40,7 @@ questions:
   - "How do I break through the barriers that block God's Love?"
   - "How does faith allow God to heal my deepest wounds?"
 related_messages:
+  - 2016-03-07-af-victor-summers
   - 2016-12-08-af-confucius
   - 2017-08-07-af-augustine
 audio_url: ""
@@ -53,7 +54,7 @@ door: >
 collections: ["Healing Path"]
 essential_teachings: []
 notes: ""
-last_edited: 2026-12-31
+last_edited: 2027-01-01
 ---
 
 My beloved children, it is your teacher and friend Confucius. I come to be with you in your prayers. Yes, you do struggle, my beloveds, at times you struggle, but you also make progress within your souls. At times the welling up from your souls is difficult and you find this painful, confusing. But I tell you, my beloveds, as you allow this cleansing of your souls to take place and you release within yourselves all the burdens and you give this to God, you are one step closer to the joy and happiness which our brother, Luke speaks about, and it becomes easier for you to rise above the conditions of this world. For yes, the soul generates a great energy within yourselves and each soul in this world generates a condition and that can be of light or darkness or something in between. And it is difficult because the power of what the soul generates in this world combined with the mind creates a reality, a condition which is difficult to navigate, and none of you are immune from the influence of the conditions of this world.

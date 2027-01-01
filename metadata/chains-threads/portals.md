@@ -86,7 +86,9 @@
   stands next to the conferral law without being covered by it.
   2017-02-15-af-confucius gives another, the Law of Attraction between the
   light in souls, "that light within your souls draws other souls."
-  2016-09-10-af-andrew is an explicit negative with the distinction stated,
+  Against `prayer-makes-a-place-holy`: that thread is what people's own
+  prayers do to a place. 2016-09-10-af-andrew is an explicit negative with the
+  distinction stated,
   that portals attach to places and are conferred whereas a network of light
   joins people and is joined by praying.
   What is awaited. A message that develops the attractive function, which

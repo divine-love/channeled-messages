@@ -127,6 +127,7 @@
   2016-01-11-af-matthew, "many of you will travel this year";
   2016-01-13-af-andrew, "God will guide you, my beloveds, to many places in
   this world";
+  2016-03-12-af-faith-nyquist, "your willingness to go where God guides you";
   2016-08-11-af-alec-gaunt has it materializing in the present tense, "You
   will travel the world to bring these truths to mankind and now you see this
   coming about"; 2016-08-29-af-faith-nyquist asserts commission, release and
