@@ -1,5 +1,5 @@
 SPIRITS DIGEST
-Generated 2026-12-31 from spirits/*.yml (65 files). Read-only reference for biography cross-checks;
+Generated 2027-01-01 from spirits/*.yml (65 files). Read-only reference for biography cross-checks;
 the individual spirit files remain canonical.
 
 ========================================================================
@@ -369,6 +369,10 @@ spirit_description: "Confucius (551–479 BC), Chinese philosopher and founder o
 notes: >
   States that he resides within the Celestial Kingdom. Source:
   2016-04-13-af-confucius.
+
+
+  In 2015-08-15-af-confucius he speaks to the men of the circle as those in his
+  care, "it is my gift from God to have my charges upon the world."
 
 
   In 2017-06-24-af-confucius he says he is part of the circle's Direct Voice
@@ -1415,6 +1419,10 @@ notes: >
   2018-12-17-af-mary she distinguishes what the mind produces from what the
   soul knows, warning that much of what is taken for inner awareness is the
   mind's own creation.
+
+
+  In 2015-08-15-af-mary she speaks to the women of the circle as those
+  "within my charge and whom I have special care upon."
 
 ========================================================================
 FILE: spirits/matthew.yml
