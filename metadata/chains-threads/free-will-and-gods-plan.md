@@ -181,6 +181,8 @@
   understand it;
   2016-04-12-af-augustine, "observe how you so often impose your will upon
   God's Will";
+  2016-06-27-af-brother-mandus, "Do not underestimate the power of God's
+  Will";
   2016-09-05-af-andrew, the willing soul as the means;
   2016-10-15-af-confucius, "though within your minds you do not see the
   plan"; 2016-10-19-af-goldie, the plan asserted at the level of the

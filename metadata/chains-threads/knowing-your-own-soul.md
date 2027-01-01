@@ -124,6 +124,9 @@
   know who you truly are is the greatest of gifts to yourself";
   2016-03-30-af-alec-gaunt, "your true selves, which is your soul, that part
   of you that many do not know";
+  2016-05-11-af-jesus, the soul as "that deep part of you that is often hidden
+  from your sight"; 2016-07-09-af-confucius, "come to know your true selves,
+  that place within you that is your soul";
   2016-09-16-af-john-the-beloved lists the knowing as a requirement inside a
   commission, "to truly know your souls, to truly know God's Soul," set among
   the other duties the ministry asks, which places it in a list without

@@ -41,6 +41,9 @@
   meant to do in my devotion and love to God?" and the way to live while the
   answer comes, "embracing each child, meeting some simple need," for there
   "lies the key that shall open this door to your purpose";
+  2016-08-15-af-mary says when the purpose comes: the soul is made ready
+  slowly, "gradual and incremental," and when it is "ready and strong," the
+  purpose "will come in a mighty wave";
   2016-11-29-af-care says how quickly the purpose is revealed
   and what holds it back: the plan opens like a rose "one petal at a time,"
   so that "Every day you will come to know a little more," and the mind's
@@ -153,6 +156,10 @@
   God has put within you waiting for that new light";
   2016-04-04-af-keea-atta-kem, gifts coming into use, "You step more fully
   within your purpose";
+  2016-07-04-af-francis-of-assisi, the gifts in the soul, "so many beautiful
+  seeds, ready to sprout with the warmth of the Father's Love";
+  2016-08-16-af-james, the gifts in the soul, "a treasure house of beauty, a
+  great wealth";
   2016-09-03-af-james has knowing what
   to do arrive as a by-product of the soul's growth, "what is necessary and
   required will be obvious as you look at the world through the eyes of your
@@ -224,6 +231,8 @@
   2016-11-28-af-seretta-kem, the
   purpose given by God and left to the soul to find, "God has a plan and
   purpose for each one of you. It is for you to discover this."
+  2016-12-29-af-matthew, "you have a purpose in this world which God has
+  implanted within each one of you."
   2017-01-02-af-seretta-kem, the purpose "which God has implanted within your
   souls," come to know by exploring and prayer, "Continue to explore this and
   pray about this and come to know your purpose."

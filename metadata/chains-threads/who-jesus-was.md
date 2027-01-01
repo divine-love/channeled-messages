@@ -80,6 +80,8 @@
   Love";
   2016-03-25-af-mary, his mother says why he was killed, "He defied the evil
   ones and those who sought power and control," with "a message of Love";
+  2016-05-11-af-jesus, what he did in his own day, "this touch from God, which
+  in my day I taught and exemplified";
   2017-03-30-af-jesus corrects the record of the crucifixion in the same way,
   "I did not suffer as greatly as you might imagine... My consciousness was
   with God at the time," with the death called "premature" and the mission

@@ -86,6 +86,10 @@
   faith opening a thread of light to God; the mechanism is named, "It is
   prayer that brings the response from God enacting His Law of Activation";
   and repetition without feeling yields no real response.
+  Testimony, presumptive anchor: 2016-07-04-af-francis-of-assisi tells where
+  he found it, "as I prayed alone in the deep forest amongst the creatures,"
+  while many look "in places that are as dry as the deserts." It begins with
+  "this simple desire to know love."
   Witnesses, the longing as what elicits the response. 2014-10-11-af-judas,
   the longing intensified by being met rather than satisfied, "Seek the Love,
   ask for this gift and you will feel it burning deep within, eliciting you to

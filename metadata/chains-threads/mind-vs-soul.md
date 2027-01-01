@@ -270,9 +270,14 @@
   2016-03-30-af-augustine, humility as the wilful side yielding to the soul;
   2016-03-30-af-alec-gaunt, "so much of this world is governed by the mind, so
   little is influenced by the soul";
+  2016-06-27-af-brother-mandus, "do not let your minds counteract and
+  contradict what your souls know";
   2016-10-24-af-confucius, the agency axis restated; 2016-12-05-af-augustine,
   the soul taking "ascendency over your mind" and the mind beginning "to
-  acquiesce to your soul"; 2017-01-15-af-peter, "a mind that bows to the
+  acquiesce to your soul";
+  2016-12-29-af-matthew, the soul coming to lead, "to migrate from a place
+  dominated by your mind";
+  2017-01-15-af-peter, "a mind that bows to the
   soul";
   2017-05-19-af-gandhi, "Most are locked away in their minds, believing this
   is all there is," with the way out, "if you can unlock that door and migrate
@@ -338,6 +343,9 @@
   which the mind can comprehend";
   2016-04-04-af-keea-atta-kem, what God tells the soul "often filtered by the
   mind" and many times "completely blocked";
+  2016-05-11-af-jesus, "Truth that only the eyes of your souls can see and
+  perceive and understand"; 2016-07-09-af-confucius, "The awakened soul has
+  the capacity to understand truth in ways that the mind cannot";
   2016-09-02-af-augustine, the ineffability claim;
   2016-10-26-af-augustine, the soul as the image of God offered as the reason
   the recognition faculty sits there; 2016-11-29-af-andrew, seeing and knowing

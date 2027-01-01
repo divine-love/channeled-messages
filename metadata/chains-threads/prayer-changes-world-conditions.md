@@ -112,6 +112,9 @@
   2016-07-27-af-confucius asserts the outward discharge without the mechanism
   2016-07-25-af-seretta-kem supplies, "the world is touched with light as you
   make these efforts to connect with God";
+  2016-08-15-af-mary, what a praying circle sends out, "a beautiful light that
+  shines out into dark places in this world and the dark places in the world
+  of spirit";
   2016-08-26-af-jesus asserts the outward direction without the mechanism,
   "You must pray and be that channel of light that will beam upon every soul";
   2016-12-02-af-white-cloud names the whole world as what is prayed for, "This

@@ -23,6 +23,8 @@
   about the outcomes"; 2016-03-30-af-faith-nyquist, "You need not speculate or
   formulate"; 2016-04-04-af-jesus, why it is hard to do, "to put aside your
   own mental reckonings and desires is difficult in your world";
+  2016-06-13-af-james, what a soul is waiting to be "free of," these
+  "expectations of the mind";
   2016-08-19-af-andrew, "You are so used to having control," and "God is in
   control"; 2016-12-08-af-confucius, the "release of that need for control";
   2017-03-27-af-james, "those well laid plans that you make do not come to
@@ -31,7 +33,9 @@
   whole world and how free will fits inside it; this one is the tight grip
   inside one person. Against `free-will-and-self-responsibility`: that thread
   is how each soul answers for its own choices. Against `mind-vs-soul`: that
-  thread is which of the two can know the truth. Against `welcoming-change`:
+  thread is which of the two can know the truth. Against
+  `humility-is-strength`: that thread is how a person sees themselves, and
+  where real strength comes from. Against `welcoming-change`:
   that thread is how a person meets what comes; this one is giving up the wish
   to decide what comes.
   What is awaited. A first-hand account from someone who let go and tells what

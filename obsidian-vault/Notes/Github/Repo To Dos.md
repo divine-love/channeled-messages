@@ -1,18 +1,5 @@
 # Messages with no chains log entry
 
-## 2016 (10)
-
-- 2016-04-14-af-mary | Nurture Those You Encounter
-- 2016-04-19-af-augustine | You Will Come Together Again
-- 2016-05-11-af-jesus | Walk with Me in This Light
-- 2016-06-13-af-james | Breaking Free of the Shell Around Your Soul
-- 2016-06-27-af-brother-mandus | You Will Fulfil Your Mandate to Be a Channel of Love at My Home
-- 2016-07-04-af-francis-of-assisi | Love Is the True Currency of Life
-- 2016-07-09-af-confucius | The Awakened Soul
-- 2016-08-15-af-mary | You Will All Be Instrumental on the Path
-- 2016-08-16-af-james | Express the Potentials of Your Awakening Souls
-- 2016-12-29-af-matthew | Time to Accept a New Way of Being
-
 ## 2018 (79)
 
 - 2018-01-01-af-augustine | Teach Each Soul to Go to God in Prayer
@@ -171,7 +158,7 @@ date first.
 - 2019-02-05-af-keea-atta-kem
 - 2019-02-12-af-osho-bhagwan
 
-## Links that go one way only (290)
+## Links that go one way only (257)
 
 Each line names a message, then the messages that link to it and get no link
 back. For each link, decide whether the two messages truly share a subject. If
@@ -185,7 +172,6 @@ setting or general encouragement, take the link out of the other message.
 
 ### 2015
 
-- 2015-01-05-af-mary | linked from: 2016-04-14-af-mary
 - 2015-03-23-af-goldie | linked from: 2015-03-23-af-john-the-beloved
 - 2015-03-24-af-augustine | linked from: 2015-03-27-af-andrew, 2015-03-28-af-augustine
 - 2015-03-27-af-confucius | linked from: 2015-03-27-af-peter
@@ -201,7 +187,7 @@ setting or general encouragement, take the link out of the other message.
 - 2015-05-18-af-isaiah | linked from: 2018-08-29-af-isaiah
 - 2015-05-27-af-confucius | linked from: 2015-05-03-af-confucius, 2018-07-18-af-confucius
 - 2015-06-08-af-joseph | linked from: 2016-05-02-af-andrew, 2018-09-02-af-andrew
-- 2015-06-08-af-mary | linked from: 2016-04-14-af-mary, 2018-07-02-af-mary, 2018-09-29-af-goldie
+- 2015-06-08-af-mary | linked from: 2018-07-02-af-mary, 2018-09-29-af-goldie
 - 2015-06-12-af-faith-nyquist | linked from: 2015-06-15-af-faith-nyquist
 - 2015-06-29-af-confucius | linked from: 2018-09-01-af-seretta-kem
 - 2015-08-03-af-confucius | linked from: 2015-08-17-af-peter, 2018-01-29-af-john-the-beloved
@@ -216,45 +202,40 @@ setting or general encouragement, take the link out of the other message.
 - 2015-08-23-af-jesus | linked from: 2018-08-25-af-jesus
 - 2015-08-27-af-mark | linked from: 2018-08-05-af-mark
 - 2015-08-28-af-jesus | linked from: 2018-07-15-af-augustine, 2018-07-31-af-jesus
-- 2015-09-27-af-faith-nyquist | linked from: 2015-06-15-af-faith-nyquist, 2015-12-14-af-faith-nyquist, 2016-06-27-af-brother-mandus
+- 2015-09-27-af-faith-nyquist | linked from: 2015-06-15-af-faith-nyquist, 2015-12-14-af-faith-nyquist
 - 2015-10-26-af-aman | linked from: 2016-05-29-af-aman, 2018-07-19-af-matthew
-- 2015-11-09-af-francis-of-assisi | linked from: 2016-07-04-af-francis-of-assisi
-- 2015-11-23-af-jesus | linked from: 2016-05-11-af-jesus, 2016-08-15-af-mary
 - 2015-11-28-af-alec-gaunt | linked from: 2016-03-17-af-alec-gaunt
 - 2015-11-28-af-confucius | linked from: 2018-07-30-af-keea-atta-kem
 - 2015-11-28-af-seretta-kem | linked from: 2016-04-13-af-seretta-kem
 - 2015-12-07-af-john-the-beloved | linked from: 2016-04-13-af-seretta-kem
-- 2015-12-14-af-augustine | linked from: 2015-12-14-af-faith-nyquist, 2016-04-12-af-moses, 2016-06-13-af-james
+- 2015-12-14-af-augustine | linked from: 2015-12-14-af-faith-nyquist, 2016-04-12-af-moses
 - 2015-12-21-af-peter | linked from: 2015-03-27-af-peter, 2016-12-07-af-andrew, 2017-09-13-af-keea-atta-kem
 
 ### 2016
 
-- 2016-01-04-af-confucius | linked from: 2015-03-27-af-confucius, 2015-05-11-af-andrew, 2016-07-09-af-confucius, 2018-07-30-mc-augustine
+- 2016-01-04-af-confucius | linked from: 2015-03-27-af-confucius, 2015-05-11-af-andrew, 2018-07-30-mc-augustine
 - 2016-02-29-af-luke | linked from: 2016-03-11-af-luke
 - 2016-03-18-af-john-the-beloved | linked from: 2015-03-23-af-john-the-beloved, 2016-08-17-af-james-padgett, 2018-01-01-af-augustine
-- 2016-03-21-af-augustine | linked from: 2016-12-07-af-andrew, 2016-12-29-af-matthew, 2017-09-13-af-keea-atta-kem, 2018-05-28-af-jesus
-- 2016-03-26-af-andrew | linked from: 2016-04-14-af-mary, 2018-03-02-af-andrew
-- 2016-03-29-af-james | linked from: 2016-06-13-af-james, 2016-08-16-af-james, 2018-03-26-af-james
+- 2016-03-21-af-augustine | linked from: 2016-12-07-af-andrew, 2017-09-13-af-keea-atta-kem, 2018-05-28-af-jesus
+- 2016-03-26-af-andrew | linked from: 2018-03-02-af-andrew
+- 2016-03-29-af-james | linked from: 2018-03-26-af-james
 - 2016-03-30-af-augustine | linked from: 2015-03-28-af-augustine
-- 2016-04-04-af-jesus | linked from: 2016-04-19-af-augustine, 2016-05-11-af-jesus
 - 2016-04-04-af-keea-atta-kem | linked from: 2017-01-16-af-keea-atta-kem, 2018-01-09-af-lotus-blossom, 2018-01-29-af-john-the-beloved, 2018-07-13-af-keea-atta-kem
-- 2016-04-12-af-augustine | linked from: 2016-04-19-af-augustine, 2016-06-13-af-james
 - 2016-04-12-af-moses | linked from: 2015-06-15-af-joseph-smith, 2016-05-02-af-andrew, 2016-05-29-af-aman, 2018-05-12-af-luke
 - 2016-04-13-af-seretta-kem | linked from: 2015-03-29-af-seretta-kem, 2016-12-06-af-seretta-kem, 2017-01-16-af-keea-atta-kem, 2018-03-08-af-seretta-kem
 - 2016-04-14-af-mary | linked from: 2018-07-07-af-aaron
-- 2016-04-19-af-augustine | linked from: 2016-04-27-af-alec-gaunt, 2016-08-15-af-mary, 2018-05-11-af-augustine, 2018-07-15-af-augustine
-- 2016-04-27-af-alec-gaunt | linked from: 2016-12-07-af-andrew, 2016-12-29-af-matthew, 2018-01-24-af-alec-gaunt, 2018-05-09-af-alec-gaunt
-- 2016-05-02-af-andrew | linked from: 2015-03-24-af-augustine, 2016-05-11-af-jesus, 2016-05-29-af-aman, 2018-03-02-af-andrew, 2018-05-12-af-luke, 2018-10-29-af-paul-of-tarsus
-- 2016-05-11-af-jesus | linked from: 2016-07-04-af-francis-of-assisi, 2016-08-15-af-mary, 2017-05-11-af-jesus, 2018-03-13-af-jesus, 2018-08-29-af-jesus
-- 2016-06-13-af-james | linked from: 2016-08-16-af-james
-- 2016-07-04-af-francis-of-assisi | linked from: 2015-06-15-af-joseph-smith, 2016-07-09-af-confucius, 2018-08-01-af-andrew
-- 2016-08-15-af-mary | linked from: 2016-08-16-af-james, 2016-12-07-af-andrew, 2018-06-06-af-jesus
-- 2016-08-16-af-james | linked from: 2016-08-17-af-james-padgett, 2017-03-27-af-james, 2018-01-29-af-john-the-beloved, 2018-09-01-af-augustine
+- 2016-04-19-af-augustine | linked from: 2018-07-15-af-augustine
+- 2016-04-27-af-alec-gaunt | linked from: 2016-12-07-af-andrew, 2018-01-24-af-alec-gaunt, 2018-05-09-af-alec-gaunt
+- 2016-05-02-af-andrew | linked from: 2015-03-24-af-augustine, 2016-05-29-af-aman, 2018-03-02-af-andrew, 2018-05-12-af-luke, 2018-10-29-af-paul-of-tarsus
+- 2016-05-11-af-jesus | linked from: 2018-03-13-af-jesus, 2018-08-29-af-jesus
+- 2016-07-04-af-francis-of-assisi | linked from: 2018-08-01-af-andrew
+- 2016-08-15-af-mary | linked from: 2018-06-06-af-jesus
+- 2016-08-16-af-james | linked from: 2018-01-29-af-john-the-beloved
 - 2016-08-17-af-james-padgett | linked from: 2018-01-01-af-augustine, 2018-09-14-af-seretta-kem, 2018-09-15-af-augustine, 2018-09-30-af-augustine
 - 2016-09-04-af-john-the-beloved | linked from: 2016-11-27-af-james-reid-2
 - 2016-09-08-af-jesus | linked from: 2016-09-16-af-john-the-beloved
 - 2016-12-06-af-seretta-kem | linked from: 2018-03-08-af-seretta-kem, 2018-08-28-af-seretta-kem, 2018-08-29-af-seretta-kem, 2018-09-08-af-augustine, 2018-09-14-af-confucius
-- 2016-12-07-af-andrew | linked from: 2016-12-29-af-matthew, 2017-09-13-af-keea-atta-kem, 2018-03-26-af-james
+- 2016-12-07-af-andrew | linked from: 2017-09-13-af-keea-atta-kem, 2018-03-26-af-james
 
 ### 2017
 

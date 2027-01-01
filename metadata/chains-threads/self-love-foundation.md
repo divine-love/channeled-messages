@@ -65,6 +65,8 @@
   that part of you which is your soul";
   2016-04-04-af-jesus, what God can do through a person who loves who they
   are, "as you truly acknowledge this and love yourselves";
+  2016-07-09-af-confucius, "a place where you can truly love yourselves and
+  all within your world";
   2016-08-26-af-brother-mandus, "when you
   love yourself completely you cannot but love all in this way";
   2017-06-15-af-augustine, "For a soul that truly loves itself and is embedded
@@ -96,8 +98,12 @@
   2016-03-31-af-mary, "Have compassion for yourselves," when the mind brings
   doubt; 2016-04-05-af-gandhi, "have compassion for yourselves, for you too
   struggle in your own way";
+  2016-04-19-af-augustine, "Be patient with yourselves. Be loving towards
+  yourselves";
   2016-05-09-af-augustine, "Do not condemn yourselves... know with a deep
-  compassion for yourselves"; 2016-09-01-af-jesus, "forgiveness of yourselves"
+  compassion for yourselves";
+  2016-06-13-af-james, "you must have compassion for yourselves";
+  2016-09-01-af-jesus, "forgiveness of yourselves"
   placed before forgiveness of others; 2016-09-11-af-francis-of-assisi, a
   practice against negative thoughts "placed within you," saying to oneself
   "you are worthy, you are loved, and you are beautiful"; 2017-01-11-af-luke,

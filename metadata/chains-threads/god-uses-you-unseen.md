@@ -34,6 +34,10 @@
   gratify your mind," and "This, my beloveds, is error," since "God uses you
   in many different ways" already. So each one who seeks to be a channel of
   Love is to "accept that you are."
+  Section member, 2016-06-13-af-james: James clears the belief that a
+  wandering mind stops God's Love from reaching others. God still "reaches
+  down and touches others through you," for "this is not to do with your mind,
+  but your soul."
   Witnesses.
   2015-05-11-af-alec-gaunt, "So much happens that you are not aware of, so
   many levels of reality which you are operating upon, but not in a conscious

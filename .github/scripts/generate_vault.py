@@ -359,7 +359,8 @@ CHAIN_GROUPS = [
         "spiritual-fellowship", "portals", "prayer-makes-a-place-holy",
         "a-time-apart",
         "in-the-world-not-of-it", "god-uses-you-unseen",
-        "giving-fills-the-giver", "love-in-everyday-work"]),
+        "giving-fills-the-giver", "love-in-everyday-work",
+        "humility-is-strength"]),
     ("Truth, tradition and the world's future", [
         "who-jesus-was", "religious-error", "conduit-not-scripture",
         "conditions-of-a-people", "earth-changes", "world-in-harmony-with-gods-laws",

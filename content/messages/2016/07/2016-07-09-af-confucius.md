@@ -35,7 +35,6 @@ questions:
 related_messages:
   - 2015-12-27-af-augustine
   - 2016-01-04-af-confucius
-  - 2016-07-04-af-francis-of-assisi
   - 2016-07-10-af-augustine
 audio_url: ""
 canonical_url: "https://divinelovesanctuary.com/the-awakened-soul/"
@@ -47,11 +46,11 @@ excerpt: >
   cannot.
 collections: ["Mind & Soul"]
 door: >
-  The awakened soul understands truth in ways the mind simply cannot.
-last_edited: 2026-12-31
+  Your mind has come as far as it can. Your soul knows the rest of the way.
+last_edited: 2027-01-01
 ---
 
-God bless you, precious souls, I am Confucius and I come to bless you as you gather together in your desire to understand this truth of Love, this redeeming touch from God. Beloved souls, ask your questions, speak your truth, come to know your true selves, that place within you that is your soul. Plummet deep within this place, for you are drawn to this light that shall open the doors of truth, of true understanding and come to a place where you can truly love yourselves and all within your world.
+God bless you, precious souls. I am Confucius and I come to bless you as you gather together in your desire to understand this truth of Love, this redeeming touch from God. Beloved souls, ask your questions, speak your truth, come to know your true selves, that place within you that is your soul. Plummet deep within this place, for you are drawn to this light that shall open the doors of truth, of true understanding and come to a place where you can truly love yourselves and all within your world.
 
 God reaches to you, my beloveds. God reaches and pulls you into this light, to His Love so that you may be strengthened and healed, that you may add to your knowledge, that you may come to know your souls, beloveds. For it is the touch of God's Essence, His Love, that ignites a soul to awaken and thus far, you understand from your minds what deeper understanding comes with the awakened soul. The awakened soul has the capacity to understand truth in ways that the mind cannot.
 

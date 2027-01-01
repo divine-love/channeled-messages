@@ -34,7 +34,6 @@ questions:
   - "How do I keep faith when pain and heartache are still present?"
 related_messages:
   - 2016-01-25-af-peter
-  - 2016-04-19-af-augustine
 audio_url: ""
 canonical_url: "https://divinelovesanctuary.com/this-is-a-place-of-refuge/"
 notes: ""

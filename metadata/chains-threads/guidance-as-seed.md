@@ -69,6 +69,8 @@
   2016-03-26-af-andrew has God guide from within, "God's whisperings within
   your souls." 2016-04-05-af-gandhi tells how he found his way when a choice
   was hard, "I sat quietly and prayed and asked for inspiration."
+  2016-08-15-af-mary asks the friends "to hear with the ears of your souls His
+  quiet voice."
   2016-09-02-af-confucius carries the instruction to act, "Listen
   to the desire of your soul. Listen to that truth that beats within you, each
   one of you, and be compelled to act upon that which is within you," in a

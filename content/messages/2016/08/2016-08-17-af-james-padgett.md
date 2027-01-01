@@ -43,7 +43,6 @@ related_messages:
   - 2015-08-20-af-james-padgett
   - 2016-03-18-af-john-the-beloved
   - 2016-05-11-af-james-padgett
-  - 2016-08-16-af-james
   - 2016-11-27-af-augustine
   - 2017-09-17-af-helen-padgett
   - 2017-09-17-af-james-padgett
@@ -59,7 +58,7 @@ excerpt: >
 door: >
   Your unique story of Love is all you need, and your embrace will touch souls your words alone never could.
 collections: ["Service & Mission", "Letters from History"]
-last_edited: 2026-12-31
+last_edited: 2027-01-01
 ---
 
 It is James Padgett. Ah, how provocative is the Divine Love my friends? When this truth came to me I was afraid of it, afraid for my reputation. I wanted to keep it a secret, only letting in those very few that I trusted, only allowing the truth to become known to a very small degree.

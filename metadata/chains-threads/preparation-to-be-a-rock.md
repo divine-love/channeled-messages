@@ -52,6 +52,9 @@
   with the rock in an image of its own, "you must remain the pillar of
   strength, the bearer of truth, the loving channel of God," as the way to
   care for the loved ones the seeker fears for;
+  2016-12-29-af-matthew says why the prepared go first: they "accomplish
+  within yourselves what others must do in the near future," so that they can
+  "lead by example and love";
   2017-04-20-af-augustine declares the readiness, "essentially you have come
   to a place where you are ready," the opening to serve tied to the collapse
   of what mankind has built, "As this fabric created by mankind becomes
@@ -150,7 +153,10 @@
   strong and clear, unfettered by error and the human condition";
   2016-05-16-af-simon, the soul's wisdom as what will steer through the coming
   changes, "you will need the wisdom of your soul to navigate these changes
-  and adjust to that which is coming"; 2016-08-02-af-augustine, "the time
+  and adjust to that which is coming";
+  2016-06-27-af-brother-mandus, places made ready to help people, "lifeboats,
+  if you will, in the coming storm";
+  2016-08-02-af-augustine, "the time
   grows short for you to reach out into the world"; 2016-08-26-af-augustine,
   the seeker's own steadiness when outward security is gone, "when all that
   around you changes and your comfort and your sense of security is gone

@@ -97,6 +97,12 @@
   immediately";
   2016-04-02-af-jesus, "This comes gradually";
   2016-04-14-af-john-the-beloved, "Yes, indeed it is a process";
+  2016-04-19-af-augustine, "these transitions are not instantaneous";
+  2016-06-13-af-james, the shell around the soul coming away slowly, "they
+  will fall away bit by bit, piece by piece"; 2016-08-15-af-mary, the steps
+  people make, "incremental, often tentative, towards greater light";
+  2016-08-16-af-james, "these changes come about subtly at first,
+  incrementally, but with power";
   2016-10-26-af-augustine states it plainly, "It does not come all at once, my
   beloveds. It comes with each prayer, each longing you make to God";
   2016-11-21-af-confucius itemizes what changes each time, "your consciousness

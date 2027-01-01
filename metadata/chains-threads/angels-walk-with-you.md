@@ -226,9 +226,22 @@
   along"; 2016-04-05-af-gandhi, "I will join you in your battles and bring my
   strength to you"; 2016-04-12-af-augustine, "God has given you His angels to
   walk with you, to uphold you";
+  2016-04-14-af-mary, Mary near to those who care for others, "as you do so
+  you draw my presence with you"; 2016-04-19-af-augustine, "We will be with
+  you on your journey";
   2016-04-27-af-alec-gaunt, "I am with you and will be with you through any
-  and all changes and events in your lives"; 2016-07-10-af-augustine, "we will
-  be with you to help you in your choices"; 2016-11-29-af-andrew, "we who love
+  and all changes and events in your lives";
+  2016-05-11-af-jesus, "I walk with all the souls who desire to be with God in
+  Love"; 2016-06-13-af-james, "God's angels surround you";
+  2016-06-27-af-brother-mandus, help in the work, "the great ability of the
+  many angels who are working to this end"; 2016-07-09-af-confucius,
+  "Confucius loves you and is by your side";
+  2016-07-10-af-augustine, "we will
+  be with you to help you in your choices";
+  2016-08-15-af-mary, "many angels will accompany you"; 2016-08-16-af-james, a
+  spirit who comes because someone prayed for him to, "to be with you in
+  prayer";
+  2016-11-29-af-andrew, "we who love
   you and serve God and serve you in love will continue to support and carry
   you through the difficult times"; 2016-12-02-af-white-cloud, "I am with you
   in your efforts, in your prayers, in your struggles";

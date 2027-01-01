@@ -196,6 +196,8 @@
   "You are still attached and longing to be loved by others, to be
   acknowledged, to have the material security that the world offers," set
   against the commissioning to publications, talks and Circles of Light;
+  2016-08-15-af-mary, things to be let go for the work, "release encumbrances
+  and conditions within your lives which hold you back";
   2016-09-16-af-john-the-beloved asks for the release of one's own needs, "to
   walk this world unencumbered" and "to set aside your own needs so that God
   may use you in purposeful and unencumbered ways in this world," a step

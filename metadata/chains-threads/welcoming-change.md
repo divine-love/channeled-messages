@@ -14,6 +14,9 @@
   The ground may "not feel firm" because the soul is "opening to new
   perceptions," so it is "a time to wait and to assimilate what has happened
   within you," not to make new plans.
+  2016-12-29-af-matthew: Matthew says what makes change hard, "your difficulty
+  in letting go of old and unnecessary ideas," many of them handed down "from
+  generation to generation" and taken to be real.
   Reframe, presumptive anchor, 2015-05-18-af-isaiah: Isaiah has change be "the
   breath of God," a gift and not a storm to fear.
   Section member, 2015-07-25-af-john-the-beloved: John gives the same picture,

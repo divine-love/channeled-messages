@@ -53,6 +53,8 @@
   2015-08-20-af-james-padgett, the medium of the volumes, calls what was
   written a map, "What was written is a map, a way to help you in your
   thoughts, in your desires to come to God."
+  2016-04-19-af-augustine asks for the words to be thought about again and
+  again, "hidden within each lesson is a great door to growing your souls."
   2016-12-08-af-confucius gives the reader's side: pray about the words and
   ask God to open their many layers, "pray about what is given and ask God to
   show you these many layers of truth," for "The flow of truth does not end,

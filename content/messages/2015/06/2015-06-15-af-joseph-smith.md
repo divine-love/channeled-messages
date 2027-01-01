@@ -44,7 +44,6 @@ questions:
   - "Can souls from any religious background reach the Celestial Heavens through Divine Love?"
 related_messages:
   - 2016-04-12-af-moses
-  - 2016-07-04-af-francis-of-assisi
   - 2017-05-13-af-yogananda
 audio_url: ""
 canonical_url: ""
@@ -59,7 +58,7 @@ collections: ["Letters from History"]
 door: >
   The true church is not a building or a label. It is people seeking God's
   Love together.
-last_edited: 2026-12-28
+last_edited: 2027-01-01
 ---
 
 I am Smith, Joseph Smith, and I was talked about not too long ago amongst you and the great Mormon faith which I founded and I wish to make some commentary upon your conversation. I am now in the Celestial Heavens. I have adopted the truth of Divine Love and though I had glimpses of this truth while on Earth, I did not fully understand the workings of this Love, the importance of this Love. And yes the angels did indeed come to support me and influence me in my work in creating this great church. But now I see that this church and its workings have become too infected by the human condition. It is indeed a great machine desirous of consuming all of humanity in what it perceives to be the truth. And its workings are complex and its understandings unfortunately contain more error than truth.

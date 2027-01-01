@@ -46,6 +46,9 @@
   not weakness, "this does not injure you but it strengthens you." He gives
   it its name, "This is being in the world but not of the world," and says
   the choice comes with "every breath you take, every thought you have."
+  2016-08-16-af-james: James says how it is done in a noisy world: take time
+  with God each day, until the distractions "will pass you by like fluttering
+  wings."
   2016-12-05-af-augustine: Augustine says why a soul cannot stay in its own
   safe place. "It is easy for you to envelop yourself in your own little
   worlds, safe, filled with love and comforts," but "There are many who need

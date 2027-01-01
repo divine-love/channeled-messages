@@ -130,6 +130,9 @@
   2016-03-17-af-alec-gaunt recasts the felt slowness: even when the mind
   cannot reach soul-awareness, "this does not mean that your soul is dormant
   or not growing, or that the encrustations are not falling away."
+  2016-06-13-af-james recasts the fragile feeling as a birth. Like a chick in
+  its egg, the soul is "cracking the surface," and "the true self, the true
+  you will emerge in this struggle."
   2017-07-12-af-seretta-kem recasts the pain of letting go: it comes from
   holding on, "What causes struggle is your own resistance to the true desires
   of your soul," and the release itself need not hurt, "although even this is
@@ -187,6 +190,8 @@
   those obstacles, those barriers, those veils";
   2016-04-12-af-augustine, "allow the encrustations of your souls to fall
   away";
+  2016-05-11-af-jesus, "that your souls may shed all that is not a part of
+  Love";
   2016-05-16-af-keea-atta-kem, the completion described;
   2016-07-10-af-augustine, the old hurts let go with God's help, "release
   these things within," and good things coming "to replace these things";
@@ -194,6 +199,8 @@
   2016-11-21-af-confucius, the healing described from the gentle side;
   2016-12-21-af-jesus, the change made permanent, "change you forever and
   bring to you the great liberation from your pain and darkness";
+  2016-12-29-af-matthew, God's Love at work in the soul, "expelling the error,
+  the hurt and the illusions within you";
   2017-02-23-af-andrew, the change of nature done "in a way that cannot be
   done by mere effort of the mind";
   2017-05-21-af-aekarius, holding on as what hurts most, "the greatest pain of

@@ -44,6 +44,7 @@ related_messages:
   - 2015-12-14-af-augustine
   - 2016-03-30-af-augustine
   - 2016-04-04-af-jesus
+  - 2016-06-13-af-james
   - 2016-11-29-af-care
   - 2017-03-27-af-james
 audio_url: ""

@@ -41,6 +41,7 @@ questions:
   - "What does it feel like when a soul condition is finally released?"
 related_messages:
   - 2015-03-27-af-andrew
+  - 2016-06-13-af-james
   - 2016-07-13-af-seretta-kem
   - 2016-12-08-af-confucius
   - 2017-01-23-af-alec-gaunt
@@ -57,7 +58,7 @@ excerpt: >
 collections: ["Healing Path"]
 door: >
   One day you will be as grateful for the hardest times as for the joyful ones, because that is where the Love went deepest.
-last_edited: 2026-12-31
+last_edited: 2027-01-01
 ---
 
 I was very pleased to be able to speak to you through the instrument who sits in this circle, the dear soul who has a deep desire to serve God and utilize her gifts for the benefit of others.

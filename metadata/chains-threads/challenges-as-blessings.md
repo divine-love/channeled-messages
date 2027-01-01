@@ -57,6 +57,8 @@
   growth";
   2016-03-31-af-mary, service that is hard to do, and "allows you to learn and
   grow in your souls";
+  2016-06-13-af-james, "each moment contains within it a small test, a small
+  lesson, a small opportunity to grow";
   2016-11-29-af-judas, "once you face them you become stronger," with the
   Foundation's failure, turning away from the challenge to love, named
   alongside;

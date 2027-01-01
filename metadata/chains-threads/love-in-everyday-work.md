@@ -30,6 +30,7 @@
   beloveds, but the love that goes into that task";
   2016-03-26-af-andrew, care for a family counted as service, "raising your
   children, bringing light to many others";
+  2016-04-14-af-mary, "loving your fellow man in simple and beautiful ways";
   2016-05-02-af-mary, each
   day's tasks and the care of others, "His Love enhances all that you do and
   all that you are"; 2016-06-27-af-faith-nyquist, an act of love can be very

@@ -140,6 +140,8 @@
   consciousness";
   2016-01-26-af-john-the-beloved, "Ask that your souls be ignited by Love,
   that the faculties of your souls may come alive";
+  2016-07-09-af-confucius, what wakes the soul, "it is the touch of God's
+  Essence, His Love, that ignites a soul to awaken";
   2016-07-10-af-augustine, "the soul has greater faculties,
   deeper perceptions and a greater capacity to understand the universal
   Truths of the Creator";

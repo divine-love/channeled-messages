@@ -117,6 +117,8 @@
   2016-04-12-af-moses, both loves counting toward progression;
   2016-05-02-af-mary, the Love over-riding the Law of Compensation, given in
   the same circle as the Capstone;
+  2016-07-04-af-francis-of-assisi, love needed on either road, "whether that
+  be of the natural love or the Divine Love";
   2016-08-25-af-matthew, the innateness denial stated and not developed;
   2016-08-27-af-brother-mandus, the two loves named without ranking, either
   one dispersing "those clouds of the human condition"; 2016-09-08-af-jesus,

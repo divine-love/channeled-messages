@@ -22,6 +22,7 @@ secondary_subjects:
   - "Personal Transformation Journey"
   - "Beauty & Spiritual Joy"
   - "Unique Soul Gifts"
+  - "Spirit Testimony & Personal Story"
 people: []
 spirits: []
 keywords: ["love", "currency of life", "unifying force", "nature", "creatures", "forest", "at-onement", "Holy Spirit", "transformation", "seeds", "gifts", "river of love", "natural love", "Divine Love", "beacon", "Laws of Love"]
@@ -37,7 +38,6 @@ questions:
   - "What seeds lie within my soul waiting to be awakened by love?"
   - "How does a life filled with love differ from a life without it?"
 related_messages:
-  - 2015-11-09-af-francis-of-assisi
   - 2016-01-11-af-matthew
   - 2016-01-28-af-francis-of-assisi
   - 2016-05-11-af-jesus
@@ -53,7 +53,8 @@ excerpt: >
   or acknowledgement of love.
 collections: ["Letters from History", "The Saints & Apostles Speak"]
 door: >
-  Love is not something to find outside yourself. It is something God pours in when you simply ask
+  You have looked for love in the desert long enough. Ask God, and the river
+  will come.
 last_edited: 2027-01-01
 ---
 

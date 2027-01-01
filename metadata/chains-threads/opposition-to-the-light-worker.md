@@ -77,6 +77,9 @@
   2015-05-04-af-augustine, "the dark forces of this world would conspire to
   cause strife, and anxiety, and anger, and judgments within each one of you,"
   with the answer a choice, "to choose light."
+  Witness, the forces at work against God's Will.
+  2016-06-27-af-brother-mandus, "negative forces work stringently against
+  God's Will and Light."
   Witness, the defence without an account of what opposes. 2016-09-03-af-mary
   asks protection for a third party rather than mounting it as the seeker,
   "ask for the cloak of protection to surround her and those who are close to

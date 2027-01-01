@@ -23,7 +23,10 @@
   anything else, far more powerful in its effects." The others are changed by
   it, "the influence of those outside conditions is changed or neutralized by
   the power of the light within you."
-  Witnesses. 2017-01-16-af-keea-atta-kem, the Love within shaping a life and
+  Witnesses.
+  2016-07-04-af-francis-of-assisi, what every life needs, "the power of love,
+  the currency of love, the necessity of love";
+  2017-01-16-af-keea-atta-kem, the Love within shaping a life and
   guarding it, "your motives, your aspirations, your actions are all
   influenced by the power of the Love residing within your soul," with
   "immunity and protections from these conditions"; 2017-09-12-af-martin-luther,

@@ -32,8 +32,7 @@ questions:
   - "What does it mean to be an agent for change in the world?"
   - "How do I share truth in humility and love rather than with force?"
 related_messages:
-  - 2016-04-04-af-jesus
-  - 2016-04-12-af-augustine
+  - 2015-08-24-af-augustine
 audio_url: ""
 canonical_url: "https://divinelovesanctuary.com/will-come-together/"
 notes: ""
@@ -45,8 +44,8 @@ excerpt: >
   Love in the world.
 collections: ["Service & Mission", "The Saints & Apostles Speak"]
 door: >
-  Hidden within each lesson is a great door to growing your souls.
-last_edited: 2026-12-31
+  You are going home with a treasure. Who will you share it with?
+last_edited: 2027-01-01
 ---
 
 God bless you, it is your teacher Augustine.

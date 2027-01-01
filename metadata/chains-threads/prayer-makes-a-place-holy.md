@@ -30,6 +30,8 @@
   the right people to it, "drawn by the light you create";
   2016-03-13-af-faith-nyquist, prayer that keeps the light in a place, "keep
   the flame burning, for that flame brings a great peace in the world";
+  2016-06-27-af-brother-mandus, what he hopes his old home will be, "a place
+  of healing and refuge, power and spirit, love and healing";
   2016-08-28-af-faith-nyquist, a church "where God's Presence touches the
   hearts of all who enter its threshold"; 2017-06-28-af-peter, "Continue to
   add your prayers to this beautiful place"; 2017-08-06-af-jesus-2, people

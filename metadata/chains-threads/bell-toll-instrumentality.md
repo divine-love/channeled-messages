@@ -122,6 +122,8 @@
   2016-03-13-af-faith-nyquist,
   2016-03-31-af-judas,
   2016-04-04-af-keea-atta-kem, 2016-04-12-af-moses,
+  2016-04-14-af-mary, 2016-07-04-af-francis-of-assisi,
+  2016-08-16-af-james,
   2016-08-17-af-james-padgett, 2016-09-06-af-joseph,
   2016-10-17-af-keea-atta-kem, 2016-10-24-af-confucius, 2016-11-07-af-andrew,
   2016-11-26-af-andrew, 2016-11-28-af-seretta-kem, 2016-12-02-af-augustine,

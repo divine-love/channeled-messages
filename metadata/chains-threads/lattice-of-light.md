@@ -49,7 +49,10 @@
   "the bonds that outgrow from this to others"; 2016-01-13-af-andrew, what
   people do when they come together in love, "to expand the network of light";
   2016-03-16-af-jesus, "God will weave a wondrous tapestry
-  of light surrounding this world"; 2016-09-01-af-seretta-kem, a circle's
+  of light surrounding this world";
+  2016-08-15-af-mary, one person's love joined to the next, "a chain of light
+  that will envelop the world";
+  2016-09-01-af-seretta-kem, a circle's
   prayer reaching the people its members love, "you generate a light through
   your prayers that spreads out through this network";
   2016-11-28-af-seretta-kem, the net joined by people who pray at one time in

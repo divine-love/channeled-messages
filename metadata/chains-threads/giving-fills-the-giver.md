@@ -36,6 +36,9 @@
   with wealth";
   2016-03-12-af-james, "all that is done in love brings a blessing to you,"
   and to the ones it is done for;
+  2016-04-19-af-augustine, what comes to the one who shares, "you will be
+  mightily blessed as the Love flows and flows through you and the light grows
+  and grows within you";
   2017-02-23-af-andrew, "You receive as you give.
   You are loved as you love"; 2017-05-21-af-aekarius, giving that does not use
   a person up, "without feeling that you have been drained";
