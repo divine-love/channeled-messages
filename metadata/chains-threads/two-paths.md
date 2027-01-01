@@ -106,6 +106,8 @@
   2015-06-21-af-augustine, the two roads named, "the path that is natural or
   the path that is Divine," and the Love taking the soul past purity, "to a
   place that is at one with Him";
+  2015-08-18-af-augustine, the road most people take, "most men choose the
+  road of self-empowerment," beside the road seldom taken;
   2015-10-26-af-aman, placing himself on the Divine road and naming
   what it opens; 2016-04-12-af-moses, both loves counting toward progression;
   2016-05-02-af-mary, the Love over-riding the Law of Compensation, given in

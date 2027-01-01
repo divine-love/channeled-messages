@@ -41,6 +41,7 @@ questions:
   - "Why is growing spiritually so hard?"
   - "What does the Bible mean by becoming a new creature?"
 related_messages:
+  - 2015-08-18-af-augustine
   - 2016-02-29-af-confucius
   - 2017-06-08-af-augustine
   - 2018-07-14-af-seretta-kem
@@ -57,7 +58,7 @@ door: >
   When the obvious errors are gone, the hidden ones rise. That is the Love
   working, not failing.
 collections: ["Mind & Soul", "Service & Mission"]
-last_edited: 2026-12-31
+last_edited: 2027-01-01
 ---
 
 It is Confucius.

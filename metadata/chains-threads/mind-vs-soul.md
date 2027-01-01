@@ -288,6 +288,8 @@
   the soul";
   2015-08-15-af-confucius, "The truth comes from the soul," while the mind
   takes in ideas "which it believes are plausible and important, but are not";
+  2015-08-18-af-augustine, "the truth only truly comes from the soul's
+  awareness";
   2016-09-02-af-augustine, the ineffability claim;
   2016-10-26-af-augustine, the soul as the image of God offered as the reason
   the recognition faculty sits there; 2016-11-29-af-andrew, seeing and knowing
@@ -348,6 +350,8 @@
   Toward integration:
   2015-08-16-af-augustine, learning to tell the soul's desire from the mind's,
   "to discern these two parts and to come to clarity";
+  2015-08-16-af-jesus, the two working together, "a balance between the mind
+  and the soul" bringing a clear view of the way ahead;
   2016-04-14-af-john-the-beloved, the soul's intentions
   and the mind's not yet one, with harmony promised as the Love grows, "in
   time as you grow in the Love, there will be a harmonious, purposeful,

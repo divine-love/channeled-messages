@@ -107,6 +107,8 @@
   2015-07-25-af-john-the-beloved, the changes named and what they are for,
   "mountains will crumble, oceans will rise," to bring the world "back to
   light, and balance, and goodness";
+  2015-08-19-af-augustine, the Earth itself in need, "This planet cries out
+  for healing and balance";
   2016-12-05-af-augustine, the cause and the remedy together,
   humanity having "stressed many places upon this world to the point of
   breaking" and God having "set in motion a change agent that will bring about

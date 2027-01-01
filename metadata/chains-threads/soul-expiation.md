@@ -152,6 +152,13 @@
   2015-08-03-af-augustine, the letting go made easier, "this will not be a
   struggle but an acceptance," since what is held is "old conditions that are
   no longer truly a part of you";
+  2015-08-16-af-jesus, the Love bringing up what is not in harmony with it,
+  which will "bring you discomfort"; 2015-08-17-af-isaiah, freedom already
+  there in the soul, "within your souls you are free";
+  2015-08-17-af-seretta-kem, what holds a person back let go as the Love
+  grows, "This shall be released as you garner more of the Father's Love
+  within you"; 2015-08-19-af-augustine, the healing of the world and of the
+  self together, "to help heal the world within you";
   2015-08-20-af-keea-atta-kem, the old things let go as a person
   goes to the soul with God, "a releasing of all of your wounds, and all
   that is in error";

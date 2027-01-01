@@ -12,6 +12,8 @@
   Witnesses.
   2015-07-20-af-marjorie-fike, who found the path only after she died, to her
   grandson, "you have the advantage of knowing this now in your youth";
+  2015-08-18-af-augustine, what a person builds here and keeps, "The light
+  that you build within your souls lasts for all eternity";
   2015-08-20-af-james-padgett, "this short life on Earth is but a
   stepping stone to greater life"; 2016-05-02-af-andrew, "your journey of life
   upon this Earth plane is short but has a great bearing upon where you will

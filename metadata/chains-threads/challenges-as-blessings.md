@@ -39,7 +39,10 @@
   2015-05-27-af-james, "think of this as an opportunity to strengthen your
   ability to Love";
   2015-06-15-af-faith-nyquist asserts
-  the walk-through-challenges teaching pastorally; 2015-11-02-af-augustine
+  the walk-through-challenges teaching pastorally;
+  2015-08-18-af-augustine, each time a person gets back up, "you become
+  stronger and brighter and wiser and more humble";
+  2015-11-02-af-augustine
   carries the lessons framing, "lessons to be learned... This is the challenge
   of life";
   2016-02-29-af-confucius restates the same principle;

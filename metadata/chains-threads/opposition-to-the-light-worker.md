@@ -50,6 +50,8 @@
   exposure to scorn is one of the three directions the opposition comes from,
   alongside the organized forces and the energies drawn by the seeker's own
   reactivity.
+  2015-08-18-af-augustine has a life lived with God be to others "an example
+  and for some a confrontation."
   2018-09-01-af-augustine gives the same split reaction to the light itself,
   "Some are intrigued, while others respond with suspicion, some with anger
   because you challenge the world."

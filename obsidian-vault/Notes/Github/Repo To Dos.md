@@ -1,17 +1,7 @@
 # Messages with no chains log entry
 
-## 2015 (87)
+## 2015 (77)
 
-- 2015-08-16-af-jesus | Let Go and Discover Your True Soul Purpose | August 2015 Gibsons Retreat
-- 2015-08-17-af-augustine-2 | Strengthen One Another in Love | August 2015 Gibsons Retreat
-- 2015-08-17-af-augustine | What Will You Do...The Choice Is Yours to Make | August 2015 Gibsons Retreat
-- 2015-08-17-af-confucius-2 | The Angels Come to Bless a Retreat Gathering in Gibsons | August 2015 Gibsons Retreat
-- 2015-08-17-af-confucius | Sow Seeds of Love Upon Your Journey | August 2015 Gibsons Retreat
-- 2015-08-17-af-isaiah | The Power of the Love Bonds Shared by Those Who Pray for God's Love Together | August 2015 Gibsons Retreat
-- 2015-08-17-af-john-the-beloved | Drink Deep These Living Waters | August 2015 Gibsons Retreat
-- 2015-08-17-af-seretta-kem | A Special Blessing to Those at the Gibsons Retreat | August 2015 Gibsons Retreat
-- 2015-08-18-af-augustine | The Road Less Travelled: Guidance for the Journey | August 2015 Gibsons Retreat
-- 2015-08-19-af-augustine | We Embark on a Journey to Change the World | August 2015 Gibsons Retreat
 - 2015-08-19-af-jesus | Jesus Comes to Open and Bless a Retreat Gathering | August 2015 Gibsons Retreat
 - 2015-08-19-af-seretta-kem | Some Comments on What the Angels Are Doing to Facilitate Our Soul Growth | August 2015 Gibsons Retreat
 - 2015-08-20-af-andrew | Andrew Encourages All to Bring the Truth of God's Love Forward
@@ -302,7 +292,7 @@ date first.
 - 2019-02-05-af-keea-atta-kem
 - 2019-02-12-af-osho-bhagwan
 
-## Links that go one way only (373)
+## Links that go one way only (371)
 
 Each line names a message, then the messages that link to it and get no link
 back. For each link, decide whether the two messages truly share a subject. If
@@ -342,8 +332,6 @@ setting or general encouragement, take the link out of the other message.
 - 2015-08-03-af-john-the-beloved | linked from: 2015-08-22-af-john-the-beloved
 - 2015-08-15-af-augustine | linked from: 2015-08-17-af-jesus
 - 2015-08-15-af-mary | linked from: 2018-07-09-af-mary
-- 2015-08-17-af-augustine | linked from: 2015-08-17-af-augustine-2
-- 2015-08-17-af-confucius | linked from: 2019-02-18-af-andrew
 - 2015-08-17-af-jesus | linked from: 2015-06-29-af-confucius, 2015-08-22-af-jesus, 2015-08-28-af-jesus, 2015-08-31-af-seretta-kem, 2015-11-09-af-francis-of-assisi, 2015-11-23-af-jesus, 2018-08-13-af-seretta-kem, 2018-08-20-af-augustine, 2018-08-29-af-isaiah
 - 2015-08-17-af-peter | linked from: 2015-12-21-af-peter, 2016-03-29-af-james, 2016-04-04-af-jesus
 - 2015-08-20-af-andrew | linked from: 2015-08-20-af-martin-luther

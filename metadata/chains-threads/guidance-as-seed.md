@@ -12,6 +12,10 @@
   since "very often the thoughts of your mind have within them the seeds of
   guidance": write the two on separate papers, "to be honest," and see "what
   is indeed the seed and what is indeed the interpretation."
+  2015-08-16-af-jesus says how the knowing grows, small at first "like a
+  flickering light," then larger by the person's own attention, "as you give
+  it more attention, that light will grow," and by God's Love, "as the warmth
+  of God's Love nurtures this, so it will emerge."
   2016-12-12-af-augustine gives why guidance comes unclear and
   what the soul does then, in a sun image where the Foundation has a seed: the
   Will "obscured by the clouds of the human condition," with clearings that
@@ -79,13 +83,13 @@
   that thread is the field pressing on every soul; this one is the guidance
   the field obscures. 2016-12-12-af-augustine is an Elaboration here and a
   witness there.
-  What is awaited. A message that develops the growth claim, that the inkling
-  grows as Love nurtures it, rather than restating the prompting. The
-  witnesses restate; none develops. 2016-12-12-af-augustine has growth on
-  the receiving side instead, the soul clearing until the Will is plain, and
-  2016-12-28-af-alec-gaunt has the faculties that receive it strengthened by
-  use, and 2017-09-26-af-alec-gaunt has the listening become second nature;
-  each is a different claim.
+  What is awaited. A message that says more about how the inkling grows as the
+  Love nurtures it. 2015-08-16-af-jesus begins this, with the person's own
+  attention and the warmth of God's Love as what makes it grow.
+  2016-12-12-af-augustine has growth on the receiving side instead, the soul
+  clearing until the Will is plain; 2016-12-28-af-alec-gaunt has the faculties
+  that receive it strengthened by use; and 2017-09-26-af-alec-gaunt has the
+  listening become second nature. Each of these is a different claim.
   Structural note: the Foundation had no log entry; one is added at
   2016-02-02-af-jesus so the log and the roster agree. Separately, the
   Foundation has God's Will arrive as a seed of a thought, and

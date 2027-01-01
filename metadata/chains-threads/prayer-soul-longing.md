@@ -102,6 +102,9 @@
   prayer to elicit its response";
   2015-08-03-af-john-the-beloved, God waiting for the longing, "He awaits your
   longings; He awaits your prayers";
+  2015-08-16-af-jesus, "Communication with God does not come from words and
+  thoughts, it comes with the yearnings of your soul";
+  2015-08-17-af-john-the-beloved, "Put your longings to your Heavenly Father";
   2016-07-10-af-augustine,
   the longing as itself a prayer, "this longing, this wordless prayer to
   your Heavenly Father," and the yearning soul as "the key that will unlock

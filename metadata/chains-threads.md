@@ -253,7 +253,10 @@ only stating it.
 - `a-circle-teaches-spirits-too`, when people pray together for God's Love,
   spirits come to watch and to learn, so a circle helps souls on both sides of
   life. Seen: 2015-06-13-af-confucius, who asks the seekers to be "a teaching
-  vehicle for all those spirits who watch you"; 2016-11-28-af-seretta-kem, the
+  vehicle for all those spirits who watch you";
+  2015-08-19-af-augustine, a circle's prayer as "a great opportunity not only
+  for yourselves but for many, many souls in the spirit world";
+  2016-11-28-af-seretta-kem, the
   ancestors of those prayed for "observing and being taught the way of God's
   Love"; 2018-11-05-af-andrew, "some who seek to learn and to grow in love and
   who pray with you." Fenced from `prayer-changes-world-conditions`, which is
@@ -413,6 +416,13 @@ only stating it.
   something new"; 2015-08-15-af-confucius, "I shall never leave you";
   2015-08-15-af-goldie, "there are many of us that come to you to support you
   and love you";
+  2015-08-16-af-jesus, "You have the entire Celestial Kingdom at your
+  service"; 2015-08-17-af-confucius-2, John, "many, many spirits are with you
+  in your efforts"; 2015-08-17-af-isaiah, Jesus, "you will now be upheld,
+  truly upheld by the angels"; 2015-08-17-af-john-the-beloved, "the angels
+  crowd around you"; 2015-08-17-af-seretta-kem, "we walk with you every
+  moment"; 2015-08-19-af-augustine, "all the angels in the Celestial Kingdom
+  who are praying with you at this moment";
   2015-09-07-af-augustine, "we
   will walk with you, for we too have taken this road and know it well";
   2016-01-04-af-confucius, "aware that you are surrounded by the angels";
@@ -574,6 +584,8 @@ only stating it.
   It is a gift to the spirit as well: 2015-08-15-af-confucius, "it is my gift
   from God to have my charges upon the world," and 2015-08-15-af-mary, "Such a
   joy for me to have this gift to be with you."
+  2015-08-17-af-seretta-kem says of walking with the circle, "it is our
+  blessing to do so."
   Fence: `free-will-and-self-responsibility` carries help waiting on the
   asking as part of a law about the seeker's own will; this candidate is about
   who accompanies the seeker and when. Mint when a message develops the
@@ -603,6 +615,8 @@ only stating it.
   2016-09-13-af-goldie carries the image without the argument.
   2015-06-29-af-alec-gaunt has the ground give energies and blessings to a man
   in his garden, rather than draw the hurt out of him.
+  2015-08-17-af-confucius has a man helped by meeting whales, "something
+  shifted within him," a blessing given to him rather than a hurt drawn out.
   Mint when a
   message says how the healing works.
 - `faith-of-the-soul`, faith is a knowing of the soul, not a belief of the
@@ -675,6 +689,9 @@ only stating it.
   2015-08-16-af-augustine-3 gives another reason, that giving makes a person
   able to carry more, "as you truly give in Love," "you open a greater channel
   of Love within you."
+  2015-08-17-af-confucius has receiving and giving grow together, "you will
+  receive in abundance and give in abundance and this will grow and grow,"
+  without saying why.
   2017-02-23-af-andrew
   asserts the reciprocity, "You receive as you give. You are loved as you
   love," without the retention. 2017-05-21-af-aekarius says that giving love
@@ -706,6 +723,7 @@ only stating it.
   all eternity"; 2015-06-14-af-augustine, "You cannot go astray when you are
   within this light," said of a soul that stays in the light;
   2015-07-21-af-augustine, a light that will "change you irrevocably";
+  2015-08-17-af-seretta-kem, "you can only move forward in greater light";
   2015-11-02-af-seretta-kem, which comes nearest to a threshold by tying it to
   the strength of the touch, "when this touch is powerful within you, you
   cannot turn back"; 2015-12-14-af-faith-nyquist, "you cannot turn back,
@@ -1061,6 +1079,8 @@ only stating it.
   are truly loved, that you are worthy of His Love";
   2015-06-14-af-jesus, which asks the seekers to "accept who you truly are and
   how truly loved you are," also without the gate;
+  2015-08-18-af-augustine, which says how common the doubt is, "most souls do
+  not believe that God truly loves them," also without the gate;
   2016-10-26-af-augustine, in a
   clause, "each and every one of you is worthy, is precious and beautiful.
   Each one of you is able to receive this gift as long as you allow this
@@ -1127,6 +1147,10 @@ Recurring observations recorded but not penned as candidate threads.
   Love between them, "the bonds of Love that you create with this wonderful
   gathering will draw the precious souls together in prayer, in thought, and
   in deeds."
+  2015-08-17-af-isaiah has each one's growth lift the others, "Every step that
+  you take will be a step for all of you." 2015-08-19-af-augustine has it grow
+  by prayer, "a network of light and Love to those yearning souls who wish to
+  accompany you."
   2017-02-12-af-augustine gives
   the mechanism strand by strand: a strand formed by "this love, this
   connection, this soul recognition" between two people, reinforced by

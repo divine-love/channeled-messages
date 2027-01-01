@@ -34,6 +34,9 @@
   2015-05-11-af-alec-gaunt, "So much happens that you are not aware of, so
   many levels of reality which you are operating upon, but not in a conscious
   way";
+  2015-08-17-af-confucius, "often you are not aware that this blessing, this
+  inspiration, is given as God uses you through your souls to touch another
+  soul";
   2016-04-14-af-john-the-beloved, through what the circle
   intends, "God can manifest many things that you are not consciously aware
   of but can be done through your intention and desire to be His channel in

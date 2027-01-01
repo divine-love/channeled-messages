@@ -84,6 +84,10 @@
   words but in deeds. And not just in deeds, but in being";
   2015-08-15-af-jesus, the moment to speak comes when people see
   your peace and ask, "this will be your opportunity to speak the truth";
+  2015-08-17-af-confucius, the truth told when people ask, "They will ask
+  their questions," and "you may tell them of God's Touch of Love";
+  2015-08-17-af-confucius-2, the truth taken everywhere, "Bring your truth
+  wherever you may";
   2016-04-12-af-moses marks where restraint ends, "there are times
   when a gross error, when those around you speak blatant error and express
   profound negativity, in these times you must confront error. In these times

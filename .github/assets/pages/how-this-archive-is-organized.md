@@ -81,3 +81,14 @@ wisdom he was celebrated for was mistaken. @spirit[Martin Luther] comes to say
 he has since released much of what he spent his life fighting for. If you hope
 these messages will confirm what you were raised to believe, they may surprise
 you.
+
+## How to Read the Messages
+
+Read a message slowly, and come back to it another day. In
+@message[2015-08-18-af-augustine], @spirit[Augustine] says, "I ask you to read
+these messages again and again for I promise that every time you read this
+information you will glean something new from it."
+
+If a passage is hard to understand, take it to God in prayer. The answer "may
+not be in words," Augustine says, "it may be in a feeling, a vision or a
+sense."

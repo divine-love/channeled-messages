@@ -31,6 +31,8 @@
   levels of your being," and he ends on the claim itself, "It is the greatest
   power in all of the universe."
   Witnesses, the healing developed without the comparison.
+  2015-08-17-af-seretta-kem, a healing that lasts and is made for each person,
+  "This blessing and healing will have a permanent effect upon your being";
   2016-07-13-af-seretta-kem, the cleansing reaching body, spirit and soul
   together; 2017-09-18-af-seretta-kem, the Love the soul receives healing the
   whole person, "There is no illness, there is no pain, as you are healed from

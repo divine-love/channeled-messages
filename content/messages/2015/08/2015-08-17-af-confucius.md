@@ -23,6 +23,7 @@ secondary_subjects:
   - "Soul Awakening"
   - "God's Mercy & Unconditional Love"
   - "Beauty & Spiritual Joy"
+  - "Harmony with Nature"
 people: []
 spirits: []
 keywords: ["seeds of love", "sowing", "presence", "channel of Love", "nature", "whales", "perception", "gifts", "open"]
@@ -36,7 +37,9 @@ questions:
   - "Why do some people feel drawn to certain spiritually awakened souls?"
   - "How do I stop judging others and see the beauty in every soul?"
   - "What blessings might I be missing because my perception is too narrow?"
-related_messages: []
+related_messages:
+  - 2018-09-01-af-augustine
+  - 2019-02-18-af-andrew
 audio_url: ""
 canonical_url: ""
 notes: >
@@ -52,7 +55,7 @@ door: >
   see yet which ones will bloom.
 collections:
   - "Service & Mission"
-last_edited: 2026-12-31
+last_edited: 2027-01-01
 ---
 
 Precious and beloved souls, I am Confucius and I come to greet you this morning with my love and to give you some guidance.
@@ -63,9 +66,9 @@ Yes, my beloveds, you cast these seeds of hope into the world. You walk in the l
 
 The dear soul, the son, who perceived the whales, it was their answer to the call of your love, my beloveds. They came to acknowledge your presence and the light that you carry. Many creatures are drawn to the light, they are sensitive to these things. And in this beautiful contact between this dear soul and these beautiful creatures there was hope given to him, something shifted within him and a blessing given. God uses many ways to bless His children. God gives us blessings through many avenues in this world. For the open soul there is much that they may receive and perceive in the world of God's creation, for it is filled with many, many mysteries and gifts.
 
-Open yourselves, my beloveds. Open yourselves to what God has to give you and open yourselves to what God can give to others through you. This is what will save this world, my beloveds, all that is given in Love, all that is of the Heavenly Father in His glorious creation. You know so little of this, your perceptions are so narrow, your understanding limited. But as your soul is ignited with the Love you will know, you will be receptive, you will absorb all the blessings that God has to give you in all of these wonderful ways and means and avenues of Love. Gifting you with a life filled, filled to the brim with glorious life, with glorious gifts of beauty and love. It awaits you my children. It awaits you to open your eyes, to receive as God wishes to give. And in His abundant creativity so many avenues and possibilities are there for you awaiting your perception and reception of His gifts of Love to you in this beautiful world.
+Open yourselves, my beloveds. Open yourselves to what God has to give you and open yourselves to what God can give to others through you. This is what will save this world, my beloveds, all that is given in Love, all that is of the Heavenly Father in His glorious creation. You know so little of this, your perceptions are so narrow, your understanding limited. But as your soul is ignited with the Love you will know, you will be receptive, you will absorb all the blessings that God has to give you in all of these wonderful ways and means and avenues of Love, gifting you with a life filled, filled to the brim with glorious life, with glorious gifts of beauty and love. It awaits you, my children. It awaits you to open your eyes, to receive as God wishes to give. And in His abundant creativity so many avenues and possibilities are there for you awaiting your perception and reception of His gifts of Love to you in this beautiful world.
 
-As you walk in this world, as you walk amongst your brothers and sisters be that beautiful gift in the world. May your light shine as the Love glows within you as your eyes perceive the beauty of your brothers and your sisters in this world. For every soul has its beauty, every soul is unique, every soul has the possibility of receiving the Father's Love and your gift to them is your presence with them in Love and acceptance, in Love and acceptance.
+As you walk in this world, as you walk amongst your brothers and sisters, be that beautiful gift in the world. May your light shine as the Love glows within you as your eyes perceive the beauty of your brothers and your sisters in this world. For every soul has its beauty, every soul is unique, every soul has the possibility of receiving the Father's Love and your gift to them is your presence with them in Love and acceptance, in Love and acceptance.
 
 Do not judge, do not fear, but be in that wave of the Father's Love, that mighty river that flows from His great Soul to all the souls of His creation. And you will receive in abundance and give in abundance and this will grow and grow. God will sow the seeds of Love wherever it is possible and He asks each and every one of you to make this possible, to walk this road in clarity, in humility, in fervent service to His Will. In this you will indeed receive your rewards, your gifts from many aspects of the Father's creation. So much awaits, so much awaits.
 

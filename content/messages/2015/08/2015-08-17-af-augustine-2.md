@@ -17,11 +17,12 @@ description: >
   bringing Divine Love truth to the world. He encourages them to strengthen
   their bonds, lean on one another, and carry forward the fellowship and light
   they have found together.
-primary_subjects: "Circle of Light & Prayer Circles"
+primary_subjects: "Supporting One Another"
 secondary_subjects:
   - "Teaching & Sharing the Message"
-  - "Beauty & Spiritual Joy"
   - "Reassurance & Strength"
+  - "Circle of Light & Prayer Circles"
+  - "Joyful Living"
 people: []
 spirits: []
 keywords: ["fellowship", "retreat", "celebration", "community", "strengthen", "brothers and sisters", "joy"]
@@ -31,7 +32,7 @@ questions:
   - "How do I lean on others in spiritual fellowship without becoming dependent?"
   - "What does it mean to strengthen one another in love?"
 related_messages:
-  - 2015-08-17-af-augustine
+  - 2015-08-17-af-isaiah
   - 2016-11-28-af-luke
 audio_url: ""
 canonical_url: ""
@@ -45,7 +46,7 @@ door: >
   You do not walk this road alone. You have brothers and sisters beside you
   for the rest of the journey.
 collections: ["The Saints & Apostles Speak"]
-last_edited: 2026-12-28
+last_edited: 2027-01-01
 ---
 
 Augustine here, your teacher. Yes, we are well pleased with the progress you made. You have each contributed, you have each been blessed, you each walk the path to greater work and enlightenment. Now I release you. Go to your feasting dinner, enjoy each other's company and congratulate one another, for you have made a great contribution to this effort to bring the knowledge of the Love to the world. Bless you, my beloveds, bless you and continue on in your journeys, knowing that you now have your brothers and sisters by your side, and that you can rely upon one another to walk in this light together. Although you are never alone, now you know there are others upon this world who walk with you in Love. Strengthen your relationships, lean upon one another, nurture one another and work together. You will find great solace and strength in this, and insight.

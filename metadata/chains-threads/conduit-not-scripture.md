@@ -18,6 +18,11 @@
   writing... I am well satisfied with the efforts that we have made in this
   publication," a spirit describing his own published text as something he
   participated in producing and continues to attend.
+  Elaboration, the reader's part. 2015-08-18-af-augustine says how to read the
+  messages: "again and again," since "every time you read this information you
+  will glean something new from it," and with prayer over what is hard to
+  understand, where the answer "may not be in words, it may be in a feeling, a
+  vision or a sense."
   Elaboration, the epistemology beneath the denial. 2016-04-12-af-moses states
   what makes codification futile in the first place. Truth is not a fixed
   object to be transmitted but something perceived, "Truth is not altogether

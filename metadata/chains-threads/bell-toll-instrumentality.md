@@ -3,7 +3,7 @@
 - `bell-toll-instrumentality`: running
   from the awakened soul's light reaching others like a bell toll to that
   signal being inseparable from the soul itself.
-  Foundation, anchor: 2015-11-30-af-andrew, which introduces the image, God's
+  Foundation, anchor: 2015-11-30-af-andrew, which gives the image in full, God's
   Touch flowing through awakened souls and reaching many like a bell toll
   awakening, with the gathered souls holding the rope that rings it.
   The Elaboration section is built in facet groups, chronological within
@@ -24,6 +24,10 @@
   2015-08-15-af-mary gives the steps by which Love passes from one to the
   next: "a spark of compassion, a touch of Love," which wakes "a desire for
   God," then God's answer, "so they too embrace others, who embrace others";
+  2015-08-18-af-augustine says what the bell tells people, "You have a choice,
+  you can be with God, you can live in this light," so that one person's way
+  of living "brings the choice to other souls," as an example for many "and
+  for some a confrontation";
   2016-03-17-af-alec-gaunt says the most powerful tool is not
   argument but example and exposure to the experience, "at least half of that
   teaching is through your example"; 2016-04-12-af-andrew names the
@@ -37,7 +41,12 @@
   Love that all can understand," and what is given outlasts words, "Another
   may forget all of your words, even your appearance, but if Love is given,
   this is never forgotten."
-  Whom it reaches, and unknowingly. 2016-03-18-af-john-the-beloved gives the
+  Whom it reaches, and unknowingly.
+  2015-08-17-af-confucius has it reach animals as well as people, whales
+  coming to a man in "answer to the call of your love," since "Many creatures
+  are drawn to the light, they are sensitive to these things," and giving hope
+  back to him;
+  2016-03-18-af-john-the-beloved gives the
   subtle-instrumentality humility, "God uses you in ways that you do not even
   know," with the chain of Love passing soul to soul; 2016-07-27-af-confucius
   answers who benefits, the souls already bonded to the seeker, extending

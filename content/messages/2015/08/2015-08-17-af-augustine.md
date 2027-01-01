@@ -1,6 +1,6 @@
 ---
 message_id: 2015-08-17-af-augustine
-title: "What Will You Do...The Choice Is Yours to Make"
+title: "What Will You Do? The Choice Is Yours to Make"
 date: 2015-08-17
 spirit_id: augustine
 spirit_name: Augustine
@@ -16,7 +16,7 @@ description: >
   reminding the gathering that their soul purpose is already chosen within
   them and waiting to be uncovered. He encourages complete honesty in their
   sharing, whether lost or knowing, and assures them that help will come.
-primary_subjects: "Divine Plan & Timing"
+primary_subjects: "Divine Purpose"
 secondary_subjects:
   - "Soul Awakening"
   - "Perseverance & Steadfastness"
@@ -31,7 +31,8 @@ questions:
   - "What does it mean that I have already made a soul choice?"
   - "How do I ask for help when I feel lost on my spiritual path?"
 related_messages:
-  - "2015-08-16-af-augustine-3"
+  - 2015-08-16-af-augustine-3
+  - 2015-08-17-af-peter
 audio_url: ""
 canonical_url: ""
 notes: ""
@@ -42,10 +43,9 @@ excerpt: >
   somewhere between that journey of being lost and knowing, ask for help. It
   will come.
 door: >
-  The choice is already made within your soul; the work now is simply to
-  uncover what is already there.
+  You are still deciding. Your soul already has.
 collections: ["The Saints & Apostles Speak"]
-last_edited: 2026-12-31
+last_edited: 2027-01-01
 ---
 
 Your teacher Augustine here. What will you do, my beloveds? The choice is yours. What are you willing to do? The choice is yours. And that choice rests within your souls. That answer rests within your souls. And in fact, you have already made that choice. It is for you to uncover your purpose, that gift that lies within.

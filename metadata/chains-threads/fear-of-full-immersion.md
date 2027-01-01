@@ -22,7 +22,13 @@
   Objection-removed because no contrary belief is cleared; the obstacle is
   re-imaged. This message also holds the Foundation role on
   `armour-of-the-world` and is the hinge between the two threads.
-  Elaborations. 2016-09-04-af-john-the-beloved catches the fear at the point of
+  Elaborations.
+  2015-08-16-af-jesus finds the fear in people already in the water, "your
+  head remains above this water," and gives the reason: the Love is strong and
+  "sweeps you along into different awarenesses," so that what is not in
+  harmony with it rises and says, "Come forth into my consciousness." His
+  answer is that they can meet it, "Yet you are each strong."
+  2016-09-04-af-john-the-beloved catches the fear at the point of
   turning away and names it as fear of the change itself rather than of any
   particular loss. "Many decide to turn away from this once they feel the
   power and the wonderment and the potential of this great journey of Love.

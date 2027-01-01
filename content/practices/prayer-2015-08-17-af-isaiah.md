@@ -21,12 +21,10 @@ language: en
 notes: >
   Introduced in the source message with "Come to that place of freedom,
   release all that concerns you and say:". Isaiah gives it to those who
-  struggle to free themselves from the human condition. The comma after
-  "Father" in the title is supplied; the prayer is as it appears in the
-  message.
-last_edited: 2026-12-28
+  struggle to free themselves from the human condition.
+last_edited: 2027-01-01
 ---
-Dear Father I give this to You, dear Father I wish to serve You, dear Father guide each step upon my journey and illuminate all of this with Your Love.
+Dear Father, I give this to You, dear Father, I wish to serve You, dear Father, guide each step upon my journey and illuminate all of this with Your Love.
 
 ---
 *Given by Isaiah through Al Fike, August 17, 2015. The full message is at [2015-08-17-af-isaiah](../messages/2015/08/2015-08-17-af-isaiah.md).*

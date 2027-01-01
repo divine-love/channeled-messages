@@ -43,7 +43,10 @@
   are adequate." The thread's boundary, that portals concentrate blessing and
   do not gate contact. The exchange is short, but the objection is raised
   plainly and cleared completely, which is what the role requires.
-  Witnesses, the term in loose use. 2016-03-25-af-augustine, the word in
+  Witnesses, the term in loose use.
+  2015-08-19-af-augustine, the angels at prayer with a circle, "opening a
+  great Portal of Light to this world";
+  2016-03-25-af-augustine, the word in
   the circle's prayer, informal and metaphorical; 2016-05-09-af-seretta-kem,
   2016-11-27-af-confucius, 2017-01-02-af-seretta-kem,
   2017-02-15-af-confucius, 2017-02-23-af-andrew and 2017-07-16-af-goldie

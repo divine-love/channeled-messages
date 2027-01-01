@@ -100,6 +100,9 @@
   2015-08-16-af-augustine-2, gifts asleep in the soul and close to waking,
   "ready, on the verge of being expressed"; 2015-08-16-af-confucius, seeing
   more as the soul grows, "with soul growth comes greater awareness";
+  2015-08-17-af-confucius, the Love opening a person to all that God gives,
+  "as your soul is ignited with the Love you will know, you will be
+  receptive";
   2015-10-12-af-augustine, the expansion without end, "This
   awareness, this consciousness goes on for all eternity";
   2016-01-04-af-confucius, the faculties waiting to rise into awareness, "the

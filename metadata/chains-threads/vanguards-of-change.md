@@ -97,6 +97,9 @@
   sisters where it is we are all meant to go"; 2015-08-15-af-mary, the call to
   go to those in pain, "You must go forth and embrace all of these lost
   souls";
+  2015-08-17-af-isaiah, Jesus sending people out, "walk this world as
+  emissaries of Love"; 2015-08-19-af-augustine, the work named, "You must
+  change the world, for this world is in deep jeopardy";
   2016-08-11-af-alec-gaunt has it materializing in the present tense, "You
   will travel the world to bring these truths to mankind and now you see this
   coming about"; 2016-08-29-af-faith-nyquist asserts commission, release and

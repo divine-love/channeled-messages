@@ -69,6 +69,8 @@
   2015-07-25-af-andrew, "do not condemn yourselves or judge yourselves";
   2015-08-16-af-augustine, "acknowledge your own beauty, acknowledge your own
   humanness, but most of all acknowledge your own souls";
+  2015-08-16-af-jesus, what to let go of, "that lack of love that you feel
+  towards yourselves. Let this go";
   2016-03-11-af-luke, "You
   must have compassion for yourselves and know that you are not to blame for
   your condition. You are in a way a victim of these conditions";

@@ -39,13 +39,12 @@ language: en
 excerpt: >
   Drink deep these Living Waters, beloved souls, drink deep and long.
 door: >
-  The angels have crowded close and God's Love is pouring in; all that is
-  asked of you is to drink deeply and not pull away.
+  The water is here. Drink deep, and drink long.
 collections:
   - "The Saints & Apostles Speak"
-last_edited: 2026-12-28
+last_edited: 2027-01-01
 ---
 
 God bless you, gracious and beloved souls, I am John the Beloved.
 
-A great light builds within your midst and the angels crowd around you, my beloveds. Helping you to build this light that is a gift from God, helping you to reach that place of stillness that you may receive a great inflowing of the Father's Love. Beloved souls, you are being blessed at this moment, your souls receiving the great benediction of Love that is promised you by your Heavenly Father. Drink deep these Living Waters, beloved souls, drink deep and long. Put your longings to your Heavenly Father. Raise yourselves up from the human condition to the Divine Presence of God.
+A great light builds within your midst and the angels crowd around you, my beloveds, helping you to build this light that is a gift from God, helping you to reach that place of stillness that you may receive a great inflowing of the Father's Love. Beloved souls, you are being blessed at this moment, your souls receiving the great benediction of Love that is promised you by your Heavenly Father. Drink deep these Living Waters, beloved souls, drink deep and long. Put your longings to your Heavenly Father. Raise yourselves up from the human condition to the Divine Presence of God.

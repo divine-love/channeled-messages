@@ -26,6 +26,10 @@
   "you forge something that cannot be forged from any one individual," with
   each one's hidden gift shared in trust and then put to use, "then you must
   act";
+  2015-08-17-af-isaiah has the bond go on after people part, "You are now
+  bonded for all eternity," so that one person's growth helps them all, "Every
+  time you overcome an obstacle and release another condition that is not
+  worthy of the Love, you strengthen all of you";
   2016-11-28-af-luke states the exchange
   as an obligation running both ways, at the moment a circle is being formed,
   "each of you has something to give to your brothers and sisters here and
@@ -132,6 +136,11 @@
   the circle helping with one another's questions, "to answer for another";
   2015-08-16-af-confucius, asked to talk together before they ask the spirits,
   "discuss amongst yourselves what is important";
+  2015-08-16-af-jesus, people joined into something larger, "pool your light
+  into something greater than yourselves"; 2015-08-17-af-augustine, being
+  honest with the circle, "If you feel lost, say you are lost";
+  2015-08-17-af-augustine-2, friends to rely on after the gathering, "lean
+  upon one another, nurture one another and work together";
   2015-12-14-af-faith-nyquist, "being
   together in prayer, can bring such comfort and peace, joy and fellowship";
   2016-01-04-af-confucius, the circle's wish to grow kept under its purpose,

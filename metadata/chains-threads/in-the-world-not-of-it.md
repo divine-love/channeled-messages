@@ -66,6 +66,11 @@
   that you must be detached and unloving to others." A soul living in the
   world's conditions finds that "God often feels distant," while one living in
   God's Love "may be a loving channel for all your brothers and sisters."
+  Section member, 2015-08-18-af-augustine: Augustine clears the worry that
+  putting God first means giving up the rest of life, "It does not mean that
+  you must give up other things in your life." With God first, work and family
+  are seen from "a different perspective," and "A greater harmony infuses all
+  of these elements."
   Section member, 2017-06-23-af-seretta-kem: Seretta Kem
   clears the worry that a soul not of this world will not manage in it.
   "This is not to say that you are going to live in this world in a way that
@@ -85,6 +90,8 @@
   Witnesses.
   2015-06-12-af-alec-gaunt, living in the flow of God's Love as a gift, "to be
   in this world but not of the world, to be servants of His Will";
+  2015-08-17-af-isaiah, the wish not to be caught in the world's ways, "many
+  of you desire not to be ensnared into the human condition";
   2015-11-02-af-augustine, what the soul belongs to instead, "to
   be of the light, the Will of God, to be motivated and informed by the
   wisdom of your souls"; 2016-03-06-af-jesus, "you will be in this world but

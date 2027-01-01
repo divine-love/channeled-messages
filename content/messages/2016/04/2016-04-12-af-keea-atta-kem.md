@@ -38,6 +38,7 @@ questions:
   - "Why does spiritual guidance sometimes feel out of focus?"
   - "What does it mean to be led by the Spirit?"
 related_messages:
+  - 2015-08-18-af-augustine
   - 2016-03-27-af-seretta-kem
   - 2016-12-06-af-seretta-kem
 audio_url: ""
@@ -52,7 +53,7 @@ door: >
   You are not waiting for guidance to arrive. You are waiting for the lens to
   come into focus.
 collections: ["Service & Mission"]
-last_edited: 2026-12-28
+last_edited: 2027-01-01
 ---
 
 God bless you, dear souls. I have come to speak to you on receiving guidance.

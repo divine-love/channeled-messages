@@ -97,6 +97,8 @@
   gifts a person cannot see yet, "hidden behind the veil of your own doubts";
   2015-08-15-af-mary, a part for each one, heard by listening with the soul,
   "God will give you each a role to play to carry this flame";
+  2015-08-16-af-jesus, the purpose already in the soul, "within each one of
+  you, my beloveds, is an understanding of what you must do";
   2015-09-21-af-mary has each soul
   carry a unique purpose and light, the gifts awaiting the transformation of
   consciousness into soul awareness, with God's Love flushing away whatever
@@ -173,6 +175,8 @@
   Witnesses, where the purpose comes from.
   2015-07-06-af-alec-gaunt, a part chosen for this time, "as have you all
   chosen this purpose and this role."
+  2015-08-17-af-augustine, a choice the soul has already made, "you have
+  already made that choice. It is for you to uncover your purpose."
   2016-11-28-af-seretta-kem, the
   purpose given by God and left to the soul to find, "God has a plan and
   purpose for each one of you. It is for you to discover this."

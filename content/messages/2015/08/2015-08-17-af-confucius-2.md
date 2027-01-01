@@ -19,8 +19,8 @@ description: >
 primary_subjects: "Spirit Guides & Angels"
 secondary_subjects:
   - "Circle of Light & Prayer Circles"
-  - "Beauty & Spiritual Joy"
   - "Teaching & Sharing the Message"
+  - "Reassurance & Strength"
 people: []
 spirits: ["mary", "john-the-beloved", "peter", "goldie", "jesus"]
 keywords: ["multiple spirits", "blessing", "retreat", "encouragement", "fellowship", "disciples", "joy", "flowers"]
@@ -40,15 +40,14 @@ excerpt: >
   The road is clear, the course is set, you walk forward in Love and joy
   and fellowship.
 door: >
-  Six voices from the Celestial Kingdom take turns to say the same thing:
-  you are loved, you are not alone, go forward.
+  Take the next step boldly. God will do the rest.
 collections:
   - "The Saints & Apostles Speak"
   - "Jesus Speaks"
-last_edited: 2026-12-28
+last_edited: 2027-01-01
 ---
 
-I am Confucius, I bring my love. Precious, precious souls. Continue to walk together and many will walk with you….. many, many await you upon the path. God bless you.
+I am Confucius, I bring my love. Precious, precious souls. Continue to walk together and many will walk with you… many, many await you upon the path. God bless you.
 
 And Mary loves you, Mary loves you. I will continue to support you, my beloveds, and help you when you are in need, and guide you when you are in need. You will feel my gentle touch and all will know how loved you are. God bless you, beloveds.
 
@@ -56,6 +55,6 @@ And I am John. And I wish for you to know that many, many spirits are with you i
 
 And I am Peter. My love for you is great and I will bring my wisdom to each one of you in my effort to help to guide you upon your path. You step upon a great journey and it will continue for all eternity.
 
-And Goldie loves you and I too, will walk with you. And I will bring flowers and joy and tickle you. Bless you, my friends, you are loved.
+And Goldie loves you and I, too, will walk with you. And I will bring flowers and joy and tickle you. Bless you, my friends, you are loved.
 
-My beloveds, I come (Jesus). You have been blessed mightily, my beloveds. Share your blessings with all you meet. Bring your truth wherever you may, walk this path boldly and in faith and God will do the rest, God will do the rest. The road is clear, the course is set, you walk forward in Love and joy and fellowship. God bless you, my beloveds, my disciples, my friends, God bless you.
+My beloveds, I come [Jesus]. You have been blessed mightily, my beloveds. Share your blessings with all you meet. Bring your truth wherever you may, walk this path boldly and in faith and God will do the rest, God will do the rest. The road is clear, the course is set, you walk forward in Love and joy and fellowship. God bless you, my beloveds, my disciples, my friends, God bless you.

@@ -94,6 +94,8 @@
   desire, "in this, you will find your true selves and in this you will find
   God's Will"; 2015-08-15-af-confucius, "in seeking the soul you seek
   yourselves, your true selves";
+  2015-08-17-af-isaiah, the two knowings as one, "in being in touch with your
+  souls you will find that you are communing with God with every breath";
   2015-08-17-af-peter gives the exclusive form, "knowing your souls
   you are able to know God... There is no other sure way to do this, my
   beloveds. There is no other way to at-onement with God," held at witness

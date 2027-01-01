@@ -1,6 +1,6 @@
 ---
 message_id: 2017-06-12-af-alec-gaunt
-title: "Alec Shares His Frustrations with the First D. V. Project"
+title: "Alec Shares His Frustrations with the First Direct Voice Project"
 date: 2017-06-12
 spirit_id: alec-gaunt
 spirit_name: "Alec Gaunt"
@@ -57,7 +57,7 @@ door: >
   Wanting the gift was never enough. It waits on the Love in the souls of those
   who would carry it.
 collections: ["Service & Mission"]
-last_edited: 2026-12-31
+last_edited: 2027-01-01
 ---
 
 So you have wanted to hear from your old friend, Alec? I will keep my comments short as you must now realize, Seretta Kem, who is indeed a powerful and very advanced soul, is in charge of your development at this time and of this project. I am with you. I have never left you. I continue to assist you in all of your struggles and advancements and situations in life because as you know we are bonded. I am your brother. I love you dearly. There are many angels who are in the background at this time who are very eager to assist and do so in many ways.

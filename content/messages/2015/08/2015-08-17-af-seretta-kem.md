@@ -22,6 +22,7 @@ secondary_subjects:
   - "Soul Awakening"
   - "God's Mercy & Unconditional Love"
   - "Reassurance & Strength"
+  - "Cleansing & Expiation"
 people: []
 spirits: []
 keywords: ["healing", "blessing", "permanent", "barriers", "soul progression", "retreat", "unique gift", "channel of Love"]
@@ -42,10 +43,9 @@ excerpt: >
   This blessing and healing will have a permanent effect upon your being.
   It is a gift given for your efforts to come together. A special gift.
 door: >
-  The effort to gather was itself an act of love, and God answered it with
-  a healing uniquely suited to each soul present.
-collections: []
-last_edited: 2026-12-31
+  You made the effort to come. A healing was waiting for you.
+collections: ["Healing Path"]
+last_edited: 2027-01-01
 ---
 
 It is Seretta Kem. You have each been given a blessing of healing and have been touched by God in a way which will remove certain barriers to your soul's progression. This blessing and healing will have a permanent effect upon your being. It is a gift given for your efforts to come together. A special gift. And for each it is unique, and suited for your particular progression upon the Divine Path and will have its unique effects upon your being.

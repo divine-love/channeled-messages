@@ -107,6 +107,8 @@
   work, "Do not judge and condemn, but have compassion and Love";
   2015-06-15-af-faith-nyquist, judging others'
   behaviour as what diverts "the flow of God's Love";
+  2015-08-17-af-confucius, "Do not judge, do not fear," with something better
+  to give, "your presence with them in Love and acceptance";
   2016-01-04-af-confucius, judgment let fall before what repels, "that which
   you find repulsive you must love and give love and allow your judgments to
   fall away"; 2016-02-29-af-confucius,
