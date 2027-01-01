@@ -40,6 +40,7 @@ questions:
 related_messages:
   - 2015-05-18-af-isaiah
   - 2015-07-06-af-alec-gaunt
+  - 2015-08-31-af-seretta-kem
 audio_url: ""
 canonical_url: ""
 notes: ""
@@ -54,7 +55,7 @@ door: >
 collections:
   - "Awakening Humanity"
   - "The Saints & Apostles Speak"
-last_edited: 2026-12-31
+last_edited: 2027-01-01
 ---
 
 This is John. God's breath is blowing upon your world, my beloveds. His Touch touches everything and His breath blows upon the mountaintops and into the valleys, the streams and the lakes, the oceans, the creatures of the world, all of creation in this world, my beloveds, is touched by God. At this time there is great change to come from His Touch. There is great change, and the world will change, beloveds. The world will change and you must be strong enough and aligned enough with the Will of God in His Love to be a part of that change in every way, to allow yourselves to be transformed by His Love, to allow your bodies to be touched by this special blessing that is transformative in this Earth, to allow your spirits to reflect the light within your souls, and to allow your minds to be receptive to the knowledge that God is giving you within your souls through His Love.

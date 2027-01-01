@@ -112,6 +112,10 @@
   who desire this"; 2015-08-23-af-jesus, a chance to serve not to be refused,
   "accept this invitation, do not turn away"; 2015-08-24-af-augustine, "You
   must do something," with the need felt in the soul;
+  2015-08-28-af-jesus, "There is so much to be done";
+  2015-08-31-af-seretta-kem, "God will open the doors and forge the path for
+  you to walk"; 2015-09-14-af-confucius, some sent far, "travelling around
+  this globe";
   2016-08-11-af-alec-gaunt has it materializing in the present tense, "You
   will travel the world to bring these truths to mankind and now you see this
   coming about"; 2016-08-29-af-faith-nyquist asserts commission, release and

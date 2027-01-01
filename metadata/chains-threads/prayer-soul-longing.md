@@ -108,6 +108,8 @@
   2015-08-19-af-jesus, "Focus your yearnings, your longings, your desires upon
   this one great pursuit"; 2015-08-20-af-augustine, "The intensity of your
   prayers will bring an intense response";
+  2015-09-07-af-confucius, "Long for this Love; long for this Love. Drink it
+  in at every opportunity";
   2016-07-10-af-augustine,
   the longing as itself a prayer, "this longing, this wordless prayer to
   your Heavenly Father," and the yearning soul as "the key that will unlock
@@ -154,7 +156,10 @@
   beyond your mind, from the very depths of your souls, with all your heart";
   2024-01-26-af-jesus, the soul's longing answered, "These things are given
   because your soul longs for this."
-  Witnesses, the floor corroborated. 2016-09-10-af-andrew states the
+  Witnesses, the floor corroborated.
+  2015-08-31-af-moses asks for a little time each day, "take time each day in
+  prayer."
+  2016-09-10-af-andrew states the
   minimum-requirement claim of 2016-09-04-af-john-the-beloved through a
   different spirit, "All it requires is some time, some focus, to come to know
   that soul desire within you," which is what makes the floor safe to promote

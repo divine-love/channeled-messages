@@ -234,6 +234,10 @@
   2015-08-22-af-augustine-2, "the mind of the soul becomes more predominant,
   it informs the material mind"; 2015-08-24-af-augustine, the soul as "that
   part of you which informs your choices and your actions";
+  2015-08-28-af-jesus, "Do not let your minds restrict what your souls know to
+  be true"; 2015-09-07-af-confucius, "Do not let your mind's speculations run
+  away with you"; 2015-09-14-af-keea-atta-kem, the soul's light let into the
+  mind, "to enter into your consciousness";
   2016-03-30-af-augustine, humility as the wilful side yielding to the soul;
   2016-10-24-af-confucius, the agency axis restated; 2016-12-05-af-augustine,
   the soul taking "ascendency over your mind" and the mind beginning "to

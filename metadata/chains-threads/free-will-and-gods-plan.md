@@ -152,6 +152,10 @@
   only way you can know God's Will is to be centred within your soul";
   2015-08-22-af-john-the-beloved, the two wills become one wish, "I know this
   is what You want me to do and this is what I want to do";
+  2015-08-28-af-jesus, people asked to trust "the unfolding plan which you are
+  a part of"; 2015-08-31-af-seretta-kem, "a path that is not created by man,
+  but by God"; 2015-09-07-af-confucius, "all will unfold as is meant by the
+  Divine Will of the Heavenly Father";
   2016-04-12-af-moses, the plan needing people who need not
   understand it; 2016-09-05-af-andrew, the willing soul as the means;
   2016-10-15-af-confucius, "though within your minds you do not see the

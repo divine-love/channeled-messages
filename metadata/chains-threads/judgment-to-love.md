@@ -45,6 +45,9 @@
   hurt others "are acting from these hurtful places," and since each seeker
   knows how slow healing is, "Each of you has experienced this process," they
   "cannot expect others" to change "so readily and quickly";
+  2015-09-21-af-andrew says how to see the one who judges: such people "are
+  themselves in pain and lost," precious souls "who have not yet realized how
+  loved they are," so "Say a prayer for them and say a prayer for yourselves";
   2016-07-04-af-jesus locates the injury in the seeker's
   own consent, "It is only when you allow the criticism of others... to bruise
   you... that you allow negativity to enter into your being," with his own
@@ -116,6 +119,8 @@
   to give, "your presence with them in Love and acceptance";
   2015-08-20-af-confucius, how to welcome people to a circle, "Do not judge,"
   but "love them, love them, my beloveds";
+  2015-09-14-af-confucius, the differences between people met "not judging but
+  embracing";
   2016-01-04-af-confucius, judgment let fall before what repels, "that which
   you find repulsive you must love and give love and allow your judgments to
   fall away"; 2016-02-29-af-confucius,

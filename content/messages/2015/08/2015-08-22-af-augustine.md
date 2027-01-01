@@ -32,7 +32,8 @@ questions:
   - "How do I know if I have grown spiritually during a retreat?"
   - "How does talking about inner changes help me embrace them?"
   - "How do I support others in their spiritual transformation?"
-related_messages: []
+related_messages:
+  - 2015-08-28-af-augustine
 audio_url: ""
 canonical_url: "https://divinelovesanctuary.com/augustine-advises-a-retreat-group-to-talk-about-their-inner-soul-changes/"
 notes: ""

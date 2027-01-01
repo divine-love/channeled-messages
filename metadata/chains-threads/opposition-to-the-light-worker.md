@@ -40,6 +40,11 @@
   penetrate this light," and a person who knows who they are is not touched,
   "they will not touch you because you will know who you are, you will know
   that God is guiding you".
+  Objection removed, presumptive anchor: 2015-09-21-af-andrew clears the fear
+  of being hurt by hard words. The seekers had shut their eyes, "not wishing
+  to be hurt." Now they can walk "fearing no one, fearing nothing," because
+  "God has placed His Hand firmly upon you," and hard words will be seen for
+  how "impotent" they are.
   Witnesses, human hostility offered as precedent.
   2016-09-11-af-francis-of-assisi and 2016-09-12-af-jerome both give their own
   rejection to the same man, Francis shunned and thought "not right within my

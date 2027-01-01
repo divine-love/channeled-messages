@@ -29,7 +29,11 @@
   giving growing together, "you will receive in abundance and give in
   abundance and this will grow and grow"; 2015-08-20-bd-jesus, the Love
   growing as it is let out, "let it flow from your hearts, the Love you carry.
-  It will grow and deepen"; 2017-02-23-af-andrew, "You receive as you give.
+  It will grow and deepen";
+  2015-08-28-af-jesus, "give abundantly and God will give to you";
+  2015-09-21-af-andrew, love sent to others blessing both, "you are blessed
+  and they are blessed";
+  2017-02-23-af-andrew, "You receive as you give.
   You are loved as you love"; 2017-05-21-af-aekarius, giving that does not use
   a person up, "without feeling that you have been drained";
   2019-04-16-af-matthew, "The more love that you give," "the greater will be

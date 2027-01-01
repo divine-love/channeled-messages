@@ -40,6 +40,7 @@ questions:
   - "How do I see others as God sees them?"
   - "What does it mean to drink of God's Living Waters?"
 related_messages:
+  - 2015-09-14-af-confucius
   - 2017-05-13-af-yogananda
   - 2017-08-06-af-jesus
   - 2017-09-30-af-joshua
@@ -57,7 +58,7 @@ door: >
   The differences between people lie on the surface. Love goes deeper, and the
   barriers fall.
 collections: []
-last_edited: 2026-12-31
+last_edited: 2027-01-01
 ---
 Blessed children, children of God, I am Confucius.
 

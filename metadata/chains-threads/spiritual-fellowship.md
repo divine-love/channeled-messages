@@ -79,11 +79,14 @@
   to heal and to comfort, to uplift and to encourage," and help each one see
   themselves as the others do, "to see yourselves in this light, this
   beautiful loving light."
-  Elaboration, how a circle is made. 2015-08-20-af-confucius says what it
+  Elaborations, how a circle is made. 2015-08-20-af-confucius says what it
   takes, "a mutual agreement, a mutual effort and a loving desire to bring
   light," with those who come loved and not tested, "Do not set impossible
   expectations upon those you invite through the threshold," and the door open
   to those "who are cold and afraid."
+  2015-09-14-af-confucius says who is welcome, and why. Everyone is, "The very
+  poor and the very rich and all in between," because the differences belong
+  to the mind and "every soul longs for Love."
   Elaborations, what it costs and what prevents it. 2015-06-15-af-joseph-smith
   defines what a church actually is, which the Foundation does not attempt,
   not a building, an institution or a label but "a true church, a church of
@@ -164,6 +167,10 @@
   that will nourish and enlighten and enliven"; 2015-08-27-af-mark, each one
   seeing from a different place, "sharing the perspectives, the view from
   where you stand";
+  2015-08-28-af-augustine, the bond going on after people part, "your souls
+  are forever bonded in Love"; 2015-08-28-af-jesus, bonds that "have a great
+  strength and purpose"; 2015-09-07-af-confucius, praying together helping
+  each one see, "you open the perceptions of your souls";
   2015-12-14-af-faith-nyquist, "being
   together in prayer, can bring such comfort and peace, joy and fellowship";
   2016-01-04-af-confucius, the circle's wish to grow kept under its purpose,

@@ -103,6 +103,9 @@
   "waiting for you to acknowledge";
   2015-08-22-af-confucius, the purpose beginning to show, "you will now begin
   to uncover this within yourselves";
+  2015-09-07-af-confucius, the purpose seen more clearly as the soul opens,
+  "there will be greater perception and understanding of God's plan for each
+  of you";
   2015-09-21-af-mary has each soul
   carry a unique purpose and light, the gifts awaiting the transformation of
   consciousness into soul awareness, with God's Love flushing away whatever

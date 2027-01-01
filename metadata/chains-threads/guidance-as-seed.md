@@ -46,6 +46,9 @@
   voice guiding you."
   2015-08-22-af-confucius says who is guided, "God will guide you along the
   path if you are willing to listen."
+  2015-08-31-af-moses has God speak quietly, giving truths "in His silence,"
+  so a person is to "listen in the silence." 2015-09-07-af-confucius has a
+  person ask God what is meant to be and "listen more deeply."
   2016-09-02-af-confucius carries the instruction to act, "Listen
   to the desire of your soul. Listen to that truth that beats within you, each
   one of you, and be compelled to act upon that which is within you," in a

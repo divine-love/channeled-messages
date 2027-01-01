@@ -111,6 +111,8 @@
   for healing and balance";
   2015-08-22-af-augustine-2, the Laws of Creation at work and not God's wish
   to hurt, "where there is an action there must be a response";
+  2015-08-31-af-seretta-kem, "every soul in this world feels the power of this
+  change";
   2016-12-05-af-augustine, the cause and the remedy together,
   humanity having "stressed many places upon this world to the point of
   breaking" and God having "set in motion a change agent that will bring about

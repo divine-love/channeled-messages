@@ -112,6 +112,9 @@
   a great effort to prepare you," for "The world is crumbling";
   2015-08-22-af-augustine-2, the ones who get ready able to help the rest,
   "you will be safe and you will be able to save many others";
+  2015-08-31-af-seretta-kem, "you will walk a lighted path through darkened
+  times"; 2015-09-07-af-confucius, a wait with a use, "so that you are fully
+  prepared for the work to come";
   2015-10-26-af-faith-nyquist, guidance given ahead of the work, "in subtle,
   yet powerful ways to help you along your path and the work that awaits you";
   2015-12-14-af-faith-nyquist, the shift within as the getting ready, "this is

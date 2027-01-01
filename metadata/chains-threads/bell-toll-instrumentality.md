@@ -111,6 +111,8 @@
   2015-08-22-af-augustine-2, 2015-08-22-af-jesus,
   2015-08-24-af-seretta-kem, 2015-08-27-af-mark,
   2016-04-04-af-keea-atta-kem,
+  2015-08-28-af-augustine, 2015-08-31-af-seretta-kem,
+  2015-09-14-af-keea-atta-kem,
   2015-10-26-af-faith-nyquist, 2016-03-31-af-judas, 2016-04-12-af-moses,
   2016-08-17-af-james-padgett, 2016-09-06-af-joseph,
   2016-10-17-af-keea-atta-kem, 2016-10-24-af-confucius, 2016-11-07-af-andrew,

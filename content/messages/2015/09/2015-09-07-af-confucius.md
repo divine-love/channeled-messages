@@ -18,7 +18,11 @@ description: >
   to stop speculating about the future, continue in daily prayer for God's Love,
   and wait patiently in peace as God's plan unfolds in His good time.
 primary_subjects: "Surrender & Trust in God"
-secondary_subjects: ["Prayer & Devotion", "Soul Awakening", "Faith & Trust"]
+secondary_subjects:
+  - "Prayer & Devotion"
+  - "Soul Awakening"
+  - "Faith & Trust"
+  - "Divine Plan & Timing"
 people: []
 spirits: []
 keywords: ["firmer ground", "uncertainty", "confusion", "soul shifts", "prayer", "patience", "waiting", "God's plan", "peace", "speculation", "daily prayer", "perceptions", "assimilation", "Divine Will"]
@@ -33,19 +37,23 @@ questions:
   - "What does it mean to assimilate a deep spiritual experience?"
   - "How do I listen more deeply to God's still voice?"
   - "Is it normal to feel disoriented after receiving a great inflowing of Divine Love?"
-related_messages: []
+related_messages:
+  - 2015-05-03-af-confucius
+  - 2015-09-07-af-augustine
 audio_url: ""
 canonical_url: "https://divinelovesanctuary.com/take-time-to-come-to-firmer-ground/"
 notes: ""
 essential_teachings: []
+language: en
 excerpt: >
   There is only a need to listen more deeply to come to that firm ground of
   understanding and to allow the light within your souls to burn ever brighter
   and more fully within your being, your lives, and all that you do.
 door: >
-  Stillness is not inaction. It is the foundation from which all true action
-  comes.
-last_edited: 2026-12-31
+  If the ground feels shaky under you, your soul may be growing. Wait, and
+  listen.
+collections: []
+last_edited: 2027-01-01
 ---
 
 Continue to pray together, my beloveds, to form this bond of Love in this Circle of Light. For as you do so you open the perceptions of your souls, you come to a clear understanding of God's Will, and you receive ever more of His Love. Remember, my beloveds, to take time each day to pray for God's Love. This is so crucial in the opening and development of your souls. It is the very foundation of this journey. Long for this Love; long for this Love. Drink it in at every opportunity.

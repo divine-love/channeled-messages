@@ -36,7 +36,10 @@
   attuned to Him" as they were in those days. It takes "your prayers, the
   focusing of your thoughts," and without them the peace "will dissipate."
   Troubles may still come, but they are met in a new way.
-  Witnesses. 2017-10-08-af-seretta-kem, a step back from the world but not
+  Witnesses.
+  2015-08-28-af-jesus, a rest that ends with something to take home, "you will
+  carry the light to your homes far off";
+  2017-10-08-af-seretta-kem, a step back from the world but not
   out of it, "This is a time to withdraw from those obligations of this
   material world and be more spiritually attuned," and "I am not suggesting
   that you be a hermit"; 2017-10-15-af-seretta-kem, the world made "a minimal

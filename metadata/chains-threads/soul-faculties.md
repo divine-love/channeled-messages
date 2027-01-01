@@ -115,6 +115,9 @@
   2015-08-22-af-jesus, the waking soul seeing in a new way, "you will see the
   world from different eyes"; 2015-08-22-af-john-the-beloved, "Parts of your
   souls were opened this day that remained closed in the past";
+  2015-08-28-af-augustine, "Your gifts shall open rapidly";
+  2015-08-31-af-moses, deep places in the soul, "chambers that are opened by
+  this Love";
   2015-10-12-af-augustine, the expansion without end, "This
   awareness, this consciousness goes on for all eternity";
   2016-01-04-af-confucius, the faculties waiting to rise into awareness, "the

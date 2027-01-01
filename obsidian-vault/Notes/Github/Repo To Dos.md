@@ -1,17 +1,7 @@
 # Messages with no chains log entry
 
-## 2015 (57)
+## 2015 (47)
 
-- 2015-08-28-af-augustine | Work Together in Love
-- 2015-08-28-af-jesus | Be a Light and Take Part in the Plan for the Salvation of Mankind
-- 2015-08-31-af-mary | Mary Assures the Group of Her Continuing Presence and Love
-- 2015-08-31-af-moses | It Is Important for You to Take Time Each Day in Prayer
-- 2015-08-31-af-seretta-kem | The World Is Changing and Needs Many Souls in Service to God's Will
-- 2015-09-07-af-confucius | Take Time to Come to Firmer Ground
-- 2015-09-14-af-confucius | Embrace All the Children of the World in Love
-- 2015-09-14-af-keea-atta-kem | A Grateful Soul Is an Open Soul
-- 2015-09-21-af-andrew | You Are Now Strong Enough to Walk in This Harsh World without Fear
-- 2015-09-21-af-confucius | Continue to Seek the Truth and Express the Gifts of Your Soul
 - 2015-09-27-af-alec-gaunt | Continue Steadfastly on the Path of Love
 - 2015-09-27-af-augustine | His Love Clears away the Shadows and the Mists, Allowing You to Know Your Own Souls
 - 2015-09-27-af-faith-nyquist | The Wondrous Expressions of Your Soul and Life's Challenges
@@ -233,14 +223,13 @@
 Repair these as each message is read or touched, and take a message off the
 list when its links are done.
 
-## Lists out of date order (29)
+## Lists out of date order (28)
 
 The `related_messages` list in each of these files needs sorting, earliest
 date first.
 
 - 2015-03-28-af-jesus
 - 2015-06-15-af-faith-nyquist
-- 2015-08-28-af-jesus
 - 2015-12-07-af-augustine
 - 2015-12-14-af-faith-nyquist
 - 2016-03-10-af-augustine
@@ -268,7 +257,7 @@ date first.
 - 2019-02-05-af-keea-atta-kem
 - 2019-02-12-af-osho-bhagwan
 
-## Links that go one way only (353)
+## Links that go one way only (344)
 
 Each line names a message, then the messages that link to it and get no link
 back. For each link, decide whether the two messages truly share a subject. If
@@ -306,21 +295,17 @@ setting or general encouragement, take the link out of the other message.
 - 2015-08-03-af-confucius | linked from: 2015-08-17-af-peter, 2018-01-29-af-john-the-beloved
 - 2015-08-15-af-augustine | linked from: 2015-08-17-af-jesus
 - 2015-08-15-af-mary | linked from: 2018-07-09-af-mary
-- 2015-08-17-af-jesus | linked from: 2015-06-29-af-confucius, 2015-08-28-af-jesus, 2015-08-31-af-seretta-kem, 2015-11-09-af-francis-of-assisi, 2015-11-23-af-jesus, 2018-08-13-af-seretta-kem, 2018-08-20-af-augustine, 2018-08-29-af-isaiah
+- 2015-08-17-af-jesus | linked from: 2015-06-29-af-confucius, 2015-11-09-af-francis-of-assisi, 2015-11-23-af-jesus, 2018-08-13-af-seretta-kem, 2018-08-20-af-augustine, 2018-08-29-af-isaiah
 - 2015-08-17-af-peter | linked from: 2015-12-21-af-peter, 2016-03-29-af-james, 2016-04-04-af-jesus
 - 2015-08-20-af-james-padgett | linked from: 2016-12-06-af-seretta-kem
-- 2015-08-22-af-augustine | linked from: 2015-08-28-af-augustine
-- 2015-08-22-af-confucius | linked from: 2015-08-28-af-augustine, 2018-08-30-af-keea-atta-kem
-- 2015-08-22-af-jesus | linked from: 2015-08-28-af-jesus
+- 2015-08-22-af-confucius | linked from: 2018-08-30-af-keea-atta-kem
 - 2015-08-22-af-john-the-beloved | linked from: 2015-12-07-af-john-the-beloved, 2016-03-18-af-john-the-beloved
 - 2015-08-22-af-mary | linked from: 2018-07-02-af-mary, 2018-07-17-af-mary
 - 2015-08-23-af-jesus | linked from: 2018-08-25-af-jesus
-- 2015-08-24-af-seretta-kem | linked from: 2015-08-31-af-seretta-kem, 2015-10-26-af-seretta-kem
+- 2015-08-24-af-seretta-kem | linked from: 2015-10-26-af-seretta-kem
 - 2015-08-27-af-mark | linked from: 2018-08-05-af-mark
-- 2015-08-28-af-augustine | linked from: 2015-08-28-af-jesus
-- 2015-08-28-af-jesus | linked from: 2018-05-28-af-jesus, 2018-07-15-af-augustine, 2018-07-31-af-jesus
+- 2015-08-28-af-jesus | linked from: 2018-07-15-af-augustine, 2018-07-31-af-jesus
 - 2015-08-31-af-seretta-kem | linked from: 2015-10-26-af-seretta-kem
-- 2015-09-07-af-confucius | linked from: 2015-05-03-af-confucius
 - 2015-09-27-af-augustine | linked from: 2015-12-07-af-augustine, 2015-12-14-af-augustine, 2015-12-27-af-augustine, 2016-04-12-af-augustine
 - 2015-09-27-af-faith-nyquist | linked from: 2015-06-15-af-faith-nyquist, 2015-12-14-af-faith-nyquist, 2016-06-27-af-brother-mandus
 - 2015-09-30-af-alec-gaunt | linked from: 2015-11-16-af-alec-gaunt

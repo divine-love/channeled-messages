@@ -60,6 +60,8 @@
   2015-08-24-af-augustine, what the conditions do to a person, "it takes from
   you and rarely gives something valuable back," with staying close to God as
   what keeps them off;
+  2015-08-31-af-moses, the world put down in prayer, "Release all the
+  conditions of the material world";
   2016-09-03-af-james, the generating
   side stated actively, humanity as an ongoing contributor rather than an
   inheritor; 2016-11-07-af-andrew;

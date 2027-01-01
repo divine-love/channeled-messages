@@ -204,6 +204,7 @@ message_ids already carry the dates.
 | `free-will-and-self-responsibility` | Your healing waits on your own will | God honours free will absolutely and will not override it even to relieve self-created pain → prayers for relief go unanswered while the mind keeps feeding the very condition prayed about → real change must come as a deep desire from the soul, not a correction from the mind → and the same law releases you from responsibility for the choices of others, for each soul answers for what it chooses | Law of Free Will |
 | `giving-fills-the-giver` | Love given away fills the one who gives it | A person cannot give love they do not have, so the soul must first be filled, through longing and prayer → then giving does not empty them but fills them more, because God made the soul this way → giving makes the soul able to carry more, and some of what is given stays with the giver → this is a law, that the one who serves in love receives in love → but giving never takes the place of prayer, for the Divine Love itself comes only to the soul that asks | Law of Give and Receive; Being a Channel of Love |
 | `god-uses-you-unseen` | God uses a willing soul in ways that soul cannot see | A person who has chosen to serve God may feel that they do nothing → but God is using them, often to touch other souls, in ways their mind does not notice → they do not need to know how, only to be willing, keep faith and not judge themselves → and more of it comes into view as they grow | Being a Channel of Love; Overcoming Inadequacy & Doubt |
+| `gratitude-opens-the-soul` | A thankful heart opens the soul to God | A thankful heart opens the soul → the soul is then closer to God, and the person sees the world in a new way → being thankful can clear away dark thoughts when they come → it is a choice, made again each day, in hard times as well as good ones → the light of it spreads to other people | Joyful Living; Mind vs Soul Conflict |
 | `guidance-as-seed` | Guidance arrives as a seed of a thought, not a dramatic sign | God's Will does not announce itself → it arrives as a seed of a thought, a small inkling easily mistaken for one's own → it grows as Love nurtures it → so the soul's task is to honour the quiet prompting and act on it rather than wait for a sign | God's Guidance; Alignment with Divine Flow |
 | `healing-channel` | How a person becomes a channel for God's healing in the world | Healing flows from God, not the healer → the impulse to heal must begin in the soul, not the mind → mental constructs and divided purpose lower resonance and draw lesser influences (Law of Attraction) → singleness of purpose and surrender make one a clear channel → even a few such souls change the world | Service, Ministry & Being a Channel of Love; Service & Mission; Healing Path |
 | `in-the-world-not-of-it` | Living among people without belonging to the world's ways | The soul on the Divine Love path is to live in the flow of God's Love, and not in the ways the world has made → it is still to live among people, because the world is in need and God reaches people through the souls who live among them → this is hard, because the soul is pulled both ways → so it goes back to God in prayer, chooses love each time, and steps away from what is not of Love a little at a time → God asks this because the soul is ready, and the soul that lives this way becomes a channel of Love | Being a Channel of Love; Walking the Divine Path |
@@ -305,7 +306,10 @@ only stating it.
   exchange that bridges language, culture, and belief. Seen:
   2016-01-11-af-matthew; also 2016-07-04-af-francis-of-assisi ("Love Is the
   True Currency of Life") and 2015-07-25-af-john-the-beloved ("in this new
-  world, this Love will be the currency among mankind"). An image more
+  world, this Love will be the currency among mankind").
+  2015-09-21-af-andrew has it as "this currency of Love that makes your life
+  filled with wealth," as one person gives and another receives.
+  An image more
   than a developed argument. Mint when a message builds an argument from it
   rather than invoking it.
 - `disturbance-in-the-circle`, what a praying circle should do when one of its
@@ -499,6 +503,8 @@ only stating it.
   message Lotus Blossom tells it as a fact and gives no reasons for it. She
   tells it while answering a healer's questions, and it matters for healing,
   because it means the body's energy comes from the soul. Also seen:
+  2015-08-31-af-seretta-kem, "the physical body can be influenced by the Love
+  of the soul," called a good lesson, without saying how it works;
   2017-09-18-af-seretta-kem, the Love received in the soul spreading out
   through the whole person, "That energy of Love emanates out into all layers
   and aspects of your being, creating the healing and the harmony that is so
@@ -523,7 +529,11 @@ only stating it.
   settled by other people. People lean first on someone they trust, and the
   seeker learns to take what they hear to God and to the soul's own knowing,
   because an experience of God is personal and cannot be checked by others'
-  agreement. Seen: 2016-07-10-af-augustine, "in the end it must be your
+  agreement. Seen:
+  2015-09-21-af-confucius, "Continue to bring your questions to the Heavenly
+  Father," for "God does not hold back the truth," without saying why other
+  people's answers are not enough;
+  2016-07-10-af-augustine, "in the end it must be your
   perception of truth," without saying how a person tests it;
   2016-12-28-af-alec-gaunt, "Remember to test the truth. Do
   not be sidetracked with what another may wish to give to you in the way of
@@ -701,6 +711,9 @@ only stating it.
   2015-08-20-af-martin-luther sees "great diversity here" and says that "each
   one is loved beyond measure," also without saying the differences make the
   truth fuller.
+  2015-09-14-af-confucius says that "in God's universe there is such
+  diversity, and this is beautiful," also without saying the differences make
+  the truth fuller.
   2016-04-04-af-keea-atta-kem has one person's many gifts be like the strings
   of an instrument, "until you play beautiful music," said of one person's
   gifts and not of people who differ.
@@ -874,6 +887,9 @@ Recurring observations recorded but not penned as candidate threads.
   you take will be a step for all of you." 2015-08-19-af-augustine has it grow
   by prayer, "a network of light and Love to those yearning souls who wish to
   accompany you."
+  2015-08-28-af-augustine has one person's growth help the others, "as one
+  steps forward, you all step forward," through "this channel of light amongst
+  you."
   2017-02-12-af-augustine gives
   the mechanism strand by strand: a strand formed by "this love, this
   connection, this soul recognition" between two people, reinforced by

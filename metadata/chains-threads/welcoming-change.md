@@ -7,9 +7,13 @@
   universe," and what hurts is pushing against it, "For when you resist, then
   comes the pain." Closeness to God gives "the strength, the stability to
   weather any change in this world."
-  Elaboration. 2015-09-07-af-augustine: Augustine names fear as what pushes
+  Elaborations. 2015-09-07-af-augustine: Augustine names fear as what pushes
   back, "through your inner fear you may resist this change." He says that
   peace comes with time, when "the skies will clear and the sun will shine."
+  2015-09-07-af-confucius: Confucius says what to do while a change settles.
+  The ground may "not feel firm" because the soul is "opening to new
+  perceptions," so it is "a time to wait and to assimilate what has happened
+  within you," not to make new plans.
   Reframe, presumptive anchor, 2015-05-18-af-isaiah: Isaiah has change be "the
   breath of God," a gift and not a storm to fear.
   Section member, 2015-07-25-af-john-the-beloved: John gives the same picture,

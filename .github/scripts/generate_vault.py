@@ -343,7 +343,8 @@ CHAIN_GROUPS = [
         "armour-of-the-world", "simplicity-of-the-path",
         "affect-as-soul-marker", "love-the-greatest-influence",
         "a-broken-heart-can-open", "love-ends-loneliness",
-        "welcoming-change", "soul-at-work-in-sleep"]),
+        "welcoming-change", "soul-at-work-in-sleep",
+        "gratitude-opens-the-soul"]),
     ("Free will and God's plan", [
         "free-will-and-self-responsibility", "free-will-and-gods-plan",
         "guidance-as-seed", "provision-for-service", "soul-purpose-emergence",

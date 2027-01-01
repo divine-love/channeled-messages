@@ -50,6 +50,8 @@
   His angels will always surround you"; 2015-06-14-af-jesus, "as you pray and
   long, so shall the angels accompany you and pray with you";
   2015-08-17-af-john-the-beloved, "the angels crowd around you";
+  2015-09-21-af-confucius, "as you think of these spiritual things you draw
+  the angels to you";
   2016-10-26-af-augustine, "as you are earnest and pray for this opening of
   Love"; 2016-12-05-af-keea-atta-kem, for those who try, "you will have all
   the support from the angels"; 2016-12-28-af-alec-gaunt, as a person prays,
@@ -135,7 +137,12 @@
   2015-08-20-af-mary, "the angels will uphold you as you make your choice";
   2015-08-22-af-jesus, "I will always be with you"; 2015-08-22-af-mary, "I
   shall continue to be with you as you walk through your life";
-  2015-08-24-af-seretta-kem, "ever by your side"; 2015-09-07-af-augustine, "we
+  2015-08-24-af-seretta-kem, "ever by your side";
+  2015-08-28-af-augustine, "I shall be with you"; 2015-08-28-af-jesus, "I
+  stand with you"; 2015-08-31-af-mary, a reason for the care, "The channels of
+  Love in this world are few and are tended to with great care and attention";
+  2015-08-31-af-seretta-kem, "always by your side";
+  2015-09-07-af-augustine, "we
   will walk with you, for we too have taken this road and know it well";
   2016-01-04-af-confucius, "aware that you are surrounded by the angels";
   2016-04-27-af-alec-gaunt, "I am with you and will be with you through any
@@ -255,7 +262,9 @@
   Witnesses, a joy to those who give it. 2015-08-15-af-confucius, "it is my
   gift from God to have my charges upon the world"; 2015-08-15-af-mary, "Such
   a joy for me to have this gift to be with you"; 2015-08-17-af-seretta-kem,
-  "it is our blessing to do so"; 2017-10-29-af-lotus-blossom, "I receive such
+  "it is our blessing to do so";
+  2015-09-21-af-andrew, "It is my gift from God to be with you";
+  2017-10-29-af-lotus-blossom, "I receive such
   joy observing and assisting you."
   Fences. Against `free-will-and-self-responsibility`: that thread is why help
   waits to be asked for; this one is who comes, and what they do. Against

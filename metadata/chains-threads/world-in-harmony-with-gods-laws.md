@@ -51,6 +51,9 @@
   2015-08-22-af-augustine-2, what God wants for the world, "a place that
   nurtures and sustains all life"; 2015-08-22-af-mary, the world the children
   will make when they are grown, "based on love and respect";
+  2015-08-31-af-seretta-kem, what the change is for, "so that all will survive
+  in harmony"; 2015-09-14-af-confucius, "to bring all the children of the
+  world together in Love and harmony";
   2017-09-26-af-augustine, the world out of harmony because people
   choose it, and God letting them choose, "Yet God continues to allow humanity
   to choose their fate, to choose the conditions of their lives," for "He

@@ -84,7 +84,10 @@
   not the only channel in this room";
   2015-08-20-af-james-padgett, his own doubt as the receiving
   instrument, "It took me some years to believe that what was being written
-  was true"; 2016-03-31-af-judas, why the truth cannot be demonstrated;
+  was true";
+  2015-08-31-af-seretta-kem, pain in the medium's body not stopping the
+  message, "we are still able to communicate";
+  2016-03-31-af-judas, why the truth cannot be demonstrated;
   2016-04-12-af-keea-atta-kem, the rapport-and-influence claim;
   2016-08-31-af-martin-luther, flagged promotion watch;
   2016-10-16-af-augustine, the every-soul avenue and the modes it uses;
