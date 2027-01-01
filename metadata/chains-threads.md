@@ -214,6 +214,7 @@ message_ids already carry the dates.
 | `knowing-your-own-soul` | The soul is the part of yourself you know least, and coming to know it is the route to God | Mankind reveres and nurtures the mind and neglects the soul → so the soul lies cloistered, and the mind's own account of who you are is distorted → the path you forge to your own soul is the same path you forge to God → and this self-knowledge is prior to prayer, service and any effort to change the world → so knowing your soul and knowing God are one movement, not two | Soul's True Nature; Knowing God |
 | `lattice-of-light` | Love and prayer join people in a net of light around the world | Love between two people makes a strand of light between them → prayer and keeping in touch make the strand stronger → God joins the strands into one great net → blessings travel along it, so when one person grows, all are helped → most of it goes on unseen → in time it will go around the world and help to change it | Lattice of Light & Global Prayer Network; Supporting One Another |
 | `laughter-opens-the-soul` | Laughter and joy open a person to God | People hold themselves tight with worry and hurry → laughter and joy loosen them → then light and God's Love can come in, and wisdom too → worries look smaller, and a person can laugh at their own foolish thoughts → so a person need not always be serious to be close to God | Joyful Living; Beauty & Spiritual Joy |
+| `love-embraces-differences` | Love can meet across every difference | God made people different, in their faith, their culture, their thoughts and their gifts → these differences belong to the mind, and every soul longs for God → so God can work through people who see Him in other ways → do not try to change what another person thinks, but love them, and let them be seen and heard → then the walls come down, and each one brings something the others do not have → joined in love, they make truth more beautiful, and the world can come to peace | Unity in Diversity; Interfaith & Universal Truth |
 | `love-ends-loneliness` | God's Love ends a soul's loneliness | A soul without the Love feels alone, and in its longing it can turn to God → the Love comes in and the soul begins to know that God is present → once it knows this, it cannot feel alone, whatever company it has → and it can carry the Love to others who feel alone | Emotional Struggles; Knowing God |
 | `love-in-everyday-work` | Any work done in love can carry God's Love | It is the Love in the soul that makes a person a channel, and not their job, their skill or their title → so anyone can be one, and any work will do, from digging a garden to speaking to many → the love a person puts into a task blesses the task and the people it is for → so a person need not wait for something grander, or plan what God will do → they bring love to what is in front of them, and God does the rest | Being a Channel of Love; Humility |
 | `love-the-greatest-influence` | Once received, the Divine Love becomes the greatest influence on a life | Many influences bear on a person: the planets, the Earth, the cycles of creation, other people's thoughts, parents, experience and spirit → once the soul opens to the Divine Love, it becomes the greatest of them, because its power comes above the natural laws and cycles that govern the rest → outside conditions are changed or neutralized by the light within, and touch the soul less and less as it grows → in the end the soul can be freed from the lower laws altogether, as Jesus was | Laws of Creation; Law of Compensation |
@@ -273,16 +274,6 @@ only stating it.
   2016-04-04-af-keea-atta-kem, where the colours are a soul's gifts shown
   through the prism of Divine Love, not healing energies. Mint when another
   message describes the healing colours and what they do.
-- `currency-of-love`, love as the true currency between souls, the medium of
-  exchange that bridges language, culture, and belief. Seen:
-  2016-01-11-af-matthew; also 2016-07-04-af-francis-of-assisi ("Love Is the
-  True Currency of Life") and 2015-07-25-af-john-the-beloved ("in this new
-  world, this Love will be the currency among mankind").
-  2015-09-21-af-andrew has it as "this currency of Love that makes your life
-  filled with wealth," as one person gives and another receives.
-  An image more
-  than a developed argument. Mint when a message builds an argument from it
-  rather than invoking it.
 - `disturbance-in-the-circle`, what a praying circle should do when one of its
   own members is the disturbance, as distinct from what it does about the
   world outside it. Seen: 2016-09-03-af-mary, which prescribes a whole
@@ -371,6 +362,9 @@ only stating it.
   join the human condition and turn away?"
   2015-06-29-af-alec-gaunt says "There are two choices for humanity," without
   saying what the two are, so it is not the minting case.
+  2015-12-01-af-augustine says that there is "no other way," unless "you
+  choose to be swept away in the human condition," without setting the two
+  side by side as the choice each soul must make.
   2016-07-10-af-augustine comes
   close to these words, "Do they serve God or do they serve the great power
   that humanity has accumulated," but as one question, and he goes on to two
@@ -572,6 +566,8 @@ only stating it.
   2015-07-20-af-confucius, "all that is required of you,
   my beloveds, is to love your Heavenly Father and go to Him for your
   sustenance," without showing why it is enough;
+  2016-01-09-af-faith-nyquist, "it is only a commitment and a reaching to
+  God," without saying why it is enough;
   2016-11-27-af-confucius, "All that we require of you is for
   you to come together in harmony and prayer"; 2016-11-27-af-james-reid-2,
   through a different spirit, "What is required of you is that faith that you
@@ -658,82 +654,6 @@ only stating it.
   coming together to salvage and reclaim humanity".
   Mint when a message develops the two-currents framing rather than restating
   it.
-- `unique-in-harmony`, souls keep their distinctness when they come to the
-  Love, whether they differ in tradition or in person, and the differences
-  joined in harmony make the truth fuller rather than divide it, so every
-  seeker is to be accepted. Seen:
-  2015-03-27-af-confucius calls a gathering of "many different types of
-  diversities and perspectives" one family and asks it to find what it shares,
-  "it is for you to discover your commonalities of understanding," without
-  saying the differences make the truth fuller.
-  2015-05-19-af-andrew calls them "each unique and equally loved, each with
-  gifts which are to be honoured amongst you," also without saying the
-  differences make the truth fuller.
-  2015-07-06-af-augustine has each one carry "many gifts and beauty that is
-  unique to them," also without saying the differences make the truth fuller.
-  2015-08-13-af-confucius says that the Love is given "so that each unique
-  soul will flourish and express that uniqueness in the world," also without
-  saying the differences make the truth fuller.
-  2015-08-15-af-augustine says, "Each of you is so unique," and that the Love
-  they share has the power "to melt away all differences," also without saying
-  the differences make the truth fuller.
-  2015-08-20-af-martin-luther sees "great diversity here" and says that "each
-  one is loved beyond measure," also without saying the differences make the
-  truth fuller.
-  2015-09-14-af-confucius says that "in God's universe there is such
-  diversity, and this is beautiful," also without saying the differences make
-  the truth fuller.
-  2015-10-19-af-john-the-beloved says that "every soul is unique in their
-  gifts and perceptions and understanding of God, and you must honour this,"
-  also without saying the differences make the truth fuller.
-  2015-11-28-af-alec-gaunt asks people to see every soul "in their beauty and
-  their uniqueness," also without saying the differences make the truth
-  fuller.
-  2016-04-04-af-keea-atta-kem has one person's many gifts be like the strings
-  of an instrument, "until you play beautiful music," said of one person's
-  gifts and not of people who differ.
-  2017-05-13-af-yogananda, the differences as God's design, "This is how God
-  created us all, is it not, with these differences? When we bring them
-  together, we create truth, beautiful truth." 2017-08-16-af-confucius calls
-  the differences "superficial" and still asks that they be loved,
-  "appreciate the differences, appreciate the variety of life." 2018-08-01-af-andrew develops
-  it from the Celestial Heavens, where those who led "various religions in the
-  world have come to the highest truth of God's Love" and their trappings are
-  "both inconsequential as well as beautiful adornments of the spirit," each
-  soul "like a magnificent flower in God's garden, unique and beautiful."
-  2017-09-17-af-helen-padgett has the Love keep each person their own, "Does
-  this change the personality? No, my beloveds, this enhances the experience
-  of each individual," and asks that differences be honoured, without saying
-  they make the truth fuller. 2017-09-19-af-samuel gives a reason for the
-  openness, being sure of God, "you are beginning to accept and to be open to
-  those of different faiths, different understandings. Why is this? Because
-  you are secure with God in His Love," also without saying the differences
-  make the truth fuller. 2017-09-27-af-samuel says it of the gifts within one
-  circle, "to acknowledge that each one is unique. This is beautiful," with
-  the gifts joined "in a beautiful Circle of Light, a beautiful expression
-  that makes the circle whole," without saying that the differences make the
-  truth fuller. 2017-09-30-af-joshua has the variety of humanity as God's
-  beauty, "in this diversity is such beauty, such an overwhelming amount of
-  creative expression," and calls the differences "superficial" beside the
-  soul, without saying that the differences make the truth fuller.
-  2017-10-04-af-matthew
-  has those who see differently still add to the whole, "they bring a light,
-  they bring a piece of the puzzle," without saying why the differences make
-  the truth fuller. 2017-10-28-af-thomas-aquinas has the angels keep their
-  own views in harmony, "We do not disagree with one another although we may
-  present different perspectives which all may readily perceive," their
-  unique qualities making "the wonderful texture of Heaven," without quite
-  saying that the differences themselves make the truth fuller.
-  2017-11-02-af-seretta-kem has each member on a different path to one
-  place, "a slightly different trajectory and path to come to that one place
-  of unity," and "Each of you is unique," without saying the differences make
-  the truth fuller.
-  Fenced from `divine-love-without-knowing`, which is reception without the
-  mind's understanding; from `judgment-to-love`, which is what to do with the
-  impulse to judge; and from `religious-error`, which is the error a tradition
-  carries: this candidate is what becomes of a soul's differences once the
-  Love is reached. Mint when a message develops why the differences enrich
-  rather than only affirming them.  
 - `unlimited-reception`, the soul's capacity to receive Divine Love is
   unbounded, so reception never completes and at-onement is an endless
   approach rather than a destination. Seen: 2014-10-11-af-confucius ("For the

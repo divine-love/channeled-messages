@@ -36,6 +36,7 @@ questions:
   - "What does it mean for the soul to grow toward at-onement with God?"
 related_messages:
   - 2015-08-14-af-augustine
+  - 2015-12-27-af-augustine
   - 2016-05-16-af-keea-atta-kem
   - 2016-08-25-af-matthew
   - 2016-08-27-af-brother-mandus

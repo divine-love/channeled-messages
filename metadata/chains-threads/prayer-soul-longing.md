@@ -164,6 +164,8 @@
   prayer."
   2015-11-26-af-augustine gives it in a few words, "Prayer is the foundation,
   Love is what flows through all."
+  2016-01-11-af-matthew says what prayers will be to a person, "They will
+  become the anchor of your life."
   2016-09-10-af-andrew states the
   minimum-requirement claim of 2016-09-04-af-john-the-beloved through a
   different spirit, "All it requires is some time, some focus, to come to know

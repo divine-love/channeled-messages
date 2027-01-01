@@ -30,6 +30,8 @@
   2015-11-02-af-seretta-kem, the soul's desire as what draws a person on, "the
   desire of the soul must originate within you, it must pull you into the
   light";
+  2015-11-28-af-mary, a life "filled with wondrous opportunities to serve God"
+  for those who "follow the desire of your soul";
   2016-04-14-af-john-the-beloved, the desire put as intention,
   seeking the highest as "a powerful intention" that "draws the angels to
   you," with the intentions of the soul and of the mind not yet "in

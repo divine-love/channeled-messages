@@ -39,6 +39,7 @@ questions:
   - "How do I know when to speak about my faith and when not to?"
   - "Can people be receiving God's Love without calling it that?"
 related_messages:
+  - 2015-12-27-af-alec-gaunt
   - 2016-11-27-af-augustine
   - 2017-05-13-af-yogananda
   - 2019-01-31-af-augustine
@@ -54,7 +55,7 @@ door: >
   The mind's labels change. What you are actually looking at, in anyone, is a
   soul that is either turning toward God or not.
 collections: ["Service & Mission"]
-last_edited: 2026-12-31
+last_edited: 2027-01-01
 ---
 
 God bless you, my friends, it is good to be with you in this Circle of Light, to pray with you and to see all of your beautiful faces coming together to receive in this way the blessing of God’s Love.

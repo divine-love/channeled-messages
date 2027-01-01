@@ -76,6 +76,8 @@
   2015-11-23-af-jesus, his own life, "born with a purified soul," with "my
   struggles to be heard, to be understood," when "some turned against me and
   curtailed my mission";
+  2015-12-21-af-augustine, why he came, "Jesus came to bring this message of
+  Love";
   2017-03-30-af-jesus corrects the record of the crucifixion in the same way,
   "I did not suffer as greatly as you might imagine... My consciousness was
   with God at the time," with the death called "premature" and the mission

@@ -129,6 +129,11 @@
   "with a soul open and thriving in the touch of God's Love many things can be
   seen"; 2015-11-26-af-augustine, "the Love ignites these beautiful gifts
   within you";
+  2015-11-28-af-mary, the gifts in the soul that are "ignited by the Father's
+  Love"; 2015-12-01-af-augustine, the soul's gifts and faculties "to come
+  forward, to be in ascendency in your consciousness";
+  2015-12-27-af-augustine, what the Love wakes in the soul, "these channels of
+  awareness, opening your eyes, helping you to know what is truth";
   2016-01-04-af-confucius, the faculties waiting to rise into awareness, "the
   mind of your soul, the vision of your soul, the wisdom of your soul and all
   the faculties which lay within bursting to come forth into your

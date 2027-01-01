@@ -117,6 +117,10 @@
   to hurt, "where there is an action there must be a response";
   2015-08-31-af-seretta-kem, "every soul in this world feels the power of this
   change";
+  2015-12-01-af-augustine, the changes as God's healing, "His breath bringing
+  change and healing and light," and hard for "those who resist";
+  2015-12-21-af-augustine, changes outside and inside people at once, "great
+  change in the world, great change within you";
   2016-12-05-af-augustine, the cause and the remedy together,
   humanity having "stressed many places upon this world to the point of
   breaking" and God having "set in motion a change agent that will bring about

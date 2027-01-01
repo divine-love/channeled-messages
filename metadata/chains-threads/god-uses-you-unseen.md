@@ -56,6 +56,9 @@
   levels you serve God, and much of this you are not aware of";
   2015-11-26-af-simon, God "touching many souls without your mind having so
   much as an inkling of what that would be";
+  2016-01-09-af-augustine, small things that do more than people think, "these
+  simple acts may seem a trifle to you," but "Wondrous things will grow from
+  this";
   2016-04-04-af-keea-atta-kem, to a woman who brings people
   together, "you do not see the depth and breadth of this";
   2016-04-14-af-john-the-beloved, through what the circle

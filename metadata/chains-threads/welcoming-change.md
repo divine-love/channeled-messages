@@ -30,7 +30,10 @@
   2015-08-22-af-augustine-2, "embrace it in love knowing that this is God's
   healing for the world";
   2015-12-14-af-faith-nyquist, what to do with what holds back, "give that
-  which holds you back to God"; 2016-09-02-af-confucius, "Do not resist this
+  which holds you back to God";
+  2015-12-27-af-confucius, "Accept the changes that are coming, both within
+  you and around you, and be at peace";
+  2016-09-02-af-confucius, "Do not resist this
   change within you, that which compels you to move forward";
   2017-10-02-af-tahlia, "those who resist the changes that must happen will
   feel a disruption within them."

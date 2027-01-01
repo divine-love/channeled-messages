@@ -40,6 +40,7 @@ questions:
   - "Why does so much about God remain a mystery?"
 related_messages:
   - 2015-11-30-af-augustine
+  - 2016-01-09-af-confucius
   - 2019-01-29-af-augustine
 audio_url: ""
 canonical_url: ""
@@ -54,7 +55,7 @@ door: >
   You cannot see the plan you are already standing inside of. That is not a
   sign it is missing.
 collections: ["Service & Mission"]
-last_edited: 2026-12-28
+last_edited: 2027-01-01
 ---
 
 It is Confucius. I see my little birds have come back to roost. [Return from England, Germany and Serbia] How pleased we are with their efforts. They have completed yet another journey, bringing the light of God’s Love wherever they went and many souls were touched by their efforts and their prayers and their conversations with so many. Each day was a dedication to this work and we are pleased with their efforts.

@@ -12,6 +12,10 @@
   2015-10-19-af-augustine says when the feeling comes: not before the step but
   with it, "you will know as you take each step forward," as "the joy of this,
   the rightness of this, the knowing of this."
+  2016-01-13-af-andrew says that the feeling can show a person whom to help:
+  when "you can feel God's Love coursing through you," then "you are meant to
+  be with whatever individual is placed before you," and "This will be your
+  signal."
   2016-04-12-af-andrew, a talk on joy, says what the feeling
   tells the soul, in the thread's own word, "joy is a marker. It tells you
   that all is right within you, that you are in harmony," with the joy coming

@@ -32,6 +32,11 @@
   Every struggle, every opportunity, every challenge is a blessing bringing
   you to greater light, to deeper joy," a pastoral statement of the claim
   rather than an argument that advances it.
+  Objection removed, that God sends our troubles, anchor:
+  2015-12-30-af-alec-gaunt clears it, "this is not to say that God presents
+  these challenges to you." They come "through the conditions of this world,"
+  and they are a gift because of what people do when they come, "do you not
+  pray more, ask for guidance, seek within yourself the truth."
   Witnesses. 2015-03-27-af-andrew gives the daily-test claim, "Every day
   brings a new test and a new reward and a new opportunity to grow and expand
   in this Love," and "With each test you will let go of your fears and your

@@ -12,7 +12,11 @@
   Elaborations. 2015-11-16-af-confucius says what people add to it: they
   strengthen it when they travel and when they pray for others, and "much of
   this you are not aware of." They will come to know the others, "as God sews
-  each beautiful thread in this wonderful tapestry." 2016-09-10-af-andrew says
+  each beautiful thread in this wonderful tapestry."
+  2015-11-28-af-seretta-kem says who is in it: many circles that the seekers
+  do not know and that believe other things, but "this does not matter," for
+  "They all channel God's Love and Light to the world."
+  2016-09-10-af-andrew says
   what it gives back to the one who joins, "Each time you pray you will
   benefit from this connection that you made this night." 2016-12-21-af-jesus
   says that the blessing of one reaches all, "when you step forward, you all
@@ -40,7 +44,11 @@
   world and bring healing and harmony";
   2015-11-30-af-andrew, a
   place in it for everyone, "all have a place in this beautiful growing
-  network of light"; 2016-03-16-af-jesus, "God will weave a wondrous tapestry
+  network of light";
+  2016-01-09-af-augustine, love between friends reaching out to more people,
+  "the bonds that outgrow from this to others"; 2016-01-13-af-andrew, what
+  people do when they come together in love, "to expand the network of light";
+  2016-03-16-af-jesus, "God will weave a wondrous tapestry
   of light surrounding this world"; 2016-09-01-af-seretta-kem, a circle's
   prayer reaching the people its members love, "you generate a light through
   your prayers that spreads out through this network";

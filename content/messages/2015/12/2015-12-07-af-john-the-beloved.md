@@ -31,24 +31,23 @@ questions:
   - "What are the Living Waters in spiritual teaching?"
   - "How do I take full advantage of a powerful moment of blessing?"
 related_messages:
-  - 2015-08-22-af-john-the-beloved
-  - 2015-10-19-af-john-the-beloved
+  - 2015-11-28-af-jesus
 audio_url: ""
 canonical_url: "https://divinelovesanctuary.com/drink-deep-living-waters/"
 notes: ""
+essential_teachings: []
 language: en
 excerpt: >
-  Drink deep these Living Waters and open yourselves wide, truly feel this Love
-  my beloveds, it is yours, a gift, a blessing, a touch.
+  Drink deep these Living Waters and open yourselves wide, truly feel this
+  Love, my beloveds. It is yours, a gift, a blessing, a touch.
 collections: ["The Saints & Apostles Speak"]
 door: >
-  Drink deep these Living Waters and open yourselves wide. It is yours, a gift,
-  a blessing, a touch.
-last_edited: 2026-12-31
+  You have been taking small sips. The whole river is yours.
+last_edited: 2027-01-01
 ---
 
 I am John.
 
-There is a powerful Presence of God in this room tonight, a blessing given, a blessing that has drawn all of you here to this circle. And many of you are familiar with this condition of Love and some of you have an inkling of its power and beauty. I urge you all to open yourselves to this Love, this powerful touch from God that is given as a great blessing and there are few places in this world where this blessing and this condition can be sustained in this intensity. Beloved souls, take full advantage of what is given. Allow this to touch every cell within your being and fill your soul to overflowing. Drink deep these Living Waters and open yourselves wide, truly feel this Love my beloveds, it is yours, a gift, a blessing, a touch. It is yours from God who created you, who loves you, who carries you in light.
+There is a powerful Presence of God in this room tonight, a blessing given, a blessing that has drawn all of you here to this circle. And many of you are familiar with this condition of Love and some of you have an inkling of its power and beauty. I urge you all to open yourselves to this Love, this powerful touch from God that is given as a great blessing, and there are few places in this world where this blessing and this condition can be sustained in this intensity. Beloved souls, take full advantage of what is given. Allow this to touch every cell within your being and fill your soul to overflowing. Drink deep these Living Waters and open yourselves wide, truly feel this Love, my beloveds. It is yours, a gift, a blessing, a touch. It is yours from God who created you, who loves you, who carries you in light.
 
 And you are deeply blessed. God bless you and I love you.

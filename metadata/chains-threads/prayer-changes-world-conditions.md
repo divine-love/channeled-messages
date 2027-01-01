@@ -93,7 +93,11 @@
   2015-11-25-af-augustine, "the power of prayer along with the power of Love
   can accomplish much in this world";
   2015-11-28-af-faith-nyquist, dual-logged as the `prayer-soul-longing`
-  Foundation; 2015-12-21-af-peter, distance no bar, "just because you reside
+  Foundation;
+  2015-11-28-af-seretta-kem, a circle that prayed with one wish, a "unified
+  intention and loving, beautiful desire," and so drew "a wonderful gift of
+  healing" for the world;
+  2015-12-21-af-peter, distance no bar, "just because you reside
   in one part of your planet does not mean that through your collective
   efforts you may not influence the conditions in anyplace in this world";
   2016-01-04-af-confucius, the circle's task to bring names and places before
@@ -165,6 +169,8 @@
   2015-10-12-af-john-the-beloved asks prayer for loved ones who are in pain,
   "this is important and powerful to send your prayers to the Heavenly
   Father."
+  2015-12-27-af-alec-gaunt says that prayer for people who suffer is answered,
+  "an angel is with those precious souls you are praying for."
   2016-09-03-af-mary aims
   intercession at one named person with protection rather than awakening as
   its object, "ask for the cloak of protection to surround her and those who

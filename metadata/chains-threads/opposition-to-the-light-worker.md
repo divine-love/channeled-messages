@@ -92,6 +92,8 @@
   desires to put out the light," with the way in their own thoughts, "for you
   have invited it in, often unawares".
   Witnesses, human hostility not taken in.
+  2015-11-30-af-augustine, hard words that "fall away harmless and impotent"
+  from a person who knows who they are;
   2016-12-10-af-james, people who do not understand met with no reaction,
   "Some will be puzzled by your motivations and actions but pay them no heed";
   2017-07-12-af-seretta-kem, derision "reflecting their own state of being,"

@@ -81,6 +81,8 @@
   speaker reports the transit out of Hell as accomplished, but it argues
   neither. Weigh at build whether the spine should be rewritten to match what
   the messages say.
+  2018-08-01-af-andrew, "Every soul who longs in this way will find their way,
+  whatever route they take."
   Fences. Against `two-paths`: that thread is about which road a soul takes;
   this one is about whether any soul is excluded from arriving at all. Against
   `soul-expiation`: that thread is the cleansing itself; this one is

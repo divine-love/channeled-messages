@@ -167,6 +167,12 @@
   looks hopeless; 2015-11-26-af-augustine, "all events will unfold, all
   knowledge and gifts will be given within the flow of God's Love";
   2015-11-26-af-simon, "Do not worry about what God has planned for you";
+  2015-11-30-af-augustine, "you play a part in the plan for the salvation of
+  mankind"; 2015-12-07-af-augustine, "be open to what God has to give you and
+  allow God to work through you";
+  2015-12-30-af-alec-gaunt, "you will see more clearly the Father's Will for
+  you"; 2016-01-09-af-confucius, "to know God's Will and to be in alignment
+  with His gracious Will";
   2016-04-12-af-moses, the plan needing people who need not
   understand it; 2016-09-05-af-andrew, the willing soul as the means;
   2016-10-15-af-confucius, "though within your minds you do not see the

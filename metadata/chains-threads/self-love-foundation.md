@@ -79,6 +79,10 @@
   towards yourselves. Let this go";
   2015-11-26-af-simon, "you need not worry and fret and feel that you are
   unworthy";
+  2015-11-28-af-mary, "how very beautiful you are. Acknowledge this within
+  yourself"; 2015-11-30-af-goldie, "knowing yourselves as the beautiful souls
+  that you are"; 2015-11-30-af-mary, "acknowledge the beauty within
+  yourselves";
   2016-03-11-af-luke, "You
   must have compassion for yourselves and know that you are not to blame for
   your condition. You are in a way a victim of these conditions";

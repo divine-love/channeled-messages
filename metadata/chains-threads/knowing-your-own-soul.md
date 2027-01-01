@@ -113,6 +113,11 @@
   dawning of your true selves to yourselves";
   2015-09-30-af-alec-gaunt, God's Will known "by going within you to know your
   souls";
+  2015-11-30-af-augustine, knowing yourself and being with God as one, "that
+  deep place where you and God are with one another in Holy Communion";
+  2015-12-27-af-confucius, God's work bringing out who a person is, "it will
+  bring forth your true natures, your true selves"; 2015-12-30-af-alec-gaunt,
+  the Love showing a person "who you truly are";
   2016-03-14-af-mary, what keeps people from it taken away, "so that each
   individual can truly know themselves";
   2016-03-29-af-james gives the value claim, "To know your souls, to

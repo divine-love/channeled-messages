@@ -69,6 +69,10 @@
   2015-11-28-af-confucius, a prayer to God, "free them from the shackles of
   these earthly conditions"; 2015-11-28-af-jesus, God's Love "carrying you
   above the conditions of this world";
+  2015-11-30-af-goldie, "Do not let the conditions of this world inhibit your
+  joy";
+  2015-12-28-af-keea-atta-kem, God's Love lifting people "above the conditions
+  of this world";
   2016-09-03-af-james, the generating
   side stated actively, humanity as an ongoing contributor rather than an
   inheritor; 2016-11-07-af-andrew;

@@ -47,7 +47,7 @@
   2015-07-21-af-jesus, the world in pain until people choose the light, "the
   balance must be obtained and restored"; 2015-07-25-af-john-the-beloved,
   God's Hand upon the world "in order to bring it back to light, and balance,
-  and goodness";
+  and goodness," where "this Love will be the currency among mankind";
   2015-08-22-af-augustine-2, what God wants for the world, "a place that
   nurtures and sustains all life"; 2015-08-22-af-mary, the world the children
   will make when they are grown, "based on love and respect";
@@ -60,6 +60,10 @@
   2015-11-28-af-alec-gaunt, the world as it is meant to be, when people trust,
   give and share, "how different the world would be if all the peoples of the
   world were able to do this with one another";
+  2015-11-28-af-seretta-kem, why the world suffers, "not living in harmony
+  with God's Laws of Love and Creation";
+  2016-01-13-af-andrew, friends as an example of the "brother and sisterhood
+  that is meant for all people upon this world";
   2017-09-26-af-augustine, the world out of harmony because people
   choose it, and God letting them choose, "Yet God continues to allow humanity
   to choose their fate, to choose the conditions of their lives," for "He
@@ -75,6 +79,9 @@
   2017-10-29-af-james, what people built replaced "with God's Laws of
   Creation," as "a second chance for humanity, to try to bring peace and
   harmony amongst themselves and in this world."
+  2018-09-01-af-augustine, what he hopes for the world, "that harmony may come
+  to this world, peace may come to this world, love may be the currency of
+  this world."
   Fences. Against `earth-changes`: that thread is the Earth's own changes and
   what they are for; this one is who the world answers to. Against
   `two-currents-cosmology` (holding pen): that candidate is the contest

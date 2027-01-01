@@ -52,6 +52,8 @@
   2015-09-21-af-andrew has eyes shut to keep from being hurt, "You have
   securely shut them for many years out of fear and protection of yourselves,"
   and now slowly opening.
+  2015-12-01-af-augustine says what to put on instead, "You must don your
+  cloak of light and wisdom."
   2016-07-10-af-augustine has the longing for God come out where
   the armour cracks, "an opening, a crack in the armour where the fears fall
   away."

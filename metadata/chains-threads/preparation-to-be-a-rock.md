@@ -18,6 +18,11 @@
   2015-05-27-af-confucius says who the readying is for, the many who are
   coming, "you must be prepared to embrace them fully, without judgment,
   without fear," with the work done inside, on "that which is within you";
+  2015-12-01-af-augustine says that no one else can get a soul ready: the
+  angels can encourage, "but we cannot do this for you," so "Each individual
+  must take on this responsibility to be prepared," and not only now and then,
+  for the changes "will come rapidly and powerfully in this world and you must
+  be ready";
   2016-05-12-af-alec-gaunt gives the readying a purpose the
   Foundation does not state, readiness to be sent, "pick up at a moment's
   notice and be guided to a place, a person, an opportunity," with "even
@@ -126,11 +131,18 @@
   yet powerful ways to help you along your path and the work that awaits you";
   2015-11-09-af-francis-of-assisi, the people whose souls can see, who "will
   guide many into the light" when the changes come;
+  2015-11-28-af-seretta-kem, "we have been preparing you for this very task
+  for many decades"; 2015-11-30-af-augustine, "you have been nurtured and
+  protected and taught and blessed and readied for this";
   2015-12-14-af-faith-nyquist, the shift within as the getting ready, "this is
   what you are being prepared for";
   2015-12-21-af-peter, the readying and the rock in a few sentences,
   "You will become important anchors in this world for God to utilize, to
   bring stability";
+  2015-12-27-af-confucius, strength given before it is needed, "the time fast
+  approaches when you will need this strength, this inner peace";
+  2015-12-30-af-alec-gaunt, "prepare yourselves for what is to come, for God
+  will need you more than ever";
   2016-03-16-af-jesus, the readying named and given its content, "This is
   preparation for what is to come and we need for you, my beloveds, to be
   strong and clear, unfettered by error and the human condition";

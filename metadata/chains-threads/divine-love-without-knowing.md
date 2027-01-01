@@ -57,6 +57,9 @@
   it, "a deep longing but know not for what";
   2015-11-25-af-white-cloud, people "who know not what it is they yearn for or
   how to receive this precious touch";
+  2016-01-11-af-matthew, people "who have God's Love within them, although
+  their perceptions of truth, their language, understanding, may be somewhat
+  different from your own";
   2016-10-29-af-andrew separates being embraced from knowing it,
   the embrace "always present, always there," while "to be embraced by God in
   a conscious way is to know your own soul," so knowing changes the experience
@@ -80,6 +83,8 @@
   2017-08-16-af-confucius, nothing the mind holds being required, "There is
   no need for belief of the mind. There is no need for knowledge of books.
   There is no need for ritual."
+  2018-08-01-af-andrew, the soul finding God whatever the mind believes, "It
+  is their souls that will bring them to the truth in time."
   Fences. Against `mind-vs-soul`: that thread asks which faculty perceives
   truth; this one asks whether the soul can receive while the mind does not
   understand. The Foundation serves both. Against `redemption-universal`: that

@@ -41,6 +41,7 @@ questions:
   - "How does one candle of truth light another until the whole world is alight?"
 related_messages:
   - 2015-09-14-af-confucius
+  - 2015-11-28-af-seretta-kem
   - 2016-05-25-af-alec-gaunt
   - 2017-08-16-af-confucius
   - 2018-08-01-af-andrew
@@ -58,7 +59,7 @@ excerpt: >
 collections: ["Letters from History"]
 door: >
   When different souls bring their truth together, they create something more beautiful than any one of them could alone.
-last_edited: 2026-12-31
+last_edited: 2027-01-01
 ---
 
 Friends, I am indeed Yogananda and I thank you for coming to my sanctuary, for being in this place and adding your prayers to this beautiful garden. You see, light is everywhere, beloveds, light is everywhere.

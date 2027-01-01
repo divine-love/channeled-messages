@@ -69,6 +69,10 @@
   gifts: to use them "does not mean that you lack humility," but "if you hide
   away," then "you inhibit your own growth," and others miss the good your
   gifts would bring.
+  2015-11-30-af-augustine clears the fear of what God may ask, "How will this
+  change my life?" God's purpose will not hurt a person, "There will not be
+  hurt and pain and devastation within your life, but joy and recognition and
+  peace."
   2017-08-10-af-lotus-blossom answers the fear of having
   no calling, "when you feel you lack a vocation, please remember that you
   are working on many different levels in this world," and the worry of not
@@ -132,6 +136,10 @@
   2015-12-14-af-augustine, "each soul is imbued with a great
   purpose which is reflected by the many gifts which God has given you," known
   through the soul enlivened by the Love;
+  2015-12-27-af-alec-gaunt, "you will find your place within this flow," and
+  it will feel "like you have always belonged there";
+  2016-01-09-af-confucius, "you will fulfil your purpose, each one unique in
+  this world";
   2016-04-04-af-keea-atta-kem, gifts coming into use, "You step more fully
   within your purpose";
   2016-09-03-af-james has knowing what

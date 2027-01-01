@@ -183,11 +183,21 @@
   2015-11-28-af-alec-gaunt, "to share with one another in loving ways";
   2015-11-28-af-jesus, a circle as "this oasis of light," where people meet
   "so that you may truly feel His Touch together";
+  2015-11-28-af-seretta-kem, a circle as a place "where you may safely open
+  yourselves to one another"; 2015-12-07-af-andrew, "God drawing you
+  together," and "bonding you one to another in powerful and wondrous ways";
+  2015-12-07-af-john-the-beloved, what brings people to a circle, "a blessing
+  that has drawn all of you here to this circle";
   2015-12-14-af-faith-nyquist, "being
   together in prayer, can bring such comfort and peace, joy and fellowship";
+  2015-12-28-af-keea-atta-kem, "you need one another, you need to be in
+  harmony with one another";
   2016-01-04-af-confucius, the circle's wish to grow kept under its purpose,
   "do not neglect the very foundation of why you are there, my beloveds. You
   are not here to please others, you are here to please God";
+  2016-01-09-af-augustine, what people have made together, "a great, wondrous
+  bond of Love between you"; 2016-01-13-af-andrew, "It is the love within your
+  souls that breaks down all barriers";
   2016-03-12-af-james, people who "work together because you love one
   another";
   2016-03-16-af-jesus gives what binds a circle as shared longing

@@ -40,7 +40,6 @@ related_messages:
   - 2015-07-25-af-andrew
   - 2015-08-22-af-john-the-beloved
   - 2015-10-19-af-john-the-beloved
-  - 2015-12-07-af-john-the-beloved
   - 2016-04-14-af-john-the-beloved
 audio_url: ""
 canonical_url: "https://divinelovesanctuary.com/talk-on-service-to-god-2/"
@@ -56,7 +55,7 @@ collections: ["Service & Mission", "The Saints & Apostles Speak"]
 door: >
   You and God are bonded for all eternity and you shall continue to serve Him in
   ever greater ways.
-last_edited: 2026-12-31
+last_edited: 2027-01-01
 ---
 
 God bless you, beloved souls, it is John, John the Beloved, and I come to encourage you to serve God, to serve God with each day, to be His instruments and channels of Love with each day that passes. And service comes in many ways and many forms. God uses you in ways that you do not even know, but your soul knows. Your soul which resonates with the touch of God's Love and that deep connection that you have with your Heavenly Father makes many things possible, my beloveds, makes many things possible.

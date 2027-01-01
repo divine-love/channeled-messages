@@ -116,6 +116,8 @@
   2015-10-19-af-jesus, 2015-10-19-af-john-the-beloved,
   2015-10-26-af-faith-nyquist, 2015-11-02-af-seretta-kem,
   2015-11-16-af-alec-gaunt, 2015-11-25-af-white-cloud,
+  2015-11-28-af-mary, 2015-11-30-af-mary, 2015-12-01-af-augustine,
+  2015-12-07-af-augustine,
   2016-03-31-af-judas,
   2016-04-04-af-keea-atta-kem, 2016-04-12-af-moses,
   2016-08-17-af-james-padgett, 2016-09-06-af-joseph,

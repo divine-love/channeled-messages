@@ -83,6 +83,10 @@
   as you never have been before";
   2015-07-21-af-augustine has the door a person has "held shut" and the fear
   behind it, "Release your grasp, my beloveds. Let go of your fears";
+  2015-12-07-af-john-the-beloved, people asked not to hold back, "open
+  yourselves wide," and "fill your soul to overflowing";
+  2015-12-28-af-keea-atta-kem, people asked to come all the way in, "Do not
+  stand at the threshold. Come in";
   2016-05-02-af-andrew names the holding back
   without diagnosing the fear, "Do not hold back from God, but open yourself
   completely to His Touch," the fear that 2016-08-15-af-alec-gaunt diagnoses;

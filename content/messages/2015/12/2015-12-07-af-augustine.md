@@ -19,6 +19,7 @@ primary_subjects: "Discipleship"
 secondary_subjects:
   - "Confidence in the Path"
   - "Walking the Divine Path"
+  - "Being a Channel of Love"
 people: []
 spirits: []
 keywords: ["light", "darkened world", "channel of Love", "boldness", "God's child", "prayer", "change", "peace", "service", "carry the light"]
@@ -30,12 +31,11 @@ questions:
   - "What does it mean to be a channel of Love for others?"
   - "How can one soul make a difference in a darkened world?"
   - "How do I bring light and peace to those I encounter?"
-related_messages:
-  - 2015-09-27-af-augustine
-  - 2015-08-03-af-augustine
+related_messages: []
 audio_url: ""
 canonical_url: "https://divinelovesanctuary.com/carry-this-light-into-the-darkened-world/"
 notes: ""
+essential_teachings: []
 language: en
 excerpt: >
   Do not hide it, do not forget it, but carry it held high with Love, with the
@@ -43,12 +43,12 @@ excerpt: >
   Light and Love.
 collections: ["The Saints & Apostles Speak"]
 door: >
-  Carry it held high with Love and with the sure knowledge that God has touched your souls
-last_edited: 2026-12-31
+  You were given a light tonight. Please do not leave it by the door.
+last_edited: 2027-01-01
 ---
 
-May God's peace be with you, my beloveds, and may you carry the light that you have received this night into the darkened world, for each of you has prayed for this to bring light to this darkened world and each of you, in your own way, may do so as God's channel of Love as you carry this light within you. Do not hide it, do not forget it, but carry it held high with Love, with the sure knowledge that God has touched your souls deeply with His mighty Hand and Light and Love. And you must carry this high and walk boldly in the world acknowledging that you are a true child of the Heavenly Father and you are loved and a beautiful creation of God.
+May God's peace be with you, my beloveds, and may you carry the light that you have received this night into the darkened world, for each of you has prayed for this to bring light to this darkened world and each of you, in your own way, may do so as God's channel of Love as you carry this light within you. Do not hide it, do not forget it, but carry it held high with Love, with the sure knowledge that God has touched your souls deeply with His mighty Hand and Light and Love. And you must carry this high and walk boldly in the world, acknowledging that you are a true child of the Heavenly Father and you are loved and a beautiful creation of God.
 
 Beloved souls, be with God each day, send your prayers forth, be open to what God has to give you and allow God to work through you, for how else will the world be changed but by each soul willing to enact that change that is present within them and to bring this into their world, their consciousness, their being. And to all those whom they may encounter in the world bring this Love, bring this light, bring this peace.
 
-Beloveds, you will carry this and it will bring change in the world. God bless you, beloved souls, walk in peace. Bring the Love. God bless you, Augustine loves you dearly.
+Beloveds, you will carry this and it will bring change in the world. God bless you, beloved souls. Walk in peace. Bring the Love. God bless you. Augustine loves you dearly.

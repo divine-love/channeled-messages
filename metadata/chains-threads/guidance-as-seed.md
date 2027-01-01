@@ -58,6 +58,11 @@
   within that prayer, but within your lives the answers will come."
   2015-10-19-af-augustine has guidance given to be used, "now it is time to
   act upon this guidance."
+  2015-12-01-af-augustine has God's guidance be something quiet, "His soft
+  voice within you."
+  2016-01-09-af-confucius says that everyone can hear God, "each of you are
+  capable of receiving that guidance," and asks them "to act upon the guidance
+  which God gives each one."
   2016-09-02-af-confucius carries the instruction to act, "Listen
   to the desire of your soul. Listen to that truth that beats within you, each
   one of you, and be compelled to act upon that which is within you," in a

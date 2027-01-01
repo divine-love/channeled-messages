@@ -7,7 +7,12 @@
   conditions of this Earth alone," so "God provides His gifts of angels." One
   spirit after another comes, each with a kind of help to give, and it goes on
   "as long as your souls desire to walk this path."
-  Elaborations. 2016-05-30-af-augustine says why prayer brings the angels: it
+  Elaborations.
+  2015-11-28-af-mary says that it is not only prayer that brings them: the
+  angels come to "everything done in Love, every effort made in Love," by a
+  law that is "drawn from your soul desires," and in time people will know
+  them "in a very real way."
+  2016-05-30-af-augustine says why prayer brings the angels: it
   is a law at work, "a law is enacted by these prayers," and the longing for
   God's Love is what draws them, with "this light that pushes back the
   darkness." 2017-08-09-af-confucius says that much of the help is never
@@ -56,6 +61,9 @@
   2015-08-17-af-john-the-beloved, "the angels crowd around you";
   2015-09-21-af-confucius, "as you think of these spiritual things you draw
   the angels to you";
+  2015-11-30-af-mary, she comes because of the light in them, "the light that
+  shines within you draws me to you," and walks with them "as your sister, as
+  your guardian angel, as your loving helper";
   2016-10-26-af-augustine, "as you are earnest and pray for this opening of
   Love"; 2016-12-05-af-keea-atta-kem, for those who try, "you will have all
   the support from the angels"; 2016-12-28-af-alec-gaunt, as a person prays,
@@ -177,7 +185,28 @@
   2015-11-26-af-simon, "And we who love you walk with you";
   2015-11-28-af-alec-gaunt, "there are many who support you and work with you
   and work through you";
+  2015-11-28-af-seretta-kem, "we in spirit will walk with you every step,
+  every breath, every moment"; 2015-11-30-af-augustine, "we will never leave
+  you, my beloveds, and we have never left you"; 2015-11-30-af-goldie,
+  "Beloveds, we join you in joy, we join you in light, and we join you in
+  Love"; 2015-11-30-af-jesus, "you walk in this light surrounded by God's
+  angels and lit by God's Love"; 2015-12-01-af-augustine, "And we will be with
+  you, always, and guide you through, as will God";
+  2015-12-21-af-augustine, "the angels will be with you as you continue to
+  reach out to many";
+  2015-12-27-af-alec-gaunt,
+  "your friend Alec is with you very often";
+  2015-12-27-af-augustine, "Your teacher Augustine is with you, is with you";
+  2015-12-27-af-confucius, a dying person not left alone, "I have been with
+  the dear soul and the soul that is transitioning into spirit";
   2016-01-04-af-confucius, "aware that you are surrounded by the angels";
+  2016-01-09-af-augustine, "we will continue to support you in all your
+  efforts to serve God"; 2016-01-09-af-confucius, "We walk with you, beloved
+  souls, always and we shall never leave you"; 2016-01-09-af-faith-nyquist,
+  friends in spirit who "will always be by your side walking with you because
+  we love you"; 2016-01-11-af-matthew, "I am with you in your efforts to be
+  with God"; 2016-01-13-af-andrew, "never to leave, always to support and walk
+  with you with every breath";
   2016-03-12-af-james, "God is with you and so are we";
   2016-04-27-af-alec-gaunt, "I am with you and will be with you through any
   and all changes and events in your lives"; 2016-07-10-af-augustine, "we will

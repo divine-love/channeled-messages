@@ -42,7 +42,11 @@
   that is not heard by the mind";
   2019-02-04-af-jesus, the hierarchy stated as something to be
   taught to others.
-  How the soul knows. 2016-03-27-af-seretta-kem, the wordless truth filtered
+  How the soul knows.
+  2015-12-27-af-augustine, the soul's sight growing clear little by little,
+  "like a newborn whose vision is blurry and indistinct," until "it will come
+  into focus" and a person can tell the soul from the mind;
+  2016-03-27-af-seretta-kem, the wordless truth filtered
   and distorted as it passes into the material mind; 2017-01-04-af-james, a
   truth many-sided "like looking into a crystal," whose facets "the mind
   cannot comprehend" and the soul can, with the mind "merely the tip of the
@@ -201,7 +205,10 @@
   2018-06-18-af-matthew, 2018-10-09-af-seretta-kem.
   Witnesses. The premise: 2015-05-18-af-augustine, the two selves stated
   pastorally. What the mind is: 2015-05-11-af-andrew, the mind's limit as a
-  missing dimension; 2016-07-11-af-confucius, the durability claim;
+  missing dimension;
+  2015-11-28-af-seretta-kem, "the concepts of the mind are varied and in fact
+  are rather inconsequential";
+  2016-07-11-af-confucius, the durability claim;
   2016-08-17-af-james-padgett, the two hungers, "The minds of men hunger for
   the reality that words create but the soul hungers for Love";
   2016-10-16-af-augustine, the provenance of the mind's contents traced to
@@ -252,6 +259,12 @@
   2015-11-23-af-jesus, "Do not allow your minds to prescribe what this is, but
   plumb the depths of your souls"; 2015-11-26-af-simon, what goes wrong when
   the mind makes the plans, "the distorted ideas of the mind";
+  2015-12-27-af-alec-gaunt, what stops love from flowing, "it is your mind
+  that restricts this";
+  2015-12-27-af-confucius, a time when "the mind will no longer doubt but be
+  open to God's Touch"; 2016-01-09-af-faith-nyquist, "without these mindful
+  expectations you will be able to truly listen to God's Will";
+  2016-01-13-af-andrew, "Allow your souls to inform your minds";
   2016-03-30-af-augustine, humility as the wilful side yielding to the soul;
   2016-10-24-af-confucius, the agency axis restated; 2016-12-05-af-augustine,
   the soul taking "ascendency over your mind" and the mind beginning "to

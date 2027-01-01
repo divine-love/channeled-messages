@@ -12,7 +12,12 @@
   person can "laugh at your own illusions and delusions." 2015-11-16-af-goldie
   says what it does to worry, to "thoughts that go around and around": she
   will "help you to see the funny side of life," and with laughter and the
-  love of God "no burden will feel too heavy." 2018-08-28-af-goldie brings it
+  love of God "no burden will feel too heavy."
+  2015-11-30-af-goldie says that joy can be asked for, "Ask God to bring this
+  joy into your hearts," and given away: "Not every soul experiences joy," but
+  "with a touch and a smile and a glint in your eye, you can give a little joy
+  to someone else."
+  2018-08-28-af-goldie brings it
   into the learning itself, "joy makes all learning fun," and says where it
   leads, "joy brings you close to God."
   Witnesses. 2015-07-25-af-goldie, what God wants for His children, "deep joy,

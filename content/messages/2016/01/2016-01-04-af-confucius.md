@@ -42,6 +42,7 @@ related_messages:
   - 2015-08-13-af-confucius
   - 2015-12-14-af-augustine
   - 2015-12-27-af-augustine
+  - 2015-12-27-af-confucius
   - 2018-10-09-af-seretta-kem
   - 2019-03-03-mc-keea-atta-kem
 audio_url: ""

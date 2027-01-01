@@ -120,6 +120,13 @@
   for truth";
   2015-11-23-af-jesus, "And you will journey forth, my beloveds, encompassing
   the world and bringing change as God's channels";
+  2015-11-28-af-seretta-kem, "you will be guided to many places in the world";
+  2015-11-30-af-jesus, "you have answered my call and many doors will begin to
+  open for you"; 2015-12-07-af-augustine, "walk boldly in the world," carrying
+  the light;
+  2016-01-11-af-matthew, "many of you will travel this year";
+  2016-01-13-af-andrew, "God will guide you, my beloveds, to many places in
+  this world";
   2016-08-11-af-alec-gaunt has it materializing in the present tense, "You
   will travel the world to bring these truths to mankind and now you see this
   coming about"; 2016-08-29-af-faith-nyquist asserts commission, release and

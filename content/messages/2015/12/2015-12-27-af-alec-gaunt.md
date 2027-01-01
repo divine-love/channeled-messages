@@ -19,6 +19,7 @@ secondary_subjects:
   - "Mind vs Soul Conflict"
   - "Soul Awakening"
   - "Interfaith & Universal Truth"
+  - "Unity in Diversity"
 people: []
 spirits: []
 keywords: ["non-judgment", "acceptance", "God's instruments", "humility", "fear", "soul expression", "embracing others", "flow of love", "doors opening", "prayer for others"]
@@ -31,7 +32,9 @@ questions:
   - "How do I pray effectively for people I care about who are suffering?"
   - "Why does humility matter so much for being a channel of God's Love?"
   - "How do I know when I have stepped into the flow of God's Will for my life?"
-related_messages: []
+related_messages:
+  - 2015-11-28-af-seretta-kem
+  - 2016-05-25-af-alec-gaunt
 audio_url: ""
 canonical_url: ""
 notes: ""
@@ -42,9 +45,10 @@ excerpt: >
   your mind that restricts this, my beloveds, it is your mind and much of that
   is based in fear and ignorance…
 door: >
-  Fear and wilfulness are the locks. Love is the key. Your soul has always known this.
-collections: []
-last_edited: 2026-12-28
+  God is working through someone you would never have chosen. Go and meet
+  them.
+collections: ["Service & Mission"]
+last_edited: 2027-01-01
 ---
 
 I'm so pleased to see you come together in this way for prayer and I want to assure you that an angel is with those precious souls you are praying for. Indeed, your support of the soul who has suffered much, but has overcome much and has dedicated his life to help others in their suffering, in their struggles and who is in need of your prayers and your support, your love, we will bring blessings to him.
@@ -61,4 +65,4 @@ Carry on, my brothers and sisters, carry that torch of truth and walk boldly int
 
 Beloved souls, pray for this, pray for your friends, pray for yourselves, pray for your families, your loved ones and all those connected to you upon this journey in this world so in need of so much. Pray for it all, but most of all pray for your souls to receive ever greater inflowings of God's Love. For in this lies the key to all that I speak of and the destiny which you are all walking towards in your faith and Love and trust in God's care and guidance.
 
-Beloved souls, your friend Alec is with you very often and I am happy to serve our Heavenly Father in this way, for I love each one of you dearly and all those who are a part of your groups. I love them and I will continue to support you in whatever way that I can as God's channel of Love. God bless you and I love you, God bless you.
+Beloved souls, your friend Alec is with you very often and I am happy to serve our Heavenly Father in this way, for I love each one of you dearly and all those who are a part of your groups. I love them and I will continue to support you in whatever way that I can as God's channel of Love. God bless you and I love you. God bless you.

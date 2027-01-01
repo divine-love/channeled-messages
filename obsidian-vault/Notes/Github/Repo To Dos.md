@@ -1,31 +1,7 @@
 # Messages with no chains log entry
 
-## 2015 (16)
+## 2016 (30)
 
-- 2015-11-28-af-mary | Encouragement to Form Circles of Light
-- 2015-11-28-af-seretta-kem | Healing Merkaba
-- 2015-11-30-af-augustine | Come to Know Your Purpose
-- 2015-11-30-af-goldie | Express Joy in the World
-- 2015-11-30-af-jesus | Consecration of Your Journey to God
-- 2015-11-30-af-mary | A Blessing for the Women of Light
-- 2015-12-01-af-augustine | The Time for Casual Commitment Is Over
-- 2015-12-07-af-andrew | Be Open to God as a Flower Opens to the Sun
-- 2015-12-07-af-augustine | Carry This Light into the Darkened World
-- 2015-12-07-af-john-the-beloved | Drink Deep from the Living Waters
-- 2015-12-21-af-augustine | Be a Channel of Love in a Changing World
-- 2015-12-27-af-alec-gaunt | Allow the Love in Your Souls to Open Many Doors
-- 2015-12-27-af-augustine | Awakening of the Soul Mind
-- 2015-12-27-af-confucius | Awakening of the Soul Mind
-- 2015-12-28-af-keea-atta-kem | The Time Comes for You to Express These Gifts
-- 2015-12-30-af-alec-gaunt | Look Forward to New Opportunities in the Coming Year
-
-## 2016 (35)
-
-- 2016-01-09-af-augustine | You Are Gardeners in God's Beautiful Garden
-- 2016-01-09-af-confucius | Your Beautiful Souls Are Eager
-- 2016-01-09-af-faith-nyquist | The Simple Journey Awaits
-- 2016-01-11-af-matthew | The Year Ahead
-- 2016-01-13-af-andrew | The Path You Walk Together
 - 2016-01-18-af-mary | Mary Will Be with You in Your Prayers
 - 2016-01-25-af-peter | A Sanctuary of Light
 - 2016-01-26-af-john-the-beloved | Do Not Falter Upon Your Path
@@ -57,7 +33,7 @@
 - 2016-08-16-af-james | Express the Potentials of Your Awakening Souls
 - 2016-12-29-af-matthew | Time to Accept a New Way of Being
 
-## 2018 (81)
+## 2018 (80)
 
 - 2018-01-01-af-augustine | Teach Each Soul to Go to God in Prayer
 - 2018-01-09-af-lotus-blossom | Many Gifts for the Circle of Seven
@@ -89,7 +65,6 @@
 - 2018-07-30-mc-augustine | The Awakening Soul
 - 2018-07-31-af-confucius | A Special Blessing Given
 - 2018-07-31-af-jesus | You Are at a Turning Point in Your Service to God
-- 2018-08-01-af-andrew | Every Soul Is Unique and Flowers in the Truth of God's Love
 - 2018-08-05-af-mark | The Choice to Know God Is Yours to Take
 - 2018-08-13-af-confucius | Confucius Blesses Us
 - 2018-08-20-af-augustine | Commentary on Earth Changes
@@ -188,14 +163,13 @@
 Repair these as each message is read or touched, and take a message off the
 list when its links are done.
 
-## Lists out of date order (27)
+## Lists out of date order (26)
 
 The `related_messages` list in each of these files needs sorting, earliest
 date first.
 
 - 2015-03-28-af-jesus
 - 2015-06-15-af-faith-nyquist
-- 2015-12-07-af-augustine
 - 2015-12-14-af-faith-nyquist
 - 2016-03-10-af-augustine
 - 2018-01-01-af-augustine
@@ -221,7 +195,7 @@ date first.
 - 2019-02-05-af-keea-atta-kem
 - 2019-02-12-af-osho-bhagwan
 
-## Links that go one way only (325)
+## Links that go one way only (307)
 
 Each line names a message, then the messages that link to it and get no link
 back. For each link, decide whether the two messages truly share a subject. If
@@ -250,12 +224,10 @@ setting or general encouragement, take the link out of the other message.
 - 2015-05-18-af-augustine-2 | linked from: 2018-09-12-af-augustine
 - 2015-05-18-af-isaiah | linked from: 2018-08-29-af-isaiah
 - 2015-05-27-af-confucius | linked from: 2015-05-03-af-confucius, 2018-07-18-af-confucius
-- 2015-05-27-af-goldie | linked from: 2015-11-30-af-goldie
 - 2015-06-08-af-joseph | linked from: 2016-05-02-af-andrew, 2018-09-02-af-andrew
 - 2015-06-08-af-mary | linked from: 2016-04-14-af-mary, 2018-07-02-af-mary, 2018-09-29-af-goldie
 - 2015-06-12-af-faith-nyquist | linked from: 2015-06-15-af-faith-nyquist
 - 2015-06-29-af-confucius | linked from: 2018-09-01-af-seretta-kem
-- 2015-08-03-af-augustine | linked from: 2015-12-07-af-augustine
 - 2015-08-03-af-confucius | linked from: 2015-08-17-af-peter, 2018-01-29-af-john-the-beloved
 - 2015-08-15-af-augustine | linked from: 2015-08-17-af-jesus
 - 2015-08-15-af-mary | linked from: 2018-07-09-af-mary
@@ -263,26 +235,22 @@ setting or general encouragement, take the link out of the other message.
 - 2015-08-17-af-peter | linked from: 2015-12-21-af-peter, 2016-03-29-af-james, 2016-04-04-af-jesus
 - 2015-08-20-af-james-padgett | linked from: 2016-12-06-af-seretta-kem
 - 2015-08-22-af-confucius | linked from: 2018-08-30-af-keea-atta-kem
-- 2015-08-22-af-john-the-beloved | linked from: 2015-12-07-af-john-the-beloved, 2016-03-18-af-john-the-beloved
+- 2015-08-22-af-john-the-beloved | linked from: 2016-03-18-af-john-the-beloved
 - 2015-08-22-af-mary | linked from: 2018-07-02-af-mary, 2018-07-17-af-mary
 - 2015-08-23-af-jesus | linked from: 2018-08-25-af-jesus
 - 2015-08-27-af-mark | linked from: 2018-08-05-af-mark
 - 2015-08-28-af-jesus | linked from: 2018-07-15-af-augustine, 2018-07-31-af-jesus
-- 2015-09-27-af-augustine | linked from: 2015-12-07-af-augustine, 2015-12-27-af-augustine
 - 2015-09-27-af-faith-nyquist | linked from: 2015-06-15-af-faith-nyquist, 2015-12-14-af-faith-nyquist, 2016-06-27-af-brother-mandus
-- 2015-10-19-af-john-the-beloved | linked from: 2015-12-07-af-john-the-beloved, 2016-03-26-af-andrew
+- 2015-10-19-af-john-the-beloved | linked from: 2016-03-26-af-andrew
 - 2015-10-26-af-aman | linked from: 2016-05-29-af-aman, 2018-07-19-af-matthew
-- 2015-10-26-af-seretta-kem | linked from: 2015-11-28-af-seretta-kem
 - 2015-11-09-af-francis-of-assisi | linked from: 2016-07-04-af-francis-of-assisi
-- 2015-11-23-af-jesus | linked from: 2015-11-30-af-jesus, 2016-05-11-af-jesus, 2016-08-15-af-mary
+- 2015-11-23-af-jesus | linked from: 2016-05-11-af-jesus, 2016-08-15-af-mary
 - 2015-11-28-af-alec-gaunt | linked from: 2016-03-17-af-alec-gaunt
-- 2015-11-28-af-confucius | linked from: 2015-11-28-af-mary, 2018-07-30-af-keea-atta-kem
-- 2015-11-28-af-seretta-kem | linked from: 2015-11-28-af-mary, 2016-04-13-af-seretta-kem, 2016-12-06-af-seretta-kem, 2018-05-11-af-augustine, 2018-08-30-af-keea-atta-kem
-- 2015-12-07-af-augustine | linked from: 2015-12-14-af-augustine
-- 2015-12-07-af-john-the-beloved | linked from: 2016-03-18-af-john-the-beloved, 2016-04-13-af-seretta-kem
-- 2015-12-14-af-augustine | linked from: 2015-12-14-af-faith-nyquist, 2015-12-27-af-augustine, 2016-03-21-af-augustine, 2016-04-04-af-jesus, 2016-04-12-af-augustine, 2016-04-12-af-moses, 2016-06-13-af-james
+- 2015-11-28-af-confucius | linked from: 2018-07-30-af-keea-atta-kem
+- 2015-11-28-af-seretta-kem | linked from: 2016-04-13-af-seretta-kem, 2018-05-11-af-augustine
+- 2015-12-07-af-john-the-beloved | linked from: 2016-04-13-af-seretta-kem
+- 2015-12-14-af-augustine | linked from: 2015-12-14-af-faith-nyquist, 2016-03-21-af-augustine, 2016-04-04-af-jesus, 2016-04-12-af-augustine, 2016-04-12-af-moses, 2016-06-13-af-james
 - 2015-12-21-af-peter | linked from: 2015-03-27-af-peter, 2016-12-07-af-andrew, 2017-09-13-af-keea-atta-kem
-- 2015-12-27-af-augustine | linked from: 2016-03-21-af-augustine, 2016-07-09-af-confucius, 2018-07-30-mc-augustine
 
 ### 2016
 

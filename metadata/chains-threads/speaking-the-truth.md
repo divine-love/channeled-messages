@@ -106,6 +106,10 @@
   2015-10-19-af-jesus, "Allow your souls to speak your truth";
   2015-11-16-af-alec-gaunt, people asked not to be "fearful of what others
   think of you, but to step boldly into the light";
+  2015-11-30-af-jesus, "you will teach this truth, this Love, this message of
+  Love wherever you go";
+  2015-12-21-af-augustine, the message brought to the world "in your actions,
+  your thoughts, your prayers, your speech";
   2016-04-12-af-moses marks where restraint ends, "there are times
   when a gross error, when those around you speak blatant error and express
   profound negativity, in these times you must confront error. In these times
@@ -146,6 +150,7 @@
   2017-12-12-af-seretta-kem, the truth spoken as one's own witness, "it is
   your testimony, your acknowledgement of the power of this Love that you must
   bring forth to your brothers and sisters in this world";
+  2018-08-01-af-andrew, "express the knowings and truth within your soul";
   2018-10-23-af-andrew, the truth taught and lived, "So you must go out, my
   beloved, beloved friends and teach this truth and be an example of this
   truth."

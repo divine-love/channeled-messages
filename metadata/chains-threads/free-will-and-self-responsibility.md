@@ -83,6 +83,8 @@
   lives";
   2015-10-19-af-augustine, "God will not interfere with your free will. It is
   your choice";
+  2015-12-01-af-augustine, help that does not take away choice, "The power of
+  free will, my beloveds, is ever present in every step you take";
   2016-08-26-af-augustine, the
   non-coercion stated as invitation, "God does not command you to love Him but
   God beseeches you to know His Love. It is your choice";

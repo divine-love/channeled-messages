@@ -361,7 +361,7 @@ CHAIN_GROUPS = [
     ("Truth, tradition and the world's future", [
         "who-jesus-was", "religious-error", "conduit-not-scripture",
         "conditions-of-a-people", "earth-changes", "world-in-harmony-with-gods-laws",
-        "change-begins-with-children"]),
+        "change-begins-with-children", "love-embraces-differences"]),
 ]
 
 # Standalone pages copied to the top level of the vault, rather than into a

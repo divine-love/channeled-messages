@@ -34,6 +34,11 @@
   prayer, the knowing that comes with a soul awakened," and God shows the rest
   "in good time." It shows how the complex things come right in a simple life,
   which 2016-08-28-af-faith-nyquist says without showing how.
+  Objection removed, that God's work needs something big, anchor:
+  2016-01-09-af-faith-nyquist clears it, "there is no need for impressive
+  structures, organizations swelling with membership and grand ideas," for "it
+  is only a commitment and a reaching to God," and "God knows where we all
+  must go."
   Objection removed, that the simple path cannot satisfy the mind, anchor:
   2017-07-30-af-augustine names the objection, that the simple touch leaves
   the mind wanting, "So many find this a simple explanation and this

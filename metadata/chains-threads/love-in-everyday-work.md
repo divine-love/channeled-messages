@@ -22,7 +22,11 @@
   gestures"; 2015-07-27-af-augustine, plain food blessed when it is given in
   love, "even the sip of water, the crust of bread, the piece of fruit will be
   blessed"; 2015-08-20-af-martin-luther, Love carried in small things, "a
-  look, a touch, a smile"; 2016-03-16-af-jesus, "It matters not the task, my
+  look, a touch, a smile";
+  2015-11-28-af-mary, "For everything done in Love, every effort made in Love,
+  there will be the flow of God's Love"; 2015-11-30-af-goldie, a smile as
+  enough to be "a channel of Love for all you meet";
+  2016-03-16-af-jesus, "It matters not the task, my
   beloveds, but the love that goes into that task"; 2016-05-02-af-mary, each
   day's tasks and the care of others, "His Love enhances all that you do and
   all that you are"; 2016-06-27-af-faith-nyquist, an act of love can be very

@@ -174,6 +174,10 @@
   part, "washing away all that is not in harmony with its presence";
   2015-09-27-af-augustine, "His Love clears away the shadows and the mists
   within you";
+  2015-12-01-af-augustine, the watch to keep on oneself, "to be vigilant for
+  all that which is within you that is not in harmony with this Love";
+  2016-01-13-af-andrew, fears and doubts given to God, "for these things are
+  no longer truly a part of you";
   2016-03-14-af-mary, the soul "buried deep beneath layers of thoughts,"
   layers that "must be torn away, cut away, prayed away";
   2016-05-16-af-keea-atta-kem, the completion described;
