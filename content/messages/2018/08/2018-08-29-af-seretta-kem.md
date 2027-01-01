@@ -52,16 +52,15 @@ notes: ""
 essential_teachings: ["Core Teaching"]
 language: en
 excerpt: >
-  Do not measure your progress but be attuned to your soul each day, with deep
-  appreciation of the experience you have in the moment, in your relationship
-  with your Heavenly Father.
+  So I would suggest to you, beloved souls, do not measure your progress, but be
+  attuned to your soul each day.
 collections: []
 door: >
-  Do not measure your progress but be attuned to your soul each day, with deep appreciation of the experience you have in the moment
+  Even the angels have a long way to go to God. You are not behind.
 last_edited: 2026-12-31
 ---
 
-There is much to impart to you regarding what you call Divine Love mediumship. So I will continue upon my discourse. It is been often said amongst you mortals, that you have a long way to go in regards to your journey to God and your awakening of the soul. I say that all mortals and spirits and even Celestial angels, have a long way to go to God. For the soul, gifted with the Father's Divine Love, is on an eternal journey to at-onement with God. Though you may measure this journey upon the Earth, the awakening of your soul in your earthly life, although in the space of eternity it is not that much further than we in the Celestial Heavens. So I would suggest to you, beloved souls, do not measure your progress, but be attuned to your soul each day. Have deep appreciation of the experience that you have in the moment, in your relationship with your Heavenly Father, in your relationship with yourself. Yes each day is a day of progression, a moving forward in light, of learning, growing, experiencing and living. When you start each day with prayer, you begin the journey of that day well.
+There is much to impart to you regarding what you call Divine Love mediumship. So I will continue upon my discourse. It has been often said amongst you mortals, that you have a long way to go in regards to your journey to God and your awakening of the soul. I say that all mortals and spirits and even Celestial angels, have a long way to go to God. For the soul, gifted with the Father's Divine Love, is on an eternal journey to at-onement with God. Though you may measure this journey upon the Earth, the awakening of your soul in your earthly life, although in the space of eternity it is not that much further than we in the Celestial Heavens. So I would suggest to you, beloved souls, do not measure your progress, but be attuned to your soul each day. Have deep appreciation of the experience that you have in the moment, in your relationship with your Heavenly Father, in your relationship with yourself. Yes each day is a day of progression, a moving forward in light, of learning, growing, experiencing and living. When you start each day with prayer, you begin the journey of that day well.
 
 Now in regards to mediumship, and all manner of communication with spirits, there are basic laws involved regarding communication and rapport. These laws are not dissimilar to a mortal who is pursuing communication with natural love spirits and one who is communicating with Celestial angels. It requires the same effort and discipline, awareness and gifts. For these gifts are imbued within the functioning of the brain and body chemistry. There are the physical and mental attributes that are required to be open to communication with spirit. Yet, as has been discussed, there is a difference in the motivation and condition of the soul in regards to this communication. We have said to you many times, seek for the highest, to be focused upon your desire, to be open to the angels of the Celestial Heavens. As we have explained many, many times, this door is opened through prayer to receive the blessing of Divine Love. This is the difference. A natural love mortal may at times be in communication with a Celestial angel, but unless the light of Divine Love and its transformative effects upon the soul are present with that mortal, then this communication is somewhat haphazard.
 

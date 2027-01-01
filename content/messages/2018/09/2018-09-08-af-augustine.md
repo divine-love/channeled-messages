@@ -9,7 +9,7 @@ location:
   city: Gibsons
   region: BC
   country: Canada
-gathering:
+gathering: ""
 message_type: ["Teaching"]
 description: >
   Augustine responds to a question about the hierarchy of Heaven, confirming that
@@ -49,12 +49,11 @@ notes: ""
 essential_teachings: []
 language: en
 excerpt: >
-  Truth comes incrementally and in accordance to your soul growth. Be with God,
-  nurture your souls in prayer, and wonder about your own being. These things
-  need your attention if you are to grow.
+  …for now beloveds, beautiful children of God, be with God, nurture your souls
+  in prayer, wonder about God, wonder about your own soul and your own being.
 collections: ["The Saints & Apostles Speak"]
 door: >
-  Simplicity, my beloveds, simplicity is the key. Do not overtax yourselves with mindful considerations that do not lead to greater understanding
+  You want to know how Heaven is arranged. Begin with your own soul.
 last_edited: 2026-12-31
 ---
 

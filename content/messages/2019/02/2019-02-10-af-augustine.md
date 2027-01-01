@@ -9,7 +9,7 @@ location:
   city: Burnaby
   region: BC
   country: Canada
-gathering:
+gathering: ""
 message_type: ["Teaching"]
 description: >
   Augustine teaches that each day presents choices, and that the soul absorbs light or darkness according to what it chooses, building a condition it will carry into the world of spirit. He explains that the spirit world has many planes of light and darkness, and that the soul enters the plane matching its condition, where like surroundings reinforce it, making growth on Earth easier and richer in opportunity. He urges each soul to choose light and harmony and to ask in prayer for Divine Love, which heals the damage of life and awakens the soul for a journey of ever-increasing light.
@@ -43,16 +43,18 @@ notes: ""
 essential_teachings: ["Core Teaching"]
 language: en
 excerpt: >
-  When you choose light, your souls experience light and absorb light, and when you choose darkness, then you absorb darkness.
+  When you choose light, your souls experience light and absorb light and when
+  you choose darkness which is essentially going against the laws of your own
+  creation, then you absorb darkness.
 door: >
   Every choice you make is being absorbed by your soul. You are building the place where you will wake up next.
 collections: ["The Saints & Apostles Speak"]
-last_edited: 2026-10-29
+last_edited: 2026-12-31
 ---
 
 May God bless you with truth and light and that all understanding be a blessing for each of your souls, beloveds. I am Augustine, your teacher. I was once the Bishop of Hippo many hundreds of years ago when I walked your Earth and I have spent many, many years in the world of spirit and I inhabit the Celestial Kingdom. I am a redeemed child of God, for God has blessed me with an abundance of His Love. I come to you, my beloved friends, brothers and sisters all, with a message of hope, love and truth, that if you wish to follow you may find the many blessings of the spirit that come from God.
 
-Each day presents a choice and many choices to you all. How you respond to life, what you choose in your life, how life affects you has a great bearing upon the condition of your soul. For your soul absorbs all that you experience, beloveds. When you choose light, your souls experience light and absorbs light and when you choose darkness which is essentially going against the laws of your own creation, then you absorb darkness. This has a great bearing upon the condition that you carry in this world.
+Each day presents a choice and many choices to you all. How you respond to life, what you choose in your life, how life affects you has a great bearing upon the condition of your soul. For your soul absorbs all that you experience, beloveds. When you choose light, your souls experience light and absorb light and when you choose darkness which is essentially going against the laws of your own creation, then you absorb darkness. This has a great bearing upon the condition that you carry in this world.
 
 When you are strong and live in light, in wisdom, in love, when you bring a gentle touch to your life that is without deep anger and resentment and pain, then you have built a great light within your soul. My message, beloveds, is through prayer to God asking for the gift of the blessing of Divine Love, the Essence of God, to come into your soul. This brings great light to your soul and it brings great healing to those places that are not of light. You may heal the damage of your life. All of you and all of humanity carries a certain amount of darkness within them because the dark conditions of this Earth impinge upon the soul and bring challenges to the soul.
 

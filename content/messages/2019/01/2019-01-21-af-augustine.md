@@ -45,7 +45,10 @@ notes: ""
 essential_teachings: ["Core Teaching"]
 language: en
 excerpt: >
-  Those who will lead humanity out of this darkness will have the power and blessings of the Father's Love within them, for this is a higher road, a powerful perspective, and a way of being that is the result of the transformation that comes with Divine Love.
+  Those who will lead humanity out of this darkness will have the power and
+  blessings of the Father's Love within them, for this is a higher road, a
+  powerful perspective, and a way of being that is the result of the
+  transformation that comes with the blessing of Divine Love.
 door: >
   Two roads. One leads to the perfection of the mind. The other leads to God.
 collections: ["Two Paths", "The Saints & Apostles Speak"]

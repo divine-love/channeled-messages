@@ -9,7 +9,7 @@ location:
   city: Gibsons
   region: BC
   country: Canada
-gathering:
+gathering: ""
 message_type: ["Blessing"]
 description: >
   Confucius pours out a blessing of peace and light upon the circle, assuring them
@@ -39,11 +39,12 @@ notes: ""
 essential_teachings: []
 language: en
 excerpt: >
-  God does not withhold His Love and blessings from His children but beseeches
-  each child to partake of what God has to give.
+  For God does not withhold His Love and blessings to His children but beseeches
+  each child to partake of what God has to give, this great onrushing flow of
+  love and light, peace and healing.
 collections: []
 door: >
-  God does not withhold His Love and blessings from His children but beseeches each child to partake of what God has to give
+  God's gifts have only one limit: how much you ask for.
 last_edited: 2026-12-31
 ---
 

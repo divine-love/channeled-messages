@@ -9,7 +9,7 @@ location:
   city: Gibsons
   region: BC
   country: Canada
-gathering:
+gathering: ""
 message_type: ["Guidance"]
 description: >
   Matthew calls those gathered to continue their journey of soul awakening, reminding them that God needs willing souls who have been transformed by His Love to serve as beacons for others in a world where most sleep in ignorance of their own true nature. He assures them they are not walking alone and that God will heal their wounds, strip away their cloaks of pain, and provide all that is needed to persist and serve.
@@ -36,14 +36,17 @@ notes: ""
 essential_teachings: []
 language: en
 excerpt: >
-  God needs those who are willing to step forward and be transformed by His Love, to walk in this truth and light, to be a shining example, a beacon, for those who will come to experience this highest gift of Love.
+  God needs those who are willing to step forward and be transformed by His
+  Love, to walk in this truth and light, to express this truth in their lives,
+  to allow the power of Love to transform their souls so that they may be a
+  shining example, a beacon…
 door: >
   God is not waiting for the gifted or the perfect. He is waiting for the willing.
 collections: ["The Saints & Apostles Speak", "Awakening Humanity"]
 last_edited: 2026-12-31
 ---
 
-God bless you, I am Matthew. God needs you, beloveds. He needs your prayers. He needs your willingness to step forward in light, to grow in His Love, to awaken in His Love. For God has a plan for the transformation of your world, to bring into reality a greater truth, a greater light that will transform the very nature of humanity and bring deeper truth to your world. God needs those who are willing to step forward and be transformed by His Love, to walk in this truth and light, to express this truth in their lives, to allow the power of Love to transform their souls so that they may be a shining example, a beacon, for those who will come to that place where God will invite each soul to experience this highest gift of Love. To have those who are in the flesh that have experienced this transformation, this process that brings the awakened soul will that comfort many and guide many to the New Birth, the blessed touch, the powerful transformation and healing of the soul.
+God bless you, I am Matthew. God needs you, beloveds. He needs your prayers. He needs your willingness to step forward in light, to grow in His Love, to awaken in His Love. For God has a plan for the transformation of your world, to bring into reality a greater truth, a greater light that will transform the very nature of humanity and bring deeper truth to your world. God needs those who are willing to step forward and be transformed by His Love, to walk in this truth and light, to express this truth in their lives, to allow the power of Love to transform their souls so that they may be a shining example, a beacon, for those who will come to that place where God will invite each soul to experience this highest gift of Love. To have those who are in the flesh that have experienced this transformation, this process that brings the awakened soul that will comfort many and guide many to the New Birth, the blessed touch, the powerful transformation and healing of the soul.
 
 My friends, I encourage you to continue upon this journey of soul awakening, to seek for the highest, to seek to be in light, to experience fully within this powerful change and transformation so that you are equipped, awakened and filled with the truth and power of the soul touched by God. You are needed, beloved souls, each of you and all who are willing are needed. As God continues to infuse your world with the changes that are needed and required to awaken humanity, for most sleep in ignorance. Most lack the awareness and the faculty to know their own soul. This must be awakened, beloveds, and God will use whoever and whatever means to bring this awakening forward, to pull aside the veil of humanity's wilful ignorance of their own true nature.
 

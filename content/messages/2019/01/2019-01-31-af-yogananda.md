@@ -9,7 +9,7 @@ location:
   city: Gibsons
   region: BC
   country: Canada
-gathering:
+gathering: ""
 message_type: ["Teaching"]
 description: >
   Yogananda explains why so many people believe in reincarnation, tracing the
@@ -57,9 +57,8 @@ notes: ""
 essential_teachings: ["Core Teaching", "Spirit Biography"]
 language: en
 excerpt: >
-  What wonderment has God created in this ever-increasing joy, this expansion
-  of awareness and Love and truth. How God must love us all, giving us this
-  gift that brings all gifts, this blessing that opens the door to all blessings.
+  How God must love us all, giving us this gift, this gift that brings all
+  gifts, this blessing that opens the door to all blessings.
 door: >
   There are no past lives. There are only souls who came very close, whose
   stories felt like your own.

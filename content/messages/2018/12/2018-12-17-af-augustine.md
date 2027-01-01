@@ -9,7 +9,7 @@ location:
   city: Gibsons
   region: BC
   country: Canada
-gathering:
+gathering: ""
 message_type: ["Guidance"]
 description: >
   Augustine calls each soul to recognize that every day begins with a choice: to walk toward light, harmony, and God's Love, or to be drawn back into the conditions of the human mind. He teaches that for those who feel too weak to choose well, the answer is simply to pray and ask God and the angels for strength, and that in receiving that strength the choice becomes clear, joyful, and free of confusion.
@@ -38,7 +38,9 @@ notes: ""
 essential_teachings: []
 language: en
 excerpt: >
-  God awaits your choice, beloved souls. With the beginning of each day you must ask yourselves: what will I choose this day? How will I conduct myself? Am I willing to be close to God?
+  God awaits your choice with each day and you with the beginning of each day
+  must ask yourselves: what will I choose this day? How will I conduct myself
+  this day? Am I willing to be close to God?
 door: >
   Every morning God waits. What will you choose today?
 collections: ["Two Paths", "The Saints & Apostles Speak"]

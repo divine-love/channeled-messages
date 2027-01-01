@@ -42,7 +42,9 @@ notes: ""
 essential_teachings: ["Core Teaching"]
 language: en
 excerpt: >
-  Jesus does not guide any individual at this moment exclusively. He comes to many in response to prayer and God's Will. No one individual can claim this deep connection as their exclusive role.
+  For Jesus does not guide any individual at this moment, merely Jesus comes to
+  many individuals in response to prayer and supplication, in response to God's
+  Will…
 door: >
   Jesus answers to God, not to expectation. The humble instrument who asks for nothing specific will always find an angel present.
 collections: []
