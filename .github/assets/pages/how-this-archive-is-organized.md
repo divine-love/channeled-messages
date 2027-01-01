@@ -60,17 +60,20 @@ by theme.
 
 They introduce themselves by name, and the names are not small ones.
 @spirit[Jesus] is here, along with many who walked beside him in his earthly
-life: Mary his mother, John the Beloved, Andrew, Peter, James, Matthew, Luke,
-and Mark.
+life: @spirit[Mary his mother|Mary], @spirit[John the Beloved],
+@spirit[Andrew], @spirit[Peter], @spirit[James], @spirit[Matthew],
+@spirit[Luke], and @spirit[Mark].
 
 Others come from far beyond that circle. @spirit[Augustine] returns again and
-again to teach. Confucius. Francis of Assisi. Moses, Isaiah, and Solomon.
-Yogananda, Martin Luther, and Gandhi, along with others who were known in
+again to teach. @spirit[Confucius]. @spirit[Francis of Assisi].
+@spirit[Moses], @spirit[Isaiah], and @spirit[Solomon]. @spirit[Yogananda],
+@spirit[Martin Luther], and @spirit[Gandhi], along with others who were known in
 their own centuries and have since found their way to this path.
 
-And then there are those whose names the world never knew. Goldie, who arrives
-when a room has grown too solemn and reminds everyone to laugh. Faith Nyquist.
-Alec Gaunt. Seretta Kem. Keea Atta Kem. Some of the most moving messages in
+And then there are those whose names the world never knew. @spirit[Goldie], who arrives
+when a room has grown too solemn and reminds everyone to laugh.
+@spirit[Faith Nyquist]. @spirit[Alec Gaunt]. @spirit[Seretta Kem].
+@spirit[Keea Atta Kem]. Some of the most moving messages in
 this archive come from them, and I would not trade a single one for a more
 famous name.
 
