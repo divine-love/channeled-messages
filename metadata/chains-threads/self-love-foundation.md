@@ -67,6 +67,8 @@
   2015-05-04-af-augustine, "do not feel guilty or angry at yourselves for
   falling short of this goal of light, but love yourselves";
   2015-07-25-af-andrew, "do not condemn yourselves or judge yourselves";
+  2015-08-16-af-augustine, "acknowledge your own beauty, acknowledge your own
+  humanness, but most of all acknowledge your own souls";
   2016-03-11-af-luke, "You
   must have compassion for yourselves and know that you are not to blame for
   your condition. You are in a way a victim of these conditions";

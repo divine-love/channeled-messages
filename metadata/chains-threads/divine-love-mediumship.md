@@ -14,6 +14,13 @@
   down to the cellular structure within him and within his brain," and that
   the Love is what makes it possible, "none is possible without receiving the
   great Love of God in him";
+  2015-08-14-af-augustine says what the spirits do because a medium's mind
+  colours what is said, "we keep our messages simple" and "approach each truth
+  from many different angles," all of them telling "the one central truth of
+  God's Love"; 2015-08-16-af-confucius shows what the spirits do when part of
+  a message is missed: the medium "has not received in its entirety what is
+  meant," so Confucius comes to "amend this guidance somewhat," since "there
+  are limitations to what may be brought through any instrument";
   2016-07-04-af-jesus sets the ceiling and reframes what falls
   short of it, guidance through a medium being "an approximation of what is
   intended to be given" and explicitly not error, since "the complete truth
@@ -72,7 +79,10 @@
   "written by me, but not of me, but by spirit who used me... in ways similar
   to that way I use this instrument", drawing the line from the archive's
   historical root to its present channel.
-  Witnesses. 2015-08-20-af-james-padgett, his own doubt as the receiving
+  Witnesses.
+  2015-08-16-af-augustine-3, others in the circle able to hear as well, "he is
+  not the only channel in this room";
+  2015-08-20-af-james-padgett, his own doubt as the receiving
   instrument, "It took me some years to believe that what was being written
   was true"; 2016-03-31-af-judas, why the truth cannot be demonstrated;
   2016-04-12-af-keea-atta-kem, the rapport-and-influence claim;

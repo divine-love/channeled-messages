@@ -51,6 +51,9 @@
   the awareness";
   2015-06-14-af-jesus, the angels who come as a person prays, to "protect you
   in the conditions of this world";
+  2015-08-15-af-confucius, what the conditions do to the light in a soul, and
+  what feeds it, "the waters of the human condition which will indeed dampen
+  this flame, instead God's Living Waters will fuel this flame";
   2015-08-15-af-jesus, standing in
   the light as what keeps the conditions off, "all the conditions of the
   world, all that would assail you cannot touch you";

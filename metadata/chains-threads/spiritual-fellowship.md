@@ -22,6 +22,10 @@
   ones behind, "to reach back to those who feel unsure and begin this
   journey," and tell them, "you are my brother, you are my sister and we are
   all God's children";
+  2015-08-15-af-augustine has a gathering make what none could make alone,
+  "you forge something that cannot be forged from any one individual," with
+  each one's hidden gift shared in trust and then put to use, "then you must
+  act";
   2016-11-28-af-luke states the exchange
   as an obligation running both ways, at the moment a circle is being formed,
   "each of you has something to give to your brothers and sisters here and
@@ -121,6 +125,13 @@
   on the road, "you are all indeed walking upon this path together";
   2015-08-13-af-augustine, friends asked to share what is in their hearts, "It
   is important to be open with one another";
+  2015-08-16-af-augustine, fear as what keeps a person from sharing, "if you
+  feel unworthy or afraid, then you will not give your gifts to the others";
+  2015-08-16-af-augustine-2, talking together to see God's Will more clearly,
+  "you will indeed be able to help one another"; 2015-08-16-af-augustine-3,
+  the circle helping with one another's questions, "to answer for another";
+  2015-08-16-af-confucius, asked to talk together before they ask the spirits,
+  "discuss amongst yourselves what is important";
   2015-12-14-af-faith-nyquist, "being
   together in prayer, can bring such comfort and peace, joy and fellowship";
   2016-01-04-af-confucius, the circle's wish to grow kept under its purpose,

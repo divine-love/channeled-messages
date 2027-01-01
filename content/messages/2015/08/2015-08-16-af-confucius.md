@@ -31,7 +31,8 @@ questions:
   - "Why does soul growth affect what we are able to receive from spirit?"
   - "How does discussing questions with others help clarify what is most important?"
 related_messages:
-  - "2015-08-16-af-augustine-3"
+  - 2015-08-16-af-augustine-3
+  - 2016-07-04-af-jesus
 audio_url: ""
 canonical_url: ""
 notes: >
@@ -44,12 +45,11 @@ excerpt: >
   For awareness comes with soul growth and with soul growth comes greater
   awareness. There are limits. You are all human.
 door: >
-  Even Heaven works within limits; wisdom is knowing which question matters
-  most and asking only that one.
+  Before you ask Heaven, ask one another. Many of your questions are the same.
 collections: []
-last_edited: 2026-12-28
+last_edited: 2027-01-01
 ---
 
-Beloveds, 'tis Confucius, I wish to amend this guidance somewhat for this instrument has not received in its entirety what is meant. For if you were to each put forward five questions, we would be answering questions till the day is done. Formulate these questions, my beloveds, and discuss amongst yourselves what is important and bring this forward, for I believe that many of your questions will be similar.
+Beloveds, 'tis Confucius. I wish to amend this guidance somewhat for this instrument has not received in its entirety what is meant. For if you were to each put forward five questions, we would be answering questions till the day is done. Formulate these questions, my beloveds, and discuss amongst yourselves what is important and bring this forward, for I believe that many of your questions will be similar.
 
 Indeed, we do wish to answer all of your questions and, in time, this will be done. You must consider wisely what to ask with wisdom and consider that there are limitations to what may be brought through any instrument. For awareness comes with soul growth and with soul growth comes greater awareness. There are limits. You are all human. We will attempt to provide these answers and this instrument is willing to try this experiment which is new to him. Yes, we shall see what comes, what comes on the morrow. God bless you, God bless you. I am Confucius.

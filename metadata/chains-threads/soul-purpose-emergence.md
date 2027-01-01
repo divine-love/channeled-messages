@@ -27,6 +27,10 @@
   that still voice as you seek Him in your prayers, and your quietness, and
   your longings," with the gift "waiting for your acknowledgement and your
   understanding";
+  2015-08-16-af-augustine-2 has the purpose come clear by using the gifts, "as
+  you apply yourself in the world, in the context of God's Will for you," for
+  then come "the doors that will be opened, the understandings that will be
+  gleaned";
   2016-03-29-af-james has the gifts already inherent in the soul
   lit up and drawn out by the Love, "to know who you truly are is the greatest
   of gifts to yourself and the greatest gift of all is God's Love which
@@ -88,6 +92,11 @@
   receive the Father's Love these great and wondrous gifts shall leap into
   life"; 2015-08-13-af-confucius, the soul coming to know its own work, "the
   service which is uniquely yours as your gifts unfold";
+  2015-08-15-af-augustine, what knowing it does for a person, "each soul who
+  knows their purpose is purposeful in their life"; 2015-08-15-af-confucius,
+  gifts a person cannot see yet, "hidden behind the veil of your own doubts";
+  2015-08-15-af-mary, a part for each one, heard by listening with the soul,
+  "God will give you each a role to play to carry this flame";
   2015-09-21-af-mary has each soul
   carry a unique purpose and light, the gifts awaiting the transformation of
   consciousness into soul awareness, with God's Love flushing away whatever

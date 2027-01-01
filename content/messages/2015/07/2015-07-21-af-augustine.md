@@ -40,6 +40,7 @@ related_messages:
   - 2015-07-06-af-augustine
   - 2015-07-21-af-jesus
   - 2015-07-27-af-augustine
+  - 2015-08-15-af-augustine
 audio_url: ""
 canonical_url: "https://divinelovesanctuary.com/door-opens-will-enter-threshold/"
 notes: >

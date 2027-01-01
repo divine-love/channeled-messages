@@ -39,6 +39,7 @@ related_messages:
   - 2015-07-21-af-augustine
   - 2015-07-27-af-augustine
   - 2015-08-10-af-john-the-beloved
+  - 2015-08-15-af-augustine
   - 2016-03-30-af-alec-gaunt
 audio_url: ""
 canonical_url: "https://divinelovesanctuary.com/guidance-concerning-the-upcoming-retreat-embrace-all-who-are-coming/"

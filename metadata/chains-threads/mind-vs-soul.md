@@ -106,6 +106,9 @@
   the soul, "a reorganizing of your intellect and the knowledge that you have
   within you," by "an acceptance and an allowing of the changes within you"
   rather than by effort;
+  2015-08-14-af-augustine, the mind moved "from that place of precedence to
+  that place of service," by welcoming what the soul shows, since "each time
+  you acknowledge your soul you give it more power";
   2016-01-04-af-confucius, the soul let into the mind until "there may be
   nothing between your mind and your soul," a merging that comes in "glimpses,
   flickerings" and that "The power of God's Love will clear the way" for;
@@ -283,6 +286,8 @@
   2015-08-03-af-john-the-beloved, "your minds are incapable of such knowledge
   that is eternal and is absolute," while "Truth comes with the awakening of
   the soul";
+  2015-08-15-af-confucius, "The truth comes from the soul," while the mind
+  takes in ideas "which it believes are plausible and important, but are not";
   2016-09-02-af-augustine, the ineffability claim;
   2016-10-26-af-augustine, the soul as the image of God offered as the reason
   the recognition faculty sits there; 2016-11-29-af-andrew, seeing and knowing
@@ -340,7 +345,10 @@
   These with 2016-05-02-af-andrew give the full asymmetry, and
   2017-10-25-af-seretta-kem shows step by step the side these witnesses
   state, so read together they would make a strong section.
-  Toward integration: 2016-04-14-af-john-the-beloved, the soul's intentions
+  Toward integration:
+  2015-08-16-af-augustine, learning to tell the soul's desire from the mind's,
+  "to discern these two parts and to come to clarity";
+  2016-04-14-af-john-the-beloved, the soul's intentions
   and the mind's not yet one, with harmony promised as the Love grows, "in
   time as you grow in the Love, there will be a harmonious, purposeful,
   coordinated expression of your soul's intentions through your mind";

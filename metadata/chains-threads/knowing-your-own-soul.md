@@ -89,6 +89,11 @@
   2015-06-24-af-augustine, "seek to know your souls, who you truly are";
   2015-08-10-af-john-the-beloved, the two knowings side by side, "to know Him
   and to know yourselves";
+  2015-08-14-af-augustine, the soul as who a person is, "Without your soul who
+  are you?"; 2015-08-15-af-augustine, the two knowings found in the soul's
+  desire, "in this, you will find your true selves and in this you will find
+  God's Will"; 2015-08-15-af-confucius, "in seeking the soul you seek
+  yourselves, your true selves";
   2015-08-17-af-peter gives the exclusive form, "knowing your souls
   you are able to know God... There is no other sure way to do this, my
   beloveds. There is no other way to at-onement with God," held at witness

@@ -62,6 +62,7 @@
   2015-07-27-af-augustine, said in a prayer, "You, I know, will provide all
   that is required for me to walk my path"; 2015-08-03-af-augustine, "You will
   be given all that you require";
+  2015-08-14-af-james, what is given for the work, "a cloak of protection";
   2015-11-09-af-faith-nyquist encourages the same
   Centres of Light work through its setbacks, with the supply given as help
   rather than money, "you will be surprised at the insights and blessings and

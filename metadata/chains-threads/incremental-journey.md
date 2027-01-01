@@ -79,6 +79,9 @@
   crawl, my beloveds, and you cannot run until you can walk";
   2015-08-13-af-confucius, the knowing that comes and goes until it stays,
   "these times will become more frequent until they become the norm for you";
+  2015-08-14-af-augustine, "Incrementally the eyes open";
+  2015-08-16-af-augustine-2, "One day at a time, one step at a time, one
+  prayer at a time and one soul at a time";
   2016-01-04-af-confucius, "you will not fully step into this awareness
   immediately";
   2016-04-02-af-jesus, "This comes gradually";

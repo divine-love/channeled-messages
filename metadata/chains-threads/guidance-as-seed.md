@@ -7,7 +7,12 @@
   seed," and the soul is to "listen, to grasp, to honour" it and "act upon this
   in loving faith." The whole argument stands in this one message, which is
   why it anchors on its own.
-  Elaborations. 2016-12-12-af-augustine gives why guidance comes unclear and
+  Elaborations.
+  2015-08-16-af-augustine gives a way to tell guidance from one's own ideas,
+  since "very often the thoughts of your mind have within them the seeds of
+  guidance": write the two on separate papers, "to be honest," and see "what
+  is indeed the seed and what is indeed the interpretation."
+  2016-12-12-af-augustine gives why guidance comes unclear and
   what the soul does then, in a sun image where the Foundation has a seed: the
   Will "obscured by the clouds of the human condition," with clearings that
   bring "inspiration, even revelation," then reworked by the mind, "Whatever

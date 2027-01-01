@@ -43,6 +43,7 @@ questions:
   - "How does the journey of spiritual growth continue after death?"
   - "What is the legacy of the Padgett Messages today?"
 related_messages:
+  - 2015-08-15-af-augustine
   - 2016-08-17-af-james-padgett
   - 2017-09-17-af-helen-padgett
   - 2017-09-17-af-james-padgett
@@ -58,7 +59,7 @@ excerpt: >
 door: >
   The truth you carry is needed, and the world cannot hear it if you keep it to yourself.
 collections: ["Letters from History", "Service & Mission"]
-last_edited: 2026-12-31
+last_edited: 2027-01-01
 ---
 
 Beloved souls, I am Padgett, James Padgett. I have been asked to speak to you and it is my honour and privilege to do so in this gathering of beautiful souls. The light that you have created by your presence and prayers is tremendous. It reverberates far out into the spheres of spirit. It creates a place where many spirits are drawn and seek the light. You do a great service, my friends, in your prayers, in your efforts to reach the highest, to reach for God's Love.

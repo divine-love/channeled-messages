@@ -71,6 +71,8 @@
   2015-08-10-af-john-the-beloved, what goes out from a gathering, "waves of
   Love, and change, and healing, and comfort will reverberate into this world
   and into spirit";
+  2015-08-14-af-augustine, prayer that helps those joined to the one who
+  prays, who "will benefit from your prayers and your efforts together";
   2015-10-26-af-faith-nyquist gives prayer as the thing to do instead of
   intervening, with the assurance that it lands, "your prayers...
   are answered and are always being answered as the angels draw close";

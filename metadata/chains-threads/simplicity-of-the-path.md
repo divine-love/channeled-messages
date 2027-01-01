@@ -49,6 +49,10 @@
   gracefully, as humbly, and as effectively as you can";
   2015-08-03-af-confucius, "It all revolves around this simple process, this
   simple prayer, this simple gift";
+  2015-08-14-af-augustine, a reason the messages are simple, so that they come
+  through a medium more clearly, "we keep our messages simple";
+  2015-08-15-af-augustine, "the truth is so simple, yet the truth will save
+  this world";
   2015-08-15-af-jesus, "merely walk in this
   simple way, this powerful way of Love";
   2015-08-20-af-james-padgett, the truth to be given simply, "Can you do this,

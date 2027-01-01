@@ -139,6 +139,13 @@
   orchestrating these events and I know you are all willing to do God's work";
   2015-08-13-af-confucius, how God's Will is known, "not through your minds,
   it is through your souls";
+  2015-08-14-af-augustine, living from the soul as the way to "knowing the
+  Will of God, which can only come in this way"; 2015-08-15-af-augustine, God
+  working through what people do together, "not truly of your own making, but
+  of God's making through you"; 2015-08-16-af-augustine-2, a person's own will
+  and God's Will hard to tell apart, "often these two are mixed together and
+  that can be confusing"; 2015-08-16-af-augustine-3, God waiting for people to
+  choose, "God awaits your decision, your actions, your commitment";
   2015-08-20-af-keea-atta-kem, God's Will known in the soul, "the
   only way you can know God's Will is to be centred within your soul";
   2016-04-12-af-moses, the plan needing people who need not

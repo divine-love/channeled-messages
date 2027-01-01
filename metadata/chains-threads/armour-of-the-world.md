@@ -36,6 +36,8 @@
   Witnesses.
   2015-07-21-af-jesus has the old clothing changed for new, "You will have
   released your old cloak and donned a new garb of light and beauty and Love."
+  2015-08-15-af-augustine has it as something to hide behind, "step away from
+  this screen, this mask, and reveal your true selves."
   2015-08-15-af-jesus has the clothing as pain and fear, laid
   down to walk in the light, "Release your cloak of pain, of fear, of
   reticence and doubt and walk boldly into the light."

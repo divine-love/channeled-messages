@@ -15,7 +15,12 @@
   function that awakens with the gift of this colourful light," and each
   soul's expression is its own, "You cannot compare your journey with
   another's."
-  Elaborations, how the faculties come into use. 2016-05-16-af-keea-atta-kem
+  Elaborations, how the faculties come into use.
+  2015-08-14-af-augustine says why people miss what the soul sees: it is like
+  small flowers that "grow closer to the ground," so a person has to "bend
+  down to see and appreciate what is there" and "slow down, seek the silence
+  and listen";
+  2016-05-16-af-keea-atta-kem
   gives the order, the gifts lying "dormant without the Love's influence,"
   then the soul influencing "your thinking and doing and being" as the
   encrustation falls away, and the limit on trusting what is seen, "even in
@@ -92,6 +97,9 @@
   2015-08-03-af-john-the-beloved, the Love opening what in the soul can
   understand, "to open that part of you that is capable of truly understanding
   the truth of God's creation and universe";
+  2015-08-16-af-augustine-2, gifts asleep in the soul and close to waking,
+  "ready, on the verge of being expressed"; 2015-08-16-af-confucius, seeing
+  more as the soul grows, "with soul growth comes greater awareness";
   2015-10-12-af-augustine, the expansion without end, "This
   awareness, this consciousness goes on for all eternity";
   2016-01-04-af-confucius, the faculties waiting to rise into awareness, "the

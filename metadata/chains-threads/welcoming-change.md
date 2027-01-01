@@ -21,6 +21,8 @@
   change all about you, the more difficult it will be for you";
   2015-06-14-af-augustine, "Life is always changing," and it is for the seeker
   "to accept the opportunities which lay before you";
+  2015-08-16-af-augustine-3, "you are changed and life is about change and
+  growth and progress in light";
   2015-12-14-af-faith-nyquist, what to do with what holds back, "give that
   which holds you back to God"; 2016-09-02-af-confucius, "Do not resist this
   change within you, that which compels you to move forward";

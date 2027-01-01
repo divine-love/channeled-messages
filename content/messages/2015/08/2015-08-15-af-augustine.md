@@ -9,6 +9,7 @@ location:
   city: Gibsons
   region: BC
   country: Canada
+gathering: "August 2015 Gibsons Retreat"
 message_type: ["Guidance"]
 description: >
   Augustine addresses an international Divine Love retreat group, affirming that
@@ -21,6 +22,8 @@ primary_subjects: "Unique Soul Gifts"
 secondary_subjects:
   - "Divine Purpose"
   - "Circle of Light & Prayer Circles"
+  - "Overcoming Fear & Doubt"
+  - "Teaching & Sharing the Message"
 people: []
 spirits: []
 keywords: ["retreat", "gifts", "purpose", "hidden treasures", "fear", "rejection", "judgment", "mask", "step forward", "God's Will", "service", "salvation of mankind", "soul awareness", "revelation", "international gathering"]
@@ -37,11 +40,16 @@ questions:
   - "How does God use a diverse group of people from different cultures to do His work?"
   - "What is God's plan for the salvation of mankind?"
   - "How do I know what role I am meant to play in God's plan?"
-related_messages: ["2015-07-06-af-augustine", "2015-07-21-af-augustine", "2015-07-27-af-augustine"]
+related_messages:
+  - 2015-07-06-af-augustine
+  - 2015-07-21-af-augustine
+  - 2015-08-20-af-james-padgett
+  - 2018-05-20-af-keea-atta-kem
 audio_url: ""
 canonical_url: "https://divinelovesanctuary.com/speaking-divine-love-retreat-group-open-new-possibilities/"
 notes: ""
 essential_teachings: []
+language: en
 excerpt: >
   It is now time to step away from this screen, this mask, and reveal your true
   selves, boldly, beautifully yet humbly as your tribute to your Heavenly Father
@@ -49,10 +57,10 @@ excerpt: >
 door: >
   You have hidden your gift behind a mask for long enough. Step out.
 collections: ["The Saints & Apostles Speak"]
-last_edited: 2026-12-31
+last_edited: 2027-01-01
 ---
 
-God bless you, my beloved beautiful souls, it is your teacher Augustine, and I come to greet you as you come together to receive God's Love and to know God's Will. And some of you have struggled through the darkened conditions of this world and have triumphed in this struggle, have overcome the barriers presented, have come to understand and to feel the pull of God's Will in your lives. You have all been brought here for a purpose, my beloved, beloved students; to understand more fully God's Will, to come together to strengthen the bonds with one another and to test the waters with one another, to see who is truly your brother and your sister, to see whether these bonds may bear fruit in service to bring further Love in this world.
+God bless you, my beloved beautiful souls, it is your teacher Augustine, and I come to greet you as you come together to receive God's Love and to know God's Will. And some of you have struggled through the darkened conditions of this world and have triumphed in this struggle, have overcome the barriers presented, have come to understand and to feel the pull of God's Will in your lives. You have all been brought here for a purpose, my beloved, beloved students, to understand more fully God's Will, to come together to strengthen the bonds with one another and to test the waters with one another, to see who is truly your brother and your sister, to see whether these bonds may bear fruit in service to bring further Love in this world.
 
 Each of you is so unique and comes from different cultures and life experiences. What you have learned, how you have struggled and who you are in the world bring about characteristics within you that are unique. But what you share together is the experience of God's Love. This is the common factor and in this comes the power to melt away all differences, to bring clarity, to bring love and acceptance.
 
@@ -62,11 +70,11 @@ Millions upon millions of souls live in this limbo of darkness and ignorance and
 
 So, beloved souls, use this time to truly look within yourselves. Come to that place of knowing what your true soul's desires are. For in this, you will find your true selves and in this you will find God's Will. Do not be distracted. Focus! Be prayerful! Seek God's Love above all else. And honour your brothers and sisters who come together in this circle, for each of you has something to contribute that is unique and precious. Powerful insights lie within you, my beloveds. It is for you to come to that place of awareness of inner revelation that you may contribute what it is that you carry; this hidden secret, this precious jewel, and all is bathed and influenced and transformed by God's Love.
 
-So you see, as these days progress, the secret will be revealed, what is hidden within you will come forth in your consciousness and it is for you to trust one another in Love, to share this, to bring forth this bit of beauty, this Divine inspiration and say: "This is what I have to give as a gift of Love to you, as a gift of Love in my desire to serve my Heavenly Father and to serve all my brothers and sisters in this world". And when all of your gifts are piled together and you admire what you have created in this giving, then you must act, you MUST step forward.
+So you see, as these days progress, the secret will be revealed, what is hidden within you will come forth in your consciousness and it is for you to trust one another in Love, to share this, to bring forth this bit of beauty, this Divine inspiration and say: "This is what I have to give as a gift of Love to you, as a gift of Love in my desire to serve my Heavenly Father and to serve all my brothers and sisters in this world." And when all of your gifts are piled together and you admire what you have created in this giving, then you must act, you MUST step forward.
 
 And this, my dear and beloved students, is your challenge: "What prevents me from serving God in a clearer and deeper way, to bring Love into my life and into the lives of those whom I am involved with in a more powerful way? How can I speak and live the truth so that others may truly see the light that I carry, the truth that I live, the Love that I possess?" So often, my beloveds, you hide away, fearing rejection, fearing judgment. It is now time to step away from this screen, this mask, and reveal your true selves, boldly, beautifully yet humbly as your tribute to your Heavenly Father who has given so much to you and has guided you to this point and for you to stand up.
 
-Though you may feel naked and alone, you are not. And say "I am a child of God and I know the beauty of His Love for me and I want you to know this precious gift. Pray with me, pray with me that we may know this gift together."
+Though you may feel naked and alone, you are not. And say, "I am a child of God and I know the beauty of His Love for me and I want you to know this precious gift. Pray with me, pray with me that we may know this gift together."
 
 Yes, the truth is so simple, yet the truth will save this world from such strife and inequities, such lack of Love. And you, my beloved beautiful souls, have the desire to contribute to the Father's plan for the salvation of mankind. Each of you carry this desire within your souls, each of you know you have a role to play, each of you has great gifts and abilities and possess the Father's Love within your souls. It is time to release your fears, your anxieties, your doubts and to walk in the light in plain view for all to see. You will find freedom and joy in this. And you will find that the wisdom within your souls, the Will which you are able to know of God, the power of His Love manifest through you will be present and powerful and guide you forward.
 

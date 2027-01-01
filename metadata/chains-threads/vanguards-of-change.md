@@ -93,6 +93,10 @@
   this world, to bring greater Love"; 2015-08-13-af-confucius, a few going
   ahead of the rest, "You are breaking the ground, you are showing them the
   way";
+  2015-08-14-af-augustine, the seekers going first, to "show your brothers and
+  sisters where it is we are all meant to go"; 2015-08-15-af-mary, the call to
+  go to those in pain, "You must go forth and embrace all of these lost
+  souls";
   2016-08-11-af-alec-gaunt has it materializing in the present tense, "You
   will travel the world to bring these truths to mankind and now you see this
   coming about"; 2016-08-29-af-faith-nyquist asserts commission, release and

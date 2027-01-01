@@ -40,6 +40,7 @@ questions:
   - "What does it mean to have a confidence born from the soul rather than the mind?"
   - "How does God's Love reorganize the way we think and understand?"
 related_messages:
+  - 2015-08-14-af-augustine
   - 2015-12-14-af-augustine
   - 2016-01-04-af-confucius
 audio_url: ""

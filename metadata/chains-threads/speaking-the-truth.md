@@ -49,7 +49,7 @@
   consequences or reactions from those around them," gives the manner in
   Jesus, who "merely stated the truth with calm resolution," and asks for
   persistence, "to not give up ever but to carry on."
-  Objection removed, that the speaker will be judged, anchor:
+  Objections removed, that the speaker will be judged, anchor:
   2017-09-17-af-helen-padgett gives the fear that held James Padgett back,
   "He found that he was reticent, fearful of judgment," and clears it for
   the circle's own time, "In your times you are not, because the world is
@@ -57,6 +57,10 @@
   they "will bravely go into the world and bring your truth, unworried about
   what others might think," always speaking from love, "The words you speak,
   the truth that you give, must always be informed by your love and light."
+  Section member, 2015-08-15-af-augustine: Augustine clears the fear that
+  makes people hide, "fearing rejection, fearing judgment." One who stands up
+  to say "I am a child of God" may feel alone and is not, "Though you may feel
+  naked and alone, you are not," and "You will find freedom and joy in this."
   Reframe, anchor: 2017-07-22-af-seretta-kem turns the call to speak around.
   What a soul must declare is that it is with God, not every detail of its
   work, "I do not say that they must declare I am preparing for this gift.
@@ -76,6 +80,8 @@
   Witnesses.
   2015-05-18-af-augustine-2, the truth shared from one's own life, "how can I
   demonstrate to others my journey";
+  2015-08-15-af-confucius, the truth shown in more than words, "not just in
+  words but in deeds. And not just in deeds, but in being";
   2015-08-15-af-jesus, the moment to speak comes when people see
   your peace and ask, "this will be your opportunity to speak the truth";
   2016-04-12-af-moses marks where restraint ends, "there are times

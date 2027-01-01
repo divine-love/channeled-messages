@@ -408,6 +408,11 @@ only stating it.
   you, and guide you along the path"; 2015-08-10-af-alec-gaunt, "You are being
   led, guided and surrounded by the angels"; 2015-08-10-af-john-the-beloved,
   "We will be with you as you gather";
+  2015-08-14-af-augustine, "we will always be with you, always, always";
+  2015-08-15-af-augustine, the angels who "stand with you in this birthing of
+  something new"; 2015-08-15-af-confucius, "I shall never leave you";
+  2015-08-15-af-goldie, "there are many of us that come to you to support you
+  and love you";
   2015-09-07-af-augustine, "we
   will walk with you, for we too have taken this road and know it well";
   2016-01-04-af-confucius, "aware that you are surrounded by the angels";
@@ -543,7 +548,10 @@ only stating it.
   or many angels"; 2019-04-16-af-matthew, "He sends His angels amongst you so
   that you are never alone"; 2020-01-07-jw-yogananda, "we shall be there with
   you." And Jesus assigns Celestial spirits as guides to mortals
-  who walk the path of Love: 2017-05-19-af-laila, given to a group as its
+  who walk the path of Love:
+  2015-08-14-af-james, "a special angel who guards and sustains you," without
+  saying who chose the angel;
+  2017-05-19-af-laila, given to a group as its
   protector, "He has asked me to be your protector"; 2017-07-09-af-matthew, a
   council of angels appointed to a circle and a guide named for each member,
   without saying who appointed them, "These guides have been specially
@@ -563,6 +571,9 @@ only stating it.
   is another, from a guide to the one she guides, "I've been with you often,
   my daughter; I've heard your queries and your questions," with their talks
   carried on "while you are in your sleep state."
+  It is a gift to the spirit as well: 2015-08-15-af-confucius, "it is my gift
+  from God to have my charges upon the world," and 2015-08-15-af-mary, "Such a
+  joy for me to have this gift to be with you."
   Fence: `free-will-and-self-responsibility` carries help waiting on the
   asking as part of a law about the seeker's own will; this candidate is about
   who accompanies the seeker and when. Mint when a message develops the
@@ -642,13 +653,29 @@ only stating it.
   than to choose the power of Love," which names Love rather than God's Will,
   so it is not the minting case either. Mint when another message states the
   choice in these terms.
+- `laughter-opens-the-soul`, joy and laughter loosen a person, so that wisdom
+  and Love can come in. Seen: 2015-07-25-af-goldie, "deep joy, laughter and a
+  lightness of heart that is meant for you"; 2015-08-10-af-alec-gaunt, "in
+  this there will be light and laughter"; 2015-08-15-af-goldie, a spirit who
+  comes to make people laugh, "you all need to laugh";
+  2015-08-16-af-augustine, which gives the reason, "For in laughter and joy
+  comes great wisdom, profound thoughts," and asks people to "laugh at your
+  own illusions and delusions," in a few lines of a message about something
+  else. Fenced from `affect-as-soul-marker`, which is a feeling as the sign
+  that God has touched the soul: this candidate is what joy and laughter do
+  for a person. Mint when a message says at length how laughter and joy open a
+  person.
 - `love-retained-in-the-channel`, a portion of the love that passes through a
   serving channel is retained and accumulates, so serving others is also how
   the servant grows. Seen: 2015-03-29-af-mary, in a general form ("As you give
   Love so shall you receive Love"), and 2016-08-26-af-brother-mandus, the
   developed statement: "As you allow that love to flow, so a part of that love
   is retained within you, accumulating within your soul, bringing
-  enlightenment, true knowledge and understanding." 2017-02-23-af-andrew
+  enlightenment, true knowledge and understanding."
+  2015-08-16-af-augustine-3 gives another reason, that giving makes a person
+  able to carry more, "as you truly give in Love," "you open a greater channel
+  of Love within you."
+  2017-02-23-af-andrew
   asserts the reciprocity, "You receive as you give. You are loved as you
   love," without the retention. 2017-05-21-af-aekarius says that giving love
   does not drain the giver, "without diminishing yourself," but not that a part
@@ -937,6 +964,9 @@ only stating it.
   2015-08-13-af-confucius says that the Love is given "so that each unique
   soul will flourish and express that uniqueness in the world," also without
   saying the differences make the truth fuller.
+  2015-08-15-af-augustine says, "Each of you is so unique," and that the Love
+  they share has the power "to melt away all differences," also without saying
+  the differences make the truth fuller.
   2017-05-13-af-yogananda, the differences as God's design, "This is how God
   created us all, is it not, with these differences? When we bring them
   together, we create truth, beautiful truth." 2017-08-16-af-confucius calls

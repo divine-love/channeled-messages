@@ -119,6 +119,10 @@
   2015-06-12-af-moses recasts the old things a person clings to as no longer
   who they are, "This is not the real you, my beloveds, this is the old you,"
   so that letting them go takes nothing away from the person.
+  2015-08-15-af-confucius recasts the unease a person feels in an old, easy
+  place as the Love at work, "the Love accumulating within your souls will
+  transform that place of comfort to discomfort," so that they move on into
+  "the full light of truth."
   2016-03-17-af-alec-gaunt recasts the felt slowness: even when the mind
   cannot reach soul-awareness, "this does not mean that your soul is dormant
   or not growing, or that the encrustations are not falling away."

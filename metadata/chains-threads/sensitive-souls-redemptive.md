@@ -30,7 +30,10 @@
   strength grow together, "As you continue to love and grow in your love the
   sensitivity increases and yet another strength comes into play," so that
   hurt turns into compassion.
-  Witnesses, sensitivity and sorrow. 2016-07-13-af-seretta-kem states the
+  Witnesses, sensitivity and sorrow.
+  2015-08-15-af-mary, people who feel deeply for others, "so needed in this
+  world, this world so bereft of this gentle touch and love";
+  2016-07-13-af-seretta-kem states the
   sensitivity-and-absorption claim in passing, the thread's territory without
   its argument; 2017-01-11-af-luke, the sensitivity given by the Love's touch
   and not to be carried as weight, "do not let these things be a burden to
