@@ -9,7 +9,7 @@ location:
   city: West Vancouver
   region: BC
   country: Canada
-gathering:
+gathering: ""
 message_type: ["Guidance"]
 description: >
   Augustine opens 2018 by announcing a new phase of service for those gathered,
@@ -48,12 +48,11 @@ notes: ""
 essential_teachings: []
 language: en
 excerpt: >
-  Resist the temptation of adulation from those who recognize your light. Humbly
-  point to the Source of all and say: this is from whence all of my gifts come.
-  It is for each child to petition God to receive these gifts of Love.
+  …humbly point to the Source of all and say: this is from whence all of my
+  gifts and this light and Love comes.
 collections: ["Service & Mission", "The Saints & Apostles Speak"]
 door: >
-  Resist the temptation of adulation. Humbly point every soul to God as the Source of all gifts
+  When people admire your light, show them where it comes from.
 last_edited: 2026-12-31
 ---
 

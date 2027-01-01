@@ -63,12 +63,13 @@ notes: ""
 essential_teachings: ["Core Teaching", "Prophecy"]
 language: en
 excerpt: >
-  You will be a rock in a world disrupted by conditions of change - and despite
-  all the chaos around you, you will feel the strength and peace and wisdom that
-  comes with your soul enlivened by Love.
+  Despite all the chaos around you, you will feel the strength and peace and
+  wisdom that comes with your soul enlivened by Love. You will be a rock in a
+  world disrupted by conditions of change…
 collections: ["Awakening Humanity"]
 door: >
-  You will be a rock in a world disrupted by change, and the chaos around you will be the very thing that sends people to your door
+  When everyone around you is afraid, your peace may be the answer they are
+  looking for.
 last_edited: 2026-12-31
 ---
 

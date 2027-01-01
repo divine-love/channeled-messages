@@ -44,12 +44,12 @@ notes: ""
 essential_teachings: []
 language: en
 excerpt: >
-  Any small effort you make, even in prayer, is blessed ten times over by God.
-  This is the generosity of God's Love for you, beloved souls - that whatever
-  you may do is indeed blessed mightily by God.
+  For any small effort you make, you are blessed ten times over by God. This is
+  the generosity of God's Love for you, beloved souls, that whatever you may do,
+  even in prayer, is blessed mightily by God.
 collections: ["Service & Mission", "The Saints & Apostles Speak"]
 door: >
-  Any small effort you make, even in prayer, is blessed ten times over by God. This is the generosity of God's Love for you
+  Do not measure your effort by its size. God does not.
 last_edited: 2026-12-31
 ---
 

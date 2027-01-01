@@ -9,7 +9,7 @@ location:
   city: Gibsons
   region: BC
   country: Canada
-gathering:
+gathering: ""
 message_type: ["Teaching"]
 description: >
   John the Beloved teaches that within each soul God has planted a unique garden
@@ -48,11 +48,11 @@ essential_teachings: []
 language: en
 excerpt: >
   Within you, my beloveds, is a beautiful garden made from the gifts that God
-  has planted, creating a unique and beautiful soul. What brings the soul alive
-  is the light of God's Love, igniting all the potentials within.
+  has planted within you, creating a unique and beautiful soul.
 collections: ["Prism of the Soul", "The Saints & Apostles Speak"]
 door: >
-  God has planted a whole universe within you. It takes only one prayer to begin bringing it alive
+  God has planted a whole universe within you. It takes only one prayer to begin
+  bringing it alive.
 last_edited: 2026-12-31
 ---
 

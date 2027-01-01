@@ -57,13 +57,13 @@ notes: ""
 essential_teachings: ["Core Teaching"]
 language: en
 excerpt: >
-  You are scientists of the soul, discovering its mysteries and coming to a
-  different truth than what has been placed within your mind. You are the
-  vanguards seeking to move forward into a new dawn of Love and truth that
-  God intends for this world.
+  You are the vanguards seeking to move forward. Scientists of the soul,
+  discovering its mysteries and coming to a different truth than what has been
+  placed within your mind.
 collections: ["Mind & Soul", "The Saints & Apostles Speak"]
 door: >
-  You are scientists of the soul, discovering its mysteries. The vanguards of a new dawn of Love and truth that God intends for this world
+  There are two ways of seeing within you. The world taught you one. Only God's
+  Love can open the other.
 last_edited: 2026-12-31
 ---
 

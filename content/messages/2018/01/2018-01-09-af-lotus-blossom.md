@@ -42,10 +42,12 @@ notes: ""
 essential_teachings: ["Prophecy"]
 language: en
 excerpt: >
-  Like some beautiful flower that emerges from the ground, its buds forming, petals unfolding until the exquisite nature of each beautiful flower is recognized. You are awakening, coming forth from that place deep within you.
+  Yes, many gifts are coming my beloveds that begin to emerge like some
+  beautiful flower that emerges from the ground. Its buds forming, petals
+  unfolding until the exquisite nature of each beautiful flower is recognized…
 collections: []
 door: >
-  Like a flower emerging from the ground, your gifts are budding. They will come, and they will come quickly
+  A gift from God cannot be forced. Pull at the bud, and you harm the flower.
 last_edited: 2026-12-31
 ---
 

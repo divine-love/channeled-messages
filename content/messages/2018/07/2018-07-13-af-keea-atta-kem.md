@@ -9,7 +9,7 @@ location:
   city: Gibsons
   region: BC
   country: Canada
-gathering:
+gathering: ""
 message_type: ["Teaching"]
 description: >
   Keea Atta Kem teaches that as souls gather and build light together, God is
@@ -49,13 +49,12 @@ notes: ""
 essential_teachings: []
 language: en
 excerpt: >
-  You only see the tip of the iceberg - a small portion of the service you
-  give to humanity. For as you pray together, you activate blessings going
-  out to many others whose souls desire these blessings, though their minds
-  may not be aware.
+  You only see the tip of the iceberg as you call it, a small portion of this
+  service that you give to humanity.
 collections: ["Prism of the Soul"]
 door: >
-  You only see the tip of the iceberg. As you pray together, you activate blessings going out to many others whose souls are longing - though their minds may not know it
+  While you are praying quietly, someone you have never met may be receiving
+  what they longed for.
 last_edited: 2026-12-31
 ---
 

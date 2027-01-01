@@ -49,12 +49,14 @@ notes: ""
 essential_teachings: ["Core Teaching", "Spirit Biography"]
 language: en
 excerpt: >
-  Life is not altogether preordained. It is a cooperation between you and God,
-  a creative flow that combines your choice and God's Will together in harmony,
-  creating greater light and expressing your gifts in unique ways.
+  You come to know that life is not something that is altogether preordained,
+  that you must wait for God to endorse each step that you make. Rather it is a
+  cooperation between you and God, a creative flow that combines your choice and
+  God's Will together in harmony…
 collections: ["Mind & Soul", "Letters from History"]
 door: >
-  Life is not preordained. It is a cooperation between you and God - a creative flow that combines your choice and God's Will together in harmony
+  Alec pushed so hard to do God's work that he left this world too soon. He has
+  come to save you from making the same mistake.
 last_edited: 2026-12-31
 ---
 
