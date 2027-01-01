@@ -40,8 +40,13 @@ audio_url: ""
 canonical_url: "https://divinelovesanctuary.com/release-conditions-within-hold-back/"
 notes: ""
 essential_teachings: []
+excerpt: >
+  If you are struggling, my beloveds, you are holding on to old conditions that
+  are no longer truly a part of you and as you release this you feel lighter and
+  lighter, more joyful and at ease…
 door: >
-  The conditions holding you back are not permanent. They are ready to be released
+  The conditions holding you back are not permanent. They are ready to be
+  released.
 collections: ["The Saints & Apostles Speak"]
 last_edited: 2026-12-31
 ---

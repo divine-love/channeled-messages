@@ -42,8 +42,12 @@ audio_url: ""
 canonical_url: "https://divinelovesanctuary.com/speaking-divine-love-retreat-group-open-new-possibilities/"
 notes: ""
 essential_teachings: []
+excerpt: >
+  It is now time to step away from this screen, this mask, and reveal your true
+  selves, boldly, beautifully yet humbly as your tribute to your Heavenly Father
+  who has given so much to you…
 door: >
-  God is always opening new possibilities. Your only task is to remain open.
+  You have hidden your gift behind a mask for long enough. Step out.
 collections: ["The Saints & Apostles Speak"]
 last_edited: 2026-12-31
 ---

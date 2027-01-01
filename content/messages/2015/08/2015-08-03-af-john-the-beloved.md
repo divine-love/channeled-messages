@@ -39,10 +39,14 @@ audio_url: ""
 canonical_url: "https://divinelovesanctuary.com/follow-sweet-yearnings-soul-may-know-truth/"
 notes: ""
 essential_teachings: []
+excerpt: >
+  Truth comes with the awakening of the soul. True faith comes with the infusion
+  of the soul of the Father's Love, His Essence pouring into you, my beloveds,
+  to open your eyes…
 door: >
-  The sweet yearning you feel is your soul showing you the way to truth
+  The sweet yearning you feel is your soul showing you the way to truth.
 collections: ["The Saints & Apostles Speak"]
-last_edited: 2026-12-28
+last_edited: 2026-12-31
 ---
 
 Beloved souls, it is John the Beloved. The Heavenly Father longs to touch each of your souls, my beloveds, to bring His benediction of Love into your souls. And He awaits your longings; He awaits your prayers. He awaits that part of you, that small part that seeks to break through the encrustations of your soul, the filters of your mind, that you and your Heavenly Father may connect in Love, in recognition that you may truly know from whence you have come and you may truly know where you are going so that those age-old questions may be answered within your souls. For truth comes from the recognition of the soul, the understanding and awareness of the soul that is touched by the Heavenly grace, the Love of God.

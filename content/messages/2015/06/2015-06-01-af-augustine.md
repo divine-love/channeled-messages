@@ -38,8 +38,11 @@ audio_url: ""
 canonical_url: "https://divinelovesanctuary.com/complying-will-god/"
 notes: ""
 essential_teachings: []
+excerpt: >
+  To walk the Divine Path in light and humility is to seek the Will of God and
+  to humbly accept the Will of God…
 door: >
-  Surrender to God's Will is not defeat. It is the beginning of your true life
+  Surrender to God's Will is not defeat. It is the beginning of your true life.
 collections: ["The Saints & Apostles Speak"]
 last_edited: 2026-12-31
 ---

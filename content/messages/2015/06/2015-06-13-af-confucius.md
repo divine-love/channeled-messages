@@ -41,9 +41,14 @@ audio_url: ""
 canonical_url: "https://divinelovesanctuary.com/the-many-benefits-of-praying-in-a-circle-of-light/"
 notes: ""
 essential_teachings: []
+excerpt: >
+  And this light is used by the angels to bring comfort, to bring spiritual
+  sustenance to many in the world whom you will never know but nonetheless it
+  flows from this place to many places.
 door: >
-  When souls pray together their light multiplies beyond what any one could generate alone
-last_edited: 2026-12-28
+  When souls pray together their light multiplies beyond what any one could
+  generate alone.
+last_edited: 2026-12-31
 ---
 
 God bless you, my beloved beloved souls, this is Confucius. Yes, the dear beloved mothers who have passed to this side of life are present with you, my beloveds, as are many many spirits. For each of you have many spirits of all levels of progression with you as you walk in this world. Your Light attracts this, my beloveds. How you are in the world brings those who are curious and those who are drawn by the Law of Attraction to you, and when you sit in this circle of Love and prayer many spirits are drawn to this light. Some are curious, some have been brought and many angels surround you, my beloveds, for your work and your efforts to reach for God elicit many responses from my side of life. And as you draw in the angels, each one an angel to assist you in your prayers this night, a great light is formed, a great light of healing, and peace, and comfort, and God's Love and Presence is part of your beloved Circle of Light.

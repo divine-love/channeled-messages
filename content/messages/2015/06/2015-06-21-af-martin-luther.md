@@ -42,16 +42,19 @@ notes: >
   The World Healing Centre the message names is the one in Blackpool, England,
   which Brother Mandus founded.
 essential_teachings: []
+excerpt: >
+  Yes, although the free will of man is strong and powerful, the Will of God is
+  stronger.
 door: >
-  Religious error can be held sincerely, and sincerely held error still needs to be released
-last_edited: 2026-12-28
+  The building may burn to the ground. God's Will cannot.
+last_edited: 2026-12-31
 ---
 
 I am Martin Luther and I come to speak about the Will of God.
 
 How the Will of God remains within this world despite the will of men and their propensity to subvert the Will of God. For the strength and power of God's Will remains steadfast and brings the changes that are required within the souls of men and the firmament of creation and all permeated within your world and all the worlds is this great Will of God. It is for you, my beloved beautiful souls, to come to know God's Will, to come into alignment with God's Will. Despite all the conditions and subversions of God's Will around you, there is a need to grasp the power of this Will and the flow of His Love, to bring change and beauty and light into this world.
 
-My beloveds, even if this structure (the World Healing Centre), this building would burn to the ground and be dust and ashes, God's Will would remain and it will carry you to many places, to many souls beyond all the imaginings, and structures, and conditions that mankind lay before them as important and necessary. God's Will is above this and this is where you must remain, my beloved children, within the flow of this Will. Beyond and above the will of mankind with all of its rules and obstructions and fears and error, you must remain above this.
+My beloveds, even if this structure [the World Healing Centre], this building would burn to the ground and be dust and ashes, God's Will would remain and it will carry you to many places, to many souls beyond all the imaginings, and structures, and conditions that mankind lay before them as important and necessary. God's Will is above this and this is where you must remain, my beloved children, within the flow of this Will. Beyond and above the will of mankind with all of its rules and obstructions and fears and error, you must remain above this.
 
 And the power of your prayers, the intention of your prayers, the sincerity of your prayers are more powerful than all of these obstructions and conditions laid about by mankind. For when you pray in this way, and you do pray in this way as do all of those who are a part of this vigil, pray with sincerity and a desire to see the resolution of conflict and misunderstanding, of fear. When you pray in this way you do a great service to your Heavenly Father and you do a great service to we in the Celestial Heavens, who work on your behalf, who work with God's Will and understand more fully God's Will. For in your faith and your prayers and your love comes a great power, and this power can indeed change the conditions of this world and be set forth to resolve the barriers and problems which you face.
 

@@ -36,9 +36,14 @@ audio_url: ""
 canonical_url: "https://divinelovesanctuary.com/every-soul-purpose-gift-bring-world/"
 notes: ""
 essential_teachings: []
+excerpt: >
+  Seek the Love and know that within you is great beauty and wondrous potential
+  and a powerful purpose for you to share with your brothers and sisters in this
+  world.
 door: >
-  Your unique purpose is not something you have to invent. It is something you have to discover
-last_edited: 2026-12-28
+  Your unique purpose is not something you have to invent. It is something you
+  have to discover.
+last_edited: 2026-12-31
 ---
 
 I am Confucius, and I greet you with love, my beloveds.

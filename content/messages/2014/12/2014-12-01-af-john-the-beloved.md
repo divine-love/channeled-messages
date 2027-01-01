@@ -36,8 +36,12 @@ audio_url: ""
 canonical_url: "https://divinelovesanctuary.com/express-your-yearnings-to-god/"
 notes: ""
 essential_teachings: []
+excerpt: >
+  Drink deep, my children, for God's Love pours upon you in great abundance in
+  this moment. Drink deep, open wide, accept this gift that it may move your
+  soul ever closer to God.
 door: >
-  Your longing is already a prayer and God hears it before you find the words
+  Your longing is already a prayer and God hears it before you find the words.
 collections: ["The Saints & Apostles Speak"]
 last_edited: 2026-12-31
 ---

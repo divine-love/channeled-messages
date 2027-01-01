@@ -39,9 +39,14 @@ audio_url: ""
 canonical_url: "https://divinelovesanctuary.com/how-your-soul-is-changed-by-the-love/"
 notes: ""
 essential_teachings: []
+excerpt: >
+  Yes, it will transform you from a mortal being into an immortal angel, my
+  beloveds. This is a powerful gift, it is a unique gift, it is a blessing from
+  your Heavenly Father…
 door: >
-  Divine Love does not just comfort the soul. It fundamentally changes its nature
-last_edited: 2026-12-28
+  Divine Love does not just comfort the soul. It fundamentally changes its
+  nature.
+last_edited: 2026-12-31
 ---
 
 It is Confucius. God bless you. God bless you with a mighty inflowing of His Love. May you be open and yearning from the very depths of your souls for this gift, this transformative gift that will make you into an angel. Yes, it will transform you from a mortal being into an immortal angel, my beloveds. This is a powerful gift, it is a unique gift, it is a blessing from your Heavenly Father and His Essence flows into your very being transforming you and making you whole and at-one with Him your Heavenly Father, your Creator; truly His child, truly a being of light.

@@ -39,10 +39,14 @@ audio_url: ""
 canonical_url: "https://divinelovesanctuary.com/the-metaphor-of-the-bruised-apple/"
 notes: ""
 essential_teachings: []
+excerpt: >
+  So, my beloveds, when you pray for the Father's Love you add more life and
+  healing to who you are, healing those bruised parts within, making right those
+  difficult and hurting places.
 door: >
-  What looks bruised and damaged to you may be exactly what God is healing from the inside
+  Hold on to a bruise, and it spreads. Give it to God, and it begins to heal.
 collections: ["The Saints & Apostles Speak"]
-last_edited: 2026-12-28
+last_edited: 2026-12-31
 ---
 
 My dear students, it is your teacher Augustine. I wish to present a lesson to you, beloved students, and this lesson will be given in the form of a metaphor. Every soul is given the gift of life and if one thinks of this gift as an apple and this apple is bruised, as many souls are bruised by the conditions of this world, and rather than going to your Heavenly Father for healing of this bruised part, one nurtures this bruise and holds dear this pain that comes from the hurtful conditions of this world, and in holding on, the bruise within the apple spreads and the corruption spreads within, and there is further bruising, and further commiserating, and holding on dearly to these conditions and feelings of pain until the entire apple is corrupted and life becomes a thing different from what is meant to be, as this apple becomes something that once was fresh and beautiful and now withered. So, my beloveds, when you pray for the Father's Love you add more life and healing to who you are, healing those bruised parts within, making right those difficult and hurting places.

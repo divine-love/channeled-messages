@@ -37,9 +37,12 @@ audio_url: ""
 canonical_url: "https://divinelovesanctuary.com/after-all-your-preparations-it-is-time-to-step-forward/"
 notes: ""
 essential_teachings: []
+excerpt: >
+  There is no holding back now, my friends. It is time to act and to be in that
+  light with each day and each moment…
 door: >
-  The season of preparation is over. It is time to act
-last_edited: 2026-12-28
+  The season of preparation is over. It is time to act.
+last_edited: 2026-12-31
 ---
 
 God bless you, my friends. Yes, we have worked hard together, have we not, to lay the foundations, to prepare the ground, to prepare yourselves within? And now you come to a great crossroads, a time of reckoning where all this preparation, all of the changes within you, all that Love accumulated within your souls, all the books that you've read, all the conversations that you've had, and the great efforts you've made together to grow and expand in God's Love, to understand the truth. It is now time to put forth all of those energies and efforts and Love in an effort which is orchestrated by the Heavenly Father, by His angels and by many spirits to make a deep and profound change in this world. For the world is indeed changing. The conditions of the Earth, even the physical conditions of this Earth are changing and will continue to make this journey of transformation, which will invariably lead to light and harmony and peace. And as for you, my friends, the more you resist the change within you and the change all about you, the more difficult it will be for you. And the more you are willing to accept and go with the flow of God's Love and Will, the happier will be your person and the outcomes within your lives.

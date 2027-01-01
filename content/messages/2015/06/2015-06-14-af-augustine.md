@@ -36,10 +36,14 @@ audio_url: ""
 canonical_url: "https://divinelovesanctuary.com/embrace-those-that-are-coming-and-embrace-the-flow-of-gods-love/"
 notes: ""
 essential_teachings: []
+excerpt: >
+  Incrementally you become in alignment and in harmony with God's Will as you
+  receive within you His Essence, which is your guiding light and the source of
+  wisdom and true understanding.
 door: >
-  The doors God opens are not always the ones you were expecting
+  The doors God opens are not always the ones you were expecting.
 collections: ["The Saints & Apostles Speak"]
-last_edited: 2026-12-28
+last_edited: 2026-12-31
 ---
 
 It is your teacher Augustine. We are pleased that you have heard our call to gather together in small and large groups, to be in prayer and conversation with one another. I think you have all benefitted from this time together. Each one has benefitted differently, has gleaned different perceptions and understandings within their minds. But truly the great benefit has been within your souls, receiving the Father's Love together, being in communion together and witnessing the power of this and the beauty of this.
