@@ -484,13 +484,15 @@ notes: >
   The World Healing Centre connection is strong but never stated outright in
   her own words. In 2016-03-30-af-faith-nyquist she speaks of "my old home"
   and "those hallowed halls," and that message's title abbreviates the place
-  as WHC. In 2016-08-29-af-faith-nyquist, addressing a circle gathered in the
-  Blackpool building, she calls it "my home": "your efforts to bring God's
-  Will into my home." Brother Mandus had welcomed the same circle into what he
-  calls his home in the same place three days earlier, in
-  2016-08-26-af-brother-mandus. The identification rests on the message title,
-  the shared surname, and the cross-message context rather than on any
-  statement she makes herself.
+  as WHC. In 2016-03-13-af-faith-nyquist she thanks the circle for their work
+  "to bring light to that place where I resided," which is the closest she
+  comes to saying so herself. In 2016-08-29-af-faith-nyquist, addressing a
+  circle gathered in the Blackpool building, she calls it "my home": "your
+  efforts to bring God's Will into my home." Brother Mandus had welcomed the
+  same circle into what he calls his home in the same place three days
+  earlier, in 2016-08-26-af-brother-mandus. The identification rests on the
+  message title, the shared surname, and the cross-message context rather than
+  on any statement she makes herself.
 
 
   In 2017-09-23-af-faith-nyquist she tells of her healing: "This great
@@ -1430,6 +1432,11 @@ notes: >
   In 2015-08-15-af-mary she speaks to the women of the circle as those
   "within my charge and whom I have special care upon."
 
+
+  In 2015-11-30-af-mary she calls the women of the circle "my charges," and
+  says that she walks with them "as your sister, as your guardian angel, as
+  your loving helper."
+
 ========================================================================
 FILE: spirits/matthew.yml
 ========================================================================
@@ -1609,7 +1616,11 @@ spirit_id: professor-salyards
 spirit_name: "Professor Salyards"
 spirit_aliases: ["Joseph H. Salyards", "Professor Joseph H. Salyards"]
 spirit_description: "Professor Joseph H. Salyards (d. 1885) was an instructor at the Polytechnic Academy Institute in New Market, Virginia, and a close friend of James E. Padgett during Padgett's student years. After passing in 1885, he became one of the first spirits to communicate with Padgett through automatic writing, addressing him affectionately as 'my old professor and teacher' in recognition of their reversed roles. His messages in the Padgett collection focused on spiritual laws, soul development, the Law of Compensation, the importance of Divine Love, and the distinction between material knowledge and spiritual understanding. In the Al Fike messages, he appears as a dedicated worker in the development of Direct Voice mediumship, having taken a keen interest in the circle's work and working tirelessly behind the scenes to help bring this gift to fruition."
-notes: ""
+notes: >
+  In 2015-11-23-af-professor-salyards he says that some of the circle know him
+  through the writings of James Padgett, "for I did many essays through him
+  regarding the truth of God's Love as I took my journey of discovery and prayer
+  towards God and His great Soul."
 
 ========================================================================
 FILE: spirits/samuel.yml
@@ -1730,18 +1741,16 @@ spirit_id: simon
 spirit_name: "Simon"
 spirit_aliases: []
 spirit_description: >
-  Simon is a spirit who identifies himself simply as "Simon" and speaks as a
-  friend and teacher to those gathered in Divine Love circles. His identity has
-  not been confirmed in the messages; he may be Simon the Zealot, one of the
-  twelve apostles of Jesus, though this has not been stated explicitly. In the
-  Divine Love messages he appears as a warm and thoughtful teacher, particularly
-  on the nature of being a channel of God's Love, distinguishing genuine soul
-  openness from ego-driven assumptions about vocation, titles, and planning.
+  Simon is Simon of the Bible, who lives now in the Celestial Kingdom. He
+  speaks as a friend and teacher to those gathered in Divine Love circles. In
+  the Divine Love messages he appears as a warm and thoughtful teacher,
+  particularly on the nature of being a channel of God's Love, telling a soul's
+  true openness to God from the ego's ideas about vocation, titles, and
+  planning.
 notes: >
-  Identity unconfirmed. Possibly Simon the Zealot (apostle, mentioned in Luke
-  6:15 and Acts 1:13), but not stated in the messages. He also speaks in 2015-11-26-af-simon (On Being
-  a Channel of God's Love: What It Is and What It Is Not).
-  Identifies himself as a biblical figure and states his present condition: "I am Simon of the Bible and a resident of the Celestial Kingdom." Source: 2016-05-16-af-simon.
+  He says who he is in 2016-05-16-af-simon: "I am Simon of the Bible and a
+  resident of the Celestial Kingdom." He has not said which Simon of the Bible
+  he is.
 
 ========================================================================
 FILE: spirits/solomon.yml
@@ -1939,20 +1948,20 @@ spirit_name: "White Cloud"
 spirit_aliases: []
 spirit_description: >
   White Cloud is a Native American Celestial spirit who communicates regularly
-  in the Divine Love messages with gentle authority on matters of world healing,
-  prayer, and the expression of God's Love in daily life. He addresses all as
-  brothers and sisters, reflecting a deep sense of universal kinship with all of
-  humanity and the Earth itself. He speaks with particular compassion for those
-  who struggle in the world and calls all who carry the truth of God's Love to
-  express it with dignity, humility, and gentleness. He refers to God as the
-  Great White Spirit, reflecting his Indigenous spiritual tradition. He has been
-  a lifelong guide to Barbara, a longtime prayer circle host in West Vancouver,
-  and also watches over Al Fike.
+  in the Divine Love messages with gentle authority on matters of world
+  healing, prayer, and the expression of God's Love in daily life. He
+  addresses all as brothers and sisters, reflecting a deep sense of universal
+  kinship with all of humanity and the Earth itself. He speaks with particular
+  compassion for those who struggle in the world and calls all who carry the
+  truth of God's Love to express it with dignity, humility, and gentleness. He
+  refers to God as the Great White Spirit, reflecting his Indigenous spiritual
+  tradition. He has been a lifelong guide to Barbara Davies, a longtime prayer
+  circle host in West Vancouver, and also watches over Al Fike.
 notes: >
   Biographical detail from 2015-11-25-af-white-cloud (Be Warriors of Light):
-  White Cloud identifies himself as having been with Barbara all of her life,
-  supporting her spiritual quest; describes her West Vancouver home as a beacon
-  of light for many years; and states he also watches over Al Fike.
+  White Cloud identifies himself as having been with Barbara Davies all of her
+  life, supporting her spiritual quest; describes her West Vancouver home as a
+  beacon of light for many years; and states he also watches over Al Fike.
 
 ========================================================================
 FILE: spirits/yogananda.yml
