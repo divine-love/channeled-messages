@@ -44,6 +44,11 @@
   faculties change what a person takes as real, "I say reality is a fluid
   thing," with the soul at ease where the mind is not, "Often the mind doubts
   itself for it cannot grasp the fluidity of existence. Yet the soul knows";
+  2018-01-09-af-lotus-blossom says what harms a new gift: to force it with the
+  mind is to "stunt and inhibit the growth of that gift";
+  2018-01-29-af-john-the-beloved says what to do with gifts that are like no
+  one else's, "Do not look to another to copy their gifts, but to look
+  within," and then to help others bring out their own;
   2018-06-18-af-matthew has the
   faculties held open as well as opened, "It is only the Divine Love of God
   that not only awakens this new way, but sustains and develops and brings it
@@ -191,6 +196,8 @@
   2017-11-03-af-nikola-tesla, knowing that comes as the soul draws near God,
   "revelations, deep understandings will come forth in your consciousness as
   you come closer to God";
+  2018-01-24-af-alec-gaunt, a new way of life, where "your soul's capacities
+  and faculties are awakened";
   2018-05-12-af-luke, the
   natural road's bounded development, souls who "refine their gifts in as far
   as their gifts are possibly recognized and expressed";

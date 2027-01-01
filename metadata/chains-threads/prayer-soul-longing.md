@@ -155,6 +155,8 @@
   needs no words, "an uttered prayer that may be wordless, a longing of the
   soul expressed powerfully to God"; 2017-09-27-af-jesus, "so much pours
   forth to those who yearn and are open to this touch";
+  2018-01-29-af-john-the-beloved, what brings the Love, "a longing, a desire
+  to go to God";
   2018-05-28-af-matthew, the longing turned to God and answered, "you will
   receive a response that is both powerful and healing";
   2018-06-04-af-augustine, the longing known and then prayed, "Recognize the

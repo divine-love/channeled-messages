@@ -188,6 +188,10 @@
   2017-11-02-af-jesus, the circle used "in many ways upon many journeys in
   this world," as "a purveyor of His plan for the salvation of mankind," once
   they "unburden yourselves, so you may fly freely";
+  2018-01-01-af-augustine, a new time beginning, with "doors of service within
+  this world"; 2018-01-24-af-alec-gaunt, "The world hungers for what you
+  have"; 2018-05-04-af-yogananda, a life of going where God sends, to "find
+  yourselves upon many shores";
   2018-06-18-af-matthew carries the vanguard title as its door, "You are the
   vanguards seeking to move forward... into a new dawn of Love and truth that
   God intends for this world," with the circle cast as explorers rather than

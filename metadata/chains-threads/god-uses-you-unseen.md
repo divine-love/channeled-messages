@@ -85,6 +85,8 @@
   you may often not be aware," yet "still a natural function of your unique
   soul"; 2017-09-30-af-joshua, "You will touch many others, often without
   even knowing";
+  2018-03-11-af-jesus, not being able to see the good you do, "You cannot see
+  the far-reaching effects of your work";
   2018-08-30-af-keea-atta-kem, "Though you need not know of all of these
   elements and aspects";
   2018-11-05-af-andrew, of what a circle's prayers set

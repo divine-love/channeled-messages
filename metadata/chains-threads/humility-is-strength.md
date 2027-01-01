@@ -27,6 +27,9 @@
   lead, "to lead with humility and to lead with the power of God working
   through you"; 2017-09-20-af-augustine, "a willingness to go beyond the sense
   of the power of the individual to the power of God";
+  2018-01-01-af-augustine, what to do when people admire you, "resist the
+  temptation of a sort of adulation"; 2018-03-26-af-james, "the strength that
+  comes with humility and a measure of vulnerability";
   2018-10-24-af-seretta-kem, how to go out into the world, "not a feeling of
   power and dominance, rather it is of humility and love."
   Fences. Against `letting-go-of-control`: that thread is the grip on how
@@ -34,5 +37,6 @@
   `soul-purpose-emergence`: that thread is how a person's own gifts and
   purpose come out. Against `god-uses-you-unseen`: that thread is good work
   that a person cannot see. Against `judgment-to-love`: that thread is how a
-  person sees others.
+  person sees others. Against `go-to-god-yourself`: that thread is where a
+  soul turns for help.
   What is awaited. A message that says how a proud person becomes humble.

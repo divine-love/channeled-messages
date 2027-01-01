@@ -102,6 +102,8 @@
   your heart and the knowings of your soul."
   2017-10-22-af-jesus-2 prays that God's Will become the circle's own, "that
   Your Will may be expressed and become truly a part of their will."
+  2018-01-01-af-augustine asks the friends "to listen with your heart and your
+  soul to God's sweet whisperings."
   Fences. Against `divine-love-mediumship`: that thread concerns how a message
   crosses from spirit into a mortal mind; this concerns how God's own guidance
   surfaces inside a soul. 2016-07-04-af-jesus was checked against this thread

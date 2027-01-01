@@ -102,6 +102,9 @@
   into the world, "Many believe that a soul incarnates because of God's Will.
   No, my beloveds, a soul chooses to incarnate," the first of "millions upon
   millions of choices a soul makes in its life."
+  2018-05-09-af-alec-gaunt clears the belief "that you must wait for God to
+  endorse each step that you make." That would leave a soul "like a hothouse
+  flower," and life is "a cooperation between you and God."
   Reframe, anchor: 2017-09-19-af-samuel turns around the wish to know God's
   plan. It is not somewhere else to be found out, "God's plan for the
   salvation of mankind resides within each one of you as a channel of His
@@ -223,6 +226,10 @@
   desire and your will"; 2017-10-30-af-gandhi, the plan needing those who
   choose it, "for you to fit into His plan you must be clear within yourself
   that you desire this," for "God requires those who are willing";
+  2018-01-09-af-lotus-blossom, "God orchestrates the perfect journey for each
+  one of you"; 2018-03-13-af-jesus, God going ahead of a person, "opening the
+  doors before you even see them"; 2018-05-04-af-yogananda, "God has timing in
+  His plans";
   2018-10-23-af-andrew, the free will that keeps the world from the harmony
   God made it for, "each soul is given the gift of free will, there is a lack
   of harmony";

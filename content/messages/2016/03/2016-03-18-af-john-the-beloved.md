@@ -42,6 +42,7 @@ related_messages:
   - 2015-10-19-af-john-the-beloved
   - 2016-03-26-af-andrew
   - 2016-04-14-af-john-the-beloved
+  - 2018-03-11-af-jesus
 audio_url: ""
 canonical_url: "https://divinelovesanctuary.com/talk-on-service-to-god-2/"
 notes: ""

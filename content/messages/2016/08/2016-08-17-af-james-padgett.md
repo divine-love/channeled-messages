@@ -47,6 +47,7 @@ related_messages:
   - 2017-09-17-af-helen-padgett
   - 2017-09-17-af-james-padgett
   - 2017-09-19-af-samuel
+  - 2018-01-01-af-augustine
 audio_url: ""
 canonical_url: "https://divinelovesanctuary.com/minds-men-hunger-reality-words-create-soul-hungers-love/"
 notes: ""

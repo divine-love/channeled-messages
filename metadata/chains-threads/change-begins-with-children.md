@@ -16,6 +16,8 @@
   leads you," with "the simple truth that even a child may know."
   Witnesses. 2015-10-12-af-mary, "touch the children, my
   beloveds, with Love"; 2016-09-03-af-james, "Pray for the children."
+  2018-03-26-af-james, what the children need, "places where they may grow not
+  only within their minds but within their souls."
   Fences. Against `world-in-harmony-with-gods-laws`: that thread is the new
   world itself. Against `prayer-changes-world-conditions`: that thread is what
   prayer does.

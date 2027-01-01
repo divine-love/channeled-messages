@@ -108,6 +108,8 @@
   so beautiful, so powerful and yet so elusive to many";
   2017-12-12-af-seretta-kem, the work done the same way, "It is not so
   complicated my beloveds";
+  2018-03-13-af-jesus, what is asked, "merely faith and prayer, trust and
+  knowing that God is guiding you";
   2018-10-23-af-andrew, the message the circle carries, "Seek harmony. Seek
   harmony through love. Seek love through God. Such a simple message";
   2018-11-28-af-augustine, "Yes, it is a

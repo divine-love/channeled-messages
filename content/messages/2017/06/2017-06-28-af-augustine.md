@@ -39,6 +39,7 @@ questions:
 related_messages:
   - 2015-10-12-af-augustine
   - 2017-07-03-af-andrew
+  - 2018-03-08-af-seretta-kem
   - 2019-01-21-af-augustine
 audio_url: ""
 canonical_url: ""
@@ -53,7 +54,7 @@ door: >
   There is no last step on this road. The Love has no end, and neither does
   your capacity to receive it.
 collections: ["The Saints & Apostles Speak", "Prism of the Soul"]
-last_edited: 2026-12-31
+last_edited: 2027-01-01
 ---
 
 There is something stirring deep within you, a new awakening, an opening up of those parts of your soul that has long been asleep and you feel the power of this and you are excited by it. For these are exciting times for you, beloved souls, when those faculties deep within you come alive and you come to know your true selves, your true potential, the great possibilities that come with an awakened soul.

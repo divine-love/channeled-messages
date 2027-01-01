@@ -41,6 +41,7 @@ related_messages:
   - 2015-05-27-af-alec-gaunt
   - 2016-05-12-af-alec-gaunt
   - 2016-12-29-af-matthew
+  - 2018-01-24-af-alec-gaunt
 audio_url: ""
 canonical_url: "https://divinelovesanctuary.com/the-law-of-change/"
 notes: ""

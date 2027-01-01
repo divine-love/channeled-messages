@@ -204,10 +204,12 @@ message_ids already carry the dates.
 | `free-will-and-gods-plan` | Free will and God's Will are not in conflict; the willing soul is how God's plan manifests | God has an intended end but free will means no straight path → the laws of free will and cause-and-effect must be obeyed, so outcomes are unpredictable in order and timing → God orchestrates through circuitous routes across generations → the willing soul ignited by Divine Love is the treasure through which His Will manifests → the soul's free choice to surrender wilfulness is itself the fulfilment of God's plan, not its loss | Free Will & Human Error; Surrender to God's Will; Divine Will, Guidance & Orchestration |
 | `free-will-and-self-responsibility` | Your healing waits on your own will | God honours free will absolutely and will not override it even to relieve self-created pain → prayers for relief go unanswered while the mind keeps feeding the very condition prayed about → real change must come as a deep desire from the soul, not a correction from the mind → and the same law releases you from responsibility for the choices of others, for each soul answers for what it chooses | Law of Free Will |
 | `giving-fills-the-giver` | Love given away fills the one who gives it | A person cannot give love they do not have, so the soul must first be filled, through longing and prayer → then giving does not empty them but fills them more, because God made the soul this way → giving makes the soul able to carry more, and some of what is given stays with the giver → this is a law, that the one who serves in love receives in love → but giving never takes the place of prayer, for the Divine Love itself comes only to the soul that asks | Law of Give and Receive; Being a Channel of Love |
+| `go-to-god-yourself` | Every soul can go straight to God | People look for someone to tell them what to do → they begin to lean on a teacher, and may even worship one → but the Love and the gifts come from God, and not from the teacher → so a good teacher points to God and steps aside → each soul can pray and be answered | Prayer & Devotion; Discipleship |
 | `god-uses-you-unseen` | God uses a willing soul in ways that soul cannot see | A person who has chosen to serve God may feel that they do nothing → but God is using them, often to touch other souls, in ways their mind does not notice → they do not need to know how, only to be willing, keep faith and not judge themselves → and more of it comes into view as they grow | Being a Channel of Love; Overcoming Inadequacy & Doubt |
 | `gratitude-opens-the-soul` | A thankful heart opens the soul to God | A thankful heart opens the soul → the soul is then closer to God, and the person sees the world in a new way → being thankful can clear away dark thoughts when they come → it is a choice, made again each day, in hard times as well as good ones → the light of it spreads to other people | Joyful Living; Mind vs Soul Conflict |
 | `guidance-as-seed` | Guidance arrives as a seed of a thought, not a dramatic sign | God's Will does not announce itself → it arrives as a seed of a thought, a small inkling easily mistaken for one's own → it grows as Love nurtures it → so the soul's task is to honour the quiet prompting and act on it rather than wait for a sign | God's Guidance; Alignment with Divine Flow |
 | `healing-channel` | How a person becomes a channel for God's healing in the world | Healing flows from God, not the healer → the impulse to heal must begin in the soul, not the mind → mental constructs and divided purpose lower resonance and draw lesser influences (Law of Attraction) → singleness of purpose and surrender make one a clear channel → even a few such souls change the world | Service, Ministry & Being a Channel of Love; Service & Mission; Healing Path |
+| `humanity-is-waking` | Humanity has been asleep, and God is waking it | Most people live on the surface of the mind, and their souls are asleep → the world cannot be healed while that is so → God is waking them, a few first and then many → those who pray help it to come → people who are awake will live in peace and help one another | Awakening Mass Consciousness; Soul Awakening |
 | `humility-is-strength` | Being humble makes a person strong | People think that God's work needs someone big and strong → so they build up an image of themselves, and it gets in the way → a humble person steps aside and lets God's Love come through → that has more power than any image, and other people feel it and are drawn to it | Humility; Surrender to God's Will |
 | `in-the-world-not-of-it` | Living among people without belonging to the world's ways | The soul on the Divine Love path is to live in the flow of God's Love, and not in the ways the world has made → it is still to live among people, because the world is in need and God reaches people through the souls who live among them → this is hard, because the soul is pulled both ways → so it goes back to God in prayer, chooses love each time, and steps away from what is not of Love a little at a time → God asks this because the soul is ready, and the soul that lives this way becomes a channel of Love | Being a Channel of Love; Walking the Divine Path |
 | `incremental-journey` | Growth in Divine Love is inherently incremental | The soul's growth advances in leaps, then trickles, impeded by world and self yet lifted by God → the oscillation (two steps forward, one back) comes from the mind's fear-driven retreat to the familiar → yet each forward effort reinforces truth → and each step of the gradual awakening is swift in the measure of eternity | Personal Transformation Journey; Perseverance & Steadfastness |
@@ -244,6 +246,7 @@ message_ids already carry the dates.
 | `spiritual-fellowship` | The company of other seekers is a requirement of the path, not a comfort | Fellowship holds the seeker against the pull back into the human conditions → it also supplies perception the seeker cannot reach alone, since each journey reveals what another's cannot → but fellowship sought for its own sake costs the truth, when belonging is traded for what one is told to believe → so a true church is any community that seeks light together, with no institution, label or office required | Spiritual Community & Fellowship |
 | `the-fall` | The fall as the declining of a gift, not a transgression punished | God placed His individuated reflection in the first parents → He offered them the essence of His being, and offered it as a choice → content in what they already had, they declined it → the gift was withdrawn until Jesus, a soul again free of sin and error, accepted it and brought it back → so the fall is a refusal, and the essence remains a choice for every soul since | Free Will & Human Error; Redemption of Humanity |
 | `the-gift-and-the-channel` | The gifts come second to the truth and wait on those who carry them | The gifts the circle prays for, Direct Voice among them, are a means of carrying the truth and come second to it → the work does not wait on the gift: the truth goes out with it or without it → the gift waits on the condition of those who would carry it: a clear and loving life and an example of the Love → because the gift's power comes through souls grown in the Love, and a group without that growth cannot bring it through → so the Love comes first, and the gift follows | Direct Voice Communication; Service & Mission |
+| `the-journey-never-ends` | There is always more of God's Love to receive | God's Love has no end → a soul can always take in more of it → so the journey goes on even in the Celestial Kingdom → that is not tiring, it is a joy that keeps growing | At-onement; Knowing God |
 | `two-paths` | The natural love path and the Divine Love path are distinct, and the Divine path is swifter and higher | Every soul carries wounds requiring purification → two paths exist: natural love (long, by full conscious recompense) and Divine Love (swift, by God's transforming fire) → natural love is itself a gift from God and its road leads to real harmony and joy, so the roads differ in how far they reach, not in whether the love is good → Divine Love reaches the Celestial Heavens where natural love cannot → the choice is open to all | Two Paths; Natural Love Path vs Divine Love Path |
 | `vanguards-of-change` | The commission to mobile service | God has commissioned these souls as vanguards and will open the doors in His timing → answering the commission requires releasing material burdens to be free to go wherever guided → the release is operational, mobility at a moment's notice, and the fears blocking it are unfounded → the world changes through changed people walking through opened doors | Preparation for Earth Mission; Service & Mission |
 | `welcoming-change` | Change always comes, and welcoming it hurts less than pushing it away | Change is a law of creation, and it always comes → when God's Love comes into a soul, the soul changes → fear makes a person push the change away, and the pushing is what hurts → being close to God gives the strength to welcome it → change that is welcomed brings growth and joy | Soul Growth through Challenges; Surrender & Trust in God |
@@ -384,25 +387,6 @@ only stating it.
   than to choose the power of Love," which names Love rather than God's Will,
   so it is not the minting case either. Mint when another message states the
   choice in these terms.
-- `humanity-is-waking`, most people's souls are asleep, and God is waking
-  them, a few first and then many. Seen: 2016-03-21-af-augustine, which says
-  it most fully, "Humanity is in a deep slumber," each soul "buried under
-  layers of the human condition," but "there is an awakening coming," and
-  those who pray are "the first tender shoots of this spring";
-  2016-04-05-af-gandhi, the work of bringing "a spiritual awakening to
-  humanity," without saying how the waking comes;
-  2016-12-29-af-matthew, "a time of further awakening of mankind," without
-  saying how the waking comes;
-  2017-06-28-af-augustine, "Most in your world are asleep";
-  2018-01-21-af-professor-salyards, "Humanity must awaken";
-  2018-05-17-af-augustine, "the slumber that all mankind seems to be
-  within"; 2018-09-30-af-augustine, "humanity continues to slumber";
-  2023-02-10-af-augustine, "humanity must awaken." Fenced from
-  `bell-toll-instrumentality`, which is how one awakened soul wakes another;
-  from `earth-changes`, which is the Earth changing to wake people; and from
-  `the-starved-soul`, which is what the leading mind does to one soul. Mint
-  when a message says how the waking comes and where it leads.
-  2018-03-26-af-james, still to be read for threads, may be that message.
 - `no-turning-back`, once a soul has received enough Divine Love on the Divine
   Love path it can no longer fall back into darkness, while a soul without
   Divine Love can fall from however high its natural love has carried it. The
@@ -443,6 +427,9 @@ only stating it.
   gift staying, not of a point past which a soul cannot fall back.
   2017-09-15-af-yogananda calls the fear of giving up the path "unfounded"
   for seekers going among other beliefs, without saying what makes it so.
+  2018-03-08-af-seretta-kem, "a connection and channel to God that is
+  unbreakable and ever-expanding," without saying how much of the Love makes
+  it so.
   Fenced from `incremental-journey`,
   where the seeker steps back and forward within the path (two steps forward,
   one back); this candidate is about not leaving the path once the Love has
@@ -684,54 +671,6 @@ only stating it.
   coming together to salvage and reclaim humanity".
   Mint when a message develops the two-currents framing rather than restating
   it.
-- `unlimited-reception`, the soul's capacity to receive Divine Love is
-  unbounded, so reception never completes and at-onement is an endless
-  approach rather than a destination. Seen: 2014-10-11-af-confucius ("For the
-  flow of His Love is infinite and your thirst will never be quenched
-  completely," the soul growing "towards at-onement, at-onement with God,
-  greater and more complete and it never ends");
-  2015-07-20-af-confucius ("in ever closer communion with your Heavenly
-  Father");
-  2015-08-19-af-jesus ("Together we shall walk for all eternity");
-  2015-08-22-af-augustine-2 ("an endless journey towards at-onement");
-  2015-10-12-af-augustine ("shall
-  come again and again and again, never ending, always expanding");
-  2016-05-02-af-andrew ("there are unlimited possibilities, for God's Love,
-  this energy, this gift is unlimited. The potential for your soul to receive
-  this gift is unlimited"); 2016-09-01-af-seretta-kem ("the capacity to
-  receive this Love is unlimited"); 2016-12-03-af-matthew ("this love may be
-  blessed to you over and over again for all eternity");
-  2019-01-21-af-augustine ("you will never receive all that can be, for God's
-  blessings are infinite as is the awakening of your soul and at-onement with
-  God"). In each the claim is a clause inside a message arguing something
-  else: an image several threads reach for, not an argument any message
-  builds. 2016-09-09-af-francis-of-assisi, "that thirst will never be quenched
-  but with each sip of this Love you will be stronger and more fulfilled,"
-  differs in kind: it offers the endlessness as a reward rather than reporting
-  it as a fact, and suggests what the argument would sound like. Mint only
-  when a message argues the inexhaustibility itself, for instance by drawing
-  the consequence that at-onement has no end point. 2016-07-10-af-augustine
-  has the soul touched by the Love on "a journey that shall last for all
-  eternity."
-  2017-02-23-af-andrew,
-  "Always to become brighter and more beautiful as you progress towards
-  at-onement to God," asserts it in the same way. 2017-05-21-af-augustine says
-  it as well, "even this is the beginning of the journey that never ends."
-  2017-06-08-af-augustine, "It is a never-ending path, beloveds."
-  2017-06-28-af-augustine gives a reason, "For you can never receive enough
-  of this great essence of Love, it is infinite." 2017-07-16-af-seretta-kem,
-  "It is a never-ending journey into joy, into at-onement with God."
-  2017-07-29-af-confucius, "so immense His Love for each one of you, that you
-  can never receive all of it." 2017-08-01-af-augustine, the soul's capacity
-  "of knowing God is infinite given an adequate amount of the blessing of
-  Divine Love." 2017-08-16-af-confucius, "you will never quench this thirst,
-  my beloveds." 2017-09-15-af-aekarius draws a consequence from it, "The
-  possibilities of perception and awareness and understanding are unlimited
-  for the capacity to receive Divine Love is unlimited." 2017-09-25-af-augustine,
-  "a journey that is infinite with no limitations"; 2017-09-27-af-jesus, "the
-  bounty of His Love is endless"; 2018-05-28-af-matthew, "His Love for you is
-  infinite and shall never cease"; 2018-10-23-af-andrew,
-  "for this journey is for all eternity."
 - `worthiness-as-gate`, what a person believes about being loved sets the
   limit on what they can receive from God. Seen:
   2015-06-01-af-jesus, which says the worth without the gate, "know that you

@@ -345,6 +345,14 @@
   2017-11-02-af-jesus, "I am with you always"; 2017-11-02-af-seretta-kem,
   "Seretta Kem is by your side"; 2017-12-14-af-jesus, "you shall be
   accompanied by the angels with every step";
+  2018-01-01-af-augustine, "Your teacher Augustine continues to walk by your
+  side"; 2018-01-09-af-lotus-blossom, "I continue to walk with you";
+  2018-01-24-af-alec-gaunt, "I am with you very often";
+  2018-03-08-af-seretta-kem, "The angels surround you. You are never alone";
+  2018-03-11-af-jesus, "I am with you and I love you"; 2018-03-13-af-jesus, "I
+  am with you and I shall not leave, ever"; 2018-03-26-af-james, "He will send
+  His angels"; 2018-05-04-af-yogananda, "We are always close";
+  2018-05-09-af-alec-gaunt, "His angels uplift you and uphold you";
   2018-05-11-af-augustine, "I am your teacher Augustine and my love is with
   you";
   2018-06-04-af-augustine, "The

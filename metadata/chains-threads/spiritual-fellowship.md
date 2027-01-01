@@ -263,6 +263,9 @@
   another good for the body as well as the soul, "it is important that you
   continue to reinforce positive interactions amongst you, not only to
   benefit your own souls and your minds but to benefit your bodies as well."
+  2018-01-09-af-lotus-blossom, "a great comfort when you find others who share
+  your experiences"; 2018-05-09-af-alec-gaunt, what friends can do as one,
+  "coming together for a particular purpose and effort on behalf of light."
   2018-08-30-af-keea-atta-kem, how to come to a circle, "come together in love
   and unity."
   Sighting, kept for the limit it marks. 2017-09-22-af-augustine has the Love

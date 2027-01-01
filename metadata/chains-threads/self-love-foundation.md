@@ -73,6 +73,8 @@
   within this pure Love of God there can be no judgment"; 2017-07-10-af-augustine,
   being precious to God as the ground for how the seekers see themselves, "See
   yourselves as children of God, truly know this, believe it, embrace it";
+  2018-01-29-af-john-the-beloved, "love yourselves. Allow the beauty within to
+  come forth";
   2018-09-30-af-augustine, the order of the loves as what follows when mind
   and soul come together, "In this way, you will truly love yourselves. In
   this way, you will have a tremendous capacity to love others."

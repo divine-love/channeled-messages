@@ -22,6 +22,9 @@
   Objection-removed because no contrary belief is cleared; the obstacle is
   re-imaged. This message also holds the Foundation role on
   `armour-of-the-world` and is the hinge between the two threads.
+  Section member, 2018-03-13-af-jesus: Jesus turns the fear of losing oneself
+  around, "God does not limit you. God releases you," for God "releases your
+  true self."
   Elaborations.
   2015-08-16-af-jesus finds the fear in people already in the water, "your
   head remains above this water," and gives the reason: the Love is strong and
@@ -117,8 +120,7 @@
   thirst will never be quenched but with each sip of this Love you will be
   stronger and more fulfilled," which offers endless longing as the reward
   rather than the lack, a claim about what the transformed state is like
-  permanently. The same clause is also a sighting for the
-  `unlimited-reception` pen candidate.
+  permanently. The same clause is also a witness in `the-journey-never-ends`.
   Fences. Against `armour-of-the-world`: that thread argues what the clothing
   is, why it is worn, and that it is exchanged rather than simply removed;
   this one argues why a soul will not go all the way into the Love, and what

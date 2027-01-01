@@ -16,6 +16,10 @@
   Testimony, anchor: 2016-03-30-af-augustine tells of his own life, "I chose a
   road of power, the exertion of my desire to control," out of "my fears that
   I would lose my power," and where it led, "I taught error."
+  Section member, 2018-05-09-af-alec-gaunt: Alec tells what it cost him to
+  push so hard for a good thing, "I passed into spirit sooner than I should
+  have because I pushed so very hard," and hopes that others will walk "with
+  greater patience."
   Witnesses. 2015-08-10-af-alec-gaunt, the worry of steering one's own life,
   "is there not great anxiety when you feel alone and must make your choices
   in this way?"; 2016-01-09-af-faith-nyquist, "letting go of those wilful
@@ -29,6 +33,9 @@
   control"; 2016-12-08-af-confucius, the "release of that need for control";
   2017-03-27-af-james, "those well laid plans that you make do not come to
   fruition."
+  2018-01-09-af-lotus-blossom, trusting one day at a time, "I know it is
+  difficult to walk in this world day by day in a sort of innocence and
+  faith."
   Fences. Against `free-will-and-gods-plan`: that thread is God's plan for the
   whole world and how free will fits inside it; this one is the tight grip
   inside one person. Against `free-will-and-self-responsibility`: that thread

@@ -36,8 +36,7 @@ questions:
   - "Can I really make a difference in the world through my gifts?"
   - "How do I see myself as a channel of God rather than just a performer or teacher?"
 related_messages:
-  - 2017-05-13-af-yogananda
-  - 2017-05-22-af-andrew
+  - 2017-09-15-af-yogananda
   - 2017-10-25-af-yogananda
 audio_url: ""
 canonical_url: "https://divinelovesanctuary.com/a-great-journey-awaits/"
@@ -52,15 +51,16 @@ excerpt: >
   open and you will see for yourself, God's plan for you.
 collections: ["Letters from History", "Service & Mission"]
 door: >
-  God has been in every part of your journey. The way ahead is about to open.
-last_edited: 2026-12-31
+  Every strange turn in the road was bringing you here. Pick up your song and
+  go on.
+last_edited: 2027-01-01
 ---
 
 I was pleased that you reviewed my message of some months back and my invitation to proceed to India to do your work. As you can see, God has timing in His plans, the sense of the right time and the right place, the right attitude and the right motivation. It is important to take all of these things into consideration when one dedicates oneself to service to humanity.
 
 You, my dear friend, have had quite a journey in life. Do you not think that God orchestrated your journey and your soul was drawn to many experiences and people and ideas of life so that you may come to a harmonious and solid conclusion of truth? You have found your way, my beloved friend, you have certainly found your way. You continue to express God's Truth in all its simplicity and power, the power of His Divine Love, the power of the wisdom of your soul being expressed to many of your friends, many who are drawn to you, many who seek you out. This is only the beginning, as the door creaks open so that you may pass through and live in another place within your soul and be with God in such deep alignment and peace and truth and Love that you will draw many, many more around you, not as a guru, not as a sage teacher that must be emulated. No, these concepts are not part of God's plan but as His humble servant who will and is willing to travel, to walk in the light, to be in those places that are ordained and blessed by God, sanctioned and put into action by your service to reach many souls. There is a great journey ahead of you, my son, a great journey, and you will see your way through, will be strong enough, fit in every way to do this work, to walk this path, the path of the wanderer and the minstrel, the teacher and the healer. This will be your path, my beloved friend. You will express many gifts, many beautiful things that are within you and light your way. They will be expressed in harmony with God's Will, in the beauty of the flow of God's Will they will be expressed and you will touch many souls deeply. Some will feel this with deep emotion. Others will come to conclusions within their mind that will bring them to truth. Others will feel your joy and the beauty of your words and your songs. And others will benefit from the healing that flows from you, the comfort that comes from a soul warmed by the Father's Love.
 
-You have quite a journey ahead of you. Just as it has been to this point so it will continue and the momentum will build, the opportunities will multiply and you will see with the eyes of your soul what you must do, what God places before you, a bounty of Love and light, service and Love. Just as I travelled and touched many, so God uses any and all instruments who are willing to walk in the world with wisdom and Love, to be His channels of Love in the world. So you must see yourself in this way, my beloved friends. I will accompany you and many other angels will accompany you upon this journey and it will be very, very productive and intense and rich and joyful.
+You have quite a journey ahead of you. Just as it has been to this point, so it will continue and the momentum will build, the opportunities will multiply and you will see with the eyes of your soul what you must do, what God places before you, a bounty of Love and light, service and Love. Just as I travelled and touched many, so God uses any and all instruments who are willing to walk in the world with wisdom and Love, to be His channels of Love in the world. So you must see yourself in this way, my beloved friends. I will accompany you and many other angels will accompany you upon this journey and it will be very, very productive and intense and rich and joyful.
 
 Everything has led to this point, my beloved friends. From this point many, many things will flow in harmony. You will not have to yearn and struggle and seek to find your way in the world for the path will open and you will see for yourself, God's plan for you. This is all coming, revelation upon revelation as the eyes of your soul, the knowings of your soul awaken and come to life through the inflowing of this precious Love of God. You will see. You will see and you will come to know me and many others of the Celestial Kingdom as your guides and teachers, friends and helpers will help you to find your way, will help you upon this path for God has set into motion many things in this world that will bring many blessings and opportunities for those who are eager to serve in Love and light. You will find your way and you are healing, strengthening, shifting in your thoughts, attitudes and perceptions.
 

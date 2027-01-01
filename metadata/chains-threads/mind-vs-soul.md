@@ -317,7 +317,12 @@
   plan";
   2017-12-18-af-martin-luther, the choice made at each moment, "that you may
   consciously choose to express yourselves more fully within your soul rather
-  than your mind"; 2018-06-24-af-luke, "continue to be dominated by the soul
+  than your mind";
+  2018-03-13-af-jesus, "no struggle other than that which you make for
+  yourselves with your mind, for your soul is at peace";
+  2018-05-09-af-alec-gaunt, the mind asking and the soul knowing, "within your
+  minds there is often a question," but "within your souls lie the answers";
+  2018-06-24-af-luke, "continue to be dominated by the soul
   and to allow the mind to acquiesce to this new way of being";
   2018-10-23-af-andrew, the soul's desire for love "suppressed by the mind,"
   with the two "harmonized and focused upon the great desire of the soul to be

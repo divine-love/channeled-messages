@@ -70,6 +70,8 @@
   reactivity.
   2015-08-18-af-augustine has a life lived with God be to others "an example
   and for some a confrontation."
+  2018-03-13-af-jesus says why some people turn against the light, "you walk
+  as a sort of confrontation to those in the darkness."
   2018-09-01-af-augustine gives the same split reaction to the light itself,
   "Some are intrigued, while others respond with suspicion, some with anger
   because you challenge the world."

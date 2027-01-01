@@ -151,6 +151,8 @@
   2018-01-21-af-professor-salyards, the changes as warnings meant to wake
   people, "Certain changes and influences and occurrences are about to happen
   that will bring their warnings and their message to awaken."
+  2018-03-26-af-james, storms that are for the good of all, "changes that will
+  bring what is required to uplift the world."
   Fences. Against `preparation-to-be-a-rock`: that thread is the readying of
   souls; this is the Earth's own changes and their purpose. Against
   `earth-conditions-and-prayer`: that thread is the man-made darkness-field

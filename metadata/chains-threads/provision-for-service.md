@@ -124,6 +124,8 @@
   2018-01-21-af-professor-salyards, "those who are willing and eager to do
   this work will be given all means necessary to accomplish these tasks and
   bring forth these truths."
+  2018-05-09-af-alec-gaunt, insight given when it is needed, "Always God gives
+  you these gifts to prepare you and to inspire you forward."
   Sighting, kept for the fence it marks. 2016-09-13-af-goldie, "God will bring
   towards you as you move towards His intention there will be many blessings,
   experiences and opportunities to serve," which is opportunity rather than

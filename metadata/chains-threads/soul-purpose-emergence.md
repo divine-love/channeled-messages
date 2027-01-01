@@ -214,6 +214,10 @@
   2017-11-02-af-jesus, the purpose known by being clear and earnest, "Be
   clear on what it is you wish to do in this world and in this earnestness,
   you will know your purpose";
+  2018-03-08-af-seretta-kem, "Each has a purpose, beloved souls";
+  2018-03-11-af-jesus, "You come close to your soul's purpose";
+  2018-05-04-af-yogananda, "the path will open and you will see for yourself,
+  God's plan for you";
   2019-04-07-af-augustine has the gifts hidden within
   and blocked from awareness by the mind, which "will become self-evident and
   will grow and grow" as the soul awakens, the registry's own word for the

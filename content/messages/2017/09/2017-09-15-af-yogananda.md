@@ -46,6 +46,7 @@ related_messages:
   - 2017-09-15-af-matthew
   - 2017-09-17-af-seretta-kem
   - 2017-10-25-af-yogananda
+  - 2018-05-04-af-yogananda
 audio_url: ""
 canonical_url: ""
 notes: ""
@@ -58,7 +59,7 @@ door: >
   What seems ordinary here would look like paradise to many. Go and see, and
   let the Love you carry speak more powerfully than your words.
 collections: ["Letters from History", "Service & Mission"]
-last_edited: 2026-12-31
+last_edited: 2027-01-01
 ---
 I am Yogananda. I have come to reinforce my guidance that I gave some time ago about travelling in my homeland of India.
 

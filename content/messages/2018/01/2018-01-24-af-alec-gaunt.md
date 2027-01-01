@@ -39,7 +39,6 @@ questions:
 related_messages:
   - 2016-04-27-af-alec-gaunt
   - 2017-01-23-af-alec-gaunt
-  - 2017-01-25-af-alec-gaunt
 audio_url: ""
 canonical_url: "https://divinelovesanctuary.com/new-thresholds-new-life/"
 notes: ""
@@ -51,8 +50,9 @@ excerpt: >
   good life…
 collections: []
 door: >
-  Life conspires to bring growth. It is not stale and static but full of movement and openings
-last_edited: 2026-12-31
+  You are standing at a door, wondering what is on the other side. Step
+  through.
+last_edited: 2027-01-01
 ---
 
 Alec here and I am happy to be with you and I have been with you for this whole day and have enjoyed your conversations and your prayers and your desires to be in the highest condition and light. How beautiful it is to see a group of people who are not so much engaged in the material but in the spiritual. How important this is to take time to discuss and to contemplate and to be within the light of the spiritual.
@@ -67,6 +67,6 @@ Remember that you are always loved, that God has His Hands firmly around you, em
 
 Yes, your eyes begin to open, my friends, the scales peeled away, the wisdom emerging, the Love growing and this shall be, always will be your life for life is change. Life conspires to bring growth, awakenings, understandings, lessons to learn, things to overcome, choices to make, love to give. This is life and this is a good life, a life that is not stale and static but a life that is full of movement and openings that you may accomplish great things in this world, great things within your inner world, that you may come closer to truth and to be a pure and clear channel of God's Love in the world. Yes, you step upon the threshold, eyes wide, the anticipation of your souls, the wonderings of your mind, the need to know all the answers which cannot come at this time but will come in time.
 
-This is your life at this moment, beloved friends, a good life, a dynamic life, a life full of possibilities and many blessings from God. So, it will be, so, it is. So, it is for you to embrace life, my friends, to truly embrace life and to move forward with a sort of courage and bravery that accepts the challenges that will come and to turn those challenges into gifts and treasures of your awakened soul.
+This is your life at this moment, beloved friends, a good life, a dynamic life, a life full of possibilities and many blessings from God. So it will be, so it is. So it is for you to embrace life, my friends, to truly embrace life and to move forward with a sort of courage and bravery that accepts the challenges that will come and to turn those challenges into gifts and treasures of your awakened soul.
 
 God bless you, my friends. I am Alec and I love you. I am with you very often. I am happy to see the lights growing within you, the changes happening in your lives and the love that flows each day. May it continue to flow and intensify, be utilized by God in many different ways, for much awaits, much awaits, so much work, so many in need. May your time be well spent, my friends, used in the service to God and humanity for the world needs you. The world hungers for what you have. The world awaits you. Be a channel, a friend, a servant to your brothers and sisters, that Love may flow freely and truth may be the hallmark of your steps and wisdom may be spoken through your lips and that acceptance might be your expression in all things that bring harmony and peace. God bless you. God bless you. Your friend, Alec, loves you. God bless you.

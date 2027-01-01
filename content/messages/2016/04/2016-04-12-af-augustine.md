@@ -47,6 +47,7 @@ related_messages:
   - 2016-06-13-af-james
   - 2016-11-29-af-care
   - 2017-03-27-af-james
+  - 2018-05-09-af-alec-gaunt
 audio_url: ""
 canonical_url: "https://divinelovesanctuary.com/expectations-of-the-mind-on-releasing-control/"
 notes: ""

@@ -36,9 +36,7 @@ questions:
   - "How do I find my way to bring spiritual truth to the world?"
   - "Can God really heal the world through ordinary people?"
 related_messages:
-  - 2016-04-13-af-seretta-kem
-  - 2017-12-12-af-seretta-kem
-  - 2016-12-06-af-seretta-kem
+  - 2017-06-28-af-augustine
 audio_url: ""
 canonical_url: "https://divinelovesanctuary.com/knowing-the-potentials-of-gods-love-is-an-infinite-journey/"
 notes: ""
@@ -50,15 +48,15 @@ excerpt: >
   This journey is infinite…
 collections: ["Healing Path"]
 door: >
-  Even those in the Celestial Kingdom do not know all the wonders of God's Love. It continues to unfold for them as it does for you
-last_edited: 2026-12-31
+  Even the angels are still finding out how much God loves them.
+last_edited: 2027-01-01
 ---
 
 Beloved souls, I am Seretta Kem. I see that your circle continues to grow and I welcome these two beautiful souls into our circle of Love. May the Father's Love continue to pour into each of your souls, connecting you with God, connecting you with one another, creating bonds that will indeed last forever.
 
 I was with you in your conversations earlier this day and I was pleased to hear your responses and desires regarding bringing this Love more fully into the world. Indeed, each of you must bring greater Love into this world and this is accomplished by bringing greater Love into yourselves. As you grow in light, so you shall express light. As you grow in wisdom, so you shall express and live in wisdom. This is your spiritual journey, is it not? You have chosen the path to receive God's Divine Love and the wonderment of this Love is beyond full understanding, for it is of the Essence of God. So your journey will include discovering and knowing all the blessings of God's Love, the many layers of awareness, understanding, truth and joy that comes with this gift. We who have been in the Celestial Kingdom for a very long time do not know all the wonders of God's Love. It continues to unfold for us as it does for you. This journey is infinite and your engagement and wonder and joy shall continue to be intense and beautiful as you journey towards God.
 
-There is no other path like this, beloved souls. There is no higher aspiration than at-onement with God. Each of you are blessed with knowing the way to this at-onement that is simple and direct. How blessed you are . . . so young upon your journey, so open in your souls, so beautiful in your aspirations and desires. God responds to your reaching for Him. This touch from Him shall continue to be deeper and reveal to you many, many wondrous things. You shall know the complexities of God's creation. You shall understand the power of Love and you shall feel such a deep joy that nothing can touch the beauty and power of your sense of being alive and vital in the Love of God.
+There is no other path like this, beloved souls. There is no higher aspiration than at-onement with God. Each of you are blessed with knowing the way to this at-onement that is simple and direct. How blessed you are… so young upon your journey, so open in your souls, so beautiful in your aspirations and desires. God responds to your reaching for Him. This touch from Him shall continue to be deeper and reveal to you many, many wondrous things. You shall know the complexities of God's creation. You shall understand the power of Love and you shall feel such a deep joy that nothing can touch the beauty and power of your sense of being alive and vital in the Love of God.
 
 Beloved children, you will find your way to bring this truth to mankind. You continue to unravel the mysteries and you continue to hear more readily God's whispers and guidance and Will for you. Nothing will impede your progress, beloved souls, nothing. For each of you have created a connection and channel to God that is unbreakable and ever-expanding. Those things that you see, perceive and sense in your prayers together are just a tiny part of what God has to reveal to you and show you so that you may truly know yourselves with all your wonders and potentials as the power of His Love continues to awaken you and bring you to that place of understanding, of knowing, of being in the flow and grace of the Heavenly Father.
 

@@ -335,7 +335,7 @@ CHAIN_GROUPS = [
     ("Prayer", [
         "prayer-soul-longing", "prayer-changes-world-conditions",
         "earth-conditions-and-prayer", "a-circle-teaches-spirits-too",
-        "lattice-of-light"]),
+        "lattice-of-light", "go-to-god-yourself"]),
     ("The soul's transformation", [
         "soul-expiation", "mind-vs-soul", "soul-faculties",
         "knowing-your-own-soul", "self-love-foundation", "judgment-to-love",
@@ -345,7 +345,8 @@ CHAIN_GROUPS = [
         "affect-as-soul-marker", "love-the-greatest-influence",
         "a-broken-heart-can-open", "love-ends-loneliness",
         "welcoming-change", "soul-at-work-in-sleep",
-        "gratitude-opens-the-soul", "laughter-opens-the-soul"]),
+        "gratitude-opens-the-soul", "laughter-opens-the-soul",
+        "the-journey-never-ends"]),
     ("Free will and God's plan", [
         "free-will-and-self-responsibility", "free-will-and-gods-plan",
         "guidance-as-seed", "provision-for-service", "soul-purpose-emergence",
@@ -364,7 +365,8 @@ CHAIN_GROUPS = [
     ("Truth, tradition and the world's future", [
         "who-jesus-was", "religious-error", "conduit-not-scripture",
         "conditions-of-a-people", "earth-changes", "world-in-harmony-with-gods-laws",
-        "change-begins-with-children", "love-embraces-differences"]),
+        "change-begins-with-children", "love-embraces-differences",
+        "humanity-is-waking"]),
 ]
 
 # Standalone pages copied to the top level of the vault, rather than into a

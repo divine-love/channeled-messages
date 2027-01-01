@@ -39,6 +39,8 @@
   ways, in many aspects and all aspects of your life"; 2016-08-19-af-andrew,
   God in the plain tasks too, "There are material matters to be taken care
   of," and "God's Touch even is within this."
+  2018-05-04-af-yogananda, music as a way to carry God's Love, "You may do it
+  with song. You may do it with your words. You will do it always with Love."
   Fences. Against `healing-channel`: that thread is how a person becomes clear
   enough to carry God's healing. Against `god-uses-you-unseen`: that thread is
   good work a person cannot see. Against `provision-for-service`: that thread

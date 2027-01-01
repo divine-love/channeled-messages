@@ -42,6 +42,7 @@
   2017-02-23-af-andrew, "You receive as you give.
   You are loved as you love"; 2017-05-21-af-aekarius, giving that does not use
   a person up, "without feeling that you have been drained";
+  2018-03-13-af-jesus, "This is not a service and journey that depletes you";
   2019-04-16-af-matthew, "The more love that you give," "the greater will be
   the blessing upon you."
   Fences. Against `bell-toll-instrumentality`: that thread is the light that

@@ -68,6 +68,8 @@
   you realize that you have created a condition for yourselves which is not in
   harmony"; 2017-10-01-af-seretta-kem, "Even the challenges will feel like a
   wondrous blessing";
+  2018-01-24-af-alec-gaunt, "to turn those challenges into gifts and treasures
+  of your awakened soul";
   2018-07-14-af-seretta-kem names what the hard tests did, "these things have
   carried you forward, strengthened you, built wisdom within you."
   2019-01-05-af-mark has God's work be "both a learning and a test, a test of

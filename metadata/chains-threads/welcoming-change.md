@@ -17,6 +17,9 @@
   2016-12-29-af-matthew: Matthew says what makes change hard, "your difficulty
   in letting go of old and unnecessary ideas," many of them handed down "from
   generation to generation" and taken to be real.
+  2018-01-24-af-alec-gaunt: Alec says that change is how a good life works,
+  bringing "growth, awakenings, understandings, lessons to learn," and that a
+  person can learn "to expect the unexpected."
   Reframe, presumptive anchor, 2015-05-18-af-isaiah: Isaiah has change be "the
   breath of God," a gift and not a storm to fear.
   Section member, 2015-07-25-af-john-the-beloved: John gives the same picture,

@@ -168,6 +168,8 @@
   set before every scientific aim, "You must understand that this must come
   first. Not to kowtow to some religion, but to truly come to know your own
   selves in relationship with God."
+  2018-01-29-af-john-the-beloved, going to God to find yourself, "in this
+  relationship between you and Him, your true selves will emerge."
   Fences. Against `mind-vs-soul`: that thread asks which faculty perceives
   truth and ends in the two minds integrating; this one asks what must be
   known first, and its move is sequence rather than comparison. The Foundation

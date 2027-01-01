@@ -45,6 +45,7 @@ related_messages:
   - 2016-08-15-af-alec-gaunt
   - 2017-10-25-af-seretta-kem
   - 2017-10-26-af-matthew
+  - 2018-03-13-af-jesus
 audio_url: ""
 canonical_url: ""
 notes: ""
@@ -57,7 +58,7 @@ door: >
   Love cannot live in some rooms of you and leave the others shut. The hidden
   places are exactly where it is going.
 collections: ["Healing Path", "Service & Mission"]
-last_edited: 2026-12-31
+last_edited: 2027-01-01
 ---
 I see some of you are having dramatic reactions to the conditions that are infusing into your bodies and souls and spirits as you adjust to these new conditions bringing forth various reactions within your minds and your souls.
 
