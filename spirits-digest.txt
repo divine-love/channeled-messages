@@ -625,7 +625,9 @@ spirit_description: >
   servant of God who would bring justice and healing to the nations. In the Divine
   Love messages, Isaiah speaks with the cadence of a prophet, carrying forward
   his earthly calling to declare God's breath and will at work in the world.
-notes: ""
+notes: >
+  In 2015-08-17-af-isaiah he says, "I too took a journey in this world guided
+  by our Heavenly Father. I understand the challenges that you face."
 
 ========================================================================
 FILE: spirits/james-padgett.yml
@@ -1230,8 +1232,8 @@ notes: >
 FILE: spirits/marjorie-fike.yml
 ========================================================================
 spirit_id: marjorie-fike
-spirit_name: "Marjorie"
-spirit_aliases: []
+spirit_name: "Marjorie Fike"
+spirit_aliases: ["Marjorie"]
 spirit_description: >
   Marjorie is the mother of medium Al Fike, now in spirit. She has spoken through
   her son to offer grandmotherly love, encouragement, and guidance from the spirit
