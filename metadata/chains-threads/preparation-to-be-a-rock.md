@@ -110,6 +110,8 @@
   you to prepare yourselves for those who come";
   2015-08-16-af-jesus, people made ready for a world in trouble, "We have made
   a great effort to prepare you," for "The world is crumbling";
+  2015-08-22-af-augustine-2, the ones who get ready able to help the rest,
+  "you will be safe and you will be able to save many others";
   2015-10-26-af-faith-nyquist, guidance given ahead of the work, "in subtle,
   yet powerful ways to help you along your path and the work that awaits you";
   2015-12-14-af-faith-nyquist, the shift within as the getting ready, "this is

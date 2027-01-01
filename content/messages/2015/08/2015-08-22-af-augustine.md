@@ -32,19 +32,20 @@ questions:
   - "How do I know if I have grown spiritually during a retreat?"
   - "How does talking about inner changes help me embrace them?"
   - "How do I support others in their spiritual transformation?"
-related_messages: ["2015-08-22-af-jesus"]
+related_messages: []
 audio_url: ""
 canonical_url: "https://divinelovesanctuary.com/augustine-advises-a-retreat-group-to-talk-about-their-inner-soul-changes/"
 notes: ""
 essential_teachings: []
+language: en
 excerpt: >
   You need, my beloveds, you need desperately to bring these things, this
   awareness, out in the open, so that you may examine the changes within and
   embrace them in a conscious way.
 door: >
-  Sharing your inner changes with others is itself an act of Love and courage.
+  Something in you has changed. Say it out loud, and you will see it better.
 collections: ["The Saints & Apostles Speak"]
-last_edited: 2026-12-31
+last_edited: 2027-01-01
 ---
 
 It is your teacher Augustine here. God bless you, beloved students, beautiful souls, children of our Creator. God has touched you deeply this day and has touched you deeply as you have come together in these past days. And we wish to talk to you about the shifts and changes that will be coming within your consciousness and in your beings and your lives. We will do so in the coming prayer on this day and I wish for you, my beloveds, to share with one another what you believe has happened within you. Is there something different and what might that be? Are you different and how is that within you? Do you feel closer to God? Do you feel more in harmony with His Love? And how will you express this when you leave for your homes and your lives in this world?

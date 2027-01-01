@@ -20,11 +20,11 @@ description: >
   at-onement with Him.
 language: en
 notes: >
-  John tells those present to go in light, "always seeking ever higher and
-  asking God, what is next? What shall I do?" The prayer follows at once and
-  is not set off in quotation marks in the source message. Given after he says
-  that God has touched each soul and opened new gifts within them.
-last_edited: 2026-12-31
+  John tells those present to go in light, always seeking ever higher and
+  asking God, "What is next? What shall I do?" The prayer follows at once.
+  Given after he says that God has touched each soul and opened new gifts
+  within them.
+last_edited: 2027-01-01
 ---
 Help me to be that channel of Love in the world. Show me how to love. Keep me within Your grace. Guide me as I walk this Earth. Fill me with Your Love. Beloved, beloved Father, fill me with Your Love and I shall listen to You, obey You and know Your Will. Help me, help me, dear Father, to reach You always, to be in Your grace and Presence, and may Your angels be with me always and Your Love flow into my soul always, for I want to walk toward my at-onement with You. I want this deep within me. I know this is what You want me to do and this is what I want to do, to be at one with You, to know Your Love completely, to be within You.
 

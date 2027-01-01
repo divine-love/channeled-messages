@@ -13,7 +13,12 @@
   of the Love "often not to a great degree," and the seed may open later, "the
   seed has been planted and the experience lingers within the soul and
   therefore a door may be opened in the future," often in the world of spirit.
-  Elaborations. 2016-05-25-af-alec-gaunt turns the claim into a rule of
+  Elaborations.
+  2015-08-22-af-augustine-2 says what the ones who do know owe to the rest:
+  many have the Love "but do not know what it is," and those who know how to
+  ask for it "carry a key for so many others who are seeking," an "opportunity
+  and responsibility";
+  2016-05-25-af-alec-gaunt turns the claim into a rule of
   conduct, reading the soul rather than the stated belief, "a soul that is
   receptive to God's Love, yet in their minds has a different definition of
   what this is, is still a soul on the Divine Path nonetheless";

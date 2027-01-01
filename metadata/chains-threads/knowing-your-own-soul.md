@@ -103,8 +103,11 @@
   purpose;
   2015-08-19-af-seretta-kem, the soul overlooked, "make that effort to
   discover this aspect of your being";
+  2015-08-27-af-mark, "Do not separate yourselves from your souls";
   2015-09-07-af-augustine, coming to know oneself and God together, "the
   dawning of your true selves to yourselves";
+  2016-03-14-af-mary, what keeps people from it taken away, "so that each
+  individual can truly know themselves";
   2016-03-29-af-james gives the value claim, "To know your souls, to
   know who you truly are is the greatest of gifts to yourself";
   2016-09-16-af-john-the-beloved lists the knowing as a requirement inside a

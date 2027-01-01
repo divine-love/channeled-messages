@@ -43,6 +43,7 @@ questions:
   - "Why does God love every soul regardless of where they are spiritually?"
 related_messages:
   - 2015-08-16-af-augustine-3
+  - 2015-08-22-af-augustine-2
   - 2016-08-26-af-brother-mandus
   - 2017-09-22-af-augustine
   - 2017-10-20-af-confucius

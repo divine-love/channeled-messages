@@ -10,7 +10,11 @@
   gives, "you will open and expand in this Love."
   Elaborations. 2015-08-16-af-augustine-3 says that giving makes a person able
   to carry more, "as you truly give in Love," "you open a greater channel of
-  Love within you." 2017-09-22-af-augustine says what giving does and what it
+  Love within you."
+  2015-08-22-af-augustine-2 says how giving brings more of God's Love, by
+  waking the longing that God answers, "As you give Love you are more attuned
+  to Love and this elicits a great longing within your soul."
+  2017-09-22-af-augustine says what giving does and what it
   does not do: "service in itself will not bring the Divine Love within the
   soul," for that comes through longing and prayer, yet it "does open a door"
   and leaves "blessings that are retained within that soul."

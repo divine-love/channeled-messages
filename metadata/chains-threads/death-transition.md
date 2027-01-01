@@ -44,6 +44,8 @@
   and grew up in spirit until she came into the Celestial Kingdom, "I grew up
   in spirit"; 2018-09-29-af-goldie, a memorial at which a passing is
   called a birth, "celebrating the birth of Vicky into the world of spirit."
+  2019-01-27-af-john-the-beloved, the nights as a taste of what comes after,
+  sleep being like "what the experience would be like if you were discarnate."
   Witnesses, the bond that goes on.
   2015-07-20-af-marjorie-fike, a grandmother close to the grandson who never
   knew her, "I have been with him very often in his trials and his struggles";

@@ -126,7 +126,12 @@
   "I tell you now that you have every means for success," while saying it
   will not be easy, "It requires concentration, requires intense prayer,
   requires discipline and a deep listening."
-  Reframe. 2017-08-05-hm-jesus turns the gift from the end of the work into
+  Reframes.
+  2015-08-24-af-seretta-kem turns around what a wonder is. Signs that people
+  can see only make them curious, "It merely piques the curiosity," and the
+  greatest sign is love itself, "The most powerful manifestation of all is
+  your love, your presence in the light of God's Love."
+  2017-08-05-hm-jesus turns the gift from the end of the work into
   its start. The work is not done when the gift comes, "as the true work
   begins afterwards," and goes on "in bringing it to many, in demonstrating it
   to different corners of the world." Until then the spirits lean on the

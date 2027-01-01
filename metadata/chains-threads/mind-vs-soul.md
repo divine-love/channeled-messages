@@ -231,6 +231,9 @@
   of your souls";
   2015-08-20-af-francis-of-assisi, "although your souls have a deep desire to
   know God, your minds rule your actions";
+  2015-08-22-af-augustine-2, "the mind of the soul becomes more predominant,
+  it informs the material mind"; 2015-08-24-af-augustine, the soul as "that
+  part of you which informs your choices and your actions";
   2016-03-30-af-augustine, humility as the wilful side yielding to the soul;
   2016-10-24-af-confucius, the agency axis restated; 2016-12-05-af-augustine,
   the soul taking "ascendency over your mind" and the mind beginning "to
@@ -292,6 +295,8 @@
   takes in ideas "which it believes are plausible and important, but are not";
   2015-08-18-af-augustine, "the truth only truly comes from the soul's
   awareness";
+  2016-04-04-af-keea-atta-kem, what God tells the soul "often filtered by the
+  mind" and many times "completely blocked";
   2016-09-02-af-augustine, the ineffability claim;
   2016-10-26-af-augustine, the soul as the image of God offered as the reason
   the recognition faculty sits there; 2016-11-29-af-andrew, seeing and knowing

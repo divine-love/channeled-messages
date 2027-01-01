@@ -120,6 +120,8 @@
   rapport."
   2018-08-27-af-augustine, gifts coming clear as the soul finds its true
   connection with God, "Not distorted by the mind."
+  2019-01-27-af-john-the-beloved, a medium used in the night as well, "used as
+  an instrument to speak through for the Celestial angels."
   Structural note: the Foundation section's anchor is an open choice.
   2016-03-27-af-seretta-kem holds it as a developed statement of the
   mechanism, with 2016-12-06-af-seretta-kem the fuller laws-and-conditions

@@ -165,6 +165,11 @@
   2015-08-20-af-keea-atta-kem, the old things let go as a person
   goes to the soul with God, "a releasing of all of your wounds, and all
   that is in error";
+  2015-08-22-af-augustine-2, the Love at work in the soul, "releasing these
+  encrustations, freeing you"; 2015-08-27-af-mark, the Love filling every
+  part, "washing away all that is not in harmony with its presence";
+  2016-03-14-af-mary, the soul "buried deep beneath layers of thoughts,"
+  layers that "must be torn away, cut away, prayed away";
   2016-05-16-af-keea-atta-kem, the completion described;
   2016-07-10-af-augustine, the old hurts let go with God's help, "release
   these things within," and good things coming "to replace these things";

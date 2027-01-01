@@ -57,6 +57,9 @@
   2015-08-15-af-jesus, standing in
   the light as what keeps the conditions off, "all the conditions of the
   world, all that would assail you cannot touch you";
+  2015-08-24-af-augustine, what the conditions do to a person, "it takes from
+  you and rarely gives something valuable back," with staying close to God as
+  what keeps them off;
   2016-09-03-af-james, the generating
   side stated actively, humanity as an ongoing contributor rather than an
   inheritor; 2016-11-07-af-andrew;

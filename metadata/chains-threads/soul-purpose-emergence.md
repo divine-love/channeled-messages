@@ -101,6 +101,8 @@
   you, my beloveds, is an understanding of what you must do";
   2015-08-20-af-francis-of-assisi, gifts in the soul waiting to be seen,
   "waiting for you to acknowledge";
+  2015-08-22-af-confucius, the purpose beginning to show, "you will now begin
+  to uncover this within yourselves";
   2015-09-21-af-mary has each soul
   carry a unique purpose and light, the gifts awaiting the transformation of
   consciousness into soul awareness, with God's Love flushing away whatever
@@ -111,7 +113,10 @@
   soul becomes infused with the Father's Love and your gifts emerge
   accordingly"; 2015-12-14-af-augustine, "each soul is imbued with a great
   purpose which is reflected by the many gifts which God has given you," known
-  through the soul enlivened by the Love; 2016-09-03-af-james has knowing what
+  through the soul enlivened by the Love;
+  2016-04-04-af-keea-atta-kem, gifts coming into use, "You step more fully
+  within your purpose";
+  2016-09-03-af-james has knowing what
   to do arrive as a by-product of the soul's growth, "what is necessary and
   required will be obvious as you look at the world through the eyes of your
   souls"; 2016-09-06-af-joseph gives the mechanism in compact form, "The

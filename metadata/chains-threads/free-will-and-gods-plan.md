@@ -150,6 +150,8 @@
   opens that door and it is for you to choose to walk through";
   2015-08-20-af-keea-atta-kem, God's Will known in the soul, "the
   only way you can know God's Will is to be centred within your soul";
+  2015-08-22-af-john-the-beloved, the two wills become one wish, "I know this
+  is what You want me to do and this is what I want to do";
   2016-04-12-af-moses, the plan needing people who need not
   understand it; 2016-09-05-af-andrew, the willing soul as the means;
   2016-10-15-af-confucius, "though within your minds you do not see the

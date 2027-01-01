@@ -52,6 +52,8 @@
   yourselves more fully," and then to seeing the beauty in others;
   2015-06-29-af-alec-gaunt, loving oneself first, "and in so doing you will
   love all those in the world";
+  2015-08-22-af-confucius, "You must truly love yourselves and acknowledge
+  that part of you which is your soul";
   2016-08-26-af-brother-mandus, "when you
   love yourself completely you cannot but love all in this way";
   2017-06-15-af-augustine, "For a soul that truly loves itself and is embedded

@@ -107,6 +107,11 @@
   change the world, for this world is in deep jeopardy";
   2015-08-20-bd-jesus, the seekers needed in the world, "you have the power to
   let the Divine Love flow into your world";
+  2015-08-22-af-jesus, "Your work begins and I have called you to begin this
+  work"; 2015-08-22-af-john-the-beloved, "There is much work for all the souls
+  who desire this"; 2015-08-23-af-jesus, a chance to serve not to be refused,
+  "accept this invitation, do not turn away"; 2015-08-24-af-augustine, "You
+  must do something," with the need felt in the soul;
   2016-08-11-af-alec-gaunt has it materializing in the present tense, "You
   will travel the world to bring these truths to mankind and now you see this
   coming about"; 2016-08-29-af-faith-nyquist asserts commission, release and

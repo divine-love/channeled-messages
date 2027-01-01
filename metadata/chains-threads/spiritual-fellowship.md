@@ -34,6 +34,9 @@
   people pray, "intricate chemical transferences from one to the other," so
   that their souls are joined and it "helps you to communicate with one
   another when you are not together";
+  2015-08-22-af-augustine has people tell one another how God has changed
+  them, since bringing it "out in the open" lets each one "examine the changes
+  within and embrace them in a conscious way";
   2016-11-28-af-luke states the exchange
   as an obligation running both ways, at the moment a circle is being formed,
   "each of you has something to give to your brothers and sisters here and
@@ -154,6 +157,13 @@
   in harmony together," the more God can use them; 2015-08-21-af-andrew,
   friendship in the circle as a step on the way, "Now you must reach God and
   find harmony with Him";
+  2015-08-22-af-augustine-2, more given to people who pray as one, "the power
+  of group prayer is awesome in its nature"; 2015-08-22-af-confucius, circles
+  begun wherever people live, "each of you may create your own Circles of
+  Light in the world"; 2015-08-23-af-jesus, what a circle is for, "a place
+  that will nourish and enlighten and enliven"; 2015-08-27-af-mark, each one
+  seeing from a different place, "sharing the perspectives, the view from
+  where you stand";
   2015-12-14-af-faith-nyquist, "being
   together in prayer, can bring such comfort and peace, joy and fellowship";
   2016-01-04-af-confucius, the circle's wish to grow kept under its purpose,

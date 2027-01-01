@@ -59,6 +59,9 @@
   simple sharing of the truth";
   2015-08-20-af-james-padgett, the truth to be given simply, "Can you do this,
   to express the truth so simply, to give so willingly, to walk so boldly?";
+  2015-08-22-af-confucius, "Do not make this complicated, my beloveds. Live
+  it"; 2015-08-22-af-mary, "the simple truth that even a child may know";
+  2016-03-14-af-mary, why people are here, an answer "so very simple";
   2016-08-17-af-james-padgett, "It is always simple; it is always simple";
   2016-08-26-af-augustine, "It is a simple opening of yourselves to this
   blessing of Love... Powerfully, beautifully, simply";

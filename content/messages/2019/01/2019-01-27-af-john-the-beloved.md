@@ -13,12 +13,12 @@ gathering: ""
 message_type: ["Teaching"]
 description: >
   John the Beloved delivers a detailed teaching on what the soul does during sleep, explaining that the spirit body travels, serves, meets other souls, and learns while the material mind rests. He takes questions from those gathered on topics including spirit clinics and educational places, setting intentions before sleep, the limitations of the silver cord, planning future events, resolving conflicts, cross-timezone meetings, and soul condition awareness in the sleep state.
-primary_subjects: "Mediumship & Developing as an Instrument"
+primary_subjects: "Nature of the Soul"
 secondary_subjects:
   - "Soul Awakening"
-  - "Unique Soul Gifts"
   - "Spirit Guides & Angels"
   - "Being a Channel of Love"
+  - "Mediumship & Developing as an Instrument"
 people: []
 spirits: []
 keywords: ["sleep state", "soul travel", "silver cord", "spirit body", "dreams", "soul service", "spirit clinics", "guides", "intention", "soul condition"]
@@ -37,6 +37,7 @@ questions:
   - "Do we plan future events in our physical lives during the sleep state?"
 related_messages:
   - 2015-08-20-af-augustine
+  - 2017-08-10-af-lotus-blossom
 audio_url: ""
 canonical_url: "https://divinelovesanctuary.com/sleep-state-q-a/"
 notes: >
@@ -46,7 +47,7 @@ language: en
 excerpt: >
   There is not a day that is wasted, beloved souls. There is always some time spent in this blessed state and condition of service and learning and growing.
 door: >
-  You think sleep is rest. John the Beloved knows better: your soul has been busy all night.
+  Your body slept. Your soul has been busy all night.
 collections: ["The Saints & Apostles Speak"]
 last_edited: 2027-01-01
 ---
@@ -63,7 +64,7 @@ So you are very busy, beloved souls, in this condition that you often do not rem
 
 There is not a day that is wasted, beloved souls. There is always some time spent in this blessed state and condition of service and learning and growing. For there are times when you are learning from others, as well as times when you are teaching others. You are actually reaching greater numbers with the message of Divine Love in the world of spirit than those in the flesh. Those opportunities are many while you are in the sleep state.
 
-This instrument through which I speak has been used many times even though he is not aware to teach the message of Divine Love to many souls. He may also be surprised to learn that he has been used as an instrument to speak through for the Celestial angels in these circumstances.
+This instrument through which I speak has been used many times even though he is not aware, to teach the message of Divine Love to many souls. He may also be surprised to learn that he has been used as an instrument to speak through for the Celestial angels in these circumstances.
 
 You see, there are many layers and surprises, possibilities, creative expressions of your spiritual work that may be accomplished in the sleep state. Each of you is engaged in this. This has been part of your development and training as you have come together in these Circles of Light. For some, it has been many years. As you sit in these circles, so we prepare you and acclimatize you to these tasks at hand. Each time you are within this state of sleep, we experiment and you practise in your ability to travel and connect on this Earth plane and other planes of spirit.
 
@@ -107,7 +108,7 @@ Are we finished with our questions, beloveds?
 
 L: Well, thank you. You answered our sleep state question and our question about question and answers while you were here. Thank you.
 
-I am very pleased to support you in this way, to be with you. Though I do not come to speak often, know that I am connected with you in many ways. And that indeed I tutor you all in your sleep state, as do many of us. We each carry a certain responsibility towards your spiritual betterment and do so with great care and love and attention upon your soul progression and the awakening of all your faculties, beloved souls. And so you see that this one state of awareness and experience is merely a portion of the entire flow of your spiritual and physical life. God has given you a great gift to be able to communicate on all different levels and ways together and with us, with God. Often, you come together in prayer when you are in your sleep state and experience, deep and profound awarenesses and inflowings of God's Love, and many other things and blessings, many blessings.
+I am very pleased to support you in this way, to be with you. Though I do not come to speak often, know that I am connected with you in many ways. And that indeed I tutor you all in your sleep state, as do many of us. We each carry a certain responsibility towards your spiritual betterment and do so with great care and love and attention upon your soul progression and the awakening of all your faculties, beloved souls. And so you see that this one state of awareness and experience is merely a portion of the entire flow of your spiritual and physical life. God has given you a great gift to be able to communicate on all different levels and ways together and with us, with God. Often, you come together in prayer when you are in your sleep state and experience deep and profound awarenesses and inflowings of God's Love, and many other things and blessings, many blessings.
 
 J: I would love a lesson, more talk, on the chambers of our souls and soul awakening and how that happens but maybe this isn't the time?
 

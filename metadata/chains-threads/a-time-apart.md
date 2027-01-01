@@ -30,6 +30,12 @@
   world," and no day left out, "even those days which you are not sitting for
   Direct Voice," since the angels wait for "that moment when this condition
   stabilizes amongst you."
+  Capstone, presumptive anchor: 2015-08-24-af-augustine says how a time apart
+  ends and how to keep what it gave. Those going home afraid are told that
+  "God will insulate you from the human condition if you are willing to be
+  attuned to Him" as they were in those days. It takes "your prayers, the
+  focusing of your thoughts," and without them the peace "will dissipate."
+  Troubles may still come, but they are met in a new way.
   Witnesses. 2017-10-08-af-seretta-kem, a step back from the world but not
   out of it, "This is a time to withdraw from those obligations of this
   material world and be more spiritually attuned," and "I am not suggesting
@@ -58,7 +64,9 @@
   while. Against `the-gift-and-the-channel`: that thread is what the gift
   waits on; the time apart is one way the circle meets it, and this thread is
   about the season itself.
-  What is awaited. A message that says how such a season ends, or that
-  carries it beyond the Direct Voice work to another work of God.
+  What is awaited. A message from someone who went home from such a season and
+  tells what stayed with them. 2015-08-24-af-augustine speaks of a gathering
+  held for prayer and not for Direct Voice, so the thread is about any work of
+  God that asks for a time apart.
   2017-10-29-af-james looks past the season to the times it prepares the
   circle for, without saying how it ends.

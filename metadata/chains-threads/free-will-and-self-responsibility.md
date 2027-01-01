@@ -74,6 +74,8 @@
   2015-08-20-af-mary, nothing changes unless a person wants it, "Without this
   effort, without this deep desire that is within you, there will be no
   change";
+  2015-08-24-af-augustine, "It is your choice what next step you make in your
+  lives";
   2016-08-26-af-augustine, the
   non-coercion stated as invitation, "God does not command you to love Him but
   God beseeches you to know His Love. It is your choice";
@@ -114,6 +116,7 @@
   asking, "Ask for help, and I know that you do, help will be given";
   2015-07-20-af-marjorie-fike, the same from a grandmother, "Ask for me to be
   with you and I will be";
+  2015-08-23-af-jesus, "Ask for my help and you will receive it";
   2016-09-14-af-augustine, help gated on the
   seeker's asking with the spirits' posture in the meantime named as enforced
   waiting, "we in spirit who watch you and watch over you can only wait for

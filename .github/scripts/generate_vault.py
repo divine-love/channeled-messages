@@ -343,7 +343,7 @@ CHAIN_GROUPS = [
         "armour-of-the-world", "simplicity-of-the-path",
         "affect-as-soul-marker", "love-the-greatest-influence",
         "a-broken-heart-can-open", "love-ends-loneliness",
-        "welcoming-change"]),
+        "welcoming-change", "soul-at-work-in-sleep"]),
     ("Free will and God's plan", [
         "free-will-and-self-responsibility", "free-will-and-gods-plan",
         "guidance-as-seed", "provision-for-service", "soul-purpose-emergence",
@@ -358,7 +358,8 @@ CHAIN_GROUPS = [
         "giving-fills-the-giver"]),
     ("Truth, tradition and the world's future", [
         "who-jesus-was", "religious-error", "conduit-not-scripture",
-        "conditions-of-a-people", "earth-changes", "world-in-harmony-with-gods-laws"]),
+        "conditions-of-a-people", "earth-changes", "world-in-harmony-with-gods-laws",
+        "change-begins-with-children"]),
 ]
 
 # Standalone pages copied to the top level of the vault, rather than into a

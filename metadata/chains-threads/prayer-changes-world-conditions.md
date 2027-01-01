@@ -43,11 +43,15 @@
   into the eyes of those in the world and you will see it." Given at the same
   gathering as 2016-09-01-af-seretta-kem: that one conditions the sending,
   this one names and grounds the target.
-  Elaboration, how the prayer grows. 2015-08-19-af-augustine has prayer draw
+  Elaborations, how the prayer grows. 2015-08-19-af-augustine has prayer draw
   in others who long for the same thing, by "a network of light and Love to
   those yearning souls who wish to accompany you," until "your numbers will
   multiply and multiply and multiply," with longing as its strength, "the
   power of your prayer is the power of the longing of your souls."
+  2015-08-22-af-jesus says that the light of a circle goes on working after
+  the people go home, "we will use what you have created for your benefit and
+  for the benefit of this world," and that it spreads, "you have sparked a
+  reaction that will reverberate out and touch many souls."
   Elaboration, prayer for those who have died. 2018-11-05-af-andrew: Andrew
   says what prayer does for those who have died, and how it reaches them. It
   adds light to their road, "you add light to their progress and their

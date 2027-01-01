@@ -38,6 +38,7 @@ questions:
 related_messages:
   - 2015-08-16-af-augustine-2
   - 2015-08-16-af-augustine-3
+  - 2015-08-24-af-augustine
   - 2016-02-02-af-jesus
 audio_url: ""
 canonical_url: ""

@@ -47,6 +47,8 @@
   2015-08-15-af-jesus has the clothing as pain and fear, laid
   down to walk in the light, "Release your cloak of pain, of fear, of
   reticence and doubt and walk boldly into the light."
+  2015-08-24-af-augustine has doubts and fears as clothing, "These cloaks that
+  you wear, allow them to fall upon the path."
   2016-07-10-af-augustine has the longing for God come out where
   the armour cracks, "an opening, a crack in the armour where the fears fall
   away."

@@ -48,6 +48,9 @@
   balance must be obtained and restored"; 2015-07-25-af-john-the-beloved,
   God's Hand upon the world "in order to bring it back to light, and balance,
   and goodness";
+  2015-08-22-af-augustine-2, what God wants for the world, "a place that
+  nurtures and sustains all life"; 2015-08-22-af-mary, the world the children
+  will make when they are grown, "based on love and respect";
   2017-09-26-af-augustine, the world out of harmony because people
   choose it, and God letting them choose, "Yet God continues to allow humanity
   to choose their fate, to choose the conditions of their lives," for "He

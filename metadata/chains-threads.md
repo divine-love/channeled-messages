@@ -187,6 +187,7 @@ message_ids already carry the dates.
 | `armour-of-the-world` | The soul moves through the world in clothing that is not its own, and it must be exchanged | A person navigates a wounding world in armour: a shield against betrayal, a cloak of accumulated pain, mental assumptions worn as protection → the armour is worn deliberately and for good reason, since the world it answers is real → but it is the same thing that keeps God out, so it cannot be reinforced, only set down → and it is not simply removed and gone, it is exchanged, the cloak of error shed for a cloak of light | Surrender & Trust in God; Overcoming Fear & Doubt |
 | `bell-toll-instrumentality` | The awakened soul is itself the instrument that awakens others | A soul carrying Divine Love radiates a signal like a tolling bell → this reaches other souls wordlessly and ignites their longing for God → the stronger the Love within, the further it resonates → this silent instrumentality is the greatest gift and the true agent that changes the world | Service, Ministry & Being a Channel of Love; Service & Mission; Awakening Humanity |
 | `challenges-as-blessings` | Every difficulty is a blessing that strengthens the soul | Hardship, whatever its source, is redeemed into soul-growth by God's design → every struggle, test, and challenge brings insights and lessons that strengthen the soul → the strengthened soul becomes a more powerful channel of Love → so the challenge is met with trust rather than resentment | Soul Growth through Challenges |
+| `change-begins-with-children` | A better world begins with the children | The children will one day care for the world, so if they are lost the world is lost with them → they come with a hunger for love and an open soul, and those being born now bring wisdom with them → what they need from those already here is love, prayer, and the simple truth of God's Love → children who grow up in that Love will make a better world | Children & Future Generations; Redemption of Humanity |
 | `comfort-dulls-longing` | A good life can make the mind reluctant to pursue the Divine Love path | A soul whose life is already good, even a bright, purified soul on the natural love road, can see nothing of value in the Divine Love path → it is not weak; its life seems so complete that it cannot imagine anything greater, so it turns the gift away → contentment, not sin, is what refuses the gift, from the first parents in paradise to the spirits of the Sixth Sphere → the good life is not wrong, only not enough, and seekers already on the Divine road could move faster if their desire were greater → contentment holds because a satisfied mind has settled what is real and is hard to change, while an innocent soul is more open | Receiving the Divine Love through Prayer; Natural Love Path vs Divine Love Path |
 | `conditions-of-a-people` | A place and its people carry a collective condition laid down by their own history | A people's shared history of injury lays down a condition that outlasts the events that caused it → the condition attaches to the place and to everyone in it rather than to individuals separately → it passes down the generations and spreads by projection onto whoever is met → it has a signature, a particular fear that marks that people → so it is met by declining to take it on and declining to armour against it, since self-protection is what admits it | Earthly Challenges & Human Condition; Darkness vs Light |
 | `conduit-not-scripture` | The recorded message as living conduit, never sacred object | Guidance reaches the soul by rapport → channeled messages are one form of that guidance → the rapport does not end at delivery but attends every later reader, so the written record is itself an instrument, not a transcript → and the words are never sacred, the rapport is, which keeps the message useful while stripping it of authority | Discernment & Truth-Seeking; Religious Error & Reformation |
@@ -225,6 +226,7 @@ message_ids already carry the dates.
 | `sensitive-souls-redemptive` | The sensitive soul is the saving grace of this world | The sensitive soul feels the cruelty of the world acutely and struggles to be in it → sensitivity is a sign of soul growth, not vulnerability → the Love within the growing soul is its protection (thoughts attract like energies by law) → such souls refuse the darkness of judgment and fear, progress swiftly, and stand as the redemptive example whose presence sows seeds of Love | Compassion & Empathy; Redemption of Humanity |
 | `short-life-long-road` | The choices of a short life on Earth set where the soul begins in spirit and how long its road is from there | Life on Earth is short and what is gathered here stays behind → the soul takes with it only itself, everything it has thought and done, and its acts of love → its capacity to love decides where it begins in spirit, and that place keeps it in its condition → Divine Love remakes the soul and lets it pass by many dark layers, so the road is swift for the soul that knows the way and long for the soul that does not | Soul Spheres & Progression; Purpose of Physical Life |
 | `simplicity-of-the-path` | Simplicity as the effective register of the path and its ministry | The Divine Love path is inherently simple and complication is human-made → the simple register is what actually reaches the soul, and esoteric complexity has no effect (the failure mode) → lived simply, the complexities fall away or fall into place → the scope covers both the walking and the speaking: the seeker's life and the servant's ministry | Walking the Divine Path; Service, Ministry & Being a Channel of Love |
+| `soul-at-work-in-sleep` | The soul goes on working while the body sleeps | When the body sleeps, the mind lets go and the soul is free to move in its spirit body → it meets other souls, learns, teaches and serves, with angels to guide and protect it → the waking mind may remember little of it, or nothing → but nothing is lost, and the soul grows by it and will know it all in spirit | Nature of the Soul; Spirit Guides & Angels |
 | `soul-expiation` | How the soul is cleansed of inherited and accumulated darkness | The soul carries encrustations and inherited conditions → these block the inflowing of Love → expiation alternates joy and the surfacing of buried pain → Divine Love washes through and cleanses where effort alone cannot → the new birth brings permanent joy | Cleansing & Expiation; Soul Healing & Emotional Restoration |
 | `soul-faculties` | The soul has distinct, nameable faculties that awaken and refine under Divine Love | The soul holds chambers/faculties beyond the material mind (awareness of God, knowing truth, perceiving spirits, sensing God's Will, healing, creativity, original thought, moral compass, the higher capacity to love) → these are unique to each soul and must be experienced to be understood → Divine Love opens the chambers and refines each faculty | Soul Awakening; Nature of the Soul; Prism of the Soul |
 | `soul-purpose-emergence` | Each soul's unique purpose emerges through awakening rather than arriving as a revelation | God designs a unique purpose for each soul and gives the gifts to fulfil it, and the soul's commitment to it is made before birth → the invitation is deeply embedded but free will may decline it → the purpose is not grasped by the mind nor handed over in a single revelation → it surfaces as the soul awakens and its gifts become self-evident, on the natural love path as well as the Divine, with Divine Love making it clearer where it is received, and where it has already been seen the soul still grows into it → until one finds oneself already walking a path in harmony with God's Will | Unique Soul Gifts; Divine Purpose |
@@ -432,6 +434,13 @@ only stating it.
   2015-08-20-af-augustine, "for each of you an angel will be with you through
   the night"; 2015-08-20-af-mary, "the angels will uphold you as you make your
   choice";
+  2015-08-22-af-jesus, "I will always be with you"; 2015-08-22-af-mary, "I
+  shall continue to be with you as you walk through your life";
+  2015-08-23-af-jesus, ten spirits in turn, each with a kind of help to give,
+  and the reason from Augustine, "no man can struggle and rise above the
+  conditions of this Earth alone"; 2015-08-24-af-seretta-kem, "ever by your
+  side"; 2015-08-27-af-mark, a guide to one man, "I help you upon your journey
+  in this world";
   2015-09-07-af-augustine, "we
   will walk with you, for we too have taken this road and know it well";
   2016-01-04-af-confucius, "aware that you are surrounded by the angels";
@@ -595,6 +604,8 @@ only stating it.
   joy for me to have this gift to be with you."
   2015-08-17-af-seretta-kem says of walking with the circle, "it is our
   blessing to do so."
+  2015-08-23-af-jesus may hold the Foundation, since it shows who comes, why,
+  and what each one does.
   Fence: `free-will-and-self-responsibility` carries help waiting on the
   asking as part of a law about the seeker's own will; this candidate is about
   who accompanies the seeker and when. Mint when a message develops the
@@ -646,6 +657,9 @@ only stating it.
   2015-08-03-af-john-the-beloved says where faith comes from, "True faith
   comes with the infusion of the soul of the Father's Love," without saying
   how it grows.
+  2015-08-22-af-confucius has faith be a strength that comes with the Love,
+  "this knowing that is sure and steady like a rock within you," without
+  saying how it grows.
   Fenced from `mind-vs-soul`, which is
   which part of a person knows truth; from `soul-faculties`, which is what
   the awakened soul can do; and from `preparation-to-be-a-rock`, which is the
@@ -684,7 +698,10 @@ only stating it.
   2015-08-16-af-augustine, which gives the reason, "For in laughter and joy
   comes great wisdom, profound thoughts," and asks people to "laugh at your
   own illusions and delusions," in a few lines of a message about something
-  else. Fenced from `affect-as-soul-marker`, which is a feeling as the sign
+  else.
+  2015-08-23-af-jesus, Goldie, "how important it is to be joyous in life, to
+  spread joy, to be light and to have laughter," without saying what it does.
+  Fenced from `affect-as-soul-marker`, which is a feeling as the sign
   that God has touched the soul: this candidate is what joy and laughter do
   for a person. Mint when a message says at length how laughter and joy open a
   person.
@@ -701,6 +718,7 @@ only stating it.
   within this light," said of a soul that stays in the light;
   2015-07-21-af-augustine, a light that will "change you irrevocably";
   2015-08-17-af-seretta-kem, "you can only move forward in greater light";
+  2015-08-27-af-mark, God's touch, "it has changed you irrevocably";
   2015-11-02-af-seretta-kem, which comes nearest to a threshold by tying it to
   the strength of the touch, "when this touch is powerful within you, you
   cannot turn back"; 2015-12-14-af-faith-nyquist, "you cannot turn back,
@@ -783,19 +801,6 @@ only stating it.
   comes from and how it flows. Mint when a message argues it, develops at
   length what it means for healing, or develops at length how the soul's
   condition affects the spirit body and the physical body.
-- `soul-at-work-in-sleep`, while the body sleeps, the soul goes on learning,
-  serving and receiving. Seen: 2015-08-20-af-augustine, a gift from God at
-  work in the night, "As you sleep in your beds, this gift will work its
-  blessing upon you"; 2017-08-10-af-lotus-blossom, a guide who talks with the
-  one she guides "while you are in your sleep state";
-  2017-11-01-af-seretta-kem, a sitting held "within the dark room in your
-  sleep state"; 2017-11-02-af-seretta-kem, spirits the circle has "known in
-  your sleep states." Fenced from `divine-accompaniment`, which is who comes
-  to be with the seeker; and from `god-uses-you-unseen`, which is work done
-  through a person that they do not see, asleep or awake: this candidate is
-  what the soul does while the body rests. Mint when
-  2019-01-27-af-john-the-beloved is read for threads, since it teaches this at
-  length.
 - `testing-truth-with-god`, a truth is tested in the soul with God, not
   settled by other people. People lean first on someone they trust, and the
   seeker learns to take what they hear to God and to the soul's own knowing,
@@ -978,6 +983,9 @@ only stating it.
   2015-08-20-af-martin-luther sees "great diversity here" and says that "each
   one is loved beyond measure," also without saying the differences make the
   truth fuller.
+  2016-04-04-af-keea-atta-kem has one person's many gifts be like the strings
+  of an instrument, "until you play beautiful music," said of one person's
+  gifts and not of people who differ.
   2017-05-13-af-yogananda, the differences as God's design, "This is how God
   created us all, is it not, with these differences? When we bring them
   together, we create truth, beautiful truth." 2017-08-16-af-confucius calls
@@ -1029,6 +1037,7 @@ only stating it.
   2015-07-20-af-confucius ("in ever closer communion with your Heavenly
   Father");
   2015-08-19-af-jesus ("Together we shall walk for all eternity");
+  2015-08-22-af-augustine-2 ("an endless journey towards at-onement");
   2015-10-12-af-augustine ("shall
   come again and again and again, never ending, always expanding");
   2016-05-02-af-andrew ("there are unlimited possibilities, for God's Love,
@@ -1184,6 +1193,8 @@ Recurring observations recorded but not penned as candidate threads.
   2015-08-19-af-seretta-kem has the angels at work on a praying circle,
   "intricate chemical transferences from one to the other," to join the people
   together and help their gifts to open.
+  2015-08-24-af-augustine has food as part of what keeps a person close to
+  God, "indeed at times the disciplining of your diets."
   This is the body and the gift of Direct Voice, not the body and the Love,
   so it stays apart from the 2015 pattern
   note at 2015-03-29-af-seretta-kem, the body as a partner in soul work.
@@ -1269,18 +1280,10 @@ Larger structural questions to revisit when building begins.
   repeated lines (one role, passages read in order). Note other cases as they
   are found.
 
-- **Children and the young: a collection, not a chain.** The theme reads as
-  something to browse rather than a built argument. Seen:
-  2015-07-20-af-mary ("Pray for the Children"), which makes prayer for them
-  its whole message,
-  2015-08-20-af-mary ("The Change That Is Coming Will Start with the
-  Children"), which also makes them its whole message,
-  2016-03-14-af-mary
-  ("Talk on Children") and 2016-09-03-af-james ("Pray for the children"), one
-  clause with no teaching attached, included for now with that reservation.
-  The subject "Children & Future Generations" exists. A tenth collection (for
-  example "Children & the Young") is a taxonomy decision for the curator, to
-  raise as the material grows.
+- **Children and the young: settled as a thread.** The messages about children
+  make an argument, so they have a thread of their own,
+  `change-begins-with-children`. A collection for them (for example "Children
+  & the Young") can be looked at again if many more such messages come.
 
 - **A possible "Life of Prayer" collection** (or "Foundations of Prayer"):
   messages that teach prayer itself as the foundation of the Divine Love path,

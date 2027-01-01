@@ -20,6 +20,10 @@
   small flowers that "grow closer to the ground," so a person has to "bend
   down to see and appreciate what is there" and "slow down, seek the silence
   and listen";
+  2016-04-04-af-keea-atta-kem says why each soul's gifts are different: God's
+  Love is like a prism, and as the soul's light passes through it "each
+  beautiful colour exemplifies a gift," in "combinations of gifts" that are
+  "different and unique for each soul";
   2016-05-16-af-keea-atta-kem
   gives the order, the gifts lying "dormant without the Love's influence,"
   then the soul influencing "your thinking and doing and being" as the
@@ -108,6 +112,9 @@
   holds, "It is imbued with many magnificent abilities";
   2015-08-20-af-francis-of-assisi, "when the faculties of your souls are
   operating in a conscious way, the world will take on a different look";
+  2015-08-22-af-jesus, the waking soul seeing in a new way, "you will see the
+  world from different eyes"; 2015-08-22-af-john-the-beloved, "Parts of your
+  souls were opened this day that remained closed in the past";
   2015-10-12-af-augustine, the expansion without end, "This
   awareness, this consciousness goes on for all eternity";
   2016-01-04-af-confucius, the faculties waiting to rise into awareness, "the

@@ -37,17 +37,20 @@ questions:
   - "Can spirit intervene physically to help or protect us?"
   - "Why does God sometimes allow physical manifestations?"
   - "How do I keep my spiritual focus on Love rather than phenomena?"
-related_messages: []
+related_messages:
+  - 2017-06-14-af-augustine
 audio_url: ""
 canonical_url: "https://divinelovesanctuary.com/material-manifestations-will-come-time/"
 notes: ""
 essential_teachings: []
+language: en
 excerpt: >
   The most powerful manifestation of all is your love, your presence in the
   light of God's Love…
 door: >
-  The most powerful healing manifestation is not a miracle. It is Love.
-last_edited: 2026-12-31
+  You were hoping to see a wonder. Look at what your love can do.
+collections: ["Service & Mission"]
+last_edited: 2027-01-01
 ---
 
 God bless you, my beloveds. You have had a discussion about manifestations bringing the laws of spirit clearly into this world and utilizing the ability of spirit to show material objects and manifestations of spirit.

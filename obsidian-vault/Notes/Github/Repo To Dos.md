@@ -1,17 +1,7 @@
 # Messages with no chains log entry
 
-## 2015 (67)
+## 2015 (57)
 
-- 2015-08-22-af-augustine-2 | There Is No Greater Pursuit Than the Path of Divine Love | August 2015 Gibsons Retreat
-- 2015-08-22-af-augustine | Augustine Advises a Retreat Group to Talk about Their Inner Soul Changes | August 2015 Gibsons Retreat
-- 2015-08-22-af-confucius | Confucius Urges Group Participants to Start Circles of Light Where They Live | August 2015 Gibsons Retreat
-- 2015-08-22-af-jesus | Jesus Gives His Blessing to Those in the Retreat | August 2015 Gibsons Retreat
-- 2015-08-22-af-john-the-beloved | John Gives a Prayer for Greater Enlightenment | August 2015 Gibsons Retreat
-- 2015-08-22-af-mary | Nurture the Children | August 2015 Gibsons Retreat
-- 2015-08-23-af-jesus | Many Angels Give Their Message of Reassurance and Comfort to a Group Which Came Together for a Prayer Retreat | August 2015 Gibsons Retreat
-- 2015-08-24-af-augustine | Discernment and Soul Alignment after the Retreat | August 2015 Gibsons Retreat
-- 2015-08-24-af-seretta-kem | Material Manifestations Will Come in Time | August 2015 Gibsons Retreat
-- 2015-08-27-af-mark | Words of Encouragement to Two Divine Love Followers
 - 2015-08-28-af-augustine | Work Together in Love
 - 2015-08-28-af-jesus | Be a Light and Take Part in the Plan for the Salvation of Mankind
 - 2015-08-31-af-mary | Mary Assures the Group of Her Continuing Presence and Love
@@ -70,7 +60,7 @@
 - 2015-12-28-af-keea-atta-kem | The Time Comes for You to Express These Gifts
 - 2015-12-30-af-alec-gaunt | Look Forward to New Opportunities in the Coming Year
 
-## 2016 (38)
+## 2016 (36)
 
 - 2016-01-09-af-augustine | You Are Gardeners in God's Beautiful Garden
 - 2016-01-09-af-confucius | Your Beautiful Souls Are Eager
@@ -86,7 +76,6 @@
 - 2016-03-12-af-faith-nyquist | A Door Has Opened for You
 - 2016-03-12-af-james | Even Material Work Can Be a Channel of Love
 - 2016-03-13-af-faith-nyquist | Keep the Flame Burning
-- 2016-03-14-af-mary | Talk on Children
 - 2016-03-21-af-augustine | The Awakening of Humanity
 - 2016-03-25-af-mary | Message on Good Friday
 - 2016-03-26-af-andrew | Talk on Service
@@ -96,7 +85,6 @@
 - 2016-03-30-af-faith-nyquist | Humility at WHC
 - 2016-03-31-af-mary | Encouragement from Mary
 - 2016-04-04-af-jesus | In Knowing and Growing Your Soul, You Will Find Your True Self
-- 2016-04-04-af-keea-atta-kem | The Prism of Our Souls
 - 2016-04-05-af-gandhi | Talk on Compassion and Service
 - 2016-04-12-af-augustine | Expectations of the Mind: On Releasing Control
 - 2016-04-13-af-confucius | Breath of God
@@ -198,7 +186,7 @@
 - 2018-12-17-af-augustine | God Awaits Your Choice
 - 2018-12-30-af-seretta-kem | Meet the Coming Changes in the World with Prayer
 
-## 2019 (40)
+## 2019 (39)
 
 - 2019-01-04-af-augustine | Nurturing This Centre of Light Will Open Many Doors in the Future
 - 2019-01-04-af-mark | The Power of Light to Overcome the Darkness
@@ -220,7 +208,6 @@
 - 2019-01-26-af-sri-yarisupta | Questions Answered about Divine Love Healing
 - 2019-01-27-af-abdullah-latif | Mankind Has the Power to Create Its Own Reality
 - 2019-01-27-af-goldie | Be Thankful and Joyful
-- 2019-01-27-af-john-the-beloved | Sleep State Q & A
 - 2019-01-27-af-sri-yarisupta | What's in a Name?
 - 2019-01-28-af-albert-einstein | How Can We Help Approach Scientists?
 - 2019-01-28-af-matthew | What Is the Possibility of Soul Mates Meeting on Earth?
@@ -246,14 +233,13 @@
 Repair these as each message is read or touched, and take a message off the
 list when its links are done.
 
-## Lists out of date order (30)
+## Lists out of date order (29)
 
 The `related_messages` list in each of these files needs sorting, earliest
 date first.
 
 - 2015-03-28-af-jesus
 - 2015-06-15-af-faith-nyquist
-- 2015-08-22-af-john-the-beloved
 - 2015-08-28-af-jesus
 - 2015-12-07-af-augustine
 - 2015-12-14-af-faith-nyquist
@@ -282,7 +268,7 @@ date first.
 - 2019-02-05-af-keea-atta-kem
 - 2019-02-12-af-osho-bhagwan
 
-## Links that go one way only (363)
+## Links that go one way only (353)
 
 Each line names a message, then the messages that link to it and get no link
 back. For each link, decide whether the two messages truly share a subject. If
@@ -292,7 +278,7 @@ setting or general encouragement, take the link out of the other message.
 ### 2014
 
 - 2014-10-11-af-judas | linked from: 2016-05-02-af-andrew
-- 2014-12-01-af-john-the-beloved | linked from: 2015-08-22-af-john-the-beloved, 2018-06-09-af-john-the-beloved, 2018-06-09-af-matthew, 2018-07-30-af-keea-atta-kem
+- 2014-12-01-af-john-the-beloved | linked from: 2018-06-09-af-john-the-beloved, 2018-06-09-af-matthew, 2018-07-30-af-keea-atta-kem
 
 ### 2015
 
@@ -317,16 +303,15 @@ setting or general encouragement, take the link out of the other message.
 - 2015-06-12-af-faith-nyquist | linked from: 2015-06-15-af-faith-nyquist
 - 2015-06-29-af-confucius | linked from: 2018-09-01-af-seretta-kem
 - 2015-08-03-af-augustine | linked from: 2015-12-07-af-augustine
-- 2015-08-03-af-confucius | linked from: 2015-08-17-af-peter, 2016-04-04-af-keea-atta-kem, 2018-01-29-af-john-the-beloved
-- 2015-08-03-af-john-the-beloved | linked from: 2015-08-22-af-john-the-beloved
+- 2015-08-03-af-confucius | linked from: 2015-08-17-af-peter, 2018-01-29-af-john-the-beloved
 - 2015-08-15-af-augustine | linked from: 2015-08-17-af-jesus
 - 2015-08-15-af-mary | linked from: 2018-07-09-af-mary
-- 2015-08-17-af-jesus | linked from: 2015-06-29-af-confucius, 2015-08-22-af-jesus, 2015-08-28-af-jesus, 2015-08-31-af-seretta-kem, 2015-11-09-af-francis-of-assisi, 2015-11-23-af-jesus, 2018-08-13-af-seretta-kem, 2018-08-20-af-augustine, 2018-08-29-af-isaiah
+- 2015-08-17-af-jesus | linked from: 2015-06-29-af-confucius, 2015-08-28-af-jesus, 2015-08-31-af-seretta-kem, 2015-11-09-af-francis-of-assisi, 2015-11-23-af-jesus, 2018-08-13-af-seretta-kem, 2018-08-20-af-augustine, 2018-08-29-af-isaiah
 - 2015-08-17-af-peter | linked from: 2015-12-21-af-peter, 2016-03-29-af-james, 2016-04-04-af-jesus
 - 2015-08-20-af-james-padgett | linked from: 2016-12-06-af-seretta-kem
-- 2015-08-22-af-augustine | linked from: 2015-08-22-af-confucius, 2015-08-28-af-augustine
-- 2015-08-22-af-confucius | linked from: 2015-08-23-af-jesus, 2015-08-28-af-augustine, 2018-08-30-af-keea-atta-kem
-- 2015-08-22-af-jesus | linked from: 2015-08-22-af-augustine, 2015-08-22-af-confucius, 2015-08-23-af-jesus, 2015-08-28-af-jesus
+- 2015-08-22-af-augustine | linked from: 2015-08-28-af-augustine
+- 2015-08-22-af-confucius | linked from: 2015-08-28-af-augustine, 2018-08-30-af-keea-atta-kem
+- 2015-08-22-af-jesus | linked from: 2015-08-28-af-jesus
 - 2015-08-22-af-john-the-beloved | linked from: 2015-12-07-af-john-the-beloved, 2016-03-18-af-john-the-beloved
 - 2015-08-22-af-mary | linked from: 2018-07-02-af-mary, 2018-07-17-af-mary
 - 2015-08-23-af-jesus | linked from: 2018-08-25-af-jesus
@@ -365,7 +350,7 @@ setting or general encouragement, take the link out of the other message.
 - 2016-03-18-af-john-the-beloved | linked from: 2015-03-23-af-john-the-beloved, 2016-03-26-af-andrew, 2016-04-05-af-gandhi, 2016-08-17-af-james-padgett, 2018-01-01-af-augustine
 - 2016-03-21-af-augustine | linked from: 2016-12-07-af-andrew, 2016-12-29-af-matthew, 2017-09-13-af-keea-atta-kem, 2018-05-28-af-jesus
 - 2016-03-26-af-andrew | linked from: 2016-04-05-af-gandhi, 2016-04-14-af-mary, 2018-03-02-af-andrew
-- 2016-03-29-af-james | linked from: 2016-04-04-af-keea-atta-kem, 2016-06-13-af-james, 2016-08-16-af-james, 2018-03-26-af-james
+- 2016-03-29-af-james | linked from: 2016-06-13-af-james, 2016-08-16-af-james, 2018-03-26-af-james
 - 2016-03-30-af-augustine | linked from: 2015-03-28-af-augustine
 - 2016-04-04-af-jesus | linked from: 2015-03-28-af-jesus, 2016-04-05-af-gandhi, 2016-04-12-af-augustine, 2016-04-19-af-augustine, 2016-05-11-af-jesus
 - 2016-04-04-af-keea-atta-kem | linked from: 2017-01-16-af-keea-atta-kem, 2018-01-09-af-lotus-blossom, 2018-01-29-af-john-the-beloved, 2018-07-13-af-keea-atta-kem

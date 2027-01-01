@@ -11,13 +11,17 @@
   God." So they are to have faith, "do not judge yourself harshly," and in
   time "more and more will become a conscious effort and less will be a
   mystery."
-  Elaboration. 2016-05-09-af-seretta-kem: Seretta Kem says how large the
+  Elaborations. 2016-05-09-af-seretta-kem: Seretta Kem says how large the
   unseen work is, and what it asks. So many souls are touched that "it would
   boggle your minds, if you could only see the effects of your prayers and
   our efforts together." But they do not need to see it, "It is not that you
   must understand all the mechanics of how this is accomplished, for this is
   not necessary." What they need is to be "pure in your heart and in your
   desires to serve in this way."
+  2019-01-27-af-john-the-beloved: John gives a reason why the work is often
+  hidden. It goes better without the mind, "there is an ease and fluidity to
+  these efforts without the interference of the mind," so a person need not
+  worry that they do not know, "it matters not for we use you anyway."
   Objection removed, anchor, 2016-03-18-af-john-the-beloved: John clears the
   belief that a person is of no use to God. "You should never think that you
   are useless or that you do not serve God, or that you are in some way
@@ -40,6 +44,11 @@
   2015-08-19-af-seretta-kem, "much happens in this realm of communication of
   the soul that you are not aware of"; 2015-08-20-af-mary, the seed planted
   and the growing not seen, "it is not for you to know or to touch";
+  2015-08-22-af-jesus, "It is difficult for you to understand all the
+  complexities and layers of what these blessings have accomplished";
+  2015-08-24-af-seretta-kem, the spirits' work, "it is not required that you
+  are aware"; 2016-04-04-af-keea-atta-kem, to a woman who brings people
+  together, "you do not see the depth and breadth of this";
   2016-04-14-af-john-the-beloved, through what the circle
   intends, "God can manifest many things that you are not consciously aware
   of but can be done through your intention and desire to be His channel in

@@ -23,6 +23,8 @@
   "to accept the opportunities which lay before you";
   2015-08-16-af-augustine-3, "you are changed and life is about change and
   growth and progress in light";
+  2015-08-22-af-augustine-2, "embrace it in love knowing that this is God's
+  healing for the world";
   2015-12-14-af-faith-nyquist, what to do with what holds back, "give that
   which holds you back to God"; 2016-09-02-af-confucius, "Do not resist this
   change within you, that which compels you to move forward";
