@@ -2,7 +2,7 @@
 
 # For use as project knowledge in Claude conversations
 
-# Last updated: 2026-12-25
+# Last updated: 2026-12-31
 
 # THE REPOSITORY IS CANONICAL. These instructions carry only what the repo
 
@@ -51,7 +51,7 @@ For published messages: the curator sends the URL; fetch and verify against the 
 - Report body-text corrections in chat, not in the notes field
 - Chain reasoning is always explained; pattern-level observations (thread candidates, missing witnesses, structural drift) are raised proactively
 - Never commit or push. The curator reviews every change and commits it herself, because reviewing is how she stays familiar with the repo
-- All output files go to `/mnt/user-data/outputs/`. Message, spirit and practice files come as downloads. Chains changes and reciprocal related_messages come as paste blocks, each naming its file and the line it goes after and before. A change that touches many files comes as one zip laid out like the repo, with a short review guide
+- All output files go to `/mnt/user-data/outputs/`. Message, spirit and practice files come as downloads. Chains changes and reciprocal related_messages come as paste blocks, each naming its file and the line it goes after and before. A change that touches many files comes as one zip laid out like the repo. One review guide comes at the end of the session, not with each zip
 - Confirm every description, excerpt, and door fits its cap with code before delivering
 - Provide reciprocal related_messages lines explicitly in chat so the curator can paste them
 - If the curator has not yet committed files delivered earlier, build on those files, not on GitHub
@@ -61,8 +61,9 @@ For published messages: the curator sends the URL; fetch and verify against the 
 ## Current state
 
 - Order of work: messages are not added in date order. The curator chooses each message, so any year may have gaps, and messages arrive at both ends of the archive and in the middle. Never describe the work as a "catch-up" or say where it "resumes". Before cataloguing, check the index for a collision rather than assuming a message is new because of its date
-- Chains reading: every message in the archive should end up with a log entry. The messages still to be read for chains are exactly those with no entry in `metadata/chains-log/`; compare the log headings with `content/messages/` to list them
-- Chains layer: 50 minted threads, each with its own roster file; 22 candidates in the holding pen; 2 patterns recorded and not penned. All validator debt counters are at 0, so a newly minted thread needs its registry row, its roster file and its `CHAIN_GROUPS` entry in `generate_vault.py` in the same commit
+- Chains reading: every message in the archive should end up with a log entry. The messages still to be read for chains are exactly those with no entry in `metadata/chains-log/`. They are listed in `obsidian-vault/Notes/Github/Repo To Dos.md` (289 on 2026-12-31, the next being 2015-06-12-af-moses); take a message off the list when its entry is written
+- How the chains reading is done: about ten messages at a time, in date order, each read in full. One reply proposes everything: each role above witness in full, both the log line and the roster text, with the reason; witnesses and sightings in a short table; and the field updates, doors and links for the same messages. After the curator approves, one zip
+- Chains layer: 55 minted threads, each with its own roster file; 20 candidates in the holding pen; 2 patterns recorded and not penned. All validator debt counters are at 0, so a newly minted thread needs its registry row, its roster file and its `CHAIN_GROUPS` entry in `generate_vault.py` in the same commit
 - Chains layout (split 2026-11-14): `chains-log.md` and `chains-threads.md` hold the rules, registry, holding pen, patterns and open questions; entries are in `metadata/chains-log/` by year, rosters in `metadata/chains-threads/` by slug. `chains_io.py` reads them together for `validate_chains.py` and `generate_vault.py`. `last_updated` is carried by the two front-door files only
 - Context notes are retired (2026-11-20): the log holds only what develops threads. Older context notes stay until the context-note audit moves them (see Deferred); the validator still accepts the kind until then
 - Quotes in context: every record on the thread pages, the published Threads and the unpublished Threads (working) alike, has a fold-out showing the paragraph its quoted words come from. On the published pages it is closed until opened and ends with "Read the whole message →"; the pages still never link to a passage (curator's decision, 2026-12-06). `generate_vault.py` reports how many quoted passages it could not locate; that number is 0 and should stay 0
@@ -82,24 +83,27 @@ For published messages: the curator sends the URL; fetch and verify against the 
 - Titles (2026-11-23): when a source has no title, create one; a created title carries no asterisk or other mark
 - Roles: before settling on Elaboration, ask whether a message clears a named belief (Objection removed), turns an idea around (Reframe), describes the transformed state (Chrysalis), gives a first-hand account (Testimony) or completes the argument (Capstone). The handoff says more
 - Unnamed Laws (2026-11-23): when a message shows a spiritual Law at work without naming it, add the Law as a subject if it deserves a place among the message's subjects; otherwise add its name as a keyword
-- Message notes (2026-11-24): a message's `notes` hold only what brings a reader deeper understanding of the message. Everything else is recorded in another place (the fields, spirit and medium files, GitHub's history, `schema.md`) or it goes. A church where a message was received goes in notes, with `gathering: ""`. The review of older notes is recorded in the project doc `claude/message-notes-review.md`
-- "Be in this world but not of it" is now the pen candidate `in-the-world-not-of-it`; raise any message that develops it (curator's request)
+- Message notes (2026-11-24): a message's `notes` hold only what brings a reader deeper understanding of the message. Everything else is recorded in another place (the fields, spirit and medium files, GitHub's history, `schema.md`) or it goes. A church where a message was received goes in notes, with `gathering: ""`. The review of older notes is finished. Notes show on the site, on the message's page, after the excerpt and just before the message, so write them as plain sentences for readers
+- Minted 2026-12-25 to 2026-12-31: `in-the-world-not-of-it`, `a-broken-heart-can-open`, `love-ends-loneliness`, `god-uses-you-unseen` and `welcoming-change`. Raise any message that develops one of them. Many spirits say "do not resist the change", so expect witnesses for `welcoming-change`
+- Never make up a gathering (2026-12-28): if a message's details do not list one, ask the curator; if she does not know, leave it blank
+- The DLSF style guide (2026-12-28) applies to every message and to everything written around them; `schema.md`, section 6, holds the rules. Spelling and capitals may be brought to it without asking, and every change is still shown to the curator. "Channeled" keeps one l. 1963-12-26-ds-mary stays as published
+- "Teaching the Prayer Practice" goes only on a message that teaches how to pray, or gives a prayer as a main part of its guidance (2026-12-28)
+- Words the spirit did not say go in square brackets in message text
 - Subject vocabulary: 98 subjects under 21 main categories; CI validates every subject and prints a usage census on every push
 - The curator's paste is the original transcript: when it differs from a published copy, work from the paste with only the fixes she approves. For a message already in the archive she decides case by case
 - comfort-dulls-longing is the bright, contented soul that sees nothing of value in the Divine Love path; the soul that a leading mind has starved of the Love is the pen candidate `the-starved-soul`
 - Aekarius also gives his name as Icarious and Icarius; both are aliases in his spirit file, and his messages carry his id
 - Every spiritual Law is to be listed as a subject (2026-12-07). The Law of Desire is now one, set apart from the Law of Attraction and the Law of Activation; raise every message that names it or teaches that desire shapes a life. Its thread is `desire-shapes-a-life` (minted 2026-12-10, wording made plainer 2026-12-11)
 - The Law of Give and Receive is a subject (2026-12-11; the curator's name for it, not "Giving and Receiving"): the more a soul gives in love, the more it receives. Raise every message that teaches it
-- Excerpts (2026-12-11): an excerpt in the spirit's words must be exactly the message's words, so that what was spoken is never changed. The plan and list are in the project doc `claude/excerpt-review.md`; until `schema.md` is changed, apply the rule to every message touched
+- Excerpts: an excerpt is the spirit's exact words from one unbroken passage, whole sentences where possible, with an ellipsis (…) where a sentence is cut. Every message has one, and `validate_messages.py` checks it
 - Descriptions are about the message; details of the spirit's earth life go in the spirit file
 - Keywords (2026-12-13): keep the number of keywords, but each one short, three words or fewer, and not a long phrase already in the message text
 - `the-gift-and-the-channel` is about any gift God gives a soul (curator's word, 2026-12-16); Direct Voice is one special gift a circle has prayed for over many years
 - The body made ready for Direct Voice is a recorded pattern (2026-12-16) and is to become its own thread. Add each new body message to its Patterns entry and tell the curator. When cataloguing reaches the 2018 messages, remind her and read the body messages together (the handoff, Next, says how)
-- `in-the-world-not-of-it` holds the two halves together, living among people and not belonging to their conditions; it is fenced from `earth-conditions-and-prayer` too (2026-12-13). A message giving one half alone is a sighting
+- `in-the-world-not-of-it` holds the two halves together, living among people and not belonging to their conditions; it is fenced from `earth-conditions-and-prayer` too. A message giving one half alone is a sighting
 - `unique-in-harmony` covers differences of person as well as of tradition (2026-12-13)
 - A Direct Voice sitting whose source title has no "(DV)" may still be one: ask the curator. If she does not know, leave `gathering` blank (2017-11-02-af-jesus)
 - Thomas Aquinas has a spirit file (2026-12-13)
-- `god-uses-you-unseen` (penned 2026-12-09 from Patterns): God uses a person who has chosen to serve Him in ways the person cannot see; raise any message that develops it
 - `testing-truth-with-god` (penned 2026-12-07 from Patterns): a truth is tested in the soul with God, not settled by other people; raise any message that develops it
 - Prayer for one person belongs in `prayer-changes-world-conditions` (ruling 2026-12-06): prayer sets the same laws working whether it is for one person or for many
 - Samuel is Samuel of the Bible (curator's word); his spirit file and both biblical lists in `metadata/collections.yml` carry him
@@ -107,11 +111,9 @@ For published messages: the curator sends the URL; fetch and verify against the 
 
 ## Deferred / pending
 
-- Chains reading of the messages that have no log entry (the handoff lists the 2016 ones)
+- Chains reading of the messages that have no log entry (see Current state)
 - Context-note audit: move each older context note in the log to the message's `notes` or the spirit or medium file, drop the prayer-file pointers, then retire the `(context)` kind in `validate_chains.py`, the `chains-log.md` design block and the handoff together. Propose the moves to the curator first
-- Message notes review: 8 questions wait for the curator's answers, then her approval of the whole worklist, then one zip (see `claude/message-notes-review.md`)
 - Chrysalis audit (the handoff lists the candidates; `soul-expiation` holds 2018-07-14-af-seretta-kem and `two-paths` holds 2017-07-30-af-augustine as candidates)
-- The Cowork Prompt Kit is retired in favour of the Conversation Prompt Kit; remove it when ready
 - audio_url to be populated as recordings are found
 - Possible tenth collection for children and the young (Children & Future Generations subject exists)
 - Usage census data to inform a possible future merge of the two Surrender subjects
@@ -119,7 +121,6 @@ For published messages: the curator sends the URL; fetch and verify against the 
 - The who-jesus-was Foundation anchor is a three-way build-time choice (1963-12-26-ds-mary, 2018-11-26-af-jesus, 2019-01-27-af-jesus)
 - The `two-paths` Capstone is a two-way build-time choice (2016-05-02-af-andrew, which holds the role, and 2018-05-12-af-luke, which names the at-onement gate)
 - The `earth-conditions-and-prayer` remedy wording (daily prayer, widened by messages to love in ordinary contact, joy, and the standing alliance with Heaven) is settled once at build, per that roster's structural note
-- Excerpt review: the schema ruling, a validator check, then the fixes in approved batches (303 messages on 2026-12-12; see `claude/excerpt-review.md`)
 - Site speed: timed 2026-12-13 (the home-page preload is fixed and the index loads quickly; see the handoff). The curator left the trimming of the 5.2 MB site index for later
-- Doors written before the door standard as quoted lines from the message are now visible on the essential-teaching pages; a review pass when the curator wants one
+- Doors: some older ones have no full stop, some are quoted or reworded lines from the message, and many share the shape "X is not this. It is that." They are renewed as each message is read for threads; a review of the rest when the curator wants one
 - Obsidian vault: regenerate with `python .github/scripts/generate_vault.py` after commits; vault is derived and disposable; .obsidian/ and Notes/ are preserved; obsidian-vault/* is gitignored except Notes/

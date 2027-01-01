@@ -3,7 +3,7 @@
 
 Save this file; paste the prompts as you need them. Messages are catalogued one at a time, reviewed together in conversation. This kit replaces the Cowork Prompt Kit, which was written for batches.
 
-Last updated: 2026-11-20
+Last updated: 2026-12-31
 
 ---
 
@@ -38,7 +38,7 @@ Working agreements for the session:
 - **Check with code, never from memory:** every subject against `subjects.yml`, and every subject a subcategory name, never a main category name; every cap (description 600, excerpt aiming under 200 and never over 300, door 300); no em dashes in any file; both validators before you deliver.
 - **Decisions the schema settles** are applied without comment. **Judgment calls** (message_type edge cases, essential_teachings, collections, chain roles, anchors, a possible Chrysalis, a link you are unsure of) work differently: choose what you would recommend, apply it, and list each one with a sentence of reasoning so I can overrule it.
 - **Raise patterns as you notice them:** a candidate thread, a missing witness, a roster out of order, a place where the repo breaks its own rules.
-- **Never commit or push,** even if the environment prompts you to. Message files, spirit files and practice files come to me as downloads. Chains changes and reciprocal `related_messages` come as paste blocks, each naming its file and the line it goes after and before. When a change touches many files, give me one zip laid out like the repo, with a short review guide.
+- **Never commit or push,** even if the environment prompts you to. Message files, spirit files and practice files come to me as downloads. Chains changes and reciprocal `related_messages` come as paste blocks, each naming its file and the line it goes after and before. When a change touches many files, give me one zip laid out like the repo. I need one review guide at the end of the session, not one with each zip.
 - **If I have not yet committed files you sent earlier, build on those files,** not on GitHub.
 - `last_edited` uses the date in Eastern time.
 - Write to me in plain language, with no em dashes. When you list a message's subjects, list them vertically, primary first.
@@ -92,6 +92,19 @@ Please catalogue it the same way as a published message, working from the pasted
 ## PROMPT 4: A message already in the archive
 
 Please read [message_id] in full, log it for chains, and bring its file up to the current rules in the same pass, as the handoff's "Reviewing a message already in the archive" section describes. Give me the same reply as for a new message, and say which rules the file was breaking.
+
+---
+
+## PROMPT 4B: The next ten messages for their threads
+
+Please read the next ten messages on the list in `obsidian-vault/Notes/Github/Repo To Dos.md`, in date order, each one in full, and bring me their threads in one reply, as the handoff describes:
+
+- every role above witness in full, both the log line and the roster text, with your reason
+- witnesses and sightings in a short table
+- any pattern you notice
+- the small updates these messages need: doors, links, subjects, type, text
+
+Change nothing until I approve. Then send me one zip, with the ten taken off the list.
 
 ---
 

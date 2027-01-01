@@ -2,7 +2,7 @@
 title: "Living with the Divine Love: A Soul-Journey on the Divine Love Path"
 author: "Helge Mercker"
 year_published: 2017
-format: [ebook]
+format: [print, ebook]
 language: en
 description: >
   Helge Mercker shares her own experience of following the path of Divine Love.
@@ -17,5 +17,5 @@ related_messages: []
 related_spirits: []
 topics: ["Divine Love", "prayer", "soul transformation", "personal journey"]
 url_amazon: "https://www.amazon.com/dp/B06WWHNK64"
-notes: "Amazon lists this book under the number B06WWHNK64."
+notes: "Amazon lists the ebook under the number B06WWHNK64. There is also a paperback."
 ---
