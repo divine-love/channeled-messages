@@ -37,6 +37,7 @@ questions:
   - "How do I align my will with God's Will?"
   - "How does my soul's growth affect my ability to serve God?"
 related_messages:
+  - 2015-07-25-af-andrew
   - 2015-08-22-af-john-the-beloved
   - 2015-10-19-af-john-the-beloved
   - 2015-12-07-af-john-the-beloved

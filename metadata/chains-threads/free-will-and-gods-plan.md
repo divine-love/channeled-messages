@@ -124,6 +124,8 @@
   bring His Will and purpose";
   2015-06-14-af-augustine, the soul that sees better choosing better, "you are
   able to choose wisely with this greater perception and soul knowing";
+  2015-07-21-af-augustine, people's plans giving way to God's, "their efforts
+  will be of naught, for God will orchestrate your gathering";
   2015-08-20-af-keea-atta-kem, God's Will known in the soul, "the
   only way you can know God's Will is to be centred within your soul";
   2016-04-12-af-moses, the plan needing people who need not

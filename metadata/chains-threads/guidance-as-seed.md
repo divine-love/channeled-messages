@@ -31,6 +31,8 @@
   Witnesses.
   2015-06-24-af-confucius has God speak quietly to the one who prays, "the
   Heavenly Father speaks to you in that still voice."
+  2015-07-20-af-mary asks that the children may hear it, "the quiet voice of
+  God to guide them along their path."
   2015-08-20-af-keea-atta-kem names the quiet of it, "His still
   voice guiding you."
   2016-09-02-af-confucius carries the instruction to act, "Listen

@@ -101,6 +101,11 @@
   come to a great crossroads, a time of reckoning";
   2015-06-29-af-alec-gaunt, the seekers asked "to prepare yourselves," with a
   place that "will provide shelter for many";
+  2015-07-06-af-alec-gaunt, the seekers made ready over a long time, "You are
+  all being prepared, you have been for many years"; 2015-07-21-af-jesus, the
+  readiness named, "You are ready, though I am sure that you feel that you are
+  not"; 2015-07-25-af-john-the-beloved, God showing the way "through the
+  tumult to a place of peace and strength and stability";
   2015-10-26-af-faith-nyquist, guidance given ahead of the work, "in subtle,
   yet powerful ways to help you along your path and the work that awaits you";
   2015-12-14-af-faith-nyquist, the shift within as the getting ready, "this is

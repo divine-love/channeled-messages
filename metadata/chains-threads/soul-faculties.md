@@ -83,6 +83,10 @@
   2015-06-14-af-augustine, the soul's sight growing clearer with the Love, so
   that the chances God gives "become clearer in your perceptions and your
   understanding";
+  2015-07-20-af-confucius, a new way of seeing opened in the soul, "You will
+  understand the universe in a way that you cannot comprehend at this time";
+  2015-07-21-af-augustine, what the soul already holds rising into view, "the
+  awarenesses that wait within your souls";
   2015-10-12-af-augustine, the expansion without end, "This
   awareness, this consciousness goes on for all eternity";
   2016-01-04-af-confucius, the faculties waiting to rise into awareness, "the

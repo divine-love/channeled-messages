@@ -25,6 +25,11 @@
   "it may be very subtle as God uses you to touch others, to touch their
   souls." And they do not need to know about it, "it is only that you
   rejoice in love and gratitude that you are His servant."
+  Section member, 2015-07-25-af-andrew: Andrew clears the belief that service
+  must be seen and felt to be real. People wait for "things which would
+  gratify your mind," and "This, my beloveds, is error," since "God uses you
+  in many different ways" already. So each one who seeks to be a channel of
+  Love is to "accept that you are."
   Witnesses.
   2015-05-11-af-alec-gaunt, "So much happens that you are not aware of, so
   many levels of reality which you are operating upon, but not in a conscious

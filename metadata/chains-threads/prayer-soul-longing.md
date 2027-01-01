@@ -98,6 +98,8 @@
   choice. It is your prayer. It is your longing";
   2015-06-13-af-confucius, the longing always answered, "No soul who asks in
   earnest prayer and longing is turned away";
+  2015-07-06-af-augustine, God's Love "always available for your desire and
+  prayer to elicit its response";
   2016-07-10-af-augustine,
   the longing as itself a prayer, "this longing, this wordless prayer to
   your Heavenly Father," and the yearning soul as "the key that will unlock

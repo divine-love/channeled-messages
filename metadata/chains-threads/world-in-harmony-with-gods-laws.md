@@ -38,7 +38,12 @@
   harmony while people choose against it. `earth-changes` clears a like belief
   about the Earth's changes, at 2017-06-06-af-seretta-kem; this one is about
   the suffering and injustice among people.
-  Witnesses. 2017-09-26-af-augustine, the world out of harmony because people
+  Witnesses.
+  2015-07-21-af-jesus, the world in pain until people choose the light, "the
+  balance must be obtained and restored"; 2015-07-25-af-john-the-beloved,
+  God's Hand upon the world "in order to bring it back to light, and balance,
+  and goodness";
+  2017-09-26-af-augustine, the world out of harmony because people
   choose it, and God letting them choose, "Yet God continues to allow humanity
   to choose their fate, to choose the conditions of their lives," for "He
   does not insist, but He does invite and attempt to inspire every soul to

@@ -53,7 +53,14 @@
   souls do not feel reticence or fear or a desire for control," with the
   letting go as freedom, "it is the most freeing thing to let go of this
   sense of control."
-  Objection removed. 2017-10-27-af-martin-luther clears the fear that the
+  Objections removed.
+  Presumptive anchor: 2015-07-21-af-jesus clears the fear of losing something,
+  "you pause at the door" and "wonder at what you will lose," with "you will
+  lose nothing and gain everything," and gives the reasons: what is needed
+  "will be given and given in abundance," and the place "where you feel safe
+  and secure" is an illusion, since "There is no security in this world except
+  when you are with your Heavenly Father." Section member:
+  2017-10-27-af-martin-luther clears the fear that the
   Love will wipe a person out, "Many fear that they will be annihilated, lose
   some vital part of themselves in this process, but nothing is further from
   the truth," for "Nothing is lost and everything is gained." It gives this
@@ -63,7 +70,10 @@
   Witnesses. 2015-03-27-af-andrew takes the same subject from the other side,
   asking for the thing directly rather than accounting for the obstacle, "Will
   you open yourselves to this in a complete and vulnerable way? Be with God,
-  as you never have been before"; 2016-05-02-af-andrew names the holding back
+  as you never have been before";
+  2015-07-21-af-augustine has the door a person has "held shut" and the fear
+  behind it, "Release your grasp, my beloveds. Let go of your fears";
+  2016-05-02-af-andrew names the holding back
   without diagnosing the fear, "Do not hold back from God, but open yourself
   completely to His Touch," the fear that 2016-08-15-af-alec-gaunt diagnoses;
   2016-12-08-af-confucius places the holding back in the mind's need for

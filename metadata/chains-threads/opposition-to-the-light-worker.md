@@ -9,7 +9,11 @@
   the light... not in a way of fear... but in a way that you reinforce the
   light within yourselves."
   Elaborations, the second and third of the three directions opposition comes
-  from. 2016-09-14-af-augustine relocates the cause inside the seeker, "When
+  from.
+  2015-07-21-af-jesus gives fear of being changed as the reason people push
+  back, "to ask a soul to change its thinking and being creates fear and
+  resistance," with going on as the answer, "Yet you must persist."
+  2016-09-14-af-augustine relocates the cause inside the seeker, "When
   you allow inner reactivity, strong negative emotions to flow freely within
   you, you do indeed attract negative energies and forces to you, forces which
   are all too happy to reinforce these conditions. No, you are not immune, my

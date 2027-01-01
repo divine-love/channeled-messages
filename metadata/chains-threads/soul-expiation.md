@@ -141,7 +141,11 @@
   heal, buried emotion surfaces, and God and the angels feel most absent at
   exactly the moment they are closest, "it is the time when we observe you
   and we are very close... yet it may be a difficult sensation to feel us."
-  Witnesses. 2015-08-20-af-keea-atta-kem, the old things let go as a person
+  Witnesses.
+  2015-07-21-af-augustine, the old ways "cracking and peeling and falling
+  away," with the discomfort "well worth the pain that you feel";
+  2015-07-25-af-andrew, the old hurts that "need to fall away. Let them go";
+  2015-08-20-af-keea-atta-kem, the old things let go as a person
   goes to the soul with God, "a releasing of all of your wounds, and all
   that is in error";
   2016-05-16-af-keea-atta-kem, the completion described;

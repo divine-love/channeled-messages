@@ -62,7 +62,11 @@
   the Divine road makes, as it stands. The natural road leaves "still a human
   soul," while the soul transformed in the Love becomes something new, "They
   cease to become human, they become Divine angels," "a being that reflects
-  more the Divine than the human or the spirit." Section member:
+  more the Divine than the human or the spirit." Section members:
+  2015-07-20-af-confucius speaks as the changed soul looking back, "who was
+  that person?" and "for now I am different. Now the beauty that is within me
+  is magnified," after the Love has made "a mortal being into an immortal
+  angel," without comparing the two roads.
   2017-09-26-af-alec-gaunt shows the change as it is happening in the
   seekers, "the remaking of your being from mortal to angelic," which "starts
   with your soul and infills and influences every part of you," without

@@ -33,7 +33,10 @@
   clothing is taken off so that something can happen; this message says what
   is put on instead, which is what turns a repeated figure into an argument
   with an end.
-  Witnesses. 2015-08-15-af-jesus has the clothing as pain and fear, laid
+  Witnesses.
+  2015-07-21-af-jesus has the old clothing changed for new, "You will have
+  released your old cloak and donned a new garb of light and beauty and Love."
+  2015-08-15-af-jesus has the clothing as pain and fear, laid
   down to walk in the light, "Release your cloak of pain, of fear, of
   reticence and doubt and walk boldly into the light."
   2016-07-10-af-augustine has the longing for God come out where

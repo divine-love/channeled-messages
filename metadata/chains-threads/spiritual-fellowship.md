@@ -18,6 +18,10 @@
   treasure in the sand," each one bringing "your insights, your soul's
   knowing," and all of them knowing a piece when they find it, by the
   "understanding that is shared amongst you in joyful recognition."
+  2015-07-06-af-augustine has those who have come a little further help the
+  ones behind, "to reach back to those who feel unsure and begin this
+  journey," and tell them, "you are my brother, you are my sister and we are
+  all God's children";
   2016-11-28-af-luke states the exchange
   as an obligation running both ways, at the moment a circle is being formed,
   "each of you has something to give to your brothers and sisters here and
@@ -111,6 +115,8 @@
   gift that others go without, "many are not and long for what you have
   experienced"; 2015-06-29-af-alec-gaunt, sharing as a needed part of the
   work, "to share with one another your innermost dreams and thoughts";
+  2015-07-20-af-marjorie-fike, the circle as a place of rest for one who
+  struggles, "You create an oasis, a place of respite for all";
   2015-12-14-af-faith-nyquist, "being
   together in prayer, can bring such comfort and peace, joy and fellowship";
   2016-01-04-af-confucius, the circle's wish to grow kept under its purpose,

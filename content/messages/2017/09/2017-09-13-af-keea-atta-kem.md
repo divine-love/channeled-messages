@@ -43,6 +43,7 @@ questions:
   - "Why are magnetic pole shifts happening and what do they mean?"
   - "Can prayer really make a difference to what is happening in the world?"
 related_messages:
+  - 2015-07-06-af-alec-gaunt
   - 2015-12-21-af-peter
   - 2016-03-21-af-augustine
   - 2016-09-06-af-mary

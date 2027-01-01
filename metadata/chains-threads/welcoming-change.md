@@ -12,6 +12,10 @@
   peace comes with time, when "the skies will clear and the sun will shine."
   Reframe, presumptive anchor, 2015-05-18-af-isaiah: Isaiah has change be "the
   breath of God," a gift and not a storm to fear.
+  Section member, 2015-07-25-af-john-the-beloved: John gives the same picture,
+  "God's breath is blowing upon your world," and the reason to be glad of it,
+  "Rather than be fearful, be joyful that God has put His mighty Hand upon
+  this world in order to bring it back to light, and balance, and goodness."
   Witnesses. 2015-01-05-af-andrew, "accept with joy that God is changing you";
   2015-05-27-af-alec-gaunt, "the more you resist the change within you and the
   change all about you, the more difficult it will be for you";

@@ -9,7 +9,10 @@
   informs where you will be in the world of spirit when you pass." The Love
   changes the road, letting the soul "sidestep many layers of spirit that are
   not of light."
-  Witnesses. 2015-08-20-af-james-padgett, "this short life on Earth is but a
+  Witnesses.
+  2015-07-20-af-marjorie-fike, who found the path only after she died, to her
+  grandson, "you have the advantage of knowing this now in your youth";
+  2015-08-20-af-james-padgett, "this short life on Earth is but a
   stepping stone to greater life"; 2016-05-02-af-andrew, "your journey of life
   upon this Earth plane is short but has a great bearing upon where you will
   continue life in spirit," with the soul that prays for the Love "creating for

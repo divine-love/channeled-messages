@@ -43,6 +43,7 @@ questions:
   - "How does living close to God protect me in difficult times?"
   - "What does it mean that none are condemned to darkness?"
 related_messages:
+  - 2015-07-06-af-alec-gaunt
   - 2015-08-17-af-jesus
   - 2017-07-17-af-augustine
   - 2017-09-13-af-keea-atta-kem

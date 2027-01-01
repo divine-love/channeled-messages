@@ -10,7 +10,7 @@ location:
   region: BC
   country: Canada
 gathering: ""
-message_type: ["Teaching"]
+message_type: ["Guidance"]
 description: >
   John the Beloved delivers a prophetic message declaring that God's breath
   is blowing upon the world, bringing great change including climate shifts,
@@ -22,6 +22,7 @@ secondary_subjects:
   - "Awakening Mass Consciousness"
   - "Being a Channel of Love"
   - "Receiving the Divine Love through Prayer"
+  - "Future World Events"
 people: []
 spirits: []
 keywords: ["prophecy", "world change", "climate", "rising oceans", "God's breath", "manna from Heaven", "tumult", "transformation"]
@@ -36,7 +37,9 @@ questions:
   - "What is God's plan for the healing of the world?"
   - "How do I be a part of God's plan for humanity's salvation?"
   - "What does it mean that God's Love will be the currency among mankind?"
-related_messages: []
+related_messages:
+  - 2015-05-18-af-isaiah
+  - 2015-07-06-af-alec-gaunt
 audio_url: ""
 canonical_url: ""
 notes: ""
@@ -46,18 +49,17 @@ excerpt: >
   The time grows short, my beloveds. Pray earnestly. Pray often and be
   with God always.
 door: >
-  Mountains will crumble and oceans will rise, but God's Hand is on the
-  world; the only question is whether you will be aligned with Him when
-  it happens.
+  Mountains will crumble and oceans will rise. Be joyful, for God's Hand is on
+  the world.
 collections:
   - "Awakening Humanity"
   - "The Saints & Apostles Speak"
-last_edited: 2026-12-28
+last_edited: 2026-12-31
 ---
 
-This is John. God's breath is blowing upon your world, my beloveds. His Touch touches everything and His breath blows upon the mountaintops and into the valleys, the streams and the lakes, the oceans, the creatures of the world, all of creation in this world, my beloveds, is touched by God. At this time there is great change to come from His Touch. There is great change, and the world will change, beloveds. The world will change and you must be strong enough and aligned enough with the Will of God in His Love to be a part of that change in every way, to allow yourselves to be transformed by His Love, to allow your bodies to be touched by this special blessing that is transformative in this Earth, to allow your spirits to reflect the light within your souls and, to allow your minds to be receptive to the knowledge that God is giving you within your souls through His Love.
+This is John. God's breath is blowing upon your world, my beloveds. His Touch touches everything and His breath blows upon the mountaintops and into the valleys, the streams and the lakes, the oceans, the creatures of the world, all of creation in this world, my beloveds, is touched by God. At this time there is great change to come from His Touch. There is great change, and the world will change, beloveds. The world will change and you must be strong enough and aligned enough with the Will of God in His Love to be a part of that change in every way, to allow yourselves to be transformed by His Love, to allow your bodies to be touched by this special blessing that is transformative in this Earth, to allow your spirits to reflect the light within your souls, and to allow your minds to be receptive to the knowledge that God is giving you within your souls through His Love.
 
-And it is time to put away all that is false and not a part of God's loving laws. It is time to acquiesce to the will of your souls and the Will of God which is known by your souls. It is time to step forward and say I am a child of my Heavenly Father and I know the way to His redemptive Love. For in this new world, this Love will be the currency among mankind and you must teach this. You must teach this and show those who are willing the way to this new life, this new beginning, this unfolding of God's plan for the salvation of mankind and the healing of this world.
+And it is time to put away all that is false and not a part of God's loving laws. It is time to acquiesce to the will of your souls and the Will of God which is known by your souls. It is time to step forward and say, "I am a child of my Heavenly Father and I know the way to His redemptive Love." For in this new world, this Love will be the currency among mankind and you must teach this. You must teach this and show those who are willing the way to this new life, this new beginning, this unfolding of God's plan for the salvation of mankind and the healing of this world.
 
 It comes, the breath of God blows and affects all and shall continue to do so for many years to come. Be a part of this change, my beloveds. Open your eyes and ears, open your souls, your spirits to the great change that is coming. For much will shift, mountains will crumble, oceans will rise and your climate continues to shift and change and there is much more to come, my beloveds. Rather than be fearful, be joyful that God has put His mighty Hand upon this world in order to bring it back to light, and balance, and goodness.
 

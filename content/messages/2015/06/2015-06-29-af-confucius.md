@@ -42,6 +42,7 @@ questions:
   - "How does God use the storms of life to advance His plan for humanity?"
 related_messages:
   - 2015-05-03-af-confucius
+  - 2015-07-06-af-alec-gaunt
   - 2015-08-17-af-jesus
   - 2018-08-20-af-augustine
 audio_url: ""

@@ -10,6 +10,12 @@
   men," and the end a cleansing followed by "a thousand years of peace upon
   this world."
   Elaborations, what the changes are and what causes them.
+  2015-07-06-af-alec-gaunt has one change at work in the Earth and in people,
+  God's Spirit "working upon every element, every atom, every part of this
+  Earth and those who dwell upon it," so that "you all feel to some degree the
+  effects of this," with the Earth growing warmer in answer to "mankind's
+  neglect and greed" and an end in which "there will be peace and there will
+  be balance";
   2016-12-21-af-alec-gaunt gives the cause as scale and law together: the
   world "at a breaking point, as the populations of your world put more and
   more stress upon this beautiful planet," with the response built into
@@ -97,7 +103,11 @@
   may teach and give clarity and Love." It also says what the changes look
   like now, "the magnetic polarities are shifting," with animals coming near
   homes "because they are confused."
-  Witnesses. 2016-12-05-af-augustine, the cause and the remedy together,
+  Witnesses.
+  2015-07-25-af-john-the-beloved, the changes named and what they are for,
+  "mountains will crumble, oceans will rise," to bring the world "back to
+  light, and balance, and goodness";
+  2016-12-05-af-augustine, the cause and the remedy together,
   humanity having "stressed many places upon this world to the point of
   breaking" and God having "set in motion a change agent that will bring about
   a balancing of the world, a healing of this planet"; 2016-12-07-af-andrew,

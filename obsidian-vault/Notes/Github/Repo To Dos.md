@@ -1,17 +1,7 @@
 # Messages with no chains log entry
 
-## 2015 (117)
+## 2015 (107)
 
-- 2015-07-06-af-alec-gaunt | The World Is Changing
-- 2015-07-06-af-augustine | Guidance Concerning the Upcoming Retreat: Embrace All Who Are Coming
-- 2015-07-20-af-confucius | How Your Soul Is Changed by the Love
-- 2015-07-20-af-marjorie-fike | A Grandmother's Love and Guidance from Spirit
-- 2015-07-20-af-mary | Pray for the Children
-- 2015-07-21-af-augustine | A Door Opens: Will You Enter through Its Threshold?
-- 2015-07-21-af-jesus | Be My Disciples, Walk This Path of Love Together
-- 2015-07-25-af-andrew | You Are Already Channels of God's Love
-- 2015-07-25-af-goldie | Birthday Blessings for Al
-- 2015-07-25-af-john-the-beloved | The Winds of Change Blow Upon This World
 - 2015-07-27-af-augustine | Guidance Regarding the Retreat That Is about to Take Place
 - 2015-07-27-af-jesus | Stand Up and Walk with Me
 - 2015-08-03-af-augustine | Release Those Conditions Within You That Hold You Back
@@ -296,7 +286,7 @@
 Repair these as each message is read or touched, and take a message off the
 list when its links are done.
 
-## Lists out of date order (33)
+## Lists out of date order (31)
 
 The `related_messages` list in each of these files needs sorting, earliest
 date first.
@@ -304,7 +294,6 @@ date first.
 - 2015-03-28-af-jesus
 - 2015-06-15-af-faith-nyquist
 - 2015-08-22-af-john-the-beloved
-- 2015-08-22-af-mary
 - 2015-08-28-af-jesus
 - 2015-12-07-af-augustine
 - 2015-12-14-af-faith-nyquist
@@ -327,7 +316,6 @@ date first.
 - 2018-09-14-af-confucius
 - 2018-09-14-af-seretta-kem
 - 2018-09-22-af-keea-atta-kem
-- 2018-09-29-af-goldie
 - 2018-10-24-af-seretta-kem
 - 2018-12-16-af-seretta-kem
 - 2019-01-31-af-yogananda
@@ -335,7 +323,7 @@ date first.
 - 2019-02-05-af-keea-atta-kem
 - 2019-02-12-af-osho-bhagwan
 
-## Links that go one way only (400)
+## Links that go one way only (389)
 
 Each line names a message, then the messages that link to it and get no link
 back. For each link, decide whether the two messages truly share a subject. If
@@ -359,7 +347,6 @@ setting or general encouragement, take the link out of the other message.
 - 2015-05-04-af-andrew | linked from: 2018-10-08-af-andrew
 - 2015-05-04-af-augustine | linked from: 2015-06-15-af-faith-nyquist, 2018-09-14-af-confucius
 - 2015-05-11-af-alec-gaunt | linked from: 2015-05-11-af-andrew
-- 2015-05-11-af-mary | linked from: 2015-07-20-af-marjorie-fike
 - 2015-05-18-af-andrew | linked from: 2015-05-18-af-augustine
 - 2015-05-18-af-augustine | linked from: 2018-05-17-af-augustine
 - 2015-05-18-af-augustine-2 | linked from: 2018-09-12-af-augustine
@@ -368,13 +355,11 @@ setting or general encouragement, take the link out of the other message.
 - 2015-05-27-af-goldie | linked from: 2015-11-30-af-goldie, 2018-08-28-af-goldie
 - 2015-05-27-af-james | linked from: 2015-08-14-af-james
 - 2015-06-08-af-joseph | linked from: 2016-05-02-af-andrew, 2018-09-02-af-andrew
-- 2015-06-08-af-mary | linked from: 2015-07-20-af-marjorie-fike, 2016-04-14-af-mary, 2018-07-02-af-mary, 2018-09-29-af-goldie
+- 2015-06-08-af-mary | linked from: 2016-04-14-af-mary, 2018-07-02-af-mary, 2018-09-29-af-goldie
 - 2015-06-12-af-faith-nyquist | linked from: 2015-06-15-af-faith-nyquist
 - 2015-06-21-af-martin-luther | linked from: 2015-08-20-af-martin-luther
-- 2015-06-29-af-confucius | linked from: 2015-07-06-af-alec-gaunt, 2018-09-01-af-seretta-kem
-- 2015-07-06-af-augustine | linked from: 2015-07-21-af-augustine, 2015-07-27-af-augustine, 2015-08-15-af-augustine
-- 2015-07-20-af-marjorie-fike | linked from: 2018-09-29-af-goldie
-- 2015-07-20-af-mary | linked from: 2015-08-20-af-mary, 2015-08-22-af-mary, 2018-07-02-af-mary
+- 2015-06-29-af-confucius | linked from: 2018-09-01-af-seretta-kem
+- 2015-07-06-af-augustine | linked from: 2015-07-27-af-augustine, 2015-08-15-af-augustine
 - 2015-07-21-af-augustine | linked from: 2015-07-27-af-augustine, 2015-08-15-af-augustine
 - 2015-07-27-af-augustine | linked from: 2015-08-15-af-augustine
 - 2015-08-03-af-augustine | linked from: 2015-12-07-af-augustine, 2015-12-14-af-augustine
@@ -436,7 +421,6 @@ setting or general encouragement, take the link out of the other message.
 - 2016-03-21-af-augustine | linked from: 2016-12-07-af-andrew, 2016-12-29-af-matthew, 2017-09-13-af-keea-atta-kem, 2018-05-28-af-jesus
 - 2016-03-26-af-andrew | linked from: 2016-04-05-af-gandhi, 2016-04-14-af-mary, 2018-03-02-af-andrew
 - 2016-03-29-af-james | linked from: 2016-04-04-af-keea-atta-kem, 2016-06-13-af-james, 2016-08-16-af-james, 2018-03-26-af-james
-- 2016-03-30-af-alec-gaunt | linked from: 2015-07-06-af-alec-gaunt
 - 2016-03-30-af-augustine | linked from: 2015-03-28-af-augustine
 - 2016-04-04-af-jesus | linked from: 2015-03-28-af-jesus, 2016-04-05-af-gandhi, 2016-04-12-af-augustine, 2016-04-19-af-augustine, 2016-05-11-af-jesus
 - 2016-04-04-af-keea-atta-kem | linked from: 2017-01-16-af-keea-atta-kem, 2018-01-09-af-lotus-blossom, 2018-01-29-af-john-the-beloved, 2018-07-13-af-keea-atta-kem
@@ -475,7 +459,7 @@ setting or general encouragement, take the link out of the other message.
 - 2017-09-12-af-augustine | linked from: 2017-09-13-af-keea-atta-kem
 - 2017-09-12-af-confucius | linked from: 2017-09-13-af-keea-atta-kem, 2018-01-09-af-lotus-blossom
 - 2017-09-12-af-martin-luther | linked from: 2017-09-13-af-keea-atta-kem, 2018-04-03-af-luke, 2018-05-12-af-luke
-- 2017-09-13-af-keea-atta-kem | linked from: 2015-07-06-af-alec-gaunt, 2018-03-26-af-james, 2018-05-10-af-gandhi, 2018-08-13-af-seretta-kem, 2018-08-20-af-augustine, 2018-08-29-af-isaiah
+- 2017-09-13-af-keea-atta-kem | linked from: 2018-03-26-af-james, 2018-05-10-af-gandhi, 2018-08-13-af-seretta-kem, 2018-08-20-af-augustine, 2018-08-29-af-isaiah
 - 2017-12-12-af-seretta-kem | linked from: 2015-03-29-af-seretta-kem, 2018-03-08-af-seretta-kem, 2018-04-03-af-luke, 2018-05-12-af-luke
 - 2017-12-14-af-jesus | linked from: 2018-03-11-af-jesus
 - 2017-12-18-af-martin-luther | linked from: 2018-01-01-af-augustine
@@ -515,7 +499,7 @@ setting or general encouragement, take the link out of the other message.
 - 2018-07-31-af-jesus | linked from: 2018-08-25-af-jesus, 2018-08-29-af-jesus, 2018-09-12-af-jesus, 2018-09-22-af-jesus
 - 2018-08-05-af-mark | linked from: 2018-09-02-af-andrew
 - 2018-08-13-af-seretta-kem | linked from: 2018-08-13-af-confucius, 2018-08-20-af-augustine, 2018-09-01-af-seretta-kem
-- 2018-08-20-af-augustine | linked from: 2015-06-29-af-confucius, 2015-07-06-af-alec-gaunt, 2018-08-29-af-isaiah, 2018-10-24-af-seretta-kem
+- 2018-08-20-af-augustine | linked from: 2015-06-29-af-confucius, 2018-08-29-af-isaiah, 2018-10-24-af-seretta-kem
 - 2018-08-25-af-jesus | linked from: 2018-08-29-af-jesus
 - 2018-08-28-af-goldie | linked from: 2018-10-04-mc-goldie
 - 2018-08-28-af-seretta-kem | linked from: 2018-08-29-af-seretta-kem, 2018-09-01-af-seretta-kem, 2018-09-14-af-seretta-kem, 2018-10-16-af-seretta-kem

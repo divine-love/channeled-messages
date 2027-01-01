@@ -55,7 +55,11 @@
   2015-06-29-af-confucius, provision
   promised to those who release their attachments to serve, "all you require
   will be provided... and you will not feel as if you are sacrificing and
-  compromising in your life"; 2015-11-09-af-faith-nyquist encourages the same
+  compromising in your life";
+  2015-07-06-af-alec-gaunt, "God gives what you require to be His instruments
+  of light"; 2015-07-21-af-jesus, "all that is required will be given and
+  given in abundance," with the need itself changing as the soul does;
+  2015-11-09-af-faith-nyquist encourages the same
   Centres of Light work through its setbacks, with the supply given as help
   rather than money, "you will be surprised at the insights and blessings and
   inspirations that will be given for you to accomplish this work";

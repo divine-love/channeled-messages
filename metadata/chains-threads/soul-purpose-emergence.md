@@ -79,6 +79,11 @@
   world. Now is the time to discover that gift";
   2015-06-24-af-augustine, the gifts in each soul waiting to come out, "to
   discover what lies within you, eager to be expressed in the world";
+  2015-07-21-af-augustine, each one given something to "help them to see the
+  road they must take"; 2015-07-21-af-jesus, the purpose found by longing to
+  know it, "as you earnestly long to understand God's purpose for each one of
+  you, you will find the answers"; 2015-07-25-af-andrew, the purpose found in
+  living simply and in love, "in this you will find your true purpose";
   2015-09-21-af-mary has each soul
   carry a unique purpose and light, the gifts awaiting the transformation of
   consciousness into soul awareness, with God's Love flushing away whatever
@@ -152,7 +157,10 @@
   it; you have seen it and you will express it but you must continue to grow
   and to grow into this role," where what unfolds slowly is the growth into
   the purpose rather than the knowing of it.
-  Witnesses, where the purpose comes from. 2016-11-28-af-seretta-kem, the
+  Witnesses, where the purpose comes from.
+  2015-07-06-af-alec-gaunt, a part chosen for this time, "as have you all
+  chosen this purpose and this role."
+  2016-11-28-af-seretta-kem, the
   purpose given by God and left to the soul to find, "God has a plan and
   purpose for each one of you. It is for you to discover this."
   2017-01-02-af-seretta-kem, the purpose "which God has implanted within your

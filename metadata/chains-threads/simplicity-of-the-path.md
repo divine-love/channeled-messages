@@ -42,7 +42,12 @@
   beauty, for every soul has the capacity to understand this simple truth."
   The simple way meets the mind too, "to fulfil the curiosity of your
   minds."
-  Witnesses, the claim asserted. 2015-08-15-af-jesus, "merely walk in this
+  Witnesses, the claim asserted.
+  2015-07-20-af-confucius, "So simple, yet this choice, this choice brings
+  such change"; 2015-07-21-af-jesus, "Life will simplify and yet the work will
+  intensify"; 2015-07-25-af-andrew, "live your lives as simply, and as
+  gracefully, as humbly, and as effectively as you can";
+  2015-08-15-af-jesus, "merely walk in this
   simple way, this powerful way of Love";
   2015-08-20-af-james-padgett, the truth to be given simply, "Can you do this,
   to express the truth so simply, to give so willingly, to walk so boldly?";

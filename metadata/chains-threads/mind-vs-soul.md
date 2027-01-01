@@ -218,6 +218,10 @@
   feelings within";
   2015-05-27-af-confucius, "It is time for your souls to be in greater
   ascendency within your consciousness";
+  2015-07-21-af-jesus, the choice of which one leads, "each soul struggles
+  with this dilemma to follow the desires of your soul or the will of your
+  mind"; 2015-07-25-af-john-the-beloved, "It is time to acquiesce to the will
+  of your souls";
   2016-03-30-af-augustine, humility as the wilful side yielding to the soul;
   2016-10-24-af-confucius, the agency axis restated; 2016-12-05-af-augustine,
   the soul taking "ascendency over your mind" and the mind beginning "to
@@ -270,6 +274,8 @@
   same claim as 2016-08-31-af-martin-luther. How the soul knows:
   2015-06-24-af-augustine, the Love as a truth "not readily understood by the
   mind but fully understood by the soul";
+  2015-07-06-af-augustine, "your minds may differ in their perceptions of what
+  this means but your souls know";
   2016-09-02-af-augustine, the ineffability claim;
   2016-10-26-af-augustine, the soul as the image of God offered as the reason
   the recognition faculty sits there; 2016-11-29-af-andrew, seeing and knowing

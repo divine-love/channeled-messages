@@ -293,7 +293,8 @@ only stating it.
 - `currency-of-love`, love as the true currency between souls, the medium of
   exchange that bridges language, culture, and belief. Seen:
   2016-01-11-af-matthew; also 2016-07-04-af-francis-of-assisi ("Love Is the
-  True Currency of Life") and 2015-07-25-af-john-the-beloved. An image more
+  True Currency of Life") and 2015-07-25-af-john-the-beloved ("in this new
+  world, this Love will be the currency among mankind"). An image more
   than a developed argument. Mint when a message builds an argument from it
   rather than invoking it.
 - `disturbance-in-the-circle`, what a praying circle should do when one of its
@@ -320,7 +321,10 @@ only stating it.
   accompanied from spirit, and how closely depends on how it seeks. The steps
   run from asking, to praying, to persisting, to being assigned a guide. Help
   comes on the asking: 2015-03-23-af-goldie, "Ask for help, and I know that
-  you do, help will be given"; 2016-09-10-af-andrew, "if you ask for help in your
+  you do, help will be given";
+  2015-07-20-af-marjorie-fike, from a grandmother to her grandson, "Ask for me
+  to be with you and I will be";
+  2016-09-10-af-andrew, "if you ask for help in your
   prayers... God will send an angel to you, to help you in this struggle";
   2016-11-29-af-judas, a spirit offering himself by name, "Ask for my
   assistance and I will come to you"; 2017-05-19-af-laila, "Pray for my
@@ -389,6 +393,12 @@ only stating it.
   2015-06-24-af-augustine, "we shall walk with you, as we venture upon this
   road for all eternity"; 2015-06-29-af-alec-gaunt, "your friend Alec is ever
   by your side and prays with you";
+  2015-07-06-af-alec-gaunt, "we will assist you every step of the way";
+  2015-07-06-af-augustine, "We will be with you as you gather";
+  2015-07-21-af-jesus, "I will never leave you, and I will always guide you";
+  2015-07-25-af-andrew, "I am with you often," and of the man he guides, "He
+  has been my charge for many, many years"; 2015-07-25-af-john-the-beloved,
+  "each and every moment of your lives you are surrounded by angels";
   2015-09-07-af-augustine, "we
   will walk with you, for we too have taken this road and know it well";
   2016-01-04-af-confucius, "aware that you are surrounded by the angels";
@@ -656,6 +666,7 @@ only stating it.
   2015-06-13-af-confucius, the Love that will "change you irrevocably and for
   all eternity"; 2015-06-14-af-augustine, "You cannot go astray when you are
   within this light," said of a soul that stays in the light;
+  2015-07-21-af-augustine, a light that will "change you irrevocably";
   2015-11-02-af-seretta-kem, which comes nearest to a threshold by tying it to
   the strength of the touch, "when this touch is powerful within you, you
   cannot turn back"; 2015-12-14-af-faith-nyquist, "you cannot turn back,
@@ -811,7 +822,11 @@ only stating it.
   the Divine Love path would stand in the thread as a Testimony.
 - `the-whole-requirement`, what is asked of the human side, stated as a closed
   and sufficient list, with the question of how the work will get done
-  refused. Seen: 2016-11-27-af-confucius, "All that we require of you is for
+  refused. Seen:
+  2015-07-20-af-confucius, "all that is required of you,
+  my beloveds, is to love your Heavenly Father and go to Him for your
+  sustenance," without showing why it is enough;
+  2016-11-27-af-confucius, "All that we require of you is for
   you to come together in harmony and prayer"; 2016-11-27-af-james-reid-2,
   through a different spirit, "What is required of you is that faith that you
   are indeed answering God's call and doing your part in this effort"; and
@@ -905,6 +920,8 @@ only stating it.
   2015-05-19-af-andrew calls them "each unique and equally loved, each with
   gifts which are to be honoured amongst you," also without saying the
   differences make the truth fuller.
+  2015-07-06-af-augustine has each one carry "many gifts and beauty that is
+  unique to them," also without saying the differences make the truth fuller.
   2017-05-13-af-yogananda, the differences as God's design, "This is how God
   created us all, is it not, with these differences? When we bring them
   together, we create truth, beautiful truth." 2017-08-16-af-confucius calls
@@ -952,7 +969,10 @@ only stating it.
   approach rather than a destination. Seen: 2014-10-11-af-confucius ("For the
   flow of His Love is infinite and your thirst will never be quenched
   completely," the soul growing "towards at-onement, at-onement with God,
-  greater and more complete and it never ends"); 2015-10-12-af-augustine ("shall
+  greater and more complete and it never ends");
+  2015-07-20-af-confucius ("in ever closer communion with your Heavenly
+  Father");
+  2015-10-12-af-augustine ("shall
   come again and again and again, never ending, always expanding");
   2016-05-02-af-andrew ("there are unlimited possibilities, for God's Love,
   this energy, this gift is unlimited. The potential for your soul to receive
@@ -1174,7 +1194,10 @@ Larger structural questions to revisit when building begins.
   are found.
 
 - **Children and the young: a collection, not a chain.** The theme reads as
-  something to browse rather than a built argument. Seen: 2016-03-14-af-mary
+  something to browse rather than a built argument. Seen:
+  2015-07-20-af-mary ("Pray for the Children"), which makes prayer for them
+  its whole message,
+  2016-03-14-af-mary
   ("Talk on Children") and 2016-09-03-af-james ("Pray for the children"), one
   clause with no teaching attached, included for now with that reservation.
   The subject "Children & Future Generations" exists. A tenth collection (for

@@ -41,6 +41,7 @@ questions:
   - "Can God forgive me no matter what I have done?"
   - "What does the Bible mean by becoming a new creature?"
 related_messages:
+  - 2015-07-20-af-confucius
   - 2016-12-02-af-augustine
   - 2017-09-18-af-augustine
   - 2019-01-21-af-augustine

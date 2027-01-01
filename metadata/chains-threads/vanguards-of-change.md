@@ -86,6 +86,9 @@
   sends you";
   2015-06-12-af-moses, the changes in their lives getting them ready to go,
   "all in preparation for you to venture out into the world";
+  2015-07-06-af-alec-gaunt, "you will be guided to be in places and with
+  people in situations"; 2015-07-21-af-jesus, "you will travel and seek out
+  many souls who desire the Touch of God";
   2016-08-11-af-alec-gaunt has it materializing in the present tense, "You
   will travel the world to bring these truths to mankind and now you see this
   coming about"; 2016-08-29-af-faith-nyquist asserts commission, release and

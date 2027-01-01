@@ -103,6 +103,8 @@
   person feels helpless, "utilize your will."
   Witnesses, the assistance gate. 2015-03-23-af-goldie, help given on the
   asking, "Ask for help, and I know that you do, help will be given";
+  2015-07-20-af-marjorie-fike, the same from a grandmother, "Ask for me to be
+  with you and I will be";
   2016-09-14-af-augustine, help gated on the
   seeker's asking with the spirits' posture in the meantime named as enforced
   waiting, "we in spirit who watch you and watch over you can only wait for

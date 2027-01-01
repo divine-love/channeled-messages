@@ -30,7 +30,12 @@
   observed, "It adds a stream of possibility into the mix and currents of the
   human condition," and "most often wheels are set in motion that may not come
   to their endpoint quickly, even within a lifetime."
-  Elaboration, what is prayed for and why. 2016-09-03-af-james supplies a
+  Elaborations, what is prayed for and why.
+  2015-07-20-af-mary gives the children as the ones to pray for, since "it is
+  in the children that your future lies," and says what to ask for them, "Pray
+  that God will put within them the desire for His Love," with open eyes,
+  God's quiet voice to guide them, and protection;
+  2016-09-03-af-james supplies a
   diagnosis, "almost all souls residing in this place have a great lacking
   within them," so "Pray for the children. Pray for those who are lost. Pray
   for your fellow man, for each soul in their own way, is lost," with the
@@ -60,6 +65,9 @@
   never know";
   2015-06-21-af-martin-luther sets sincere prayer above every human
   obstruction, "this power can indeed change the conditions of this world";
+  2015-07-06-af-augustine, love sent ahead to people on their way to a
+  gathering, "you support all those who come"; 2015-07-25-af-andrew, prayer
+  for the whole world, "pray for God's Love to heal this beautiful world";
   2015-10-26-af-faith-nyquist gives prayer as the thing to do instead of
   intervening, with the assurance that it lands, "your prayers...
   are answered and are always being answered as the angels draw close";
