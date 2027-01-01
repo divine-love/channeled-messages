@@ -3,7 +3,7 @@ message_id: 2015-12-14-af-faith-nyquist
 title: "The Emerging Growth of Your Souls"
 date: 2015-12-14
 spirit_id: faith-nyquist
-spirit_name: Faith
+spirit_name: "Faith Nyquist"
 medium: Al Fike
 location:
   city: Gibsons
@@ -50,7 +50,7 @@ excerpt: >
 collections: []
 door: >
   You cannot turn back. You can only move forward in Love
-last_edited: 2026-12-31
+last_edited: 2027-01-01
 ---
 
 God bless you, my beloveds, this is Faith and I love you.

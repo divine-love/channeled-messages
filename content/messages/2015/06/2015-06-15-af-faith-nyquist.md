@@ -2,7 +2,7 @@
 message_id: 2015-06-15-af-faith-nyquist
 title: "Walk in the Light and Be the Beacon of Light despite the Daily Challenges"
 date: 2015-06-15
-spirit_name: Faith
+spirit_name: "Faith Nyquist"
 spirit_id: faith-nyquist
 medium: Al Fike
 location:
@@ -56,7 +56,7 @@ collections: []
 door: >
   Your worries have only the power you give them. Stop feeding them, and see
   what falls away.
-last_edited: 2026-12-31
+last_edited: 2027-01-01
 ---
 
 Reach for Love in all things that you do, my beloveds. Seek to know God's guidance and Will in all things that you do as you live your lives each day. God has a plan for you as you make decisions that affect the outcomes of your lives, go to God for His guidance and reassurance that you are upon the path intended. Do not let your worries and your cares influence your decisions and how you are in your day. Allow the flow of God's Love to permeate you and flow within you and all about you. Know peace. Having peace within you is so important, my beloveds. Have faith, faith that God will guide and protect you and provide what you require in your life and your day. For God has much to give to you, my beloveds, so much to give, can help you in so many ways, and can be there in every situation you encounter in your life. And if you get caught up in judgment and react to the behaviours of others which you do not approve of, you counteract the influence of God's Love, you take away from this light, you divert the flow of God's Love.

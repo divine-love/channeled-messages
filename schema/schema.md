@@ -5,7 +5,7 @@ All contributors should follow these conventions to ensure consistency, searchab
 
 This document complements the machine-readable file [`message.schema.yml`](./message.schema.yml), which enforces structure through automated validation.
 
-Last updated: 2026-12-28
+Last updated: 2027-01-01
 
 ---
 
@@ -192,7 +192,7 @@ message_id: 2015-11-30-af-jesus
 title: "You Are My Disciples"
 date: 2015-11-30
 spirit_id: jesus
-spirit_name: Jesus
+spirit_name: "Jesus of Nazareth"
 medium: Al Fike
 location:
   city: Gibsons
@@ -247,7 +247,7 @@ All messages have been read and approved by the medium prior to posting. Please 
 | **title** | string | The given title of the message. Always wrap in double quotes. If none exists, create one (concise and meaningful). A created title carries no mark. Use title case and Canadian English spelling. Correct clear typos in titles silently; make a grammatical correction only with the curator's approval, and do not note it (see Notes Field in Section 6). | `"You Are My Disciples"` |
 | **date** | string (YYYY-MM-DD) | The date the message was received, always using ISO format. | `2015-11-30` |
 | **spirit_id** | string | The name of the spirit author chosen from the spirits list (e.g., `john-the-beloved`). Always lowercase; must match the spirit's filename exactly. | `john-the-beloved` |
-| **spirit_name** | string | The full name of the spirit author, written in normal capitalization (e.g., "John the Beloved"). | `John the Beloved` |
+| **spirit_name** | string | The name of the spirit author, exactly as `spirit_name` gives it in the spirit file (e.g., "John the Beloved", "Jesus of Nazareth"). | `John the Beloved` |
 | **medium** | string | The full name of the human medium who received the message, as a plain "First Last" name with no honorifics ("Jimbeau Walsh", not "Rev. Jimbeau Walsh"); honorifics live in the medium file's `medium_name` for display. The validator derives the medium filename from this field, so honorifics break the lookup. These initials form the `{medium_initials}` in the ID. | `Al Fike` |
 | **location.city** | string | The city or locality where the message was received. | `Gibsons` |
 | **location.region** | string | The state, province, or region. Optional; leave blank if not applicable. | `BC` |
@@ -318,7 +318,7 @@ message_id: 2015-11-30-af-jesus
 title: "You Are My Disciples"
 date: 2015-11-30
 spirit_id: jesus
-spirit_name: Jesus
+spirit_name: "Jesus of Nazareth"
 medium: Al Fike
 location:
   city: Gibsons
@@ -649,7 +649,7 @@ translation_of: 2015-11-23-af-jesus
 title: "Vocês São Meus Discípulos"
 date: 2015-11-23
 spirit_id: jesus
-spirit_name: Jesus
+spirit_name: "Jesus of Nazareth"
 medium: Al Fike
 location:
   city: Gibsons

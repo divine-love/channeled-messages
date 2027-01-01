@@ -15,7 +15,7 @@ title: "Your Curated Title Here"       # REQUIRED. Always wrap in double quotes.
 
 date: 2025-01-01                       # REQUIRED. ISO date (YYYY-MM-DD) the message was received.
 
-spirit_name: Spirit Name               # REQUIRED. Full name, standard capitalization (e.g., "John the Beloved").
+spirit_name: Spirit Name               # REQUIRED. As written in the spirit file (e.g., "Jesus of Nazareth").
 
 spirit_id: spirit-id                   # REQUIRED. Spirit identifier matching the spirit file name exactly, always lowercase (e.g., john-the-beloved)
 

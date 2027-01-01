@@ -2,7 +2,7 @@
 message_id: 2015-06-12-af-faith-nyquist
 title: "Do Not Lose Faith in God's Plan"
 date: 2015-06-12
-spirit_name: Faith
+spirit_name: "Faith Nyquist"
 spirit_id: faith-nyquist
 medium: Al Fike
 location:
@@ -52,7 +52,7 @@ collections: []
 door: >
   A closed door is not the end of God's plan. Keep loving, and leave the
   outcome with Him.
-last_edited: 2026-12-31
+last_edited: 2027-01-01
 ---
 
 So I see you have hit another roadblock and you are surprised with what has transpired, but I tell you, you will be surprised at the outcomes of what has transpired. Do not give up hope or your desire to be a channel of light in that place. For God's Will is and will manifest there. And it is true that the present minister has very little to give towards this outcome and this light. Of all that have gone before him, he is the least of them and it saddens us in spirit to see him supported as he is in a hollow ministry, with no true purpose, without God's guidance and Touch. And yet here before you sits a man with great desire to do God's Will and be a channel of His Love in this place.

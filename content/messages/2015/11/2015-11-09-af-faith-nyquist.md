@@ -2,7 +2,7 @@
 message_id: 2015-11-09-af-faith-nyquist
 title: "Persist in Your Faith in Bringing about Centres of Light in the World"
 date: 2015-11-09
-spirit_name: Faith
+spirit_name: "Faith Nyquist"
 spirit_id: faith-nyquist
 medium: Al Fike
 location:
@@ -45,7 +45,7 @@ excerpt: >
   walk this road…
 door: >
   God's Will cannot be thwarted. Keep going.
-last_edited: 2026-12-31
+last_edited: 2027-01-01
 ---
 
 Dear God, may You bless these earnest souls who come together from far and wide that have Your Love burning within their souls and desire to be Your channels of Love in this world. Bless them, keep them under Your cloak of protection with Your loving Hand upon each beautiful soul in this circle and may Your peace that passes all understanding be with them as they traverse this world, as they deal with the conditions in this world and help them to shed all that which is not in harmony with Your Love.

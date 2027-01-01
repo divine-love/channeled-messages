@@ -2,7 +2,7 @@
 message_id: 2016-03-30-af-faith-nyquist
 title: "Humility at WHC"
 date: 2016-03-30
-spirit_name: Faith
+spirit_name: "Faith Nyquist"
 spirit_id: faith-nyquist
 medium: Al Fike
 location:
@@ -45,7 +45,7 @@ excerpt: >
 door: >
   You think you need a strategy for the hard room. Faith says walk in with love and watch the walls come down.
 collections: []
-last_edited: 2026-12-31
+last_edited: 2027-01-01
 ---
 
 God bless you, this is Faith.

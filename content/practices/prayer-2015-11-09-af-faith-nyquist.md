@@ -4,7 +4,7 @@ title: "Dear God, May You Bless These Earnest Souls"
 type: prayer
 source_message: 2015-11-09-af-faith-nyquist
 spirit_id: faith-nyquist
-spirit_name: "Faith"
+spirit_name: "Faith Nyquist"
 medium: Al Fike
 date_received: 2015-11-09
 primary_subjects: "God's Protection & Care"
@@ -21,9 +21,9 @@ notes: >
   Opens the source message: Faith prays it to God for the circle before she
   turns to speak to them. It is a prayer for others rather than words given
   for the seeker to say.
-last_edited: 2026-12-28
+last_edited: 2027-01-01
 ---
 Dear God, may You bless these earnest souls who come together from far and wide that have Your Love burning within their souls and desire to be Your channels of Love in this world. Bless them, keep them under Your cloak of protection with Your loving Hand upon each beautiful soul in this circle and may Your peace that passes all understanding be with them as they traverse this world, as they deal with the conditions in this world and help them to shed all that which is not in harmony with Your Love.
 
 ---
-*Given by Faith through Al Fike, November 9, 2015. The full message is at [2015-11-09-af-faith-nyquist](../messages/2015/11/2015-11-09-af-faith-nyquist.md).*
+*Given by Faith Nyquist through Al Fike, November 9, 2015. The full message is at [2015-11-09-af-faith-nyquist](../messages/2015/11/2015-11-09-af-faith-nyquist.md).*

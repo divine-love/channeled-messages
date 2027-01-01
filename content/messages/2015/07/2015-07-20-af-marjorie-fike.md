@@ -2,7 +2,7 @@
 message_id: 2015-07-20-af-marjorie-fike
 title: "A Grandmother's Love and Guidance from Spirit"
 date: 2015-07-20
-spirit_name: Marjorie
+spirit_name: "Marjorie Fike"
 spirit_id: marjorie-fike
 medium: Al Fike
 location:
@@ -53,7 +53,7 @@ collections: []
 door: >
   A grandmother you never met can know your struggles and love you through
   them.
-last_edited: 2026-12-31
+last_edited: 2027-01-01
 ---
 
 I am this instrument's mother and I wish to address my grandson who did not know me when I was on this Earth, but I want to reassure him that I have been with him very often in his trials and his struggles, and I want him to know how much he is loved by his grandmother and his grandfather, who he knew, and his other grandparents and relatives on this side of life. I want him to know that he is surrounded in love and, when he encounters troubles, to ask for us who love him to be with him to help him through his struggles.

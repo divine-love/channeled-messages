@@ -3,7 +3,7 @@ message_id: 2016-03-13-af-faith-nyquist
 title: "Keep the Flame Burning"
 date: 2016-03-13
 spirit_id: faith-nyquist
-spirit_name: Faith
+spirit_name: "Faith Nyquist"
 medium: Al Fike
 location:
   city: Selah
@@ -51,7 +51,7 @@ door: >
 notes: >
   Given in support of the circle's prayer commitment to the World Healing
   Centre (WHC), a place Faith says she lived in her Earth life.
-last_edited: 2026-12-31
+last_edited: 2027-01-01
 ---
 
 My beloved friends, thank you for continuing with your commitment to this venture to bring light to that place where I resided. Thank you that despite the barriers in place and the frustrations that you feel you have continued to listen to God's desire and Will that you support this place in prayer and love, and I am well pleased that you will venture forth to that place to pray together and that you do so gently, with humility but with a firmness and a knowing that what you do there is God's Will. Do not feel ambivalent or hesitant but go there in faith expressing your true soul's desire in God's Will that you pray in that place, that source of light, that you keep the flame burning, for that flame brings a great peace in the world and there will be those who gaze upon you and feel the strength of your commitment and feel the power of the Love that surrounds you and is within you and it will cause them to think, to pause, to wonder, and this is often how God moves in the world in these firm yet subtle ways, the flow of His Will, the flow of His Love, His blessings touch those who are in darkness, there is an awakening, a glimmer, a touch of understanding, and when these seeds are sown there is great potential to bring greater light, to bring truth and Love.

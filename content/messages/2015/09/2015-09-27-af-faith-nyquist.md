@@ -2,7 +2,7 @@
 message_id: 2015-09-27-af-faith-nyquist
 title: "The Wondrous Expressions of Your Soul and Life's Challenges"
 date: 2015-09-27
-spirit_name: Faith
+spirit_name: "Faith Nyquist"
 spirit_id: faith-nyquist
 medium: Al Fike
 location:
@@ -46,7 +46,7 @@ excerpt: >
   loves you every moment. He loves you always.
 door: >
   God is never disappointed in you. Only your own expectations disappoint you.
-last_edited: 2026-12-31
+last_edited: 2027-01-01
 ---
 
 You have drawn me to you with your conversations and I am never too far for I love you and I guide you and I am with you in your efforts to bring light and Love into the world. And yes, my life was filled with challenges and with great blessings. I was not afraid to speak or follow my guidance for I believed it to be the Will of God, and in many ways it was the Will of God to do what I did, to act as I did, to speak as I did. Yet I did not fully understand the depth of the truth of God's Love, though I possessed this Love while I walked this Earth. My mind was filled with other concerns, and approaches, and indoctrinations, so I did not speak the truth of this Love clearly and succinctly as you may, my beloveds. Though I lived the Love in many ways and this is the most powerful teacher of all, to live this Love with every moment of every day, to be in prayer, to live your life as a prayer to God, to be that channel of Love in the world as a dedication to your Heavenly Father who loves you so.

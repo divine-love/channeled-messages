@@ -2,7 +2,7 @@
 message_id: 2016-01-09-af-faith-nyquist
 title: "The Simple Journey Awaits"
 date: 2016-01-09
-spirit_name: Faith
+spirit_name: "Faith Nyquist"
 spirit_id: faith-nyquist
 medium: Al Fike
 location:
@@ -50,7 +50,7 @@ door: >
   let go and reach.
 collections: ["Service & Mission", "Mind & Soul"]
 notes: ""
-last_edited: 2026-12-31
+last_edited: 2027-01-01
 ---
 
 Thank you for the appreciation of my picture. I must say I look a little different now in the world of spirit. I think you would approve of my appearance, for the Love within my soul has changed me a great deal, and the joy that I feel with this gift of the Father's Love radiates through every part of my being.
