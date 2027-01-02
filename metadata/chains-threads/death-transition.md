@@ -38,6 +38,8 @@
   the starting plane set by soul condition; 2018-05-12-af-luke, the same as
   preparation in this life, "so that you will progress into higher spheres
   when that time comes of your passing to spirit."
+  2018-08-05-af-mark, "it is the condition of your soul that will determine
+  the next step of your life into spirit."
   Witnesses, the transition lived. 2016-11-27-af-james-reid, a report from the
   Fifth Sphere, "I am very happy in the realms of spirit," with an invitation
   to join him there; 2017-09-13-af-goldie, a soul who died as a little girl

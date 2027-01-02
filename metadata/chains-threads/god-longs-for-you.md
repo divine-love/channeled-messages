@@ -13,6 +13,9 @@
   joyed when a child, a soul, reaches for Him and takes His Hand."
   2016-08-26-af-augustine says how God asks, "God does not command you to love
   Him but God beseeches you to know His Love."
+  2018-08-05-af-mark says why God waits, because He has given every soul free
+  will, "God can only wait for your choice," and that He "loves you beyond
+  measure."
   Objection removed, anchor: 2018-07-30-af-keea-atta-kem clears the worry that
   it is selfish to ask, "God longs for your prayers," and "It would be
   impossible for any soul or group of souls to diminish God in prayer."
@@ -38,4 +41,11 @@
   soul's side.
   What is awaited. A spirit who tells how long God had waited for them. And a
   message that says the prayer for God's Love is always granted because it is
-  what God wills.
+  what God wills. 2017-05-21-af-augustine and 2018-07-13-af-keea-atta-kem come
+  close: both say that God always answers the soul's longing, and that this is
+  a law, "this is a law" and "This is the law." Neither says that it is
+  because the prayer is what God wills.
+  Structural note: Mark and Augustine use one word in different ways.
+  2018-08-05-af-mark says, "God cannot beseech a soul to pray towards Him."
+  2016-08-26-af-augustine says, "God beseeches you to know His Love." They
+  agree: God longs and asks, but He will not press anyone.

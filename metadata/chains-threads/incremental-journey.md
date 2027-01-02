@@ -176,8 +176,10 @@
   2018-06-24-af-luke, the back and forth, "At times you
   allow these conditions to get the better of you and at other times you are
   able to overcome";
+  2018-07-09-af-mary, "Each day a little piece falls away from you";
   2018-07-14-af-seretta-kem, "this is a slow process, incremental in nature.
   It does not come all at once but in bits and pieces";
+  2018-07-30-mc-augustine, "drop by drop, the soul begins to awaken";
   2018-08-27-af-augustine, truth not coming "in a flash and revelation of
   truth," so that "the understandings of today will not be your
   understandings of tomorrow";

@@ -21,6 +21,8 @@
   own work going on, "When you are in your sleep state we continue to work";
   2017-11-02-af-seretta-kem, spirits met in the night, known "in your sleep
   states, many conversations and experiences together."
+  2018-07-31-af-jesus, friends who meet in the night, "as you are together in
+  your sleep states."
   Fences. Against `god-uses-you-unseen`: that thread is work done through a
   person that they do not see, asleep or awake. Against `death-transition`:
   that thread is the soul leaving the body for good.

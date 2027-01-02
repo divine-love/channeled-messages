@@ -54,6 +54,9 @@
   mantle, to be brave and faithful, doors will open," and the cost of holding
   back falling on the service itself, "when you put limitations on God, you
   put great limitations on yourself."
+  2018-07-31-af-jesus says how they will go, sometimes "working in
+  partnership," sometimes "on your own," and sometimes in "groupings of twos
+  and threes and more," carrying their own experiences with them.
   Objection-removed: 2016-12-10-af-james clears the belief that answering the
   call costs the people who depend on you, "This does not mean that your life
   will become chaos and those about you and who rely on you and who love you
@@ -198,6 +201,9 @@
   vanguards seeking to move forward... into a new dawn of Love and truth that
   God intends for this world," with the circle cast as explorers rather than
   as recipients.
+  2018-07-09-af-mary, God's river, which will "bring you upon those shores
+  where you will be greeted by hungering souls"; 2018-07-31-af-confucius, "you
+  will take flight as the world draws you to many places."
   Witnesses, the release half. 2016-08-15-af-alec-gaunt names the attachments,
   "You are still attached and longing to be loved by others, to be
   acknowledged, to have the material security that the world offers," set

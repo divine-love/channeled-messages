@@ -52,7 +52,11 @@
   2018-06-18-af-matthew has the
   faculties held open as well as opened, "It is only the Divine Love of God
   that not only awakens this new way, but sustains and develops and brings it
-  into fruition"; 2018-10-09-af-seretta-kem brings them into line with
+  into fruition";
+  2018-07-13-af-keea-atta-kem says what keeps a new gift true, that gifts "are
+  stabilized by the power of love," and the sign that all is well, "a feeling
+  of harmony as these gifts unfold";
+  2018-10-09-af-seretta-kem brings them into line with
   consciousness as the two minds merge, "Your capacity to see the world, to
   love the world, increases exponentially with this gift of Love";
   2018-12-02-af-augustine asks that the new faculties be tended, "so tender,

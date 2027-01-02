@@ -75,6 +75,8 @@
   yourselves as children of God, truly know this, believe it, embrace it";
   2018-01-29-af-john-the-beloved, "love yourselves. Allow the beauty within to
   come forth";
+  2018-07-17-af-mary, "if you cannot love yourself, you cannot spread love to
+  others";
   2018-09-30-af-augustine, the order of the loves as what follows when mind
   and soul come together, "In this way, you will truly love yourselves. In
   this way, you will have a tremendous capacity to love others."

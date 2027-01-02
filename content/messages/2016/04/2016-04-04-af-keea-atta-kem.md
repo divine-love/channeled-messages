@@ -46,6 +46,7 @@ related_messages:
   - 2016-03-29-af-james
   - 2018-01-09-af-lotus-blossom
   - 2018-01-29-af-john-the-beloved
+  - 2018-07-13-af-keea-atta-kem
 audio_url: ""
 canonical_url: "https://divinelovesanctuary.com/the-prism-of-our-souls/"
 notes: ""

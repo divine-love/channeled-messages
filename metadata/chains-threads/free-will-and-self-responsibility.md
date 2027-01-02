@@ -113,11 +113,15 @@
   2018-05-11-af-augustine, how fast a person heals left to them, "the power of
   the desires of your soul determine how quickly this deep healing will come";
   2018-06-24-af-luke, "it is always your decision that brings the healings and
-  upliftments and blessings that you so desire"; 2018-07-14-af-seretta-kem,
+  upliftments and blessings that you so desire";
+  2018-07-08-af-andrew, God's Love waiting to be let in, it "needs an opening
+  to be within you";
+  2018-07-14-af-seretta-kem,
   the one thing in the way, "the only thing that stands in the way of this
   healing, this journey towards harmony, are your insistence upon holding on
   to error and darkness"; 2018-07-22-af-seretta-kem, "God and His angels will
   respond accordingly for your choice is all powerful";
+  2018-08-05-af-mark, "effort must begin with you";
   2019-04-16-af-matthew, "God does not force anything upon you. God waits for
   your choice and your desire to manifest in alignment with His Will";
   2019-09-27-mc-elijah, "Our beloved Creator is ever patient and awaiting

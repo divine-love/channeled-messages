@@ -52,6 +52,10 @@
   the people go home, "we will use what you have created for your benefit and
   for the benefit of this world," and that it spreads, "you have sparked a
   reaction that will reverberate out and touch many souls."
+  Elaboration, prayer for one person. 2018-07-13-af-keea-atta-kem says why
+  prayer can help a person who knows nothing about it: their soul may be
+  longing too, and the spirits "are able to use this active energy to manifest
+  a blessing for that individual."
   Elaboration, prayer for those who have died. 2018-11-05-af-andrew: Andrew
   says what prayer does for those who have died, and how it reaches them. It
   adds light to their road, "you add light to their progress and their

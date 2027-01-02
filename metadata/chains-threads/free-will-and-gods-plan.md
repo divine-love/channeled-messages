@@ -233,6 +233,8 @@
   2018-05-10-af-gandhi, God showing a soul its part, and "of being given the
   choice to follow this plan"; 2018-05-28-af-jesus, "God's plan for the
   salvation of mankind envelops you all";
+  2018-07-09-af-mary, "You continue to play your part in God's plan for the
+  salvation of mankind";
   2018-10-23-af-andrew, the free will that keeps the world from the harmony
   God made it for, "each soul is given the gift of free will, there is a lack
   of harmony";

@@ -18,6 +18,8 @@
   must understand all the mechanics of how this is accomplished, for this is
   not necessary." What they need is to be "pure in your heart and in your
   desires to serve in this way."
+  2018-07-09-af-mary: Mary says how the hidden work comes to be seen, "as your
+  souls awaken you will see more clearly how God guides you in service."
   2019-01-27-af-john-the-beloved: John gives a reason why the work is often
   hidden. It goes better without the mind, "there is an ease and fluidity to
   these efforts without the interference of the mind," so a person need not
@@ -87,6 +89,8 @@
   even knowing";
   2018-03-11-af-jesus, not being able to see the good you do, "You cannot see
   the far-reaching effects of your work";
+  2018-07-13-af-keea-atta-kem, what a person can see of it only "a small
+  portion of this service that you give to humanity";
   2018-08-30-af-keea-atta-kem, "Though you need not know of all of these
   elements and aspects";
   2018-11-05-af-andrew, of what a circle's prayers set
@@ -103,8 +107,11 @@
   God does through them. 2017-08-20-af-augustine is a Reframe there and a
   witness here, and 2016-03-18-af-john-the-beloved is an Elaboration there
   and the Objection removed here. Against `divine-love-without-knowing`:
-  that thread is receiving the Love without knowing it; this one is being
-  used by God without knowing it. Work done in the seekers, and not through
+  that thread is receiving the Love without knowing it; this one is being used
+  by God without knowing it. Against `learning-to-be-an-angel`: that thread is
+  a person coming to know the work and learning to do it. Against
+  `small-efforts-great-blessings`: that thread is how much God gives for a
+  small act, seen or unseen. Work done in the seekers, and not through
   them, does not belong here: 2017-10-14-af-augustine has the spirits
   working in the seekers unseen, and stays a sighting.
   What is awaited. A soul telling how it found out, later, what God had done

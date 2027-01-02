@@ -67,6 +67,8 @@
   2018-03-02-af-andrew, impressions coloured by the receiver's own condition;
   2018-06-09-af-john-wesley, the place where truth starts, "all truth begins
   with Love," since the mind "has a limited view of the world";
+  2018-07-09-af-mary, "your soul awakens and you begin to see from that place
+  of soul understanding";
   2018-11-28-af-augustine, the soul absorbing truth where the mind constructs
   it, with resonance in the soul as the test for what others say;
   2019-01-31-af-yogananda, the soul knowing truth where the mind perpetuates
@@ -140,6 +142,9 @@
   than the soul, "your souls have received a good measure of Divine Love and
   are bright," with the soul's condition to "inhabit your minds, to infuse
   your minds with light";
+  2018-07-30-mc-augustine, the mind unsure of its place as the soul wakes, and
+  the soul's love able "to comfort your mind and to release it from feelings
+  of anxiousness";
   2018-10-09-af-seretta-kem, the reversal, the newly awakened soul as the
   weaker party needing the mind's accumulated strength;
   2019-03-03-mc-keea-atta-kem, befriending the mind rather than subduing it;
@@ -194,8 +199,14 @@
   than pass. Section member: 2017-09-15-af-aekarius, the joined person seen
   from inside, "what a dynamic being you become," with the mind working
   better for following the soul, "So the ability of the mind follows in this
-  light and awakening," and "Nothing is lost." In date order the section reads
-  as the promise, the expedition, then the arrival.
+  light and awakening," and "Nothing is lost."
+  Section member: 2018-07-30-mc-augustine, the person whose soul has come
+  forward, as others would see them, "You see with the eyes of your soul-love,
+  you speak with the words of your soul-love," with peace and strength, and
+  "Your response will be love."
+  In date order the section reads
+  as the promise, the expedition, the person others would see, then the
+  arrival.
   Testimony.
   2015-11-23-af-solomon, who was famous for being wise, says that his wisdom
   on Earth was "mostly the understandings of the mind," and "certainly not the
@@ -331,6 +342,8 @@
   than the power of your mind";
   2018-06-24-af-luke, "continue to be dominated by the soul
   and to allow the mind to acquiesce to this new way of being";
+  2018-07-13-af-keea-atta-kem, "the mind often derails the progression of the
+  soul";
   2018-10-23-af-andrew, the soul's desire for love "suppressed by the mind,"
   with the two "harmonized and focused upon the great desire of the soul to be
   with God"; and

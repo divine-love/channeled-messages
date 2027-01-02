@@ -100,6 +100,10 @@
   the one judging cannot see what only God can; 2016-11-07-af-andrew reaches
   it from joy, "How can you judge your brothers and sisters if you feel the
   joy and acknowledgement of how much you are all loved."
+  2018-07-15-af-augustine gives the reason that other people are growing too,
+  "I would urge you not to judge those whom you do not agree with."
+  2018-07-17-af-mary says what judging does to friends, they "have locked out
+  love."
   2018-08-27-af-augustine reaches it from the blind spot everyone has, "you
   readily perceive of others' falsity but fail to see that you too carry
   some things that are false."

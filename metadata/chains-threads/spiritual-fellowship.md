@@ -82,6 +82,9 @@
   2018-05-20-af-keea-atta-kem says what being in the same room adds to a bond
   kept from far away, "there are things that may be accomplished with your
   physical presence together."
+  2018-07-17-af-mary says what fellowship gives the world, "The world may see
+  that the power of love is real," and what is lost without it, "You merely
+  say the words of truth but do not live them."
   Elaborations, how a circle is made. 2015-08-20-af-confucius says what it
   takes, "a mutual agreement, a mutual effort and a loving desire to bring
   light," with those who come loved and not tested, "Do not set impossible
@@ -272,6 +275,11 @@
   2018-05-21-af-matthew, "As you come together in this prayer, you strengthen
   your souls in light"; 2018-07-02-af-mary, "Carry one another, my beloveds.
   Be strong for one another."
+  2018-07-09-af-mary, the circle as "this precious fraternity of souls";
+  2018-07-15-af-augustine, "as one steps forward, so you all step forward";
+  2018-07-18-af-confucius, "the strength and comfort that comes with this
+  fellowship"; 2018-07-31-af-jesus, "you are connected with a deep bond of
+  love";
   2018-08-30-af-keea-atta-kem, how to come to a circle, "come together in love
   and unity."
   Sighting, kept for the limit it marks. 2017-09-22-af-augustine has the Love

@@ -22,6 +22,7 @@ secondary_subjects:
   - "Readiness & Spiritual Maturity"
   - "Teaching & Sharing the Message"
   - "Divine Plan & Timing"
+  - "God's Protection & Care"
 people: []
 spirits: []
 keywords: ["blessing", "birds", "flight", "service", "protection", "doors opening", "gift", "waters of life", "truth", "instrumentality", "spirit world", "channel of Love", "world mission"]
@@ -33,7 +34,6 @@ questions:
   - "How does God strengthen me for service?"
 related_messages:
   - 2018-07-18-af-confucius
-  - 2018-07-30-af-keea-atta-kem
 audio_url: ""
 canonical_url: "https://divinelovesanctuary.com/a-special-blessing-given/"
 notes: ""
@@ -42,12 +42,13 @@ language: en
 excerpt: >
   Yes, you carry the waters of life and you shall quench the thirst of many in
   this world.
-collections: []
+collections: ["Service & Mission"]
 door: >
-  Many, many doors are opening. Walk willingly into this lighted passage of service and many blessings and miracles will follow in your stead
-last_edited: 2026-12-31
+  So many are thirsty, and God has given you water to carry. Go where the
+  doors open.
+last_edited: 2027-01-01
 ---
 
-Ah my little birds, how you love to flock together and pray together in the light of God's beloved touch upon you. Indeed you will take flight as the world draws you to many places, many souls who are in deep need of this truth that you carry, deep need of the comfort that you bring, deep need of the light and the blessings that comes with your instrumentalities in the world. May your flights be swift and reach its mark as God lights your way, beloved souls, and carries you into deeper service to God. You are protected and no harm will come to you, my beloveds. Many, many doors are opening. Walk willingly into this lighted passage of service and many blessings and miracles will follow in your stead.
+Ah, my little birds, how you love to flock together and pray together in the light of God's beloved Touch upon you. Indeed you will take flight as the world draws you to many places, many souls who are in deep need of this truth that you carry, deep need of the comfort that you bring, deep need of the light and the blessings that come with your instrumentalities in the world. May your flights be swift and reach their mark as God lights your way, beloved souls, and carries you into deeper service to God. You are protected and no harm will come to you, my beloveds. Many, many doors are opening. Walk willingly into this lighted passage of service and many blessings and miracles will follow in your stead.
 
 Beloved souls, you are given a gift at this moment to strengthen you and propel you upon this path. You are dearly loved by many in the world of spirit. Many will be drawn to you, beloved souls, as you carry the truth beyond the measure of your own lives to many lives in the world. God bless you. Yes, you carry the waters of life and you shall quench the thirst of many in this world. God bless you and keep you in His care and Love. Confucius loves you dearly and I am with you often. God bless you.

@@ -233,7 +233,10 @@
   2018-05-28-af-matthew, old pain coming up as the soul opens, "all
   your emotions flood forth and this at times can be overwhelming," and God
   taking the burdens; 2018-06-04-af-augustine, the troubles inside seen and
-  let go, "need to be recognized and released"; 2018-08-27-af-augustine,
+  let go, "need to be recognized and released";
+  2018-07-30-mc-augustine, old conditions in the soul that "begin to dislodge
+  and lift off";
+  2018-08-27-af-augustine,
   God's Love as a river that washes the soul, "pulls those things that are
   upon you, encrustations and error, away";
   2020-01-24-jw-eileen-caddy, tears as a release, "an expiation of

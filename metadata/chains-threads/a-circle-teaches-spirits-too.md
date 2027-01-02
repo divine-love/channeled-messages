@@ -24,7 +24,10 @@
   2016-11-27-af-james-reid-2, "we gather many souls
   on our side of life, vastly more than are in the flesh";
   2016-11-28-af-seretta-kem, "observing and being taught the way of God's
-  Love"; 2018-11-05-af-andrew, "some who seek to learn and to grow in love and
+  Love";
+  2018-07-30-mc-augustine, curious spirits drawn near, "giving them an
+  opportunity to observe this great light";
+  2018-11-05-af-andrew, "some who seek to learn and to grow in love and
   who pray with you."
   Fences. Against `prayer-changes-world-conditions`: that thread is what
   prayer sends out; this one is who comes to the circle. Against

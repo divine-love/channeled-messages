@@ -6,9 +6,13 @@
   is, "the desire of the mind to control the outcomes of many things around
   you," where it comes from, "a manifestation of fear," and what opening it
   brings, "great freedom and joy." A person still acts and uses their gifts.
-  Elaboration. 2016-11-29-af-care says what holding on does to the work, "if
+  Elaborations. 2016-11-29-af-care says what holding on does to the work, "if
   you decide to plan for God, you will divert your efforts," and what letting
   go does, "all will unfold in harmony."
+  2018-07-09-af-mary says what makes it easier, the soul waking until it knows
+  the way, and "God's plan is greater than anything you can imagine or
+  devise," so that a person can "let go and allow this sacred river to carry
+  you forward."
   Objection removed, anchor: 2016-11-29-af-judas clears the belief that a good
   person must fix everything, "do not carry the assumption that you must heal
   all situations," for "only God can save the world." What is left is to "give
@@ -38,6 +42,10 @@
   faith."
   2018-05-28-af-andrew, "to not place before you any restrictions or concerns
   or ideas as to where God will take you."
+  2018-07-13-af-keea-atta-kem, a warning to people whose gifts are opening,
+  not to "push and try to manipulate the outcomes of your spiritual
+  progression"; 2018-07-31-af-jesus, "Allow yourselves to be carried upon this
+  great river of love."
   Fences. Against `free-will-and-gods-plan`: that thread is God's plan for the
   whole world and how free will fits inside it; this one is the tight grip
   inside one person. Against `free-will-and-self-responsibility`: that thread

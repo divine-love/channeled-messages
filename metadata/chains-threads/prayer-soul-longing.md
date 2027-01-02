@@ -164,6 +164,12 @@
   2018-06-09-af-john-the-beloved, how the gift comes, "It must come with the
   longings of your soul"; 2018-07-02-af-mary, "when you pray for this Love,
   you incite the Laws of Love";
+  2018-07-08-af-andrew, "Each time you seek this gift and receive it through
+  earnest prayer and longing, that light will build";
+  2018-07-13-af-keea-atta-kem, "every heartfelt desire from a soul receives a
+  response from God. This is the law"; 2018-07-30-mc-augustine, the prayer
+  that opens the soul, "yearning at a soul level, offering a heartfelt
+  invitation";
   2019-04-16-af-matthew,
   each reaching out answered, "At any moment, at any time that you reach
   out, there is a response"; 2019-09-27-mc-elijah, God "waiting to answer

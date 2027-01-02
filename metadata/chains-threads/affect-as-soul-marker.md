@@ -50,6 +50,9 @@
   loved and that God is Love";
   2018-06-06-af-jesus, what comes with God's light, "a deep peace, a
   stillness, an awareness of God's Presence";
+  2018-07-13-af-keea-atta-kem, "there is a feeling of harmony as these gifts
+  unfold"; 2018-07-31-af-jesus, "Do you not feel the excitement within your
+  souls";
   2019-04-16-af-matthew, God's answer coming
   "in some way that you recognize and understand and feel as a truth."
   Fences. The thread is defined by its argument, not by the image of joy (the

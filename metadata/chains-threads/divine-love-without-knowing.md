@@ -85,6 +85,8 @@
   There is no need for ritual."
   2018-06-09-af-matthew, "the light builds within you though you may not
   consciously express this desire."
+  2018-07-13-af-keea-atta-kem, people who do not know it in their minds, and
+  yet "there is a soul longing, a prayer that goes out from the soul."
   2018-08-01-af-andrew, the soul finding God whatever the mind believes, "It
   is their souls that will bring them to the truth in time."
   Fences. Against `mind-vs-soul`: that thread asks which faculty perceives

@@ -34,6 +34,7 @@ questions:
 related_messages:
   - 2016-04-04-af-keea-atta-kem
   - 2017-07-16-af-goldie
+  - 2018-07-13-af-keea-atta-kem
 audio_url: ""
 canonical_url: "https://divinelovesanctuary.com/many-gifts-for-the-circle-of-seven-2/"
 notes: ""

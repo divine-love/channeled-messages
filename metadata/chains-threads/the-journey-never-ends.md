@@ -54,6 +54,8 @@
   2018-06-09-af-john-the-beloved, God giving even after the soul knows Him,
   "Even then, I shall continue to bless you"; 2018-06-09-af-john-wesley, "The
   possibilities are limitless, the awakening is infinite";
+  2018-07-18-af-confucius, "His Love that is endless, that you may expand and
+  expand within your soul";
   2018-10-23-af-andrew, "this journey is for
   all eternity"; 2019-01-21-af-augustine, "you will never receive all that can
   be, for God's blessings are infinite."

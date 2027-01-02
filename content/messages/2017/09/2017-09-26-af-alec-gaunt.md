@@ -45,6 +45,7 @@ related_messages:
   - 2015-07-25-af-andrew
   - 2017-08-10-af-lotus-blossom
   - 2017-08-20-af-augustine
+  - 2018-07-09-af-mary
 audio_url: ""
 canonical_url: ""
 notes: ""
@@ -57,7 +58,7 @@ door: >
   On the days you think nothing is happening, much is. You are being remade
   from mortal to angelic, one petal at a time.
 collections: ["Service & Mission"]
-last_edited: 2026-12-31
+last_edited: 2027-01-01
 ---
 God bless you, beloved souls. I am your friend Alec. Yes, I have not spoken in a while. That does not mean that I have been away. I have been with you, very often, observing your efforts, your discussions, your attempts to be in greater harmony and to prepare yourselves for Direct Voice.
 

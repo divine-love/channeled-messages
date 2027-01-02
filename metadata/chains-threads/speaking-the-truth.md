@@ -57,6 +57,9 @@
   strength, such clarity and yet simplicity so that all will understand,"
   with his own life as the pattern, "I continued upon my journey undeterred
   by those who would try to thwart my efforts";
+  2018-07-18-af-confucius says what one's own story can do, when it is told
+  with joy, "the hearts of others are touched, and they too are inspired, and
+  they seek this blessing from God";
   2018-11-05-af-john-wesley makes the claim about how change happens at all,
   "It is that individuals stand up and speak the truth no matter the
   consequences or reactions from those around them," gives the manner in

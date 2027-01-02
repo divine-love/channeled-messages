@@ -175,6 +175,8 @@
   is hard to truly know your own souls"; 2018-06-09-af-john-wesley, "this
   wonderful part of your being that is your true selves";
   2018-06-09-af-matthew, "In many ways you do not know your true selves."
+  2018-07-08-af-andrew, "know your true selves, that eternal self that is your
+  soul"; 2018-08-05-af-mark, "Befriend your soul, come to know your souls."
   Fences. Against `mind-vs-soul`: that thread asks which faculty perceives
   truth and ends in the two minds integrating; this one asks what must be
   known first, and its move is sequence rather than comparison. The Foundation

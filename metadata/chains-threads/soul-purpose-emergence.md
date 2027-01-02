@@ -263,6 +263,8 @@
   to give." 2017-10-22-af-seretta-kem, the purpose one the soul agreed to long
   before, "what it is that your souls have acknowledged and agreed to in love
   for your Heavenly Father."
+  2018-07-18-af-confucius, the road the soul already knew, "There was purpose
+  and a road to follow that your souls knew of."
   2019-01-30-af-seretta-kem, the
   purpose as a commitment made before birth that the soul still knows, "your
   commitment in this regard was made before you came to Earth... and that your
@@ -277,10 +279,10 @@
   Against the `purpose-of-life` pen candidate: that is life's general meaning,
   this is each soul's particular part in it. Against `vanguards-of-change`: a
   place within a collective work belongs to that thread; this one is each
-  soul's own purpose.
-  What is awaited: a message that develops the commitment made before birth,
-  which the thread's account of where the purpose comes from includes and
-  which 2019-01-30-af-seretta-kem states in passing.
+  soul's own purpose. Against `you-chose-this-before-birth`: that thread is
+  the soul's own yes to the path; this one is the purpose God gives.
+  What is awaited. A soul who tells how its own purpose came to light. The
+  commitment made before birth is developed in `you-chose-this-before-birth`.
   Structural note: the purpose can surface on the natural love path as well
   as the Divine, so the registry does not make the Love its cause. Members
   that name the Love give it as what makes the purpose clearer,

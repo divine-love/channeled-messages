@@ -103,7 +103,11 @@
   to seek "this deep love-bond"; 2017-10-20-af-martin-luther, to the woman he
   guides, "Know that I stand by your side and I will guide and protect";
   2018-07-07-af-aaron, "For those of you who seek this truth of love, you
-  shall always be accompanied by an angel"; 2019-02-21-af-elijah, to one man,
+  shall always be accompanied by an angel";
+  2018-07-08-af-andrew, "I am this dear soul's guide and have been with him
+  for many years"; 2018-08-05-af-mark, "Each soul has a guardian angel,
+  beloveds";
+  2019-02-21-af-elijah, to one man,
   "My son, I continue to guide you"; 2019-02-27-af-andrew, "every soul who
   desires to be guided is blessed and accompanied by an angel or many angels."
   Witnesses, the promise to stay. 2014-07-26-af-augustine, a teacher to his
@@ -369,7 +373,15 @@
   2018-06-24-af-luke, "we continue to
   walk with you and our love for you shall never cease";
   2018-07-02-af-mary, "He shall send many angels to comfort you";
+  2018-07-09-af-mary, "The angels will continue to uphold you";
+  2018-07-13-af-keea-atta-kem, "I will always be with you to help you along
+  your journey"; 2018-07-15-af-augustine, "I will be your friend, your guide
+  and teacher for all eternity"; 2018-07-17-af-mary, "We continue to walk with
+  you, beloved souls"; 2018-07-18-af-confucius, "the angels are with you and
+  have been with each one of you all of your lives";
   2018-07-22-af-seretta-kem, "know that the angels accompany you always";
+  2018-07-31-af-confucius, "You are dearly loved by many in the world of
+  spirit"; 2018-07-31-af-jesus, "Many angels are with you, beloveds";
   2018-08-27-af-augustine, "we who are your friends will be with you as well";
   2018-08-28-af-goldie, "I am with you often to help up-lift, to inspire you
   with laughter, to bring love"; 2018-12-16-af-seretta-kem, "Remember, we are
@@ -392,6 +404,8 @@
   waits to be asked for; this one is who comes, and what they do. Against
   `love-ends-loneliness`: that thread is the Love inside the soul; this one is
   the angels beside it. Against `god-uses-you-unseen`: that thread is what God
-  does through a person; this one is what the angels do for them.
+  does through a person; this one is what the angels do for them. Against
+  `learning-to-be-an-angel`: that thread is a person learning to do an angel's
+  work.
   What is awaited. A message on what becomes of a guide and the one they
   guided when that person comes into spirit.

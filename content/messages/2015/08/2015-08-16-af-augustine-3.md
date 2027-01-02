@@ -40,6 +40,7 @@ related_messages:
   - 2015-08-16-af-confucius
   - 2015-08-17-af-augustine
   - 2015-08-20-af-martin-luther
+  - 2018-07-15-af-augustine
 audio_url: ""
 canonical_url: ""
 notes: ""

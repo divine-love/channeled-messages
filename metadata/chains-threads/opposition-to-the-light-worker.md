@@ -75,10 +75,12 @@
   2018-09-01-af-augustine gives the same split reaction to the light itself,
   "Some are intrigued, while others respond with suspicion, some with anger
   because you challenge the world."
-  Witness, the forces setting friends against each other.
+  Witnesses, the forces setting friends against each other.
   2015-05-04-af-augustine, "the dark forces of this world would conspire to
   cause strife, and anxiety, and anger, and judgments within each one of you,"
   with the answer a choice, "to choose light."
+  2018-07-17-af-mary, "the negative forces of this world will try to wrench
+  you asunder."
   Witness, the forces at work against God's Will.
   2016-06-27-af-brother-mandus, "negative forces work stringently against
   God's Will and Light."

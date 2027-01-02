@@ -45,13 +45,15 @@
   2018-03-13-af-jesus, "This is not a service and journey that depletes you";
   2018-07-02-af-mary, where the strength to care for others comes from, to
   "drink from these Living Waters, to sustain and support yourselves";
+  2018-07-15-af-augustine, "you are blessed ten times over by God";
   2019-04-16-af-matthew, "The more love that you give," "the greater will be
   the blessing upon you."
   Fences. Against `bell-toll-instrumentality`: that thread is the light that
   goes out to others. Against `healing-channel`: that thread is how a person
   becomes a clear channel. Against `provision-for-service`: that thread is
   what God supplies for the work. This one is what giving does inside the
-  giver.
+  giver. Against `small-efforts-great-blessings`: that thread is how God
+  answers a small act.
   What is awaited. A message that brings the idea to its end, or a spirit who
   tried to give from an empty basket.
   Structural note: giving never takes the place of prayer.

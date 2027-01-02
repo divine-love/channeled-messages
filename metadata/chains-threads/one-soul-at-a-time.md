@@ -30,7 +30,9 @@
   2016-11-29-af-judas, "none of you can save the world, no, only God can save
   the world"; 2017-05-19-af-gandhi, "Each of you can change the world with
   enough faith, with enough resolve"; 2018-06-09-af-john-wesley, "you will
-  each become an agent of change in your world"; 2018-08-13-af-seretta-kem,
+  each become an agent of change in your world";
+  2018-07-30-mc-augustine, "this change is made within you and around you";
+  2018-08-13-af-seretta-kem,
   "until humanity is honest and true to those deep knowings within themselves,
   there cannot be true change in the world"; 2019-04-16-af-matthew, "This is
   how the world will change, beloved souls. It is one to another to another."
@@ -39,6 +41,7 @@
   in trouble. Against `letting-go-of-control`: that thread is the wish to
   decide how things turn out. Against `humanity-is-waking`: that thread is the
   waking of everyone. Against `vanguards-of-change`: that thread is the call
-  to go out.
+  to go out. Against `small-efforts-great-blessings`: that thread is how God
+  answers a small act.
   What is awaited. Someone who had lost hope for the world and tells how it
   came back.

@@ -29,7 +29,11 @@
   guidance and Will"; 2016-12-05-af-augustine, "you come together because your
   souls draw you together"; 2017-03-27-af-james, people who "come together in
   this circle because your souls have drawn you here"; 2018-05-21-af-matthew,
-  "You are drawn by your souls, my beloveds"; 2018-08-06-af-solomon, "Not your
+  "You are drawn by your souls, my beloveds";
+  2018-07-18-af-confucius, "your souls have compelled you upon your path";
+  2018-08-05-af-mark, "Your souls know this message already. Your souls long
+  to be with God";
+  2018-08-06-af-solomon, "Not your
   mind, my beloved, beautiful son, but your soul seeks truth";
   2019-02-21-af-elijah, "the gifted souls are drawn together."
   Fences. Against `divine-love-without-knowing`: that thread is receiving the
@@ -37,6 +41,7 @@
   Against `prayer-soul-longing`: that thread is the longing that makes a
   prayer real. Against `spiritual-fellowship`: that thread is what friends
   give one another once they have met. Against `god-longs-for-you`: that
-  thread is the same meeting from God's side.
+  thread is the same meeting from God's side. Against
+  `you-chose-this-before-birth`: that thread is a yes given before this life.
   What is awaited. Someone who looks back and tells how their soul led them,
   when they did not know it at the time.

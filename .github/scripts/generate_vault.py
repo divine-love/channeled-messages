@@ -351,6 +351,7 @@ CHAIN_GROUPS = [
     ("Free will and God's plan", [
         "free-will-and-self-responsibility", "free-will-and-gods-plan",
         "guidance-as-seed", "provision-for-service", "soul-purpose-emergence",
+        "you-chose-this-before-birth",
         "desire-shapes-a-life", "letting-go-of-control",
         "angels-walk-with-you"]),
     ("Serving in the world", [
@@ -362,7 +363,8 @@ CHAIN_GROUPS = [
         "a-time-apart",
         "in-the-world-not-of-it", "god-uses-you-unseen",
         "giving-fills-the-giver", "love-in-everyday-work",
-        "humility-is-strength", "one-soul-at-a-time"]),
+        "humility-is-strength", "one-soul-at-a-time",
+        "small-efforts-great-blessings", "learning-to-be-an-angel"]),
     ("Truth, tradition and the world's future", [
         "who-jesus-was", "religious-error", "conduit-not-scripture",
         "conditions-of-a-people", "earth-changes", "world-in-harmony-with-gods-laws",

@@ -38,6 +38,8 @@
   drawn to a church without knowing why, "drawn to the light that is building
   within this place"; 2017-09-27-af-joseph, a home that God has blessed, where
   "many come and feel this blessing and feel comforted by it."
+  2018-07-09-af-mary, "God has blessed this place with light and healing,
+  peace and beauty."
   Fences. Against `portals`: a portal is made by spirits and given by God;
   this thread is what people's own prayers do to a place. The two share
   2016-08-27-af-jesus. Against `lattice-of-light`: that thread joins people

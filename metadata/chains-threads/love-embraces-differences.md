@@ -61,6 +61,8 @@
   the angels, "We do not disagree with one another although we may present
   different perspectives"; 2017-11-02-af-seretta-kem, each one on "a slightly
   different trajectory and path to come to that one place of unity."
+  2018-07-17-af-mary, "You need to accept your differences and to enjoy the
+  similarities."
   Fences. Against `judgment-to-love`: that thread is what judging does to a
   soul. Against `divine-love-without-knowing`: that thread is how a person can
   have the Love without a name for it. Against `religious-error`: that thread

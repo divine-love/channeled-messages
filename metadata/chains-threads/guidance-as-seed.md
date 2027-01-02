@@ -107,6 +107,8 @@
   Your Will may be expressed and become truly a part of their will."
   2018-01-01-af-augustine asks the friends "to listen with your heart and your
   soul to God's sweet whisperings."
+  2018-07-18-af-confucius has God's Will learned a step at a time, "Come to
+  know the footfalls that you must make with each day."
   Fences. Against `divine-love-mediumship`: that thread concerns how a message
   crosses from spirit into a mortal mind; this concerns how God's own guidance
   surfaces inside a soul. 2016-07-04-af-jesus was checked against this thread
