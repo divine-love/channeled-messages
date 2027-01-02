@@ -38,6 +38,7 @@ questions:
   - "What does God's plan for the awakening of humanity look like?"
 related_messages:
   - 2018-03-26-af-james
+  - 2018-05-28-af-jesus
 audio_url: ""
 canonical_url: "https://divinelovesanctuary.com/the-awakening-of-humanity/"
 notes: ""

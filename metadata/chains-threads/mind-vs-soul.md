@@ -65,6 +65,8 @@
   becomes real," and arriving as the soul fills rather than in order, "unlike
   your mind, it does not come in a linear way";
   2018-03-02-af-andrew, impressions coloured by the receiver's own condition;
+  2018-06-09-af-john-wesley, the place where truth starts, "all truth begins
+  with Love," since the mind "has a limited view of the world";
   2018-11-28-af-augustine, the soul absorbing truth where the mind constructs
   it, with resonance in the soul as the test for what others say;
   2019-01-31-af-yogananda, the soul knowing truth where the mind perpetuates
@@ -132,6 +134,8 @@
   confusion," since "The language of the soul is quite different from the
   language of the mind," with a question to ask when love is hard to give,
   "what part of me feels this way";
+  2018-06-09-af-john-the-beloved, the mind asked to wait and then given its
+  answer, "Even your minds will be satisfied and appeased by these truths";
   2018-07-22-af-seretta-kem, the hurdle placed in the mind's patterns rather
   than the soul, "your souls have received a good measure of Divine Love and
   are bright," with the soul's condition to "inhabit your minds, to infuse
@@ -322,6 +326,9 @@
   yourselves with your mind, for your soul is at peace";
   2018-05-09-af-alec-gaunt, the mind asking and the soul knowing, "within your
   minds there is often a question," but "within your souls lie the answers";
+  2018-05-10-af-gandhi, "your minds are incapable of finding the harmonious
+  solutions"; 2018-06-09-af-matthew, "the power of your soul is far greater
+  than the power of your mind";
   2018-06-24-af-luke, "continue to be dominated by the soul
   and to allow the mind to acquiesce to this new way of being";
   2018-10-23-af-andrew, the soul's desire for love "suppressed by the mind,"

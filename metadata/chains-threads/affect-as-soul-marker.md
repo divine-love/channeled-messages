@@ -47,7 +47,10 @@
   you come close to this you feel the joy welling up within you, knowing that
   you are getting close"; 2018-05-28-af-matthew, peace and healing as what
   tells the soul it is loved, "you then acknowledge the truth that you are
-  loved and that God is Love"; 2019-04-16-af-matthew, God's answer coming
+  loved and that God is Love";
+  2018-06-06-af-jesus, what comes with God's light, "a deep peace, a
+  stillness, an awareness of God's Presence";
+  2019-04-16-af-matthew, God's answer coming
   "in some way that you recognize and understand and feel as a truth."
   Fences. The thread is defined by its argument, not by the image of joy (the
   argument-not-image ruling). Joy the Love gives or promises does not belong,

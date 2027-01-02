@@ -110,6 +110,8 @@
   complicated my beloveds";
   2018-03-13-af-jesus, what is asked, "merely faith and prayer, trust and
   knowing that God is guiding you";
+  2018-06-09-af-john-the-beloved, "Much is to be gained by a simple prayer";
+  2018-06-09-af-matthew, "It is that simple, my beloveds. It is so simple";
   2018-10-23-af-andrew, the message the circle carries, "Seek harmony. Seek
   harmony through love. Seek love through God. Such a simple message";
   2018-11-28-af-augustine, "Yes, it is a

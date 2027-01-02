@@ -83,6 +83,8 @@
   2017-08-16-af-confucius, nothing the mind holds being required, "There is
   no need for belief of the mind. There is no need for knowledge of books.
   There is no need for ritual."
+  2018-06-09-af-matthew, "the light builds within you though you may not
+  consciously express this desire."
   2018-08-01-af-andrew, the soul finding God whatever the mind believes, "It
   is their souls that will bring them to the truth in time."
   Fences. Against `mind-vs-soul`: that thread asks which faculty perceives
@@ -90,6 +92,8 @@
   understand. The Foundation serves both. Against `redemption-universal`: that
   thread is reception after refusing the Love; this one is reception without
   knowing it. Against `two-paths`: that thread is a choice made knowingly.
+  Against `your-soul-brought-you-here`: that thread is the soul going to look
+  for God.
   Structural note: 2016-09-02-af-augustine, from the same spirit, asks the
   Foundation's question from the other side and could stand in the Foundation
   section beside it; weigh at build. The thread does not argue against

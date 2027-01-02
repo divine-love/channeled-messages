@@ -41,6 +41,8 @@
   of," and "God's Touch even is within this."
   2018-05-04-af-yogananda, music as a way to carry God's Love, "You may do it
   with song. You may do it with your words. You will do it always with Love."
+  2018-07-02-af-mary, care for people who are weak or old, "as you express
+  your love for those who are weak of the physical, who are old."
   Fences. Against `healing-channel`: that thread is how a person becomes clear
   enough to carry God's healing. Against `god-uses-you-unseen`: that thread is
   good work a person cannot see. Against `provision-for-service`: that thread

@@ -36,6 +36,8 @@
   2018-01-09-af-lotus-blossom, trusting one day at a time, "I know it is
   difficult to walk in this world day by day in a sort of innocence and
   faith."
+  2018-05-28-af-andrew, "to not place before you any restrictions or concerns
+  or ideas as to where God will take you."
   Fences. Against `free-will-and-gods-plan`: that thread is God's plan for the
   whole world and how free will fits inside it; this one is the tight grip
   inside one person. Against `free-will-and-self-responsibility`: that thread

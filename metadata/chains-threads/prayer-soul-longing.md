@@ -160,7 +160,11 @@
   2018-05-28-af-matthew, the longing turned to God and answered, "you will
   receive a response that is both powerful and healing";
   2018-06-04-af-augustine, the longing known and then prayed, "Recognize the
-  longings of your souls and enact this in prayer"; 2019-04-16-af-matthew,
+  longings of your souls and enact this in prayer";
+  2018-06-09-af-john-the-beloved, how the gift comes, "It must come with the
+  longings of your soul"; 2018-07-02-af-mary, "when you pray for this Love,
+  you incite the Laws of Love";
+  2019-04-16-af-matthew,
   each reaching out answered, "At any moment, at any time that you reach
   out, there is a response"; 2019-09-27-mc-elijah, God "waiting to answer
   your call of Love";
@@ -201,7 +205,9 @@
   Fences. Against `prayer-changes-world-conditions`: this thread is what true
   prayer is; that one is prayer discharged outward to change conditions and
   souls elsewhere. Against `earth-conditions-and-prayer`: that one is prayer
-  as defence against the world's darkness-field. The registry gives this
+  as defence against the world's darkness-field. Against `god-longs-for-you`:
+  that thread is God's longing; this one is the soul's. The registry gives
+  this
   thread the Law of Activation; the Law of Attraction is named in several of
   its witnesses for an adjacent effect, and the two are not to be conflated at
   build.

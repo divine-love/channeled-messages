@@ -34,6 +34,8 @@ questions:
   - "How do I walk in faith and humility?"
 related_messages:
   - 2015-08-03-af-john-the-beloved
+  - 2018-06-09-af-john-the-beloved
+  - 2018-06-09-af-matthew
 audio_url: ""
 canonical_url: "https://divinelovesanctuary.com/express-your-yearnings-to-god/"
 notes: ""

@@ -76,6 +76,8 @@
   2017-09-25-af-augustine, as a circle prays together, "You draw amongst you
   the angels of the Celestial Kingdom"; 2017-09-26-af-augustine, "You desire a
   life that is in harmony with Love. Thus you draw to you the angels";
+  2018-06-09-af-john-the-beloved, when people pray together, "you draw to you
+  the angels";
   2018-08-30-af-keea-atta-kem, "Each soul in the circle is supported by an
   angel who stands behind them";
   2018-11-05-af-andrew, "helping to uplift you and praying with you";
@@ -353,11 +355,20 @@
   am with you and I shall not leave, ever"; 2018-03-26-af-james, "He will send
   His angels"; 2018-05-04-af-yogananda, "We are always close";
   2018-05-09-af-alec-gaunt, "His angels uplift you and uphold you";
+  2018-05-10-af-gandhi, "I am with you in your efforts";
   2018-05-11-af-augustine, "I am your teacher Augustine and my love is with
   you";
+  2018-05-21-af-matthew, "I pray with you in this beloved Circle of Light";
+  2018-05-28-af-andrew, what worries a person "taken care of by God and His
+  angels"; 2018-05-28-af-jesus, "you are surrounded by His angels";
   2018-06-04-af-augustine, "The
-  angels will be by your side, always"; 2018-06-24-af-luke, "we continue to
+  angels will be by your side, always";
+  2018-06-06-af-jesus, "we may make a closer rapport with you";
+  2018-06-09-af-john-wesley, "We work ceaselessly under the guidance of God";
+  2018-06-09-af-matthew, "my love is with you";
+  2018-06-24-af-luke, "we continue to
   walk with you and our love for you shall never cease";
+  2018-07-02-af-mary, "He shall send many angels to comfort you";
   2018-07-22-af-seretta-kem, "know that the angels accompany you always";
   2018-08-27-af-augustine, "we who are your friends will be with you as well";
   2018-08-28-af-goldie, "I am with you often to help up-lift, to inspire you

@@ -79,6 +79,9 @@
   to heal and to comfort, to uplift and to encourage," and help each one see
   themselves as the others do, "to see yourselves in this light, this
   beautiful loving light."
+  2018-05-20-af-keea-atta-kem says what being in the same room adds to a bond
+  kept from far away, "there are things that may be accomplished with your
+  physical presence together."
   Elaborations, how a circle is made. 2015-08-20-af-confucius says what it
   takes, "a mutual agreement, a mutual effort and a loving desire to bring
   light," with those who come loved and not tested, "Do not set impossible
@@ -266,6 +269,9 @@
   2018-01-09-af-lotus-blossom, "a great comfort when you find others who share
   your experiences"; 2018-05-09-af-alec-gaunt, what friends can do as one,
   "coming together for a particular purpose and effort on behalf of light."
+  2018-05-21-af-matthew, "As you come together in this prayer, you strengthen
+  your souls in light"; 2018-07-02-af-mary, "Carry one another, my beloveds.
+  Be strong for one another."
   2018-08-30-af-keea-atta-kem, how to come to a circle, "come together in love
   and unity."
   Sighting, kept for the limit it marks. 2017-09-22-af-augustine has the Love

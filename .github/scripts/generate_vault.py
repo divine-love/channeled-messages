@@ -331,7 +331,8 @@ CHAIN_GROUPS = [
         "two-paths", "divine-love-without-knowing", "pentecost",
         "redemption-universal", "the-fall", "comfort-dulls-longing",
         "short-life-long-road",
-        "reincarnation-progression", "death-transition"]),
+        "reincarnation-progression", "death-transition",
+        "your-soul-brought-you-here", "god-longs-for-you"]),
     ("Prayer", [
         "prayer-soul-longing", "prayer-changes-world-conditions",
         "earth-conditions-and-prayer", "a-circle-teaches-spirits-too",
@@ -361,7 +362,7 @@ CHAIN_GROUPS = [
         "a-time-apart",
         "in-the-world-not-of-it", "god-uses-you-unseen",
         "giving-fills-the-giver", "love-in-everyday-work",
-        "humility-is-strength"]),
+        "humility-is-strength", "one-soul-at-a-time"]),
     ("Truth, tradition and the world's future", [
         "who-jesus-was", "religious-error", "conduit-not-scripture",
         "conditions-of-a-people", "earth-changes", "world-in-harmony-with-gods-laws",

@@ -42,6 +42,7 @@ questions:
 related_messages:
   - 2014-12-01-af-john-the-beloved
   - 2017-09-23-af-faith-nyquist
+  - 2018-06-09-af-john-the-beloved
 audio_url: ""
 canonical_url: "https://divinelovesanctuary.com/follow-sweet-yearnings-soul-may-know-truth/"
 notes: ""

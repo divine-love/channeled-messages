@@ -50,7 +50,11 @@
   limitations"; 2017-09-27-af-jesus, "the bounty of His Love is endless";
   2017-10-21-af-seretta-kem, "What you seek to know today is but a drop in the
   ocean of the knowledge of God"; 2018-05-28-af-matthew, "His Love for you is
-  infinite and shall never cease"; 2018-10-23-af-andrew, "this journey is for
+  infinite and shall never cease";
+  2018-06-09-af-john-the-beloved, God giving even after the soul knows Him,
+  "Even then, I shall continue to bless you"; 2018-06-09-af-john-wesley, "The
+  possibilities are limitless, the awakening is infinite";
+  2018-10-23-af-andrew, "this journey is for
   all eternity"; 2019-01-21-af-augustine, "you will never receive all that can
   be, for God's blessings are infinite."
   Fences. Against `incremental-journey`: that thread is how growth comes

@@ -43,6 +43,8 @@
   You are loved as you love"; 2017-05-21-af-aekarius, giving that does not use
   a person up, "without feeling that you have been drained";
   2018-03-13-af-jesus, "This is not a service and journey that depletes you";
+  2018-07-02-af-mary, where the strength to care for others comes from, to
+  "drink from these Living Waters, to sustain and support yourselves";
   2019-04-16-af-matthew, "The more love that you give," "the greater will be
   the blessing upon you."
   Fences. Against `bell-toll-instrumentality`: that thread is the light that

@@ -45,6 +45,9 @@
   it, "One must listen and yearn to know. It does not shout, it is not
   insistent, but it is pure," so the seeker must "make time," "to be with
   God, to perk up your ears," and it "comes more readily" as they grow.
+  Testimony, anchor: 2018-05-10-af-gandhi tells how Gandhi followed it in his
+  own life, "I listened with my deep intuition of what I should do next, and
+  one step led to another."
   Witnesses.
   2015-06-24-af-confucius has God speak quietly to the one who prays, "the
   Heavenly Father speaks to you in that still voice."

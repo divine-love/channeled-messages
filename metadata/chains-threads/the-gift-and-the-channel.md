@@ -218,6 +218,8 @@
   continue to make various adjustments within your bodies," with the circle
   eating with care, "This is needed as it is a requirement for you to be
   successful in this venture";
+  2018-05-20-af-keea-atta-kem, "many great gifts that will come in the stead
+  of love and purity";
   2018-06-24-af-luke, "But first you must be the epitome of this Love."
   Fences. Against `divine-love-mediumship`: that thread is how a medium
   becomes a clear channel and why every message comes through a person; this

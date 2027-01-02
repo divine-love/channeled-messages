@@ -27,7 +27,7 @@ secondary_subjects:
   - "Reassurance & Strength"
 people: []
 spirits: []
-keywords: ["greater love", "prayer of blessing", "dormant gifts", "hidden aspects", "light of day", "faculties", "soul longing", "sustenance", "awakening", "unique path", "praying together", "respite", "daily prayer", "listening for answers", "child of God", "never alone", "never withheld", "drink in the blessing", "commune with God", "Source of all Love"]
+keywords: ["greater love", "prayer of blessing", "dormant gifts", "hidden aspects", "light of day", "faculties", "soul longing", "sustenance", "awakening", "unique path", "praying together", "respite", "daily prayer", "listening for answers", "child of God", "never alone", "never withheld", "receiving", "commune with God", "Source of Love"]
 questions:
   - "How do I awaken the parts of myself that have been dormant for years?"
   - "What gifts are hidden in my soul waiting to come out?"
@@ -50,16 +50,16 @@ excerpt: >
   will be.
 collections: ["The Saints & Apostles Speak"]
 door: >
-  What has lain dormant in you for years is not lost. It is eager for the light
-  of day.
-last_edited: 2026-12-31
+  Parts of you have been asleep for a long time. Ask for God's Love, and feel
+  them begin to stir.
+last_edited: 2027-01-01
 ---
 
-Bless these, Thy children, who seek to know their souls, who continue to pursue the path to know You, to know Your Love. Father bless them, for in this world each one struggles for light and desires to know truth. Each one, Your blessed creation, Your beloved child. May they be blessed accordingly, in conjunction with their desires for light and Love, healing and peace. May they be blessed and touched by Your Love that heals the soul and brings comfort and truth to all those who seek.
+Bless these, Thy children, who seek to know their souls, who continue to pursue the path to know You, to know Your Love. Father, bless them, for in this world each one struggles for light and desires to know truth. Each one, Your blessed creation, Your beloved child. May they be blessed accordingly, in conjunction with their desires for light and Love, healing and peace. May they be blessed and touched by Your Love that heals the soul and brings comfort and truth to all those who seek.
 
-God bless you my beloveds, I am Matthew. You each walk such a unique path and yet you come together to share your love and desires for light and truth. You are drawn by your souls, my beloveds. You seek the sustenance for your souls that you may awaken and know the greater Love, the Love of God. In this you will know yourselves, those parts of you that are hidden but eager to be known. Those aspects of yourself that have lain dormant for many years but now are eager for the light of day, to be an integral part of your life. These things come from your souls, my beloveds. These desires, these gifts, these abilities and faculties that give deeper meaning to your lives. A greater perspective of life comes from that deep place within you, that vital place that is your soul ever seeking the light, ever seeking the truth, ever seeking expressions of Love.
+God bless you, my beloveds, I am Matthew. You each walk such a unique path and yet you come together to share your love and desires for light and truth. You are drawn by your souls, my beloveds. You seek the sustenance for your souls that you may awaken and know the greater Love, the Love of God. In this you will know yourselves, those parts of you that are hidden but eager to be known. Those aspects of yourself that have lain dormant for many years but now are eager for the light of day, to be an integral part of your life. These things come from your souls, my beloveds. These desires, these gifts, these abilities and faculties that give deeper meaning to your lives. A greater perspective of life comes from that deep place within you, that vital place that is your soul ever seeking the light, ever seeking the truth, ever seeking expressions of Love.
 
-As you come together in this prayer, you strengthen your souls in light. You bring yourselves to a place of respite from the world and receive God's Touch and healing and peace. All of these blessings are for you my beloveds and many more. Do not allow the conditions of your world to overwhelm you and bring you away from God. Always seek to be with God. Bring your prayers forth to God each day and listen for the answers that come and feel the Love that comes and know that you are indeed God's child and you are not alone nor will you ever be, for God is with you always.
+As you come together in this prayer, you strengthen your souls in light. You bring yourselves to a place of respite from the world and receive God's Touch and healing and peace. All of these blessings are for you, my beloveds, and many more. Do not allow the conditions of your world to overwhelm you and bring you away from God. Always seek to be with God. Bring your prayers forth to God each day and listen for the answers that come and feel the Love that comes and know that you are indeed God's child and you are not alone nor will you ever be, for God is with you always.
 
 May you come to know this deep relationship with the Creator and that you may seek what it is that your soul longs for, to receive this blessing, this Love from God. It is always available to you, my beloveds. It is never withheld and never will be. It is the greatest of gifts, the most beautiful of experiences. As your soul awakens, so you will come to know God in a rich and full understanding that will emerge from your souls and bring to you many insights, many truths, many rich and wonderful experiences of light.
 

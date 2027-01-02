@@ -162,6 +162,7 @@
   2017-06-28-af-peter, the light in the circle flowing out, "it may flow out
   to others, to many places in the world, to many peoples, many who are
   connected to each one, many who are in need";
+  2018-05-10-af-gandhi, "pray for my brothers and sisters in India";
   2018-08-30-af-keea-atta-kem, "angels are dispatched to mortals in this world
   as you pray together for those you love";
   2019-02-06-af-francis-of-assisi states the argument strongly without

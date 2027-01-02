@@ -117,6 +117,9 @@
   God to lift you from that condition of humanity, to the Light of God";
   2018-04-03-af-luke, "the determination of your mind to walk in this world,
   but to not be of this world. This requires great strength";
+  2018-06-06-af-jesus, God's light helping a person to be in "that place of
+  being in the world but not of the world"; 2018-06-09-af-john-the-beloved,
+  "you attempt to walk in the world but not of the world";
   2018-09-01-af-seretta-kem, named beside caring for people, "to have deep
   compassion for your brothers and sisters, to be in the world but not of
   the world".

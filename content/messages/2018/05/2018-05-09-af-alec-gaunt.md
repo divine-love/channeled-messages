@@ -43,6 +43,7 @@ related_messages:
   - 2015-03-24-af-augustine
   - 2016-04-12-af-augustine
   - 2017-03-27-af-james
+  - 2018-05-28-af-andrew
 audio_url: ""
 canonical_url: "https://divinelovesanctuary.com/walk-in-harmony-with-gods-will/"
 notes: ""

@@ -41,6 +41,7 @@ questions:
 related_messages:
   - 2015-08-20-af-james-padgett
   - 2016-12-09-af-martin-luther
+  - 2018-05-10-af-gandhi
   - 2019-03-14-af-jesus
 audio_url: ""
 canonical_url: "https://divinelovesanctuary.com/speak-up-for-truth-and-change/"
@@ -56,7 +57,7 @@ collections:
   - "Letters from History"
   - "Awakening Humanity"
   - "Service & Mission"
-last_edited: 2026-12-31
+last_edited: 2027-01-01
 ---
 
 I am John Wesley and I am happy that this individual has accepted my presence and is able to speak the words which I wish to convey. I am now an inhabitant of the Celestial Kingdom and in order to do so, many of my attitudes and ideas had to be changed and reconstructed within the truth of Divine Love. This happens to many of us who pass into spirit. We must rethink everything because the spiritual planes are so different, and the options and possibilities of life are widened substantially in these higher planes of existence.

@@ -170,6 +170,11 @@
   selves in relationship with God."
   2018-01-29-af-john-the-beloved, going to God to find yourself, "in this
   relationship between you and Him, your true selves will emerge."
+  2018-05-21-af-matthew, "those parts of you that are hidden but eager to be
+  known"; 2018-06-09-af-john-the-beloved, in a world that values the mind, "it
+  is hard to truly know your own souls"; 2018-06-09-af-john-wesley, "this
+  wonderful part of your being that is your true selves";
+  2018-06-09-af-matthew, "In many ways you do not know your true selves."
   Fences. Against `mind-vs-soul`: that thread asks which faculty perceives
   truth and ends in the two minds integrating; this one asks what must be
   known first, and its move is sequence rather than comparison. The Foundation

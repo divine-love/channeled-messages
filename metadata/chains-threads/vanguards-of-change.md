@@ -192,6 +192,8 @@
   this world"; 2018-01-24-af-alec-gaunt, "The world hungers for what you
   have"; 2018-05-04-af-yogananda, a life of going where God sends, to "find
   yourselves upon many shores";
+  2018-05-28-af-andrew, "You will come to many different places in this
+  world";
   2018-06-18-af-matthew carries the vanguard title as its door, "You are the
   vanguards seeking to move forward... into a new dawn of Love and truth that
   God intends for this world," with the circle cast as explorers rather than

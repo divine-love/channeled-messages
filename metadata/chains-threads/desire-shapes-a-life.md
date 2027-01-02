@@ -63,6 +63,8 @@
   what the soul wants being to serve, "This is what you truly desire within
   your souls"; 2017-11-02-af-seretta-kem, soul and mind wanting the same
   thing, "May your souls yearn for this, may your minds come to desire this."
+  2018-06-09-af-matthew, "that one desire for God is the most important
+  longing of your life."
   Fences. Against `mind-vs-soul`: that thread is which part of a person knows
   the truth and receives the Love; this one is how what a person wants shapes
   what their life becomes. 2017-09-20-af-augustine is an Elaboration there,

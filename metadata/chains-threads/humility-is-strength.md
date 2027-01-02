@@ -30,6 +30,8 @@
   2018-01-01-af-augustine, what to do when people admire you, "resist the
   temptation of a sort of adulation"; 2018-03-26-af-james, "the strength that
   comes with humility and a measure of vulnerability";
+  2018-06-09-af-john-the-beloved, "With every step forward with humble desire,
+  you express a great strength";
   2018-10-24-af-seretta-kem, how to go out into the world, "not a feeling of
   power and dominance, rather it is of humility and love."
   Fences. Against `letting-go-of-control`: that thread is the grip on how

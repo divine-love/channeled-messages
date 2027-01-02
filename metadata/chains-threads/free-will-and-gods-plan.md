@@ -230,6 +230,9 @@
   one of you"; 2018-03-13-af-jesus, God going ahead of a person, "opening the
   doors before you even see them"; 2018-05-04-af-yogananda, "God has timing in
   His plans";
+  2018-05-10-af-gandhi, God showing a soul its part, and "of being given the
+  choice to follow this plan"; 2018-05-28-af-jesus, "God's plan for the
+  salvation of mankind envelops you all";
   2018-10-23-af-andrew, the free will that keeps the world from the harmony
   God made it for, "each soul is given the gift of free will, there is a lack
   of harmony";

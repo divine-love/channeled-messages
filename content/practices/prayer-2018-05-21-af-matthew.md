@@ -25,9 +25,9 @@ notes: >
   italics or quotation marks in the source; the whole opening paragraph is the
   prayer. Unlike prayers given for the seeker to say, it is a prayer for
   others, and can be prayed over a gathering or for anyone who is seeking.
-last_edited: 2026-12-31
+last_edited: 2027-01-01
 ---
-Bless these, Thy children, who seek to know their souls, who continue to pursue the path to know You, to know Your Love. Father bless them, for in this world each one struggles for light and desires to know truth. Each one, Your blessed creation, Your beloved child. May they be blessed accordingly, in conjunction with their desires for light and Love, healing and peace. May they be blessed and touched by Your Love that heals the soul and brings comfort and truth to all those who seek.
+Bless these, Thy children, who seek to know their souls, who continue to pursue the path to know You, to know Your Love. Father, bless them, for in this world each one struggles for light and desires to know truth. Each one, Your blessed creation, Your beloved child. May they be blessed accordingly, in conjunction with their desires for light and Love, healing and peace. May they be blessed and touched by Your Love that heals the soul and brings comfort and truth to all those who seek.
 
 ---
 *Given by Matthew through Al Fike, May 21, 2018. The full message is at [2018-05-21-af-matthew](../messages/2018/05/2018-05-21-af-matthew.md).*

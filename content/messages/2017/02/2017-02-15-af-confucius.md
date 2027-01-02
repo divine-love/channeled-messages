@@ -43,6 +43,7 @@ related_messages:
   - 2016-11-27-af-confucius
   - 2016-11-28-af-luke
   - 2017-03-05-af-luke
+  - 2018-06-09-af-matthew
 audio_url: ""
 canonical_url: ""
 notes: ""
@@ -55,7 +56,7 @@ excerpt: >
 door: >
   You did not find each other by agreeing. The light in your souls drew you together.
 collections: ["Awakening Humanity"]
-last_edited: 2026-12-31
+last_edited: 2027-01-01
 ---
 
 God bless you, precious souls. This is Confucius. You have come together, my beloveds, to bring light into your souls, to bring love to one another, to come and be in this blessed circle filled with souls who recognize light in all its manifestations, who seek God in many different ways, who have understandings and cultural beliefs and ways of worshipping God that are different and unique. Yet do you not all feel that you are part of one family, one precious family in the light of God’s Love?

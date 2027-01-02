@@ -30,6 +30,9 @@
   world "becoming darker" and the higher condition "easily dispersed by the
   conditions of this world, if you allow this," let in "by your mere
   thoughts";
+  2018-06-06-af-jesus, the light God puts around those who pray, "a shield of
+  light" that stays "as long as you are in alignment with God," and grows
+  "with each prayer you make, each effort to serve another";
   2019-02-10-af-augustine, all
   humanity carrying a measure of darkness because the conditions impinge;
   2019-03-08-af-andrew, resilience, the grounded soul not toppled by the winds
@@ -113,9 +116,14 @@
   the seeker, "very little here encourages what it is that you seek to do,"
   met by staying near the angels, "You must be close to the angels, to the
   higher spirits who will carry you and protect you and enshroud you in
-  light"; 2018-06-04-af-augustine, a waking soul feeling the world more, "a
+  light";
+  2018-05-21-af-matthew, "Do not allow the conditions of your world to
+  overwhelm you";
+  2018-06-04-af-augustine, a waking soul feeling the world more, "a
   greater sensitivity and awareness of these conditions in the world and how
   they press upon you";
+  2018-06-09-af-john-the-beloved, "The atmosphere of this world is thick with
+  the thoughts of humanity";
   2018-06-18-af-matthew; 2018-08-27-af-augustine, the world "infused with
   many thoughts, many spirits and many energetic conditions";
   2018-11-05-af-andrew, a circle at prayer "uplifted from the conditions of

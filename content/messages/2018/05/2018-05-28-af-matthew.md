@@ -47,6 +47,8 @@ related_messages:
   - 2017-08-21-af-matthew
   - 2018-05-17-af-augustine
   - 2018-06-04-af-augustine
+  - 2018-06-09-af-john-wesley
+  - 2018-06-09-af-matthew
   - 2020-01-24-jw-eileen-caddy
 audio_url: ""
 canonical_url: "https://divinelovesanctuary.com/receiving-the-love-of-god-brings-both-pain-and-joy/"
@@ -60,7 +62,7 @@ collections: ["Mind & Soul", "The Saints & Apostles Speak"]
 door: >
   The tears that come when you pray may be your soul, buried since childhood,
   finally being heard.
-last_edited: 2026-12-31
+last_edited: 2027-01-01
 ---
 
 I am Matthew. I wish to speak of the difference between your minds, the material mind and the soul, since this subject has been brought up in your discussions and it is a difficult challenge for each of you to delineate between mind and soul, to know the difference between the knowings of your soul and the thoughts of your mind. Yet to truly be connected to the Creator, who is entirely of Soul, one must come to know the capacities, the depth and the breadth of each soul, of your own soul.

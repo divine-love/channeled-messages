@@ -137,7 +137,8 @@
   2017-10-22-af-martin-luther, 2017-10-25-af-seretta-kem,
   2017-11-02-af-jesus, 2018-01-29-af-john-the-beloved,
   2018-03-08-af-seretta-kem,
-  2018-06-04-af-augustine, 2019-01-21-af-augustine,
+  2018-06-04-af-augustine,
+  2018-06-09-af-john-wesley, 2019-01-21-af-augustine,
   2019-04-16-af-matthew, 2020-01-07-jw-yogananda.
   Structural note: the thread holds a deliberate tension and both sides
   stand. The Capstone has the signal going out even in idle silence, while
@@ -151,4 +152,6 @@
   conduit for a blessing directed to someone; this one is about a signal that
   goes out whether or not anyone is in view. Against `vanguards-of-change`:
   that thread is a commission given to particular souls for particular work;
-  this one is a property of any soul carrying the Love.
+  this one is a property of any soul carrying the Love. Against
+  `one-soul-at-a-time`: that thread is what one person can do about a world in
+  trouble.

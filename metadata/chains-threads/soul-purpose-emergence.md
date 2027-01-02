@@ -218,6 +218,9 @@
   2018-03-11-af-jesus, "You come close to your soul's purpose";
   2018-05-04-af-yogananda, "the path will open and you will see for yourself,
   God's plan for you";
+  2018-05-10-af-gandhi, "it is your awakened souls that will find the role
+  that you must play"; 2018-05-21-af-matthew, parts of a person that have
+  "lain dormant for many years but now are eager for the light of day";
   2019-04-07-af-augustine has the gifts hidden within
   and blocked from awareness by the mind, which "will become self-evident and
   will grow and grow" as the soul awakens, the registry's own word for the
